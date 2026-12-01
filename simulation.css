@@ -1795,7 +1795,7 @@
 
 /* Step numbers: Tajawal digits sit ~3.6px high in their line box, so nudge them to the true centre of the circle */
 .sim-page .sim-stepper li b { line-height: 1; }
-.sim-page .sim-stepper li b:not(:has(i)) { padding-top: 6px; box-sizing: border-box; }
+.sim-page .sim-stepper li b:not(:has(i)) { padding-top: 5px; box-sizing: border-box; }
 
 /* ── Start-simulation card (pre-exam): header band + clear body ───────── */
 .sim-page .sim-prestart { padding: 1rem 1rem 2.5rem; }
@@ -1840,7 +1840,7 @@
 }
 
 /* Stepper polish: Arabic glyphs have tall ascenders, so the ink sits ~2.6px above the line-box centre — nudge labels down to align with the circles */
-.sim-page .sim-stepper li > span, .sim-page .sim-stepper li a > span { display: inline-block; line-height: 1.2; transform: translateY(2.5px); }
+.sim-page .sim-stepper li > span, .sim-page .sim-stepper li a > span { display: inline-block; line-height: 1.2; transform: translateY(1.8px); }
 .sim-page .sim-stepper li b { flex: none; }
 .sim-page .sim-stepper li + li::before { height: 2px; border-radius: 2px; background: var(--sim-line); opacity: .9; }
 .sim-page .sim-stepper li.current + li::before, .sim-page .sim-stepper li.current::before { opacity: .0; }
