@@ -20,4 +20,15 @@ if [ -n "$bad" ]; then
     echo "<noscript>): the fonts are served from /fonts (see README, Design system)."
     exit 1
 fi
+# 3. The /simulation/<stream>/<subject> pages are generated from simulation.html + the simulator data.
+#    Regenerate and make sure nothing changed (otherwise they are stale).
+if [ -f scripts/generate-simulation-pages.py ]; then
+    python3 scripts/generate-simulation-pages.py >/dev/null 2>&1 || { echo "Commit stopped: scripts/generate-simulation-pages.py failed."; exit 1; }
+    python3 scripts/stamp-versions.py >/dev/null 2>&1
+    if ! git diff --quiet -- simulation sitemap.xml search-index.json llms.txt llms-full.txt || [ -n "$(git ls-files --others --exclude-standard -- simulation)" ]; then
+        echo "Commit stopped: the generated simulation pages were out of date and have just been rewritten."
+        echo "Run  git add -A  and commit again."
+        exit 1
+    fi
+fi
 exit 0

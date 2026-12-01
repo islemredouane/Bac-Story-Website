@@ -276,7 +276,22 @@ The Algerian Baccalaureate comprises six distinct academic streams:
 
 6. **Interactive Exam Simulation (محاكاة امتحان البكالوريا)**
    - URL: https://www.bac-story.com/simulation
-   - Functionality: Realistic digital exam environment simulating authentic 3.5-hour and 4.5-hour exam sessions with subject selection, interactive stopwatch timer, PDF subject reader, and instant answer reveals upon submission.
+   - Functionality: Free exam simulator for BAC 2027. The student picks a stream and a subject, then runs first-term exams or mock BAC papers against a precise timer (or a single exercise with its own suggested time), reads the PDF paper and compares with the model solution. The timer survives a reload and resumes where it stopped.
+   - Pages by stream:
+     - محاكاة بكالوريا 2027 | تقني رياضي: اختر تخصصك: https://www.bac-story.com/simulation/technical
+     - محاكاة بكالوريا 2027 | لغات أجنبية: اختر تخصصك: https://www.bac-story.com/simulation/languages
+     - محاكاة بكالوريا 2027 | شعبة رياضيات: https://www.bac-story.com/simulation/math
+     - محاكاة بكالوريا 2027 | شعبة علوم تجريبية: https://www.bac-story.com/simulation/science
+     - محاكاة بكالوريا 2027 | شعبة تقني رياضي (هندسة كهربائية): https://www.bac-story.com/simulation/electrical-engineering
+     - محاكاة بكالوريا 2027 | شعبة تقني رياضي (هندسة مدنية): https://www.bac-story.com/simulation/civil-engineering
+     - محاكاة بكالوريا 2027 | شعبة تقني رياضي (هندسة ميكانيكية): https://www.bac-story.com/simulation/mechanical-engineering
+     - محاكاة بكالوريا 2027 | شعبة تقني رياضي (هندسة طرائق): https://www.bac-story.com/simulation/process-engineering
+     - محاكاة بكالوريا 2027 | شعبة تسيير واقتصاد: https://www.bac-story.com/simulation/management
+     - محاكاة بكالوريا 2027 | شعبة آداب وفلسفة: https://www.bac-story.com/simulation/literature
+     - محاكاة بكالوريا 2027 | شعبة لغات أجنبية (ألمانية): https://www.bac-story.com/simulation/german
+     - محاكاة بكالوريا 2027 | شعبة لغات أجنبية (إسبانية): https://www.bac-story.com/simulation/spanish
+     - محاكاة بكالوريا 2027 | شعبة لغات أجنبية (إيطالية): https://www.bac-story.com/simulation/italian
+   - Subject pages: 88 pages of the form https://www.bac-story.com/simulation/<stream>/<subject> (for example https://www.bac-story.com/simulation/math/physics)
 
 ---
 

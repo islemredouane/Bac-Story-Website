@@ -6,149 +6,149 @@ const examData = {
     math: {
         label: "رياضيات", color: "#2c5cc5", icon: "fas fa-calculator",
         subjects: [
-            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1G4J-ccY-qikJK5pimxzXgaRiuYrdFcXu/preview", solutionUrl: "https://drive.google.com/file/d/1IQp4pFPm1clMIrKfIlu7IQPBi3ogxkli/preview", schedule: "الاثنين 04 ماي - 08:30" },
-            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview", schedule: "الخميس 07 ماي - 08:30" },
+            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1G4J-ccY-qikJK5pimxzXgaRiuYrdFcXu/preview", solutionUrl: "https://drive.google.com/file/d/1IQp4pFPm1clMIrKfIlu7IQPBi3ogxkli/preview" },
+            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview" },
             { name: "العلوم الطبيعية", duration: 150, icon: "fa-solid fa-dna", examUrl: "https://drive.google.com/file/d/1iWRaeTH4K0ITGn5yLGGaEidhJcPY193v/preview", solutionUrl: "https://drive.google.com/file/d/1d2XefeyNPn8w5S_FQ4TWeBGR1hJi2nM-/preview",  },
-            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" }
+            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview" },
+            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview" },
+            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" }
         ]
     },
     science: {
         label: "علوم تجريبية", color: "#28a745", icon: "fas fa-flask",
         subjects: [
-            { name: "العلوم الطبيعية", duration: 270, icon: "fa-solid fa-dna", examUrl: "https://drive.google.com/file/d/1DAqJnxqPgJXKWKOaBKNthCaC0U611sNl/preview", solutionUrl: "https://drive.google.com/file/d/1dsXZZmamv1oYB13vlXQ2kemdDS4c4aI4/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "الرياضيات", duration: 210, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1XkxKLbgNfdqeiyR9hhOiro9bFyI6BucF/preview", solutionUrl: "https://drive.google.com/file/d/1IMYqPJE_q4mHtnErhnHbq_d9iTx8fRv9/preview", schedule: "الاثنين 04 ماي - 08:30" },
-            { name: "العلوم الفيزيائية", duration: 210, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/1jcmPtJnvMdLN8__NIyl8yzGWXz--ujqI/preview", solutionUrl: "https://drive.google.com/file/d/1281tFAO53RmODuSoaKTgUQiyhM5TW55q/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" }
+            { name: "العلوم الطبيعية", duration: 270, icon: "fa-solid fa-dna", examUrl: "https://drive.google.com/file/d/1DAqJnxqPgJXKWKOaBKNthCaC0U611sNl/preview", solutionUrl: "https://drive.google.com/file/d/1dsXZZmamv1oYB13vlXQ2kemdDS4c4aI4/preview" },
+            { name: "الرياضيات", duration: 210, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1XkxKLbgNfdqeiyR9hhOiro9bFyI6BucF/preview", solutionUrl: "https://drive.google.com/file/d/1IMYqPJE_q4mHtnErhnHbq_d9iTx8fRv9/preview" },
+            { name: "العلوم الفيزيائية", duration: 210, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/1jcmPtJnvMdLN8__NIyl8yzGWXz--ujqI/preview", solutionUrl: "https://drive.google.com/file/d/1281tFAO53RmODuSoaKTgUQiyhM5TW55q/preview" },
+            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview" },
+            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview" },
+            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" }
         ]
     },
     tech_elec: {
         label: "تقني رياضي - الهندسة الكهربائية", color: "#f39c12", icon: "fas fa-bolt",
         subjects: [
-            { name: "التكنولوجيا (هندسة كهربائية)", duration: 270, icon: "fas fa-bolt", examUrl: "https://drive.google.com/file/d/1RPb8yxD8pwp34lmuKuPDSAlLY8oMBsF4/preview", solutionUrl: "https://drive.google.com/file/d/1k-3Sb8Sda5m3ooMq0o6dIfj2btAuAiKW/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1zLNcWx2rksnEqgmZO3-XVu7M6BQgP7S-/preview", solutionUrl: "https://drive.google.com/file/d/1qKQISWZhJbpN9nSy5wTsBtE8DDbyUvtT/preview", schedule: "الاثنين 04 ماي - 08:30" },
-            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" }
+            { name: "التكنولوجيا (هندسة كهربائية)", duration: 270, icon: "fas fa-bolt", examUrl: "https://drive.google.com/file/d/1RPb8yxD8pwp34lmuKuPDSAlLY8oMBsF4/preview", solutionUrl: "https://drive.google.com/file/d/1k-3Sb8Sda5m3ooMq0o6dIfj2btAuAiKW/preview" },
+            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1zLNcWx2rksnEqgmZO3-XVu7M6BQgP7S-/preview", solutionUrl: "https://drive.google.com/file/d/1qKQISWZhJbpN9nSy5wTsBtE8DDbyUvtT/preview" },
+            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview" },
+            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview" },
+            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview" },
+            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" }
         ]
     },
     tech_civil: {
         label: "تقني رياضي - الهندسة المدنية", color: "#f39c12", icon: "fas fa-hard-hat",
         subjects: [
-            { name: "التكنولوجيا (هندسة مدنية)", duration: 270, icon: "fas fa-hard-hat", examUrl: "https://drive.google.com/file/d/1KyCdMfFgV0TG40kJkXQfp9apCfykSZ3M/preview", solutionUrl: "https://drive.google.com/file/d/18DmSEoOalCDtQBGZ_CQSU8dQADVeREN3/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1zLNcWx2rksnEqgmZO3-XVu7M6BQgP7S-/preview", solutionUrl: "https://drive.google.com/file/d/1qKQISWZhJbpN9nSy5wTsBtE8DDbyUvtT/preview", schedule: "الاثنين 04 ماي - 08:30" },
-            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" }
+            { name: "التكنولوجيا (هندسة مدنية)", duration: 270, icon: "fas fa-hard-hat", examUrl: "https://drive.google.com/file/d/1KyCdMfFgV0TG40kJkXQfp9apCfykSZ3M/preview", solutionUrl: "https://drive.google.com/file/d/18DmSEoOalCDtQBGZ_CQSU8dQADVeREN3/preview" },
+            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1zLNcWx2rksnEqgmZO3-XVu7M6BQgP7S-/preview", solutionUrl: "https://drive.google.com/file/d/1qKQISWZhJbpN9nSy5wTsBtE8DDbyUvtT/preview" },
+            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview" },
+            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview" },
+            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview" },
+            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" }
         ]
     },
     tech_mech: {
         label: "تقني رياضي - الهندسة الميكانيكية", color: "#f39c12", icon: "fas fa-cogs",
         subjects: [
-            { name: "التكنولوجيا (هندسة ميكانيكية)", duration: 270, icon: "fas fa-cogs", examUrl: "https://drive.google.com/file/d/1zYx3agyuvK3hoe4-pa3P-ANzJkXJ_21A/preview", solutionUrl: "https://drive.google.com/file/d/17UPsfdgYsRgqQY2ym8ZYMbF_hgnIxhh4/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1zLNcWx2rksnEqgmZO3-XVu7M6BQgP7S-/preview", solutionUrl: "https://drive.google.com/file/d/1qKQISWZhJbpN9nSy5wTsBtE8DDbyUvtT/preview", schedule: "الاثنين 04 ماي - 08:30" },
-            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" }
+            { name: "التكنولوجيا (هندسة ميكانيكية)", duration: 270, icon: "fas fa-cogs", examUrl: "https://drive.google.com/file/d/1zYx3agyuvK3hoe4-pa3P-ANzJkXJ_21A/preview", solutionUrl: "https://drive.google.com/file/d/17UPsfdgYsRgqQY2ym8ZYMbF_hgnIxhh4/preview" },
+            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1zLNcWx2rksnEqgmZO3-XVu7M6BQgP7S-/preview", solutionUrl: "https://drive.google.com/file/d/1qKQISWZhJbpN9nSy5wTsBtE8DDbyUvtT/preview" },
+            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview" },
+            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview" },
+            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview" },
+            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" }
         ]
     },
     tech_process: {
         label: "تقني رياضي - هندسة الطرائق", color: "#f39c12", icon: "fas fa-flask",
         subjects: [
-            { name: "التكنولوجيا (هندسة طرائق)", duration: 270, icon: "fas fa-flask", examUrl: "https://drive.google.com/file/d/1U7TPPiMT6kRRuAktbzUCeyQRVFnk1FCv/preview", solutionUrl: "https://drive.google.com/file/d/13sUQKa5yIfok-yqfipzmXIfjzoJzJCDv/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1zLNcWx2rksnEqgmZO3-XVu7M6BQgP7S-/preview", solutionUrl: "https://drive.google.com/file/d/1qKQISWZhJbpN9nSy5wTsBtE8DDbyUvtT/preview", schedule: "الاثنين 04 ماي - 08:30" },
-            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" }
+            { name: "التكنولوجيا (هندسة طرائق)", duration: 270, icon: "fas fa-flask", examUrl: "https://drive.google.com/file/d/1U7TPPiMT6kRRuAktbzUCeyQRVFnk1FCv/preview", solutionUrl: "https://drive.google.com/file/d/13sUQKa5yIfok-yqfipzmXIfjzoJzJCDv/preview" },
+            { name: "الرياضيات", duration: 270, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1zLNcWx2rksnEqgmZO3-XVu7M6BQgP7S-/preview", solutionUrl: "https://drive.google.com/file/d/1qKQISWZhJbpN9nSy5wTsBtE8DDbyUvtT/preview" },
+            { name: "العلوم الفيزيائية", duration: 270, icon: "fa-solid fa-atom", examUrl: "https://drive.google.com/file/d/17EZX9WNeV5uFrNwpNKuXUUOFu7QwQ6-F/preview", solutionUrl: "https://drive.google.com/file/d/1LzgcoYk3Vc2AFjO8UmM19HV13YxzIj-H/preview" },
+            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview" },
+            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview" },
+            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nl3vZkHrWN3ITAJWmTDIsNWg4Jc_-KUW/preview", solutionUrl: "https://drive.google.com/file/d/1O-dbnO9S5OOrnDXimDt0dieXQe2RC0D-/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" }
         ]
     },
     management: {
         label: "تسيير واقتصاد", color: "#8e44ad", icon: "fas fa-chart-line",
         subjects: [
-            { name: "التسيير المحاسبي والمالي", duration: 270, icon: "fas fa-file-invoice-dollar", examUrl: "https://drive.google.com/file/d/1lglWie7KOgJ5AH8XqpbKkodP1pOf15oi/preview", solutionUrl: "https://drive.google.com/file/d/1Lb-erDiwfGWgmXKvpod_jkR_mLF2HiZg/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "الاقتصاد والمناجمنت", duration: 210, icon: "fas fa-chart-line", examUrl: "https://drive.google.com/file/d/1WfaJ_UCy1K8OQvRq20HnrIiidmvSDgYb/preview", solutionUrl: "https://drive.google.com/file/d/1QUNB05Gvo9gDVNBth7QjQslKGImnzie4/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "القانون", duration: 150, icon: "fas fa-gavel", examUrl: "https://drive.google.com/file/d/1HZjg0JTD4juK-Tyx4LkgETCqI4domYD1/preview", solutionUrl: "https://drive.google.com/file/d/1LnqgNlawVgxj8CDY-_agbTKyTCqPI5vi/preview", schedule: "الأحد 03 ماي - 11:30" },
-            { name: "الرياضيات", duration: 210, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1QHeNhbOnzd77x9WMrdwg1G-FvPJtPtac/preview", solutionUrl: "https://drive.google.com/file/d/14tl8cUMVQ7rf8O3mLymhE3t110KH2Izx/preview", schedule: "الاثنين 04 ماي - 08:30" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nZQeDE1JRY7cS-xeyv1D7zxgDxSWwrF6/preview", solutionUrl: "https://drive.google.com/file/d/1YC4exLpxk1AJjsrK72iTkXVN7o9qzc03/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" }
+            { name: "التسيير المحاسبي والمالي", duration: 270, icon: "fas fa-file-invoice-dollar", examUrl: "https://drive.google.com/file/d/1lglWie7KOgJ5AH8XqpbKkodP1pOf15oi/preview", solutionUrl: "https://drive.google.com/file/d/1Lb-erDiwfGWgmXKvpod_jkR_mLF2HiZg/preview" },
+            { name: "الاقتصاد والمناجمنت", duration: 210, icon: "fas fa-chart-line", examUrl: "https://drive.google.com/file/d/1WfaJ_UCy1K8OQvRq20HnrIiidmvSDgYb/preview", solutionUrl: "https://drive.google.com/file/d/1QUNB05Gvo9gDVNBth7QjQslKGImnzie4/preview" },
+            { name: "القانون", duration: 150, icon: "fas fa-gavel", examUrl: "https://drive.google.com/file/d/1HZjg0JTD4juK-Tyx4LkgETCqI4domYD1/preview", solutionUrl: "https://drive.google.com/file/d/1LnqgNlawVgxj8CDY-_agbTKyTCqPI5vi/preview" },
+            { name: "الرياضيات", duration: 210, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1QHeNhbOnzd77x9WMrdwg1G-FvPJtPtac/preview", solutionUrl: "https://drive.google.com/file/d/14tl8cUMVQ7rf8O3mLymhE3t110KH2Izx/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1nZQeDE1JRY7cS-xeyv1D7zxgDxSWwrF6/preview", solutionUrl: "https://drive.google.com/file/d/1YC4exLpxk1AJjsrK72iTkXVN7o9qzc03/preview" },
+            { name: "اللغة العربية", duration: 150, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1lfIXDuPheU68cIz4RU1nLosn_pwp7et9/preview", solutionUrl: "https://drive.google.com/file/d/1J1ED3nxvnN3yGnvWgs4R446Q3W9KT6te/preview" },
+            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/17-4u8xcL5hLLJRgTYusXQUj-dOyT17L6/preview", solutionUrl: "https://drive.google.com/file/d/1e_0IT0m1itjegNQ_lnDsTr1WbkffFZ06/preview" },
+            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1r9LEVgy2HwV8B8JCabJpVrdzRysZvw-H/preview", solutionUrl: "https://drive.google.com/file/d/1D7I4GYzifVhzV0iQucemW3SKu8tj7sB8/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" }
         ]
     },
     literature: {
         label: "آداب وفلسفة", color: "#e74c3c", icon: "fas fa-pen-nib",
         subjects: [
-            { name: "الفلسفة", duration: 270, icon: "fas fa-brain", examUrl: "https://drive.google.com/file/d/12Y_wk1eFhLOGM2MfkFyEJ8kmlDrgTmeE/preview", solutionUrl: "https://drive.google.com/file/d/1gCwKhsRlS7PeJ5_9g9ez_HcBimsQjxjc/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 270, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1LBcnE-aHFigFoX83hZwaJ0cxLHvVoFHj/preview", solutionUrl: "https://drive.google.com/file/d/1Ws1EtpQ9BFy3LN4cqVyOKMngszUvzR4h/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "تاريخ وجغرافيا", duration: 270, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1cw49tUoyYTYul-3XU_-mcROjj2L_32SL/preview", solutionUrl: "https://drive.google.com/file/d/1XOPp3fdgk8reD7nvmzFsBuqbpw9a_4YZ/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/1wm3N7u6uS9141pjthC-LnUR1FXnT2ZwB/preview", solutionUrl: "https://drive.google.com/file/d/1q8wKYQs4DP7looZHDsPs6HZMmadduS2R/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1XQG_JG6NxLTSu2rygH4AdF_dTMslcxRJ/preview", solutionUrl: "https://drive.google.com/file/d/1YhgCr2uz_OT7co81_6t-ETY7kOZ2HSPw/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" },
-            { name: "الرياضيات", duration: 150, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1V3Cgq03y-coRYy9he3_JbAA32JlO-KMP/preview", solutionUrl: "https://drive.google.com/file/d/1vwkFcP1n74OL7Ku3FFCPQnXHOb4OHC8e/preview", schedule: "الاثنين 04 ماي - 08:30" }
+            { name: "الفلسفة", duration: 270, icon: "fas fa-brain", examUrl: "https://drive.google.com/file/d/12Y_wk1eFhLOGM2MfkFyEJ8kmlDrgTmeE/preview", solutionUrl: "https://drive.google.com/file/d/1gCwKhsRlS7PeJ5_9g9ez_HcBimsQjxjc/preview" },
+            { name: "اللغة العربية", duration: 270, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1LBcnE-aHFigFoX83hZwaJ0cxLHvVoFHj/preview", solutionUrl: "https://drive.google.com/file/d/1Ws1EtpQ9BFy3LN4cqVyOKMngszUvzR4h/preview" },
+            { name: "تاريخ وجغرافيا", duration: 270, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1cw49tUoyYTYul-3XU_-mcROjj2L_32SL/preview", solutionUrl: "https://drive.google.com/file/d/1XOPp3fdgk8reD7nvmzFsBuqbpw9a_4YZ/preview" },
+            { name: "اللغة الفرنسية", duration: 150, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/1wm3N7u6uS9141pjthC-LnUR1FXnT2ZwB/preview", solutionUrl: "https://drive.google.com/file/d/1q8wKYQs4DP7looZHDsPs6HZMmadduS2R/preview" },
+            { name: "اللغة الإنجليزية", duration: 150, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1XQG_JG6NxLTSu2rygH4AdF_dTMslcxRJ/preview", solutionUrl: "https://drive.google.com/file/d/1YhgCr2uz_OT7co81_6t-ETY7kOZ2HSPw/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" },
+            { name: "الرياضيات", duration: 150, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1V3Cgq03y-coRYy9he3_JbAA32JlO-KMP/preview", solutionUrl: "https://drive.google.com/file/d/1vwkFcP1n74OL7Ku3FFCPQnXHOb4OHC8e/preview" }
         ]
     },
     lang_german: {
         label: "لغات أجنبية - ألمانية", color: "#16a085", icon: "fas fa-globe",
         subjects: [
-            { name: "اللغة الفرنسية", duration: 210, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/1wm3N7u6uS9141pjthC-LnUR1FXnT2ZwB/preview", solutionUrl: "https://drive.google.com/file/d/1q8wKYQs4DP7looZHDsPs6HZMmadduS2R/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 210, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1YgpvZrn0Z4qZyDDSaevsh2Tau3FfVga-/preview", solutionUrl: "https://drive.google.com/file/d/1DoziOVaNbogf2MzrF-ZQt7CzW08NleMN/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "اللغة الألمانية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/12D9Zth_njs3YXZJX8nT43DiWa7NE9cUX/preview", solutionUrl: "https://drive.google.com/file/d/1Nx24z8IEO64rmAdd0q6Iw2nV2DTVqGyX/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1eWJBioO7WIl3nN32KycPRAwDsDG76VBv/preview", solutionUrl: "https://drive.google.com/file/d/1NO3eqI5KuIBtTId_04OrdZ7ntJhbLELz/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1t6tJ9jEB8KHLDvPpcx-HFjH5q12Ip0OV/preview", solutionUrl: "https://drive.google.com/file/d/143IixWiSj4h9Iv_SEpKYRhc5R78BMzJW/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "الفلسفة", duration: 210, icon: "fas fa-brain", examUrl: "https://drive.google.com/file/d/10M79Tvm7C12IwiQ9gVa936AgX6ktGJ48/preview", solutionUrl: "https://drive.google.com/file/d/178dn4Kt4CLBo7lEtHLsChPInuS_5XXBg/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" },
-            { name: "الرياضيات", duration: 150, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1V3Cgq03y-coRYy9he3_JbAA32JlO-KMP/preview", solutionUrl: "https://drive.google.com/file/d/1vwkFcP1n74OL7Ku3FFCPQnXHOb4OHC8e/preview", schedule: "الاثنين 04 ماي - 08:30" }
+            { name: "اللغة الفرنسية", duration: 210, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/1wm3N7u6uS9141pjthC-LnUR1FXnT2ZwB/preview", solutionUrl: "https://drive.google.com/file/d/1q8wKYQs4DP7looZHDsPs6HZMmadduS2R/preview" },
+            { name: "اللغة الإنجليزية", duration: 210, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1YgpvZrn0Z4qZyDDSaevsh2Tau3FfVga-/preview", solutionUrl: "https://drive.google.com/file/d/1DoziOVaNbogf2MzrF-ZQt7CzW08NleMN/preview" },
+            { name: "اللغة الألمانية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/12D9Zth_njs3YXZJX8nT43DiWa7NE9cUX/preview", solutionUrl: "https://drive.google.com/file/d/1Nx24z8IEO64rmAdd0q6Iw2nV2DTVqGyX/preview" },
+            { name: "اللغة العربية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1eWJBioO7WIl3nN32KycPRAwDsDG76VBv/preview", solutionUrl: "https://drive.google.com/file/d/1NO3eqI5KuIBtTId_04OrdZ7ntJhbLELz/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1t6tJ9jEB8KHLDvPpcx-HFjH5q12Ip0OV/preview", solutionUrl: "https://drive.google.com/file/d/143IixWiSj4h9Iv_SEpKYRhc5R78BMzJW/preview" },
+            { name: "الفلسفة", duration: 210, icon: "fas fa-brain", examUrl: "https://drive.google.com/file/d/10M79Tvm7C12IwiQ9gVa936AgX6ktGJ48/preview", solutionUrl: "https://drive.google.com/file/d/178dn4Kt4CLBo7lEtHLsChPInuS_5XXBg/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" },
+            { name: "الرياضيات", duration: 150, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1V3Cgq03y-coRYy9he3_JbAA32JlO-KMP/preview", solutionUrl: "https://drive.google.com/file/d/1vwkFcP1n74OL7Ku3FFCPQnXHOb4OHC8e/preview" }
         ]
     },
     lang_spanish: {
         label: "لغات أجنبية - إسبانية", color: "#16a085", icon: "fas fa-globe",
         subjects: [
-            { name: "اللغة الفرنسية", duration: 210, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/1wm3N7u6uS9141pjthC-LnUR1FXnT2ZwB/preview", solutionUrl: "https://drive.google.com/file/d/1q8wKYQs4DP7looZHDsPs6HZMmadduS2R/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 210, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1YgpvZrn0Z4qZyDDSaevsh2Tau3FfVga-/preview", solutionUrl: "https://drive.google.com/file/d/1DoziOVaNbogf2MzrF-ZQt7CzW08NleMN/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "اللغة الإسبانية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1tlgAn7PwOtoR-oH-QuFxL-wbFzJUMl3P/preview", solutionUrl: "https://drive.google.com/file/d/1YXXeCPbzF0hrEW6MHyU14IkKGv4kpOSg/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1eWJBioO7WIl3nN32KycPRAwDsDG76VBv/preview", solutionUrl: "https://drive.google.com/file/d/1NO3eqI5KuIBtTId_04OrdZ7ntJhbLELz/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1t6tJ9jEB8KHLDvPpcx-HFjH5q12Ip0OV/preview", solutionUrl: "https://drive.google.com/file/d/143IixWiSj4h9Iv_SEpKYRhc5R78BMzJW/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "الفلسفة", duration: 210, icon: "fas fa-brain", examUrl: "https://drive.google.com/file/d/10M79Tvm7C12IwiQ9gVa936AgX6ktGJ48/preview", solutionUrl: "https://drive.google.com/file/d/178dn4Kt4CLBo7lEtHLsChPInuS_5XXBg/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" },
-            { name: "الرياضيات", duration: 150, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1V3Cgq03y-coRYy9he3_JbAA32JlO-KMP/preview", solutionUrl: "https://drive.google.com/file/d/1vwkFcP1n74OL7Ku3FFCPQnXHOb4OHC8e/preview", schedule: "الاثنين 04 ماي - 08:30" }
+            { name: "اللغة الفرنسية", duration: 210, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/1wm3N7u6uS9141pjthC-LnUR1FXnT2ZwB/preview", solutionUrl: "https://drive.google.com/file/d/1q8wKYQs4DP7looZHDsPs6HZMmadduS2R/preview" },
+            { name: "اللغة الإنجليزية", duration: 210, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1YgpvZrn0Z4qZyDDSaevsh2Tau3FfVga-/preview", solutionUrl: "https://drive.google.com/file/d/1DoziOVaNbogf2MzrF-ZQt7CzW08NleMN/preview" },
+            { name: "اللغة الإسبانية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1tlgAn7PwOtoR-oH-QuFxL-wbFzJUMl3P/preview", solutionUrl: "https://drive.google.com/file/d/1YXXeCPbzF0hrEW6MHyU14IkKGv4kpOSg/preview" },
+            { name: "اللغة العربية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1eWJBioO7WIl3nN32KycPRAwDsDG76VBv/preview", solutionUrl: "https://drive.google.com/file/d/1NO3eqI5KuIBtTId_04OrdZ7ntJhbLELz/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1t6tJ9jEB8KHLDvPpcx-HFjH5q12Ip0OV/preview", solutionUrl: "https://drive.google.com/file/d/143IixWiSj4h9Iv_SEpKYRhc5R78BMzJW/preview" },
+            { name: "الفلسفة", duration: 210, icon: "fas fa-brain", examUrl: "https://drive.google.com/file/d/10M79Tvm7C12IwiQ9gVa936AgX6ktGJ48/preview", solutionUrl: "https://drive.google.com/file/d/178dn4Kt4CLBo7lEtHLsChPInuS_5XXBg/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" },
+            { name: "الرياضيات", duration: 150, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1V3Cgq03y-coRYy9he3_JbAA32JlO-KMP/preview", solutionUrl: "https://drive.google.com/file/d/1vwkFcP1n74OL7Ku3FFCPQnXHOb4OHC8e/preview" }
         ]
     },
     lang_italian: {
         label: "لغات أجنبية - إيطالية", color: "#16a085", icon: "fas fa-globe",
         subjects: [
-            { name: "اللغة الفرنسية", duration: 210, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/1wm3N7u6uS9141pjthC-LnUR1FXnT2ZwB/preview", solutionUrl: "https://drive.google.com/file/d/1q8wKYQs4DP7looZHDsPs6HZMmadduS2R/preview", schedule: "الثلاثاء 05 ماي - 15:00" },
-            { name: "اللغة الإنجليزية", duration: 210, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1YgpvZrn0Z4qZyDDSaevsh2Tau3FfVga-/preview", solutionUrl: "https://drive.google.com/file/d/1DoziOVaNbogf2MzrF-ZQt7CzW08NleMN/preview", schedule: "الاثنين 04 ماي - 15:00" },
-            { name: "اللغة الإيطالية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1dWEC9EDYV-yVV7_TYafkboujGLFNzbVd/preview", solutionUrl: "https://drive.google.com/file/d/1cFrTcVPbt1cRGFi5MoXqsMhiTwZOM56p/preview", schedule: "الخميس 07 ماي - 08:30" },
-            { name: "اللغة العربية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1eWJBioO7WIl3nN32KycPRAwDsDG76VBv/preview", solutionUrl: "https://drive.google.com/file/d/1NO3eqI5KuIBtTId_04OrdZ7ntJhbLELz/preview", schedule: "الأحد 03 ماي - 08:30" },
-            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1t6tJ9jEB8KHLDvPpcx-HFjH5q12Ip0OV/preview", solutionUrl: "https://drive.google.com/file/d/143IixWiSj4h9Iv_SEpKYRhc5R78BMzJW/preview", schedule: "الأربعاء 06 ماي - 08:30" },
-            { name: "الفلسفة", duration: 210, icon: "fas fa-brain", examUrl: "https://drive.google.com/file/d/10M79Tvm7C12IwiQ9gVa936AgX6ktGJ48/preview", solutionUrl: "https://drive.google.com/file/d/178dn4Kt4CLBo7lEtHLsChPInuS_5XXBg/preview", schedule: "الثلاثاء 05 ماي - 08:30" },
-            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview", schedule: "الأحد 03 ماي - 15:00" },
-            { name: "الرياضيات", duration: 150, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1V3Cgq03y-coRYy9he3_JbAA32JlO-KMP/preview", solutionUrl: "https://drive.google.com/file/d/1vwkFcP1n74OL7Ku3FFCPQnXHOb4OHC8e/preview", schedule: "الاثنين 04 ماي - 08:30" }
+            { name: "اللغة الفرنسية", duration: 210, icon: "fas fa-flag", examUrl: "https://drive.google.com/file/d/1wm3N7u6uS9141pjthC-LnUR1FXnT2ZwB/preview", solutionUrl: "https://drive.google.com/file/d/1q8wKYQs4DP7looZHDsPs6HZMmadduS2R/preview" },
+            { name: "اللغة الإنجليزية", duration: 210, icon: "fas fa-comment-dots", examUrl: "https://drive.google.com/file/d/1YgpvZrn0Z4qZyDDSaevsh2Tau3FfVga-/preview", solutionUrl: "https://drive.google.com/file/d/1DoziOVaNbogf2MzrF-ZQt7CzW08NleMN/preview" },
+            { name: "اللغة الإيطالية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1dWEC9EDYV-yVV7_TYafkboujGLFNzbVd/preview", solutionUrl: "https://drive.google.com/file/d/1cFrTcVPbt1cRGFi5MoXqsMhiTwZOM56p/preview" },
+            { name: "اللغة العربية", duration: 210, icon: "fa-solid fa-language", examUrl: "https://drive.google.com/file/d/1eWJBioO7WIl3nN32KycPRAwDsDG76VBv/preview", solutionUrl: "https://drive.google.com/file/d/1NO3eqI5KuIBtTId_04OrdZ7ntJhbLELz/preview" },
+            { name: "تاريخ وجغرافيا", duration: 210, icon: "fas fa-landmark", examUrl: "https://drive.google.com/file/d/1t6tJ9jEB8KHLDvPpcx-HFjH5q12Ip0OV/preview", solutionUrl: "https://drive.google.com/file/d/143IixWiSj4h9Iv_SEpKYRhc5R78BMzJW/preview" },
+            { name: "الفلسفة", duration: 210, icon: "fas fa-brain", examUrl: "https://drive.google.com/file/d/10M79Tvm7C12IwiQ9gVa936AgX6ktGJ48/preview", solutionUrl: "https://drive.google.com/file/d/178dn4Kt4CLBo7lEtHLsChPInuS_5XXBg/preview" },
+            { name: "العلوم الإسلامية", duration: 150, icon: "fa-solid fa-mosque", examUrl: "https://drive.google.com/file/d/1fhOrK51LPssye7Cd755yUeCkdRwF8dZs/preview", solutionUrl: "https://drive.google.com/file/d/1wLaZhLISXi3c84H1laUYO3Gx4UktAA69/preview" },
+            { name: "الرياضيات", duration: 150, icon: "fa-solid fa-calculator", examUrl: "https://drive.google.com/file/d/1V3Cgq03y-coRYy9he3_JbAA32JlO-KMP/preview", solutionUrl: "https://drive.google.com/file/d/1vwkFcP1n74OL7Ku3FFCPQnXHOb4OHC8e/preview" }
         ]
     }
 };
 
-// ─── NAFI EXTRA EXAMS — 2026 ─────────────────────────────────────────────────
+// ─── NAFI EXTRA EXAMS ─────────────────────────────────────────────────
 // Combined exam+solution PDFs from نافع ²⁶. examUrl = solutionUrl (same file).
 (function attachNafiExams() {
     const pu = id => `https://drive.google.com/file/d/${id}/preview`;
@@ -387,7 +387,7 @@ const examData = {
 
     /* ── CHANNEL 2025: البكالوريا التجريبية للقناة 2025 ─────────────────────
        Added AFTER renumbering so the label is preserved intact.              */
-    const ch25 = (eid, sid) => ({ label: 'البكالوريا التجريبية للقناة 2025', source: 'channel', examUrl: pu(eid), solutionUrl: sid ? pu(sid) : pu(eid), duration: null });
+    const ch25 = (eid, sid) => ({ label: 'البكالوريا التجريبية للقناة', year: '2025', source: 'channel', examUrl: pu(eid), solutionUrl: sid ? pu(sid) : pu(eid), duration: null });
 
     // ── الرياضيات ──────────────────────────────────────────────────────────
     append(gs('math','الرياضيات'),    [ch25('1k8NAVtdoysieYnClVyBJ2yR3T1i6BBf0','1m6hsonc2PZqCRqICSjNO0Skt4Ox7zHy7')]);
@@ -426,429 +426,1287 @@ const examData = {
     append(gs('tech_process','التكنولوجيا (هندسة طرائق)'),   [ch25('1DyR_0ZMPNHhk8JARw0MlMPhoF9aqkt3W','1DyR_0ZMPNHhk8JARw0MlMPhoF9aqkt3W')]);
 }());
 
+/* ── Local storage: active exam + attempt history (this device only) ─────── */
+const simStore = {
+    KEY: 'bs_sim_v1',
+    read() { try { return JSON.parse(localStorage.getItem(this.KEY)) || {}; } catch (e) { return {}; } },
+    write(d) { try { localStorage.setItem(this.KEY, JSON.stringify(d)); } catch (e) { /* storage blocked */ } },
+    active() { return this.read().active || null; },
+    setActive(a) { const d = this.read(); d.active = a; this.write(d); },
+    clearActive() { const d = this.read(); d.active = null; this.write(d); },
+    history() { return this.read().history || []; },
+    addAttempt(a) {
+        const d = this.read();
+        d.history = [a].concat(d.history || []).slice(0, 300);
+        d.active = null;
+        this.write(d);
+    },
+    updateAttempt(id, patch) {
+        const d = this.read();
+        (d.history || []).forEach(h => { if (h.id === id) Object.assign(h, patch); });
+        this.write(d);
+    },
+    /* 'done' beats 'abandoned'; null when never opened */
+    statusFor(key) {
+        let st = null;
+        this.history().forEach(h => {
+            if (h.examUrl !== key) return;
+            if (h.status === 'done') st = 'done';
+            else if (!st) st = 'abandoned';
+        });
+        return st;
+    },
+    doneCount() { return this.history().filter(h => h.status === 'done').length; }
+};
+
+/* ── Small UI helpers (no browser alert/confirm pop-ups) ─────────────────── */
+function simToast(msg, type) {
+    let box = document.getElementById('sim-toasts');
+    if (!box) { box = document.createElement('div'); box.id = 'sim-toasts'; box.setAttribute('aria-live', 'polite'); document.body.appendChild(box); }
+    const t = document.createElement('div');
+    const kind = type || 'info';
+    t.className = 'sim-toast ' + kind;
+    const ic = document.createElement('span');
+    ic.className = 'sim-toast-ic';
+    ic.innerHTML = '<i class="fas ' + (kind === 'danger' ? 'fa-bell' : kind === 'warning' ? 'fa-triangle-exclamation' : 'fa-circle-info') + '"></i>';
+    const tx = document.createElement('span');
+    tx.textContent = msg;
+    t.appendChild(ic); t.appendChild(tx);
+    box.appendChild(t);
+    requestAnimationFrame(() => t.classList.add('show'));
+    setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 300); }, 4200);
+}
+
+function simConfirm(message, okLabel, cancelLabel) {
+    return new Promise(resolve => {
+        const wrap = document.createElement('div');
+        wrap.className = 'sim-modal';
+        wrap.innerHTML = '<div class="sim-modal-card" role="dialog" aria-modal="true"><div class="sim-modal-icon"><i class="fas fa-triangle-exclamation"></i></div><p></p><div class="sim-modal-actions"><button type="button" class="sim-modal-ok"></button><button type="button" class="sim-modal-cancel"></button></div></div>';
+        wrap.querySelector('p').textContent = message;
+        wrap.querySelector('.sim-modal-ok').textContent = okLabel || 'تأكيد';
+        wrap.querySelector('.sim-modal-cancel').textContent = cancelLabel || 'إلغاء';
+        const close = v => { wrap.remove(); resolve(v); };
+        wrap.querySelector('.sim-modal-ok').onclick = () => close(true);
+        wrap.querySelector('.sim-modal-cancel').onclick = () => close(false);
+        document.body.appendChild(wrap);
+        wrap.querySelector('.sim-modal-cancel').focus();
+    });
+}
+
+/* Full-screen "now take the correction" overlay shown the moment an exam ends */
+function simFinishOverlay(opts) {
+    return new Promise(resolve => {
+        const wrap = document.createElement('div');
+        wrap.className = 'sim-modal sim-finish-overlay' + (opts.timeUp ? ' is-timeup' : '');
+        wrap.innerHTML =
+            '<div class="sim-modal-card sim-finish-card" role="dialog" aria-modal="true" aria-live="assertive">' +
+            '<div class="sim-finish-ic"><i class="fas ' + (opts.timeUp ? 'fa-hourglass-end' : 'fa-flag-checkered') + '"></i></div>' +
+            '<h3></h3><p class="sim-finish-sub"></p>' +
+            '<div class="sim-finish-time"><span>وقتك</span><strong></strong><em>من</em><b></b></div>' +
+            '<div class="sim-finish-steps"><div><i>1</i><span>افتح التصحيح النموذجي وقارن إجاباتك</span></div><div><i>2</i><span>قيّم نفسك بصدق وسجّل علامتك</span></div></div>' +
+            '<button type="button" class="sim-finish-go"><i class="fas fa-clipboard-check"></i> اطّلع على التصحيح النموذجي</button></div>';
+        wrap.querySelector('h3').textContent = opts.title;
+        wrap.querySelector('.sim-finish-sub').textContent = opts.sub;
+        wrap.querySelector('.sim-finish-time strong').textContent = opts.used;
+        wrap.querySelector('.sim-finish-time b').textContent = opts.allowed;
+        const btn = wrap.querySelector('.sim-finish-go');
+        const close = () => { wrap.classList.add('out'); setTimeout(() => wrap.remove(), 220); document.removeEventListener('keydown', onKey); resolve(); };
+        const onKey = e => { if (e.key === 'Enter' || e.key === 'Escape') close(); };
+        btn.onclick = close;
+        document.addEventListener('keydown', onKey);
+        document.body.appendChild(wrap);
+        setTimeout(() => btn.focus(), 60);
+    });
+}
+
+/* ============================================
+   SHARE CARD — a branded result image (1080x1350) for Telegram / Instagram.
+   Drawn on a canvas in the browser: no server, no personal data, only what is on the result screen.
+   ============================================ */
+const SIM_SITE_URL = 'https://bac-story.com/simulation';
+
+async function simBuildShareCanvas(d) {
+    const W = 1080, H = 1350;
+    const c = document.createElement('canvas');
+    c.width = W; c.height = H;
+    const x = c.getContext('2d');
+    try {
+        await Promise.all([
+            document.fonts.load('900 60px Tajawal', 'اختبار 0123'), document.fonts.load('800 30px Tajawal', 'اختبار'),
+            document.fonts.load('700 30px Tajawal', 'اختبار'), document.fonts.load('400 70px Pattaya', 'BAC STORY')
+        ]);
+    } catch (e) { }
+    const rr = (px, py, w, h, r) => { x.beginPath(); if (x.roundRect) x.roundRect(px, py, w, h, r); else { x.moveTo(px + r, py); x.arcTo(px + w, py, px + w, py + h, r); x.arcTo(px + w, py + h, px, py + h, r); x.arcTo(px, py + h, px, py, r); x.arcTo(px, py, px + w, py, r); x.closePath(); } };
+    const text = (s, px, py, font, color, align, dir) => { x.font = font; x.fillStyle = color; x.textAlign = align || 'center'; x.direction = dir || 'rtl'; x.textBaseline = 'alphabetic'; x.fillText(s, px, py); };
+    const fit = (s, font, maxW, start, min) => { let size = start; do { x.font = font.replace('{s}', size); if (x.measureText(s).width <= maxW || size <= min) break; size -= 2; } while (true); return font.replace('{s}', size); };
+
+    /* background */
+    let g = x.createLinearGradient(0, 0, W, H);
+    g.addColorStop(0, '#14297a'); g.addColorStop(.55, '#2c5cc5'); g.addColorStop(1, '#3d6ee0');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    const orb = (cx, cy, r, a) => { const og = x.createRadialGradient(cx, cy, 0, cx, cy, r); og.addColorStop(0, 'rgba(255,255,255,' + a + ')'); og.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = og; x.fillRect(cx - r, cy - r, r * 2, r * 2); };
+    orb(920, 150, 380, .2); orb(100, 1230, 440, .14);
+
+    /* header */
+    text('BAC STORY', W / 2, 140, '400 84px Pattaya, serif', '#ffffff', 'center', 'ltr');
+    text('محاكاة البكالوريا 2027', W / 2, 202, '700 34px Tajawal, sans-serif', 'rgba(255,255,255,.82)');
+
+    /* white card */
+    x.save(); x.shadowColor = 'rgba(8,20,70,.45)'; x.shadowBlur = 60; x.shadowOffsetY = 24;
+    x.fillStyle = '#ffffff'; rr(70, 250, 940, 832, 56); x.fill(); x.restore();
+
+    /* mode chip */
+    x.font = '800 30px Tajawal, sans-serif';
+    const cw = x.measureText(d.modeLabel).width + 70;
+    x.fillStyle = '#eaf0ff'; rr((W - cw) / 2, 292, cw, 62, 31); x.fill();
+    text(d.modeLabel, W / 2, 335, '800 30px Tajawal, sans-serif', '#2c5cc5');
+
+    /* subject + stream */
+    text(d.subject, W / 2, 438, fit(d.subject, '900 {s}px Tajawal, sans-serif', 820, 82, 44), '#14297a');
+    text('الشعبة: ' + d.stream, W / 2, 492, fit('الشعبة: ' + d.stream, '700 {s}px Tajawal, sans-serif', 820, 34, 22), '#5b6a8c');
+
+    /* ring */
+    const cx = W / 2, cy = 715, R = 158;
+    x.lineWidth = 28; x.lineCap = 'round';
+    x.strokeStyle = '#e6edfb'; x.beginPath(); x.arc(cx, cy, R, 0, Math.PI * 2); x.stroke();
+    if (d.score != null) {
+        const frac = Math.max(0.02, Math.min(1, d.score / d.max));
+        const rg = x.createLinearGradient(cx - R, cy - R, cx + R, cy + R);
+        rg.addColorStop(0, '#1a3a8f'); rg.addColorStop(1, '#4a7bec');
+        x.strokeStyle = rg; x.beginPath(); x.arc(cx, cy, R, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * frac); x.stroke();
+        text(String(d.score), cx, cy + 34, '900 112px Tajawal, sans-serif', '#14297a', 'center', 'ltr');
+        text('من ' + d.max, cx, cy + 92, '700 36px Tajawal, sans-serif', '#5b6a8c');
+        text('علامتي بعد التصحيح الذاتي', W / 2, 942, '700 30px Tajawal, sans-serif', '#5b6a8c');
+    } else {
+        const rg = x.createLinearGradient(cx - R, cy - R, cx + R, cy + R);
+        rg.addColorStop(0, '#1a3a8f'); rg.addColorStop(1, '#4a7bec');
+        x.strokeStyle = rg; x.beginPath(); x.arc(cx, cy, R, 0, Math.PI * 2); x.stroke();
+        x.strokeStyle = '#14297a'; x.lineWidth = 26; x.lineJoin = 'round';
+        x.beginPath(); x.moveTo(cx - 62, cy + 4); x.lineTo(cx - 16, cy + 50); x.lineTo(cx + 66, cy - 44); x.stroke();
+        text('أنهيت المحاكاة بنجاح', W / 2, 942, '800 34px Tajawal, sans-serif', '#14297a');
+    }
+
+    /* time boxes */
+    const box = (bx, label, value) => {
+        x.fillStyle = '#f2f6ff'; rr(bx, 966, 400, 96, 28); x.fill();
+        text(label, bx + 200, 996, '700 24px Tajawal, sans-serif', '#5b6a8c');
+        text(value, bx + 200, 1044, fit(value, '900 {s}px Tajawal, sans-serif', 360, 36, 22), '#1a3a8f');
+    };
+    box(580, 'الوقت المستغرق', d.used);
+    box(100, 'المدة المسموحة', d.allowed);
+
+    /* call to action */
+    const cg = x.createLinearGradient(160, 0, 920, 0); cg.addColorStop(0, '#ff6b35'); cg.addColorStop(1, '#e8420e');
+    x.save(); x.shadowColor = 'rgba(232,66,14,.5)'; x.shadowBlur = 36; x.shadowOffsetY = 14;
+    x.fillStyle = cg; rr(160, 1125, 760, 100, 50); x.fill(); x.restore();
+    text('جرّب المحاكاة مجاناً', W / 2, 1191, '900 44px Tajawal, sans-serif', '#ffffff');
+    text('bac-story.com/simulation', W / 2, 1292, '700 38px Tajawal, sans-serif', 'rgba(255,255,255,.92)', 'center', 'ltr');
+    return c;
+}
+
+async function simOpenShareCard(d) {
+    const canvas = await simBuildShareCanvas(d);
+    const blob = await new Promise(res => canvas.toBlob(res, 'image/png'));
+    if (!blob) { simToast('تعذّر إنشاء الصورة، حاول مرة أخرى', 'warning'); return; }
+    const url = URL.createObjectURL(blob);
+    const file = new File([blob], 'bac-story-result.png', { type: 'image/png' });
+    const caption = d.score != null
+        ? 'أنهيت محاكاة ' + d.subject + ' (' + d.modeLabel + ') وحصلت على ' + d.score + '/' + d.max + ' في ' + d.used + '. جرّب محاكاة البكالوريا 2027 مجاناً:'
+        : 'أنهيت محاكاة ' + d.subject + ' (' + d.modeLabel + ') في ' + d.used + '. جرّب محاكاة البكالوريا 2027 مجاناً:';
+    const canNative = !!(navigator.canShare && navigator.share && navigator.canShare({ files: [file] }));
+    /* Desktop browsers cannot attach a file to a share link, so the image goes to the clipboard and the person pastes it (Ctrl+V). */
+    const canCopy = !!(navigator.clipboard && navigator.clipboard.write && window.ClipboardItem);
+    const copyImage = async () => {
+        try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]); return true; } catch (e) { return false; }
+    };
+
+    const wrap = document.createElement('div');
+    wrap.className = 'sim-modal sim-share-overlay';
+    wrap.innerHTML =
+        '<div class="sim-modal-card sim-share-modal" role="dialog" aria-modal="true" aria-label="شارك نتيجتك">' +
+        '<button type="button" class="sim-share-x" aria-label="إغلاق"><i class="fas fa-xmark"></i></button>' +
+        '<h3>شارك نتيجتك</h3>' +
+        '<img class="sim-share-img" alt="بطاقة نتيجة المحاكاة"/>' +
+        (d.score == null ? '<p class="sim-share-hint">أضف علامتك أولاً في خانة التقييم لتظهر على البطاقة.</p>' : '') +
+        '<div class="sim-share-actions">' +
+        (canNative ? '<button type="button" class="sim-share-primary" data-act="native"><i class="fas fa-share-alt"></i> شارك الصورة</button>' : '') +
+        (!canNative && canCopy ? '<button type="button" class="sim-share-primary" data-act="copy"><i class="fas fa-copy"></i> انسخ الصورة</button>' : '') +
+        '<button type="button" class="sim-share-btn" data-act="download"><i class="fas fa-download"></i> حمّل الصورة</button>' +
+        '<button type="button" class="sim-share-btn" data-act="telegram"><i class="fab fa-telegram-plane"></i> تيليغرام</button>' +
+        '</div>' +
+        '<p class="sim-share-note">' + (canNative ? 'لإنستغرام: حمّل الصورة ثم انشرها كقصة أو منشور.' : 'الصورة تُنسخ لتلصقها مع النص في تيليغرام أو واتساب. لإنستغرام: حمّل الصورة ثم انشرها.') + '</p></div>';
+    wrap.querySelector('.sim-share-img').src = url;
+    const close = () => { wrap.classList.add('out'); setTimeout(() => { wrap.remove(); URL.revokeObjectURL(url); }, 220); document.removeEventListener('keydown', onKey); };
+    const onKey = e => { if (e.key === 'Escape') close(); };
+    document.addEventListener('keydown', onKey);
+    wrap.addEventListener('click', e => { if (e.target === wrap) close(); });
+    wrap.querySelector('.sim-share-x').onclick = close;
+    wrap.querySelectorAll('[data-act]').forEach(b => b.onclick = async () => {
+        const act = b.dataset.act;
+        try {
+            if (act === 'native') {
+                await navigator.share({ files: [file], title: 'BAC STORY', text: caption + ' ' + SIM_SITE_URL });
+            } else if (act === 'download') {
+                const a = document.createElement('a'); a.href = url; a.download = 'bac-story-result.png';
+                document.body.appendChild(a); a.click(); a.remove();
+                simToast('تم تحميل الصورة', 'info');
+            } else if (act === 'copy') {
+                simToast((await copyImage()) ? 'تم نسخ الصورة — الصقها (Ctrl+V) في أي محادثة' : 'تعذّر النسخ، استعمل «حمّل الصورة»', 'info');
+            } else if (act === 'telegram') {
+                const copying = (!canNative && canCopy) ? copyImage() : null;   /* started first, still inside the click */
+                window.open('https://t.me/share/url?url=' + encodeURIComponent(SIM_SITE_URL) + '&text=' + encodeURIComponent(caption), '_blank', 'noopener');
+                if (copying && await copying) simToast('تم نسخ الصورة — الصقها (Ctrl+V) في تيليغرام', 'info');
+            }
+            if (d.track) d.track(act);
+        } catch (err) { /* user closed the share sheet */ }
+    });
+    document.body.appendChild(wrap);
+}
+
+/* Arabic number–noun agreement: 1 → singular «واحد», 2 → dual, 3–10 → plural, 11+ → singular accusative (تمييز). */
+function simAr(n, f) {
+    n = Math.abs(Math.round(n));
+    if (n === 1) return f.one;
+    if (n === 2) return f.two;
+    if (n >= 3 && n <= 10) return n + ' ' + f.few;
+    return n + ' ' + f.many;
+}
+const SIM_NOUN_TEST = { one: 'اختباراً واحداً', two: 'اختبارين', few: 'اختبارات', many: 'اختباراً' };
+const SIM_NOUN_TOPIC = { one: 'موضوع واحد', two: 'موضوعين', few: 'مواضيع', many: 'موضوعاً' };
+const SIM_NOUN_TOPIC_LBL = { one: 'موضوع واحد', two: 'موضوعان', few: 'مواضيع', many: 'موضوعاً' };
+const SIM_NOUN_EX = { one: 'تمريناً واحداً', two: 'تمرينين', few: 'تمارين', many: 'تمريناً' };
+
+const SIM_STEPS = ['sim-home', 'sim-sub-specialty', 'sim-lang-specialty', 'sim-subjects', 'sim-mode', 'sim-source', 'sim-exam-list', 'sim-custom-page', 'sim-exercise-page', 'sim-prep', 'sim-exam', 'sim-done'];
+const SIM_TERM_DEFAULT_MIN = 120;
+
 const simApp = {
-    state: { specialty: null, subject: null, selectedExam: null, timer: null, totalSeconds: 0, remainingSeconds: 0, isActive: false },
-
-    _restoreStep(state) {
-        if (!state || !state.step) { this.showStep('sim-home', false); return; }
-        const needsContext = ['sim-source', 'sim-exam-list', 'sim-prep', 'sim-exam', 'sim-done'];
-        if (needsContext.includes(state.step) && (!state.specialtyKey || state.subjectIndex === undefined)) {
-            this.showStep('sim-home', false); return;
-        }
-        if (state.specialtyKey) this.selectSpecialty(state.specialtyKey, false);
-        if (state.subjectIndex !== undefined) this.selectSubject(state.subjectIndex, false);
-        if (state.step === 'sim-exam-list' && this.state.subject) {
-            this.showExamList(false);
-        } else {
-            this.showStep(state.step, false);
-        }
+    state: {
+        mode: 'bac', specialty: null, specKey: null, subject: null, selectedExam: null,
+        timer: null, totalSeconds: 0, remainingSeconds: 0, endAt: 0,
+        isActive: false, isPaused: false, pausedRemaining: 0, warned: {},
+        defaultMin: 0, durationMin: 0, attemptId: null, wakeLock: null,
+        listFilter: { src: 'all', status: 'all' }, exMin: 0
     },
 
-    init() {
-        if (!history.state) {
-            history.replaceState({ step: 'sim-home' }, '', '');
-        } else {
-            this._restoreStep(history.state);
-        }
-
-        window.addEventListener('popstate', (e) => {
-            this._restoreStep(e.state);
-        });
-
-        // Navbar "محاكاة البكالوريا" link resets to home when already on this page
-        document.addEventListener('click', (e) => {
-            const link = e.target.closest('a[href="/simulation"]');
-            if (link) { e.preventDefault(); this.showStep('sim-home'); }
-        });
-
-        // Auto-refresh availability
-        setInterval(() => this.checkAvailability(), 30000);
+    /* ── helpers ─────────────────────────────────────────────────────────── */
+    _ctx() {
+        return {
+            specialtyKey: this.state.specKey,
+            subjectIndex: this.state.specialty ? this.state.specialty.subjects.indexOf(this.state.subject) : undefined,
+            mode: this.state.mode
+        };
     },
-
-    showStep(id, push = true, extraState = {}) {
-        if (push) {
-            history.pushState({ step: id, ...extraState }, '', '');
-        }
-
-        ['sim-home', 'sim-sub-specialty', 'sim-lang-specialty', 'sim-subjects', 'sim-source', 'sim-exam-list', 'sim-custom-page', 'sim-prep', 'sim-exam', 'sim-done'].forEach(s => {
-            const el = document.getElementById(s);
-            if (el) { el.style.display = 'none'; el.classList.remove('active'); }
-        });
-        const target = document.getElementById(id);
-        if (target) { target.style.display = 'block'; setTimeout(() => target.classList.add('active'), 30); }
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+    _track(name, extra) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push(Object.assign({
+            event: name, event_category: 'Simulation',
+            mode: this.state.mode,
+            specialty: this.state.specialty ? this.state.specialty.label : '',
+            subject: this.state.subject ? this.state.subject.name : ''
+        }, extra || {}));
     },
-
-    goBack(step) {
-        if (this.state.isActive) {
-            if (!confirm("أنت في منتصف الامتحان! هل تريد حقاً المغادرة؟")) return;
-            this.cleanup();
-        }
-        window.history.back();
+    fmtSec(sec) {
+        sec = Math.max(0, Math.round(sec));
+        const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+        const p = [];
+        if (h) p.push(h + ' سا');
+        if (m) p.push(m + ' د');
+        if (!h && !m) p.push(s + ' ث');
+        return p.join(' ');
     },
-
     formatDuration(minutes) {
-        const h = Math.floor(minutes / 60);
-        const m = minutes % 60;
-        let res = "";
-        if (h > 0) res += `${h} سا `;
-        if (m > 0) res += `${m} د `;
+        const h = Math.floor(minutes / 60), m = minutes % 60;
+        let res = '';
+        if (h > 0) res += h + ' سا ';
+        if (m > 0) res += m + ' د ';
         return res.trim();
     },
-
-    parseSchedule(scheduleStr) {
-        if (!scheduleStr) return null;
-        try {
-            const parts = scheduleStr.split(' ');
-            const day = parseInt(parts[1]);
-            const monthStr = parts[2];
-            const timeStr = parts[4];
-            const months = {
-                "جانفي": 0, "فيفري": 1, "مارس": 2, "أفريل": 3, "ماي": 4, "جوان": 5,
-                "جويلية": 6, "أوت": 7, "سبتمبر": 8, "أكتوبر": 9, "نوفمبر": 10, "ديسمبر": 11
-            };
-            const [hours, minutes] = timeStr.split(':').map(Number);
-            return new Date(2026, months[monthStr], day, hours, minutes);
-        } catch (e) { return null; }
-    },
-
-    checkAvailability() {
-        if (!this.state.subject) return;
-        const startBtn = document.getElementById('sim-start-btn');
-        const availMsg = document.getElementById('availability-msg');
-        const scheduledTime = this.parseSchedule(this.state.subject.schedule);
-        const now = new Date();
-        const isTimeArrived = scheduledTime ? (now.getTime() >= (scheduledTime.getTime() - 60000)) : true;
-        const hasUrl = !!this.state.subject.examUrl;
-
-        if (hasUrl && isTimeArrived) {
-            startBtn.style.display = 'block';
-            availMsg.style.display = 'none';
-        } else {
-            startBtn.style.display = 'none';
-            availMsg.style.display = 'block';
-            if (!hasUrl && isTimeArrived) {
-                availMsg.innerHTML = `<i class="fas fa-info-circle"></i> ستكون المواضيع متوفرة في تاريخ الانطلاق الرسمي`;
-                
-                // Force a reload once when time arrives if URL is missing (to get new version)
-                const reloadKey = 'sim_refreshed_' + this.state.subject.name;
-                if (!sessionStorage.getItem(reloadKey)) {
-                    sessionStorage.setItem(reloadKey, 'true');
-                    setTimeout(() => location.reload(), 500);
-                }
-            } else if (scheduledTime) {
-                availMsg.innerHTML = `<i class="fas fa-clock"></i> سيكون الموضوع متوفراً يوم ${this.state.subject.schedule}`;
-            }
+    /* Only links that really open inside our frame are accepted: Google Drive files, Google Docs/Slides, or a direct .pdf.
+       Anything else (GitHub, social media, random sites) refuses to be embedded and would leave a blank frame while the timer runs. */
+    _checkUrl(raw, what) {
+        raw = (raw || '').trim();
+        let x;
+        try { x = new URL(raw); } catch (e) { return { ok: false, msg: 'الرابط غير صحيح. انسخه كاملاً من المتصفح (يبدأ بـ https://).' }; }
+        if (x.protocol !== 'https:') return { ok: false, msg: 'الرابط يجب أن يبدأ بـ https:// حتى يفتح داخل الصفحة.' };
+        const host = x.hostname.replace(/^www\./, '');
+        if (host === 'drive.google.com') {
+            if (/\/drive\/(u\/\d+\/)?folders\//.test(x.pathname)) return { ok: false, msg: 'هذا رابط مجلد وليس ملفاً. افتح الملف نفسه (PDF) ثم انسخ رابطه.' };
+            const m = x.pathname.match(/\/file\/d\/([\w-]+)/) || (x.pathname === '/open' || x.pathname === '/uc' ? ['', x.searchParams.get('id')] : null);
+            if (m && m[1]) return { ok: true, url: 'https://drive.google.com/file/d/' + m[1] + '/preview' };
+            return { ok: false, msg: 'رابط Google Drive غير مكتمل. استعمل زر «مشاركة ← نسخ الرابط» على الملف نفسه.' };
         }
+        if (host === 'docs.google.com' && /^\/(document|presentation)\/d\/[\w-]+/.test(x.pathname)) {
+            const base = x.pathname.match(/^\/(document|presentation)\/d\/[\w-]+/)[0];
+            return { ok: true, url: 'https://docs.google.com' + base + '/preview' };
+        }
+        if (/\.pdf$/i.test(x.pathname)) return { ok: true, url: x.href };
+        return { ok: false, msg: (what || 'هذا الرابط') + ' غير مدعوم. استعمل رابط ملف من Google Drive، أو رابطاً مباشراً ينتهي بـ .pdf' };
     },
 
-    showSubSpecialty() {
-        this.showStep('sim-sub-specialty');
-    },
-
-    showLangSpecialty() {
-        this.showStep('sim-lang-specialty');
-    },
-
-    selectSpecialty(key, push = true) {
+    /* ── navigation ──────────────────────────────────────────────────────── */
+    _setSpecialty(key) {
+        this.state.specKey = key;
         this.state.specialty = examData[key];
-        document.getElementById('subject-title').innerText = `مواد شعبة ${this.state.specialty.label}`;
+        this.state.subject = null;
+        const stEl = document.getElementById('subject-title');
+        if (stEl) stEl.innerText = 'مواد شعبة ' + this.state.specialty.label;
         const grid = document.getElementById('subject-grid');
+        if (!grid) return; /* /simulation/<stream>/<subject> pages have no subjects screen: the stream page lists them */
         grid.innerHTML = '';
         grid.className = 'sim-subject-grid';
         this.state.specialty.subjects.forEach((sub, i) => {
             const card = document.createElement('div');
             card.className = 'sim-subject-card';
             card.tabIndex = 0;
-
-            const iconHtml = sub.icon.startsWith('fa')
-                ? `<i class="${sub.icon}"></i>`
-                : `<span class="tamazight-icon">${sub.icon}</span>`;
-
-            card.innerHTML = `
-                <div class="sim-subj-icon-wrap">${iconHtml}</div>
-                <div class="sim-subj-info">
-                    <div class="sim-subj-name">${sub.name}</div>
-                    <div class="sim-subj-dur"><i class="fas fa-clock"></i>${this.formatDuration(sub.duration)}</div>
-                </div>
-                <div class="sim-subj-arrow"><i class="fas fa-arrow-left"></i></div>`;
+            const iconHtml = sub.icon.startsWith('fa') ? '<i class="' + sub.icon + '"></i>' : '<span class="tamazight-icon">' + sub.icon + '</span>';
+            card.innerHTML =
+                '<div class="sim-subj-icon-wrap">' + iconHtml + '</div>' +
+                '<div class="sim-subj-info"><div class="sim-subj-name">' + sub.name + '</div></div>' +
+                '<div class="sim-subj-arrow"><i class="fas fa-arrow-left"></i></div>';
             card.onclick = () => this.selectSubject(i);
-            card.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') this.selectSubject(i); };
+            card.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.selectSubject(i); } };
             grid.appendChild(card);
         });
-        this.showStep('sim-subjects', push, { specialtyKey: key });
+    },
+    _setSubject(i) {
+        this.state.subject = this.state.specialty.subjects[i];
+        this.state.selectedExam = null;
+        const lbl = document.getElementById('mode-subject-label');
+        if (lbl) lbl.innerHTML = '<span>شعبة</span> ' + this.state.specialty.label + ' <em class="sim-sep" aria-hidden="true"></em> <span>مادة</span> ' + this.state.subject.name;
+        const tc = (this.state.subject.termExams || []).length;
+        const bc = this._pool('bac').length;
+        const tcEl = document.getElementById('mode-term-count');
+        const bcEl = document.getElementById('mode-bac-count');
+        if (tcEl) tcEl.textContent = tc ? simAr(tc, SIM_NOUN_TOPIC_LBL) : 'قريباً';
+        if (bcEl) bcEl.textContent = bc ? simAr(bc, SIM_NOUN_TOPIC_LBL) : 'قريباً';
+    },
+
+    /* On a /simulation/<stream>/<subject> page the "home" of the player is the mode screen of that subject;
+       the stream picker lives on its own page (/simulation). */
+    _homeStep() { return window.SIM_ROUTE ? 'sim-mode' : 'sim-home'; },
+    _enterRoute() {
+        const r = window.SIM_ROUTE;
+        this._setSpecialty(r.stream);
+        this._setSubject(r.subject);
+        history.replaceState(Object.assign({ step: 'sim-mode' }, this._ctx()), '', location.pathname + location.search);
+        this.showStep('sim-mode', false);
+        const m = new URLSearchParams(location.search).get('mode');
+        if (m === 'term' || m === 'bac' || m === 'exercise') {
+            const ok = m === 'bac' || m === 'exercise' || (this.state.subject.termExams || []).length;
+            if (ok) this.chooseMode(m);
+        }
+    },
+
+    _restoreStep(hs) {
+        if (!hs || !hs.step) { this.showStep(this._homeStep(), false); return; }
+        if (hs.step === 'sim-exam' || hs.step === 'sim-done' || hs.step === 'sim-prep') {
+            this.showStep(this._homeStep(), false); return;
+        }
+        const needsCtx = ['sim-mode', 'sim-source', 'sim-exam-list', 'sim-custom-page', 'sim-exercise-page'];
+        if (needsCtx.includes(hs.step) && (!hs.specialtyKey || hs.subjectIndex === undefined)) { this.showStep(this._homeStep(), false); return; }
+        if (hs.mode) this.state.mode = hs.mode;
+        if (hs.specialtyKey) this._setSpecialty(hs.specialtyKey);
+        if (hs.subjectIndex !== undefined && hs.subjectIndex >= 0) this._setSubject(hs.subjectIndex);
+        if (hs.step === 'sim-exam-list') this.showExamList(false);
+        else this.showStep(hs.step, false);
+    },
+
+    init() {
+        if (!history.state) history.replaceState({ step: this._homeStep() }, '', '');
+        const resumed = this._boot();
+        if (!resumed) {
+            const hs = history.state;
+            const sameSubject = hs && hs.specialtyKey === (window.SIM_ROUTE && window.SIM_ROUTE.stream) && hs.subjectIndex === (window.SIM_ROUTE && window.SIM_ROUTE.subject);
+            if (window.SIM_ROUTE && !(sameSubject && hs.step && hs.step !== 'sim-mode')) this._enterRoute();
+            else if (hs) this._restoreStep(hs);
+        }
+
+        window.addEventListener('popstate', async e => {
+            if (this.state.isActive) {
+                history.pushState({ step: 'sim-exam' }, '', '');
+                const ok = await simConfirm('أنت في منتصف الامتحان! إذا غادرت سيُسجَّل الموضوع كـ «لم تكمله».', 'غادر', 'تابع الامتحان');
+                if (ok) { this.abandonExam(); this.showStep(this._homeStep(), false); }
+                return;
+            }
+            this._restoreStep(e.state);
+        });
+
+        /* leaving through a link (navbar, footer...) during an exam: our own modal, not the browser's.
+           Reload and tab close need no warning at all: the end time is saved and the exam resumes. */
+        document.addEventListener('click', async e => {
+            if (!this.state.isActive) return;
+            const a = e.target.closest('a[href]');
+            if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+            const href = a.getAttribute('href') || '';
+            if (!href || href.startsWith('#') || href.startsWith('javascript:') || href === '/simulation') return;
+            e.preventDefault(); e.stopPropagation();
+            const ok = await simConfirm('ستغادر صفحة الامتحان. الوقت يستمر في الجريان، ويمكنك العودة لمتابعة الاختبار ما دام الوقت لم ينتهِ.', 'غادر الصفحة', 'تابع الامتحان');
+            if (ok) window.location.href = a.href;
+        }, true);
+
+        document.addEventListener('click', e => {
+            const link = e.target.closest('a[href="/simulation"]');
+            if (link && !window.SIM_ROUTE) { e.preventDefault(); if (!this.state.isActive) this.showStep('sim-home'); }
+        });
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible' && this.state.isActive) { this._tick(); this._lockScreen(); }
+        });
+
+        setInterval(() => this.checkAvailability(), 30000);
+    },
+
+    _renderSourceCounts() {
+        const pool = this._pool('bac');
+        const fresh = pool.filter(e => simStore.statusFor(e.examUrl) !== 'done').length;
+        const a = document.getElementById('src-list-count'), b = document.getElementById('src-fresh-count');
+        if (a) a.textContent = pool.length ? simAr(pool.length, SIM_NOUN_TOPIC_LBL) : 'قريباً';
+        if (b) b.textContent = !pool.length ? 'قريباً' : fresh ? 'لم تحلّها بعد: ' + fresh : 'حللتَ الكل';
+    },
+
+    showStep(id, push = true, extraState = {}) {
+        if (id === 'sim-source') this._renderSourceCounts();
+        if (push) history.pushState(Object.assign({ step: id }, this._ctx(), extraState), '', (window.SIM_ROUTE && id === 'sim-exam-list') ? location.pathname + '?mode=' + this.state.mode : (window.SIM_ROUTE ? location.pathname : ''));
+        SIM_STEPS.forEach(s => {
+            const el = document.getElementById(s);
+            if (el) { el.style.display = 'none'; el.classList.remove('active'); }
+        });
+        const target = document.getElementById(id);
+        if (target) { target.style.display = 'block'; setTimeout(() => target.classList.add('active'), 30); }
+        if (id === 'sim-home') this._renderHomeExtras();
+        if (id === 'sim-mode' && window.SIM_ROUTE) this._renderHomeExtras();
+        this._renderStepper(id);
+        document.body.classList.toggle('sim-in-exam', id === 'sim-exam');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+
+    async goBack() {
+        if (this.state.isActive) {
+            const ok = await simConfirm('أنت في منتصف الامتحان! إذا غادرت سيُسجَّل الموضوع كـ «لم تكمله».', 'غادر', 'تابع الامتحان');
+            if (!ok) return;
+            this.abandonExam();
+        }
+        window.history.back();
+    },
+
+    /* ── guide tabs on the home page ───────────────────────────────────── */
+    guideTab(key) {
+        document.querySelectorAll('.sim-guide-tab').forEach(b => { const on = b.dataset.tab === key; b.classList.toggle('is-on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
+        document.querySelectorAll('.sim-guide-panel').forEach(p => p.classList.toggle('is-on', p.dataset.panel === key));
+    },
+
+    /* ── progress stepper (stream → subject → type → paper → start) ─────── */
+    _stepIndex(id) {
+        const map = { 'sim-sub-specialty': 0, 'sim-lang-specialty': 0, 'sim-subjects': 1, 'sim-mode': 2, 'sim-source': 3, 'sim-exam-list': 3, 'sim-custom-page': 3, 'sim-exercise-page': 3, 'sim-prep': 4 };
+        return id in map ? map[id] : -1;
+    },
+    _renderStepper(id) {
+        let box = document.getElementById('sim-stepper');
+        if (!box) {
+            const home = document.getElementById('sim-home');
+            if (!home || !home.parentNode) return;
+            box = document.createElement('div');
+            box.id = 'sim-stepper';
+            box.className = 'sim-stepper-wrap';
+            home.parentNode.insertBefore(box, home);
+        }
+        const idx = this._stepIndex(id);
+        if (idx < 0) { box.style.display = 'none'; return; }
+        const labels = ['الشعبة', 'المادة', 'نوع المحاكاة', 'الموضوع', 'الانطلاق'];
+        box.style.display = 'block';
+        box.innerHTML = '<div class="container"><ol class="sim-stepper" aria-label="مراحل المحاكاة">' + labels.map((l, i) => {
+            const up = window.SIM_ROUTE && i < 2 && i < idx ? window.SIM_ROUTE['up' + i] : '';
+            const inner = '<b>' + (i < idx ? '<i class="fas fa-check"></i>' : (i + 1)) + '</b><span>' + l + '</span>';
+            return '<li class="' + (i < idx ? 'done' : i === idx ? 'current' : '') + '"' + (i === idx ? ' aria-current="step"' : '') + '>' + (up ? '<a href="' + up + '" style="display:contents;color:inherit;text-decoration:none">' + inner + '</a>' : inner) + '</li>';
+        }).join('') + '</ol></div>';
+    },
+
+    /* bring the exam/solution frame just under the slim 48px bar so it fits one view */
+    _focusLayout() {
+        const l = document.getElementById('exam-layout');
+        if (!l) return;
+        if (getComputedStyle(l).position === 'fixed') { window.scrollTo(0, 0); return; }
+        const go = () => window.scrollTo({ top: Math.max(0, l.getBoundingClientRect().top + window.scrollY - 60), behavior: 'auto' });
+        go(); setTimeout(go, 120); setTimeout(go, 450);
     },
 
     selectSubject(i, push = true) {
-        this.state.subject = this.state.specialty.subjects[i];
-        this.state.selectedExam = null;
-
-        // Update source step label
-        const lbl = document.getElementById('source-subject-label');
-        if (lbl) lbl.innerHTML = `<span style="opacity:0.75;font-weight:600;font-size:0.85em;">شعبة</span> ${this.state.specialty.label} &nbsp;–&nbsp; <span style="opacity:0.75;font-weight:600;font-size:0.85em;">مادة</span> ${this.state.subject.name}`;
-
-        // Hide custom form when entering source step
-        const cf = document.getElementById('sim-custom-form');
-        if (cf) cf.style.display = 'none';
-
-        const specKey = Object.keys(examData).find(k => examData[k] === this.state.specialty);
-        this.showStep('sim-source', push, { specialtyKey: specKey, subjectIndex: i });
+        this._setSubject(i);
+        this.showStep('sim-mode', push, { subjectIndex: i });
     },
 
-    _buildExamPool() {
-        const pool = [];
+    chooseMode(mode) {
+        this.state.mode = mode;
+        if (mode === 'bac') this.showStep('sim-source');
+        else if (mode === 'term') this.showExamList();
+        else this.showExerciseForm();
+    },
+
+    /* ── exam pools / list ───────────────────────────────────────────────── */
+    _pool(mode) {
         const subj = this.state.subject;
-        if (subj.examUrl) {
-            pool.push({ label: 'البكالوريا التجريبية للقناة 2026', source: 'channel', examUrl: subj.examUrl, solutionUrl: subj.solutionUrl || null, duration: subj.duration });
-        }
+        if (!subj) return [];
+        if (mode === 'term') return subj.termExams || [];
+        const pool = [];
+        if (subj.examUrl) pool.push({ label: 'البكالوريا التجريبية للقناة', year: '2026', source: 'channel', examUrl: subj.examUrl, solutionUrl: subj.solutionUrl || null, duration: subj.duration });
         (subj.extraExams || []).forEach(e => pool.push(e));
         return pool;
     },
 
+    _srcBadge(entry) {
+        const map = { channel: ['channel', 'قناتي'], nafi: ['nafi', 'نافع'], tamayoz: ['tamayoz', 'مواضيع التميز'], fergani: ['other', 'فرقاني'], term: ['term', entry.sourceLabel || 'الفصل الأول'] };
+        const m = map[entry.source] || ['other', 'إضافي'];
+        return '<span class="sim-src-badge ' + m[0] + '">' + m[1] + '</span>';
+    },
+
     showExamList(push = true) {
-        const pool = this._buildExamPool();
+        const mode = this.state.mode;
+        const pool = this._pool(mode);
+        this.state.listFilter = { src: 'all', status: 'all' };
+        const isTerm = mode === 'term';
+        document.getElementById('exam-list-label').innerHTML = isTerm ? '<i class="fas fa-graduation-cap"></i> اختبارات الفصل الأول' : '<i class="fas fa-file-alt"></i> مواضيع البكالوريا';
+        document.getElementById('exam-list-title').innerText = this.state.subject.name;
+        const hasPapers = this._pool(mode).length > 0;
+        document.getElementById('exam-list-sub').innerText = !hasPapers
+            ? (isTerm ? 'نُجهّز اختبارات هذه المادة وسنضيفها قريباً.' : 'لا توجد مواضيع لهذه المادة حالياً.')
+            : isTerm
+            ? 'اختر اختباراً، وتستطيع تعديل مدته قبل أن تبدأ.'
+            : 'اختر الموضوع الذي تريد حله — يظهر التصحيح بعد انتهائك.';
+        document.getElementById('exam-toolbar').style.display = (isTerm && hasPapers) ? 'flex' : 'none';
+        this._renderExamList();
+        this.showStep('sim-exam-list', push, { mode });
+    },
+
+    setListFilter(kind, val) {
+        this.state.listFilter[kind] = val;
+        this._renderExamList();
+    },
+
+    _renderExamList() {
+        const mode = this.state.mode;
+        const pool = this._pool(mode);
+        const f = this.state.listFilter;
+        const filters = document.getElementById('exam-filters');
+        const grid = document.getElementById('exam-list-grid');
+
+        /* filter chips */
+        const srcs = [];
+        pool.forEach(e => { if (!srcs.includes(e.source)) srcs.push(e.source); });
+        const srcName = { channel: 'قناتي', nafi: 'نافع', tamayoz: 'مواضيع التميز', fergani: 'فرقاني', term: 'الفصل الأول' };
+        let ch = '';
+        const chip = (kind, val, text) => '<button type="button" class="sim-seg-tab' + (f[kind] === val ? ' is-on' : '') + '" onclick="simApp.setListFilter(\'' + kind + '\',\'' + val + '\')">' + text + '</button>';
+        const seg = (kind, inner) => '<div class="sim-seg" data-seg="' + kind + '"><span class="sim-seg-pill"></span>' + inner + '</div>';
+        ch += seg('status', chip('status', 'all', 'الكل') + chip('status', 'new', 'لم أحلّه') + chip('status', 'done', 'حللته'));
+        if (srcs.length > 1) {
+            let si = chip('src', 'all', 'كل المصادر');
+            srcs.forEach(s => { si += chip('src', s, srcName[s] || 'إضافي'); });
+            ch += seg('src', si);
+        }
+        const prevSeg = this._segPrev || (this._segPrev = {});
+        filters.innerHTML = pool.length > 6 ? ch : '';
+        filters.querySelectorAll('.sim-seg').forEach(sg => {
+            const pill = sg.querySelector('.sim-seg-pill'), on = sg.querySelector('.is-on'), k = sg.dataset.seg;
+            if (!on) { pill.style.display = 'none'; return; }
+            const to = { l: on.offsetLeft, w: on.offsetWidth }, from = prevSeg[k] || to;
+            pill.style.transition = 'none'; pill.style.left = from.l + 'px'; pill.style.width = from.w + 'px';
+            void pill.offsetWidth;
+            pill.style.transition = ''; pill.style.left = to.l + 'px'; pill.style.width = to.w + 'px';
+            prevSeg[k] = to;
+        });
+
+        grid.innerHTML = '';
         if (pool.length === 0) {
-            simToast('لا توجد مواضيع متاحة لهذه المادة حالياً.', 'warning');
+            grid.innerHTML = '<div class="sim-empty"><i class="fas fa-hourglass-half"></i><h3>' +
+                (mode === 'term' ? 'اختبارات الفصل الأول لهذه المادة قيد الإضافة' : 'لا توجد مواضيع لهذه المادة حالياً') +
+                '</h3><p>يمكنك في الأثناء حلّ ملفك الخاص بالرابط وبمؤقت.</p>' +
+                '<button type="button" class="sim-primary-btn" onclick="simApp.showCustomForm()"><i class="fas fa-link"></i> موضوعي الخاص</button></div>';
             return;
         }
-        document.getElementById('exam-list-title').innerText = `اختر موضوع — ${this.state.subject.name}`;
-        const grid = document.getElementById('exam-list-grid');
-        grid.innerHTML = '';
-        pool.forEach((entry, idx) => {
+        let shown = 0;
+        pool.forEach(entry => {
+            const st = simStore.statusFor(entry.examUrl);
+            if (f.status === 'new' && st === 'done') return;
+            if (f.status === 'done' && st !== 'done') return;
+            if (f.src !== 'all' && entry.source !== f.src) return;
+            shown++;
             const card = document.createElement('div');
-            card.className = 'sim-exam-entry-card';
-            const srcBadge = entry.source === 'channel'
-                ? '<span class="sim-src-badge channel">قناتي</span>'
-                : entry.source === 'nafi'
-                ? '<span class="sim-src-badge nafi">نافع</span>'
-                : entry.source === 'tamayoz'
-                ? '<span class="sim-src-badge tamayoz">مواضيع التميز</span>'
-                : '<span class="sim-src-badge other">إضافي</span>';
-            card.innerHTML = `
-                <div class="exam-card-icon"><i class="fas fa-file-alt"></i></div>
-                <div class="exam-card-label">${entry.label}</div>
-                <div class="exam-card-meta">${srcBadge}</div>
-                <div class="exam-card-start">
-                    <span>ابدأ الامتحان <i class="fas fa-arrow-left"></i></span>
-                </div>`;
+            card.className = 'sim-exam-entry-card' + (st ? ' is-' + st : '');
+            card.tabIndex = 0;
+            const dur = entry.duration || this.state.subject.duration;
+            const badge = st === 'done' ? '<span class="sim-state done"><i class="fas fa-check"></i> حللته</span>'
+                : st === 'abandoned' ? '<span class="sim-state half"><i class="fas fa-rotate-right"></i> لم تكمله</span>' : '';
+            card.innerHTML =
+                '<div class="exam-card-icon"><i class="fas fa-file-alt"></i></div>' +
+                '<div class="exam-card-label">' + entry.label + '</div>' +
+                '<div class="exam-card-meta">' + this._srcBadge(entry) +
+                (entry.year ? '<span class="sim-year-chip">' + entry.year + '</span>' : '') +
+                (mode === 'term' ? '<span class="sim-year-chip"><i class="fas fa-clock"></i> ' + this.formatDuration(dur) + '</span>' : '') + '</div>' +
+                badge +
+                '<div class="exam-card-start"><span>ابدأ <i class="fas fa-arrow-left"></i></span></div>';
             card.onclick = () => this._loadExam(entry);
+            card.onkeydown = e => { if (e.key === 'Enter') this._loadExam(entry); };
             grid.appendChild(card);
         });
-        const specKey = Object.keys(examData).find(k => examData[k] === this.state.specialty);
-        const subjIdx = this.state.specialty.subjects.indexOf(this.state.subject);
-        this.showStep('sim-exam-list', push, { specialtyKey: specKey, subjectIndex: subjIdx });
+        if (!shown) grid.innerHTML = '<div class="sim-empty"><i class="fas fa-filter"></i><h3>لا توجد نتائج بهذه الفلاتر</h3></div>';
     },
 
     pickRandom() {
-        const pool = this._buildExamPool();
-        if (pool.length === 0) {
-            simToast('لا توجد مواضيع متاحة لهذه المادة حالياً.', 'warning');
-            return;
-        }
-        const entry = pool[Math.floor(Math.random() * pool.length)];
-        this._loadExam(entry);
+        const pool = this._pool(this.state.mode);
+        if (!pool.length) { simToast('لا توجد مواضيع متاحة لهذه المادة حالياً.', 'warning'); return; }
+        const fresh = pool.filter(e => simStore.statusFor(e.examUrl) !== 'done');
+        const src = fresh.length ? fresh : pool;
+        this._loadExam(src[Math.floor(Math.random() * src.length)]);
     },
 
+    /* ── custom file (bac / term) ────────────────────────────────────────── */
     showCustomForm() {
-        const dur = this.state.subject ? this.state.subject.duration : null;
-        const durDisplay = document.getElementById('custom-dur-display');
-        if (durDisplay && dur) durDisplay.textContent = this.formatDuration(dur);
+        const term = this.state.mode === 'term';
+        document.getElementById('custom-title').textContent = term ? 'ملفي الخاص — اختبار الفصل الأول' : 'موضوعي الخاص';
+        const dur = term ? SIM_TERM_DEFAULT_MIN : (this.state.subject ? this.state.subject.duration : 150);
+        document.getElementById('custom-dur-display').textContent = this.formatDuration(dur);
+        document.getElementById('custom-dur-note').textContent = term ? 'مدة مقترحة، وتستطيع تعديلها قبل البداية' : 'حسب المادة المختارة';
         this.showStep('sim-custom-page');
     },
 
     startCustomExam() {
-        const urlEl = document.getElementById('custom-exam-url');
-        const solEl = document.getElementById('custom-sol-url');
-        const url = urlEl ? urlEl.value.trim() : '';
-        if (!url) { alert('الرجاء إدخال رابط الموضوع.'); return; }
-        const entry = {
-            label: 'موضوع خاص',
-            source: 'custom',
-            examUrl: this._toPreviewUrl(url),
-            solutionUrl: solEl && solEl.value.trim() ? this._toPreviewUrl(solEl.value.trim()) : null,
-            duration: this.state.subject ? this.state.subject.duration : 150
-        };
-        this._loadExam(entry);
+        const url = document.getElementById('custom-exam-url').value.trim();
+        const sol = document.getElementById('custom-sol-url').value.trim();
+        if (!url) { simToast('الصق رابط الموضوع أولاً.', 'warning'); return; }
+        const cu = this._checkUrl(url, 'رابط الموضوع');
+        if (!cu.ok) { simToast(cu.msg, 'warning'); return; }
+        const cs = sol ? this._checkUrl(sol, 'رابط التصحيح') : null;
+        if (cs && !cs.ok) { simToast(cs.msg, 'warning'); return; }
+        const term = this.state.mode === 'term';
+        this._loadExam({
+            label: term ? 'اختبار خاص' : 'موضوع خاص', source: 'custom', custom: true,
+            examUrl: cu.url,
+            solutionUrl: cs ? cs.url : null,
+            duration: term ? SIM_TERM_DEFAULT_MIN : (this.state.subject ? this.state.subject.duration : 150)
+        });
     },
 
-    _toPreviewUrl(url) {
-        // Convert /view or /edit Drive links to /preview
-        return url.replace(/\/(view|edit)(\?.*)?$/, '/preview');
+    /* ── single exercise ─────────────────────────────────────────────────── */
+    showExerciseForm() {
+        this.state.exMin = 0;
+        ['ex-url', 'ex-sol-url', 'ex-points'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
+        document.querySelectorAll('#ex-chips .sim-chip').forEach(c => c.classList.remove('is-on'));
+        this._renderExTime();
+        this.showStep('sim-exercise-page');
+    },
+    exPointsInput() {
+        const p = parseFloat(document.getElementById('ex-points').value);
+        document.querySelectorAll('#ex-chips .sim-chip').forEach(c => c.classList.remove('is-on'));
+        this.state.exMin = p > 0 ? Math.max(5, Math.round(p * 10)) : 0;
+        this._renderExTime();
+    },
+    exPickMin(min, btn) {
+        this.state.exMin = min;
+        document.querySelectorAll('#ex-chips .sim-chip').forEach(c => c.classList.toggle('is-on', c === btn));
+        document.getElementById('ex-points').value = '';
+        this._renderExTime();
+    },
+    _renderExTime() {
+        const el = document.getElementById('ex-time-display');
+        const m = this.state.exMin;
+        el.innerHTML = m ? '<i class="fas fa-hourglass-half"></i> الوقت الأقصى: <strong>' + this.formatDuration(m) + '</strong>' : '<i class="fas fa-hourglass-half"></i> سيظهر الوقت الأقصى هنا';
+        el.classList.toggle('set', !!m);
+    },
+    startExercise() {
+        const url = document.getElementById('ex-url').value.trim();
+        const sol = document.getElementById('ex-sol-url').value.trim();
+        if (!url) { simToast('الصق رابط التمرين أولاً.', 'warning'); return; }
+        const cu = this._checkUrl(url, 'رابط التمرين');
+        if (!cu.ok) { simToast(cu.msg, 'warning'); return; }
+        const cs = sol ? this._checkUrl(sol, 'رابط التصحيح') : null;
+        if (cs && !cs.ok) { simToast(cs.msg, 'warning'); return; }
+        if (!this.state.exMin) { simToast('أدخل عدد النقاط أو اختر مدة.', 'warning'); return; }
+        const p = parseFloat(document.getElementById('ex-points').value);
+        this._loadExam({
+            label: 'تمرين واحد', source: 'exercise', custom: true,
+            examUrl: cu.url,
+            solutionUrl: cs ? cs.url : null,
+            duration: this.state.exMin, points: p > 0 ? p : null
+        });
+    },
+
+    /* ── prep ────────────────────────────────────────────────────────────── */
+    parseSchedule(s) { return s && /^\d{4}-\d{2}-\d{2}/.test(s) ? new Date(s) : null; },
+
+    checkAvailability() {
+        const entry = this.state.selectedExam;
+        const startBtn = document.getElementById('sim-start-btn');
+        const msg = document.getElementById('availability-msg');
+        if (!entry || !startBtn) return;
+        const at = this.parseSchedule(entry.scheduleAt);
+        const arrived = at ? Date.now() >= at.getTime() - 60000 : true;
+        const ok = !!entry.examUrl && arrived;
+        startBtn.style.display = ok ? 'inline-flex' : 'none';
+        msg.style.display = ok ? 'none' : 'flex';
+        if (!ok && at) msg.querySelector('span').textContent = 'سيكون الموضوع متوفراً ابتداءً من ' + at.toLocaleString('ar-DZ', { dateStyle: 'full', timeStyle: 'short' });
     },
 
     _loadExam(entry) {
-        this.state.selectedExam = entry;
         const subj = this.state.subject;
-        const duration = entry.duration || subj.duration;
+        const mode = this.state.mode;
+        this.state.selectedExam = entry;
+        const def = entry.duration || subj.duration;
+        this.state.defaultMin = def;
+        this.state.durationMin = def;
+        const adjustable = mode !== 'bac';
 
-        document.getElementById('pre-exam-title').innerText = entry.label !== 'موضوع خاص' ? `${subj.name} — ${entry.label}` : subj.name;
-        document.getElementById('pre-exam-duration').innerHTML = `المدة الرسمية: <span class="sim-duration-text">${this.formatDuration(duration)}</span>`;
+        document.getElementById('pre-exam-title').innerText = entry.label === 'تمرين واحد' ? subj.name + ' — تمرين واحد' : (entry.custom ? subj.name + ' — ' + entry.label : subj.name + ' — ' + entry.label);
+        document.getElementById('pre-exam-label').innerHTML = mode === 'term' ? '<i class="fas fa-graduation-cap"></i> اختبار الفصل الأول' : mode === 'exercise' ? '<i class="fas fa-ruler-combined"></i> تمرين واحد' : '<i class="fas fa-file-alt"></i> موضوع بكالوريا تجريبي';
         document.getElementById('meta-spec').innerText = this.state.specialty.label;
         document.getElementById('meta-sub').innerText = subj.name;
-        document.getElementById('meta-dur').innerText = this.formatDuration(duration);
-        document.getElementById('meta-dur').classList.add('sim-duration-text');
         document.getElementById('exam-iframe').src = entry.examUrl || 'about:blank';
         document.getElementById('exam-download-btn').href = entry.examUrl || '#';
 
-        const iconContainer = document.querySelector('.sim-prestart-icon');
-        if (iconContainer) {
-            const iconHtml = subj.icon.startsWith('fa')
-                ? `<i class="${subj.icon}"></i>`
-                : `<span class="tamazight-icon" style="font-size:2.8rem;margin:0;">${subj.icon}</span>`;
-            iconContainer.innerHTML = iconHtml;
-        }
+        const ic = document.querySelector('#sim-prep .sim-prestart-icon');
+        if (ic) ic.innerHTML = subj.icon.startsWith('fa') ? '<i class="' + subj.icon + '"></i>' : '<span class="tamazight-icon" style="font-size:2.8rem;margin:0;">' + subj.icon + '</span>';
 
+        document.getElementById('dur-adjust').style.display = adjustable ? 'block' : 'none';
+        document.getElementById('pre-exam-note').textContent = adjustable
+            ? (mode === 'exercise' ? 'القاعدة: كل نقطة = 10 دقائق كحد أقصى. عدّل الوقت إن أردت.' : 'المدة مقترحة حسب المادة — عدّلها إن كان اختبارك أقصر أو أطول.')
+            : 'المدة رسمية وثابتة، كما في الامتحان الحقيقي.';
+        document.getElementById('pre-exam-note').dataset.mode = mode;
+        this._renderPrep();
         document.getElementById('exam-layout').classList.remove('exam-active');
         document.getElementById('timer-side').style.display = 'none';
-        this.state.totalSeconds = duration * 60;
-        this.state.remainingSeconds = this.state.totalSeconds;
-        this.renderTimer();
-
-        // Use selected exam URL for availability check
-        const saved = subj.examUrl;
-        subj.examUrl = entry.examUrl;
         this.checkAvailability();
-        subj.examUrl = saved;
-
-        document.getElementById('sim-start-btn').style.display = 'block';
-        document.getElementById('availability-msg').style.display = 'none';
-
         this.showStep('sim-prep');
     },
 
-    startExam() {
-        this.state.isActive = true;
-        this.showStep('sim-exam');
+    _renderPrep() {
+        const min = this.state.durationMin;
+        this.state.totalSeconds = min * 60;
+        this.state.remainingSeconds = this.state.totalSeconds;
+        const mode = this.state.mode;
+        document.getElementById('pre-exam-duration').innerHTML = (mode === 'bac' ? 'المدة الرسمية: ' : 'المدة: ') + '<span class="sim-duration-text">' + this.formatDuration(min) + '</span>';
+        document.getElementById('meta-dur').innerText = this.formatDuration(min);
+        const _adj = document.getElementById('dur-adjust').style.display !== 'none';
+        document.getElementById('pre-exam-duration').style.display = _adj ? 'none' : '';
+        const v = document.getElementById('dur-adjust-val'); if (v) v.textContent = this.formatDuration(min);
+        const c = document.getElementById('dur-custom'); if (c) c.value = '';
+        const step = mode === 'exercise' ? 5 : 15;
+        const lab = document.getElementById('dur-step-label'); if (lab) lab.textContent = step;
+        const lab2 = document.getElementById('dur-step-label2'); if (lab2) lab2.textContent = step;
+        const tips = {
+            term: ['fa-graduation-cap', 'تعامل معه كامتحان حقيقي: بلا هاتف ولا توقف، والتصحيح يظهر فور أن تنهي.'],
+            bac: ['fa-stopwatch', 'استغل نصف الساعة المخصصة لاختيار الموضوع: صنّف الأسئلة إلى «متمكن منه» و«متردد فيه» و«صعب جداً».'],
+            exercise: ['fa-ruler-combined', 'القاعدة: النقاط × 10 = الدقائق كحد أقصى، فلا تتجاوزها.']
+        };
+        const tp = tips[mode] || tips.bac;
+        const tipEl = document.getElementById('pre-exam-tip');
+        if (tipEl) tipEl.innerHTML = '<i class="fas ' + tp[0] + '"></i><span>' + tp[1] + '</span>';
+        const rb = document.getElementById('dur-reset');
+        if (rb) rb.style.display = this.state.durationMin !== this.state.defaultMin ? 'inline-flex' : 'none';
+        this.renderTimer();
+    },
+    adjustDuration(dir) {
+        const step = this.state.mode === 'exercise' ? 5 : 15;
+        this.state.durationMin = Math.min(360, Math.max(5, this.state.durationMin + dir * step));
+        this._renderPrep();
+    },
+    setCustomDuration(val) {
+        const n = parseInt(val, 10);
+        if (!(n >= 5 && n <= 360)) { simToast('أدخل مدة بين 5 و360 دقيقة.', 'warning'); return; }
+        this.state.durationMin = n;
+        this._renderPrep();
+        document.getElementById('dur-custom').value = n;
+    },
+    resetDuration() { this.state.durationMin = this.state.defaultMin; this._renderPrep(); },
+
+    /* ── exam run ────────────────────────────────────────────────────────── */
+    _persistActive() {
+        const e = this.state.selectedExam || {};
+        simStore.setActive({
+            id: this.state.attemptId, mode: this.state.mode, specKey: this.state.specKey,
+            subjectIndex: this.state.specialty.subjects.indexOf(this.state.subject),
+            entry: { label: e.label, source: e.source, sourceLabel: e.sourceLabel, year: e.year, custom: !!e.custom, examUrl: e.examUrl, solutionUrl: e.solutionUrl || null, duration: e.duration, points: e.points || null },
+            totalSeconds: this.state.totalSeconds, endAt: this.state.endAt,
+            paused: this.state.isPaused, pausedRemaining: this.state.pausedRemaining, startedAt: this.state.startedAt || Date.now()
+        });
+    },
+
+    _enterExamScreen() {
+        this.showStep('sim-exam', false);
         document.getElementById('exam-layout').classList.add('exam-active');
+        document.getElementById('exam-layout').classList.remove('is-paused');
         document.getElementById('timer-side').style.display = 'flex';
+        document.getElementById('review-side').style.display = 'none';
+        document.getElementById('sol-back-btn').style.display = 'none';
+        document.getElementById('pause-btn').style.display = this.state.mode === 'exercise' ? 'inline-flex' : 'none';
+        document.getElementById('finish-btn').style.display = 'inline-flex';
+        this._focusLayout();
+        document.getElementById('timer-badge-text').textContent = 'جاري الامتحان';
+        this._lockScreen();
+        this._unlockAudio();
+        if (this.state.timer) clearInterval(this.state.timer);
+        this.state.timer = setInterval(() => this._tick(), 250);
+        this._tick();
+    },
 
-        // Play start sound
+    startExam() {
+        const s = this.state;
+        s.totalSeconds = s.durationMin * 60;
+        s.remainingSeconds = s.totalSeconds;
+        s.endAt = Date.now() + s.totalSeconds * 1000;
+        s.isActive = true; s.isPaused = false; s.pausedRemaining = 0; s.warned = {};
+        s.attemptId = 'a' + Date.now();
+        s.startedAt = Date.now();
+        this._persistActive();
+        try { sessionStorage.setItem('bs_sim_live', '1'); } catch (e) { }
+        this._enterExamScreen();
+        history.pushState({ step: 'sim-exam' }, '', '');
+        this._playBell();
+        this._track('exam_started', { allowed_seconds: s.totalSeconds });
+    },
+
+    _playBell() {
         const sound = document.getElementById('end-sound');
-        if (sound) {
-            console.log("Playing start sound...");
-            sound.currentTime = 0;
-            const playPromise = sound.play();
-            if (playPromise !== undefined) {
-                playPromise.catch(e => console.warn("Start sound play failed:", e));
-            }
-        }
+        if (!sound) return;
+        sound.currentTime = 0;
+        const p = sound.play();
+        if (p && p.catch) p.catch(() => { });
+    },
 
-        window.onbeforeunload = () => "أنت في منتصف الامتحان!";
-
-        // Clear any existing timer to prevent stacking
-        if (this.state.timer) {
-            clearInterval(this.state.timer);
-            this.state.timer = null;
-        }
-
-        this.state.timer = setInterval(() => {
-            this.state.remainingSeconds--;
+    _tick() {
+        const s = this.state;
+        if (!s.isActive || s.isPaused) return;
+        const rem = Math.max(0, Math.ceil((s.endAt - Date.now()) / 1000));
+        if (rem !== s.remainingSeconds) {
+            s.remainingSeconds = rem;
             this.renderTimer();
-            if (this.state.remainingSeconds <= 0) this.endExam(true, true);
-        }, 1000);
+            this._warn(rem);
+        }
+        if (rem <= 0) this.endExam(true, true);
+    },
+
+    _warn(rem) {
+        const s = this.state;
+        if (rem <= 900 && rem > 0 && s.totalSeconds > 1800 && !s.warned[900]) { s.warned[900] = 1; simToast('تبقّت 15 دقيقة', 'warning'); this._cue('warn', 'تبقّت 15 دقيقة'); }
+        if (rem <= 300 && rem > 0 && s.totalSeconds > 900 && !s.warned[300]) { s.warned[300] = 1; simToast('تبقّت 5 دقائق — راجع إجاباتك', 'danger'); this._cue('danger', 'تبقّت 5 دقائق'); }
+    },
+
+    togglePause() {
+        const s = this.state;
+        if (!s.isActive || s.mode !== 'exercise') return;
+        const layout = document.getElementById('exam-layout');
+        const btn = document.getElementById('pause-btn');
+        if (!s.isPaused) {
+            s.isPaused = true; s.pausedRemaining = s.remainingSeconds;
+            layout.classList.add('is-paused');
+            btn.innerHTML = '<i class="fas fa-play"></i> استئناف';
+            document.getElementById('timer-badge-text').textContent = 'متوقف مؤقتاً';
+        } else {
+            s.isPaused = false; s.endAt = Date.now() + s.pausedRemaining * 1000;
+            layout.classList.remove('is-paused');
+            btn.innerHTML = '<b class="sim-pause-ic">❚❚</b> إيقاف مؤقت';
+            document.getElementById('timer-badge-text').textContent = 'جاري الامتحان';
+        }
+        this._persistActive();
     },
 
     renderTimer() {
         const s = this.state.remainingSeconds;
-        const h = Math.floor(s / 3600);
-        const m = Math.floor((s % 3600) / 60);
-        const sec = s % 60;
+        const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
         const display = document.getElementById('timer-display');
         const parts = display.querySelectorAll('span:not(.sep)');
         const vals = [h, m, sec].map(v => v.toString().padStart(2, '0'));
         if (parts.length === 3) { parts[0].textContent = vals[0]; parts[1].textContent = vals[1]; parts[2].textContent = vals[2]; }
-        else { display.innerText = vals.join(':'); }
-
-        const pct = (s / this.state.totalSeconds) * 100;
+        const pct = this.state.totalSeconds ? (s / this.state.totalSeconds) * 100 : 0;
         const bar = document.getElementById('timer-bar');
-        bar.style.width = `${pct}%`;
-
-        // Color states
+        bar.style.width = pct + '%';
         bar.classList.remove('warning', 'critical');
         display.classList.remove('critical');
-        if (pct < 20 && pct >= 5) { bar.classList.add('warning'); }
+        if (pct < 20 && pct >= 5) bar.classList.add('warning');
         else if (pct < 5) { bar.classList.add('critical'); display.classList.add('critical'); }
     },
 
-    endExam(completed, timeUp) {
-        this.cleanup();
-        if (timeUp) {
-            const sound = document.getElementById('end-sound');
-            if (sound) {
-                console.log("Playing end sound (Time Up)...");
-                sound.currentTime = 0;
-                const playPromise = sound.play();
-                if (playPromise !== undefined) {
-                    playPromise.catch(e => console.warn("End sound play failed:", e));
+    /* keep the screen on: native Wake Lock where it exists; otherwise (older iPhones, some in-app browsers)
+       a tiny silent looping video started from the Start tap, the same trick NoSleep.js uses */
+    async _lockScreen() {
+        const s = this.state;
+        try {
+            if ('wakeLock' in navigator) {
+                if (!s.wakeLock) {
+                    s.wakeLock = await navigator.wakeLock.request('screen');
+                    s.wakeLock.addEventListener('release', () => { s.wakeLock = null; });
                 }
+                return;
             }
-        }
-        if (completed) {
-            const spent = this.state.totalSeconds - this.state.remainingSeconds;
-            const h = Math.floor(spent / 3600);
-            const m = Math.floor((spent % 3600) / 60);
-            const s = spent % 60;
-
-            let timeStr = "";
-            if (h > 0) timeStr += `${h} ساعة `;
-            if (m > 0) timeStr += `${m} دقيقة `;
-            if (s > 0 && h === 0) timeStr += `${s} ثانية`;
-
-            document.getElementById('done-msg').innerText = timeUp
-                ? `انتهى الوقت الرسمي! لقد استغرقت ${timeStr || 'كامل الوقت'} في محاولة الحل.`
-                : `لقد أنهيت الامتحان في ${timeStr || 'أقل من دقيقة'}. مجهود رائع!`;
-
-            this.showStep('sim-done');
-
-            // Tracking completion via Google Tag Manager
-            window.dataLayer = window.dataLayer || [];
-            window.dataLayer.push({
-                'event': 'exam_completed',
-                'event_category': 'Simulation',
-                'event_label': this.state.subject.name,
-                'specialty': this.state.specialty.label,
-                'subject': this.state.subject.name,
-                'time_spent_seconds': spent
+        } catch (e) { /* refused (battery saver...) -> use the video fallback */ }
+        this._noSleepStart();
+    },
+    _noSleepStart() {
+        try {
+            if (!this._nsVideo) {
+                const v = document.createElement('video');
+                v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.setAttribute('aria-hidden', 'true');
+                v.muted = true; v.loop = true; v.tabIndex = -1;
+                v.style.cssText = 'position:fixed;left:-10px;bottom:-10px;width:2px;height:2px;opacity:.01;pointer-events:none';
+                v.src = 'data:video/mp4;base64,AAAAIGZ0eXBpc29tAAACAGlzb21pc28yYXZjMW1wNDEAAAMdbW9vdgAAAGxtdmhkAAAAAAAAAAAAAAAAAAAD6AAAB9AAAQAAAQAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAkd0cmFrAAAAXHRraGQAAAADAAAAAAAAAAAAAAABAAAAAAAAB9AAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAABAAAAAABAAAAAQAAAAAAAkZWR0cwAAABxlbHN0AAAAAAAAAAEAAAfQAAAAAAABAAAAAAG/bWRpYQAAACBtZGhkAAAAAAAAAAAAAAAAAABAAAAAgABVxAAAAAAALWhkbHIAAAAAAAAAAHZpZGUAAAAAAAAAAAAAAABWaWRlb0hhbmRsZXIAAAABam1pbmYAAAAUdm1oZAAAAAEAAAAAAAAAAAAAACRkaW5mAAAAHGRyZWYAAAAAAAAAAQAAAAx1cmwgAAAAAQAAASpzdGJsAAAAtnN0c2QAAAAAAAAAAQAAAKZhdmMxAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAABAAEABIAAAASAAAAAAAAAABFUxhdmM2MC4zMS4xMDIgbGlieDI2NAAAAAAAAAAAAAAAGP//AAAALGF2Y0MBQsAK/+EAFWdCwArd7ARAAAADAEAAAAMBA8SJ4AEABGjOD8gAAAAQcGFzcAAAAAEAAAABAAAAFGJ0cnQAAAAAAAAKnAAACpwAAAAYc3R0cwAAAAAAAAABAAAABAAAIAAAAAAcc3RzYwAAAAAAAAABAAAAAQAAAAQAAAABAAAAJHN0c3oAAAAAAAAAAAAAAAQAAAJxAAAAEgAAABIAAAASAAAAFHN0Y28AAAAAAAAAAQAAA00AAABidWR0YQAAAFptZXRhAAAAAAAAACFoZGxyAAAAAAAAAABtZGlyYXBwbAAAAAAAAAAAAAAAAC1pbHN0AAAAJal0b28AAAAdZGF0YQAAAAEAAAAATGF2ZjYwLjE2LjEwMAAAAAhmcmVlAAACr21kYXQAAAJbBgX//1fcRem95tlIt5Ys2CDZI+7veDI2NCAtIGNvcmUgMTY0IHIzMTA4IDMxZTE5ZjkgLSBILjI2NC9NUEVHLTQgQVZDIGNvZGVjIC0gQ29weWxlZnQgMjAwMy0yMDIzIC0gaHR0cDovL3d3dy52aWRlb2xhbi5vcmcveDI2NC5odG1sIC0gb3B0aW9uczogY2FiYWM9MCByZWY9MSBkZWJsb2NrPTE6MDowIGFuYWx5c2U9MHgxOjB4MSBtZT1oZXggc3VibWU9MiBwc3k9MSBwc3lfcmQ9MS4wMDowLjAwIG1peGVkX3JlZj0wIG1lX3JhbmdlPTE2IGNocm9tYV9tZT0xIHRyZWxsaXM9MCA4eDhkY3Q9MCBjcW09MCBkZWFkem9uZT0yMSwxMSBmYXN0X3Bza2lwPTEgY2hyb21hX3FwX29mZnNldD0wIHRocmVhZHM9MSBsb29rYWhlYWRfdGhyZWFkcz0xIHNsaWNlZF90aHJlYWRzPTAgbnI9MCBkZWNpbWF0ZT0xIGludGVybGFjZWQ9MCBibHVyYXlfY29tcGF0PTAgY29uc3RyYWluZWRfaW50cmE9MCBiZnJhbWVzPTAgd2VpZ2h0cD0wIGtleWludD0xIGtleWludF9taW49MSBzY2VuZWN1dD00MCBpbnRyYV9yZWZyZXNoPTAgcmM9Y3JmIG1idHJlZT0wIGNyZj0yMy4wIHFjb21wPTAuNjAgcXBtaW49MCBxcG1heD02OSBxcHN0ZXA9NCBpcF9yYXRpbz0xLjQwIGFxPTE6MS4wMACAAAAADmWIhAS///8PRQABL7+AAAAADmWIggF////D0UAAVefgAAAADmWIhAX///8PRQABV5+AAAAADmWIggF////D0UAAVefg';
+                document.body.appendChild(v);
+                this._nsVideo = v;
+            }
+            const p = this._nsVideo.play();
+            if (p && p.catch) p.catch(() => {
+                /* needs a user gesture (e.g. after a reload): retry on the next tap */
+                const retry = () => { if (this.state.isActive) this._noSleepStart(); };
+                document.addEventListener('touchend', retry, { once: true });
+                document.addEventListener('click', retry, { once: true });
             });
+        } catch (e) { }
+    },
+    _unlockScreen() {
+        try { if (this.state.wakeLock) this.state.wakeLock.release(); } catch (e) { }
+        this.state.wakeLock = null;
+        try { if (this._nsVideo) this._nsVideo.pause(); } catch (e) { }
+    },
+
+    /* sound + alerts. iPhones have no vibration, so alerts also flash the timer, blink the tab title
+       and (only where vibration is missing) play a soft beep. Audio is unlocked by the Start tap. */
+    _unlockAudio() {
+        try {
+            const A = window.AudioContext || window.webkitAudioContext;
+            if (A && !this._ac) this._ac = new A();
+            if (this._ac && this._ac.state === 'suspended') this._ac.resume();
+        } catch (e) { }
+        try {
+            const snd = document.getElementById('end-sound');
+            if (snd && !this._sndUnlocked) {
+                snd.muted = true;
+                const p = snd.play();
+                const done = () => { try { snd.pause(); snd.currentTime = 0; } catch (e) { } snd.muted = false; this._sndUnlocked = true; };
+                if (p && p.then) p.then(done).catch(() => { snd.muted = false; }); else done();
+            }
+        } catch (e) { }
+    },
+    _beep(times) {
+        try {
+            const ac = this._ac;
+            if (!ac) return;
+            if (ac.state === 'suspended') ac.resume();
+            let t = ac.currentTime;
+            for (let i = 0; i < times; i++) {
+                const o = ac.createOscillator(), g = ac.createGain();
+                o.type = 'sine'; o.frequency.value = 880;
+                g.gain.setValueAtTime(0.0001, t);
+                g.gain.exponentialRampToValueAtTime(0.18, t + 0.02);
+                g.gain.exponentialRampToValueAtTime(0.0001, t + 0.2);
+                o.connect(g); g.connect(ac.destination);
+                o.start(t); o.stop(t + 0.22);
+                t += 0.32;
+            }
+        } catch (e) { }
+    },
+    _cue(level, title) {
+        const pattern = level === 'end' ? [400, 150, 400, 150, 400] : level === 'danger' ? [200, 100, 200] : 200;
+        const vibrated = typeof navigator.vibrate === 'function' && navigator.vibrate(pattern);
+        if (!vibrated && level !== 'end') this._beep(level === 'danger' ? 2 : 1);
+        const side = document.getElementById('timer-side');
+        if (side) { side.classList.remove('sim-flash'); void side.offsetWidth; side.classList.add('sim-flash'); setTimeout(() => side.classList.remove('sim-flash'), 2000); }
+        if (title) {
+            if (this._origTitle == null) this._origTitle = document.title;
+            document.title = '\u23F0 ' + title;
+            clearTimeout(this._titleT);
+            this._titleT = setTimeout(() => { document.title = this._origTitle; this._origTitle = null; }, 8000);
         }
     },
+
+    _attempt(status, spent) {
+        const e = this.state.selectedExam || {};
+        return {
+            id: this.state.attemptId, mode: this.state.mode, specKey: this.state.specKey,
+            subject: this.state.subject.name, label: e.label, examUrl: e.examUrl,
+            usedSec: spent, allowedSec: this.state.totalSeconds, status: status,
+            points: e.points || null, ts: Date.now(), score: null, max: null
+        };
+    },
+
+    endExam(completed, timeUp) {
+        const s = this.state;
+        if (!s.isActive) return;
+        const spent = Math.min(s.totalSeconds, s.totalSeconds - s.remainingSeconds);
+        this.cleanup();
+        simStore.addAttempt(this._attempt('done', spent));
+        if (timeUp) { this._playBell(); this._cue('end', 'انتهى الوقت'); }
+
+        const usedPct = s.totalSeconds ? Math.min(100, Math.round(spent / s.totalSeconds * 100)) : 0;
+        document.getElementById('done-title').textContent = timeUp ? 'انتهى الوقت!' : 'أحسنت!';
+        document.getElementById('done-msg').textContent = timeUp
+            ? 'استغرقت كامل الوقت المخصص. اطّلع الآن على التصحيح وقيّم نفسك.'
+            : (usedPct <= 70 ? 'أنهيت قبل الوقت بفترة جيدة — تأكد أنك راجعت إجاباتك.' : 'أنهيت ضمن الوقت المسموح. مجهود رائع!');
+        document.getElementById('done-used').textContent = this.fmtSec(spent) || '0 ث';
+        document.getElementById('done-allowed').textContent = this.fmtSec(s.totalSeconds);
+        const bar = document.getElementById('done-bar');
+        bar.style.width = usedPct + '%';
+        bar.classList.toggle('over', usedPct >= 100);
+
+        const max = (s.selectedExam && s.selectedExam.points) || 20;
+        const inp = document.getElementById('score-input');
+        inp.value = ''; inp.max = max; inp.step = '0.25';
+        document.getElementById('score-max').textContent = '/ ' + max;
+        document.getElementById('score-saved').style.visibility = 'hidden';
+        document.getElementById('score-save-btn').disabled = false;
+        const hasSol = !!this._solutionUrl();
+        if (hasSol) { this._mountScore('review-score-slot'); document.getElementById('score-box').style.display = 'none'; }
+        else this._mountScore('done-score-slot');
+        document.getElementById('done-solution-btn').style.display = hasSol ? 'inline-flex' : 'none';
+        this._renderNext('next-actions', false);
+        this.state.lastMax = max;
+
+        document.getElementById('done-progress').textContent = this._progressLine();
+        this._track('exam_completed', { time_spent_seconds: spent, allowed_seconds: s.totalSeconds, time_up: !!timeUp });
+        if (hasSol) {
+            /* finishing goes straight to the official solution, with the score box and next steps beside it */
+            this.showSolution();   /* loads behind the overlay so it is ready when the student continues */
+            document.getElementById('sol-back-btn').style.display = 'none';
+            simFinishOverlay({
+                timeUp: !!timeUp,
+                title: timeUp ? 'انتهى الوقت!' : 'أحسنت، أنهيت الامتحان!',
+                sub: timeUp ? 'توقّف عن الكتابة. حان وقت التصحيح.' : 'الآن حان وقت التصحيح: لا تتجاوز هذه الخطوة، فهي التي ترفع مستواك.',
+                used: this.fmtSec(spent) || '0 ث',
+                allowed: this.fmtSec(s.totalSeconds)
+            });
+        } else {
+            this.showStep('sim-done', false);
+        }
+    },
+
+    saveScore() {
+        const inp = document.getElementById('score-input');
+        const v = parseFloat(String(inp.value).replace(',', '.'));
+        const max = this.state.lastMax || 20;
+        if (isNaN(v) || v < 0 || v > max) { simToast('أدخل علامة بين 0 و' + max, 'warning'); return; }
+        simStore.updateAttempt(this.state.attemptId, { score: v, max: max });
+        document.getElementById('score-saved-text').textContent = 'حُفظت: ' + v + ' / ' + max;
+        document.getElementById('score-saved').style.visibility = 'visible';
+        document.getElementById('done-progress').textContent = this._progressLine();
+        document.getElementById('score-save-btn').disabled = true;
+        this._track('exam_scored', { score: v, max: max });
+    },
+
+    _solutionUrl() {
+        const e = this.state.selectedExam;
+        return (e && e.solutionUrl) || (this.state.mode === 'bac' && this.state.subject.solutionUrl) || null;
+    },
+
+    /* one score box, mounted either next to the solution or (when a paper has no solution) on the results card */
+    _mountScore(slotId) {
+        const box = document.getElementById('score-box');
+        const slot = document.getElementById(slotId);
+        if (box && slot && box.parentNode !== slot) slot.appendChild(box);
+        if (box) box.style.display = 'block';
+    },
+
+    backToResult() { this.showStep('sim-done', false); },
 
     showSolution() {
-        const solUrl = (this.state.selectedExam && this.state.selectedExam.solutionUrl)
-            || this.state.subject.solutionUrl;
-        if (!solUrl) {
-            alert("عذراً، التصحيح النموذجي لهذا الموضوع غير متوفر حالياً. سيتم إضافته قريباً!");
-            return;
-        }
-
-        this.showStep('sim-exam');
-        document.getElementById('exam-prestart').style.display = 'none';
+        const solUrl = this._solutionUrl();
+        if (!solUrl) { simToast('التصحيح غير متوفر لهذا الموضوع حالياً.', 'warning'); return; }
+        this._mountScore('review-score-slot');
+        this._renderNext('review-actions', true);
+        document.getElementById('rv-used').textContent = document.getElementById('done-used').textContent;
+        document.getElementById('rv-allowed').textContent = document.getElementById('done-allowed').textContent;
+        this.showStep('sim-exam', false);
         document.getElementById('timer-side').style.display = 'none';
-        document.getElementById('exam-layout').classList.remove('exam-active');
+        document.getElementById('review-side').style.display = 'flex';
+        document.getElementById('exam-layout').classList.add('exam-active');
+        document.getElementById('exam-layout').classList.remove('is-paused');
+        document.getElementById('sol-back-btn').style.display = 'inline-flex';
         document.getElementById('exam-iframe').src = solUrl;
+        document.getElementById('exam-download-btn').href = solUrl;
+        this._focusLayout();
+        this._track('solution_viewed');
     },
 
-    reset() {
-        this.cleanup();
-        this.showStep('sim-home');
+    /* ── what to do next (results card + solution side panel) ───────────── */
+    _renderNext(containerId, compact) {
+        const el = document.getElementById(containerId);
+        if (!el) return;
+        const ex = this.state.mode === 'exercise';
+        const items = [];
+        items.push(['fa-random', ex ? 'تمرين آخر' : 'موضوع جديد لم أحلّه', ex ? 'ألصق رابط تمرين جديد' : 'نختار لك واحداً من نفس المادة', 'nextFresh']);
+        if (!ex) items.push(['fa-list-alt', 'اختر من القائمة', 'كل مواضيع المادة وحالتها', 'listAgain']);
+        items.push(['fa-rotate-right', 'أعد المحاولة', ex ? 'نفس التمرين بمؤقت جديد' : 'نفس الموضوع بمؤقت جديد', 'retrySame']);
+        items.push(['fa-book-open', 'مادة أخرى', 'نفس الشعبة', 'otherSubject']);
+        items.push(['fa-share-alt', 'شارك نتيجتك', 'صورة جاهزة لتيليغرام وإنستغرام', 'shareResult']);
+        el.innerHTML = items.map(i => '<button type="button" class="sim-next-card" onclick="simApp.' + i[3] + '()"><span class="sim-next-ic"><i class="fas ' + i[0] + '"></i></span><span class="sim-next-tx"><strong>' + i[1] + '</strong>' + (compact ? '' : '<small>' + i[2] + '</small>') + '</span></button>').join('');
     },
 
-    scrollTo(id) {
-        const el = document.getElementById(id);
-        if (el) {
-            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    scrollToGuide(e) {
+        if (e) e.preventDefault();
+        const el = document.getElementById('strategy-section');
+        if (!el) return;
+        const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+        el.classList.remove('sim-guide-ping'); void el.offsetWidth; el.classList.add('sim-guide-ping');
+        this._track('guide_link_clicked');
+    },
+
+    shareResult() {
+        const st = this.state;
+        const att = simStore.history().find(h => h.id === st.attemptId);
+        if (!att) { simToast('أنهِ المحاكاة أولاً ثم شارك نتيجتك', 'info'); return; }
+        const labels = { term: 'اختبار الفصل الأول', bac: 'موضوع بكالوريا', exercise: 'تمرين واحد' };
+        simOpenShareCard({
+            modeLabel: labels[att.mode] || 'محاكاة',
+            subject: att.subject || '',
+            stream: (st.specialty && st.specialty.label) || '',
+            score: att.score != null ? att.score : null,
+            max: att.max || 20,
+            used: this.fmtSec(att.usedSec) || '0 ث',
+            allowed: this.fmtSec(att.allowedSec) || '',
+            track: method => this._track('result_shared', { method: method, has_score: att.score != null })
+        });
+    },
+
+    nextFresh() {
+        const mode = this.state.mode;
+        if (mode === 'exercise') { this.showExerciseForm(); return; }
+        const cur = this.state.selectedExam && this.state.selectedExam.examUrl;
+        const pool = this._pool(mode).filter(e => e.examUrl !== cur);
+        const fresh = pool.filter(e => simStore.statusFor(e.examUrl) !== 'done');
+        if (!fresh.length) { simToast(pool.length ? 'حللت كل مواضيع هذه المادة! اختر منها لتعيد.' : 'لا توجد مواضيع أخرى بعد.', 'info'); this.listAgain(); return; }
+        this._loadExam(fresh[Math.floor(Math.random() * fresh.length)]);
+    },
+    listAgain() { this._leaveReview(); this.showExamList(); },
+    retrySame() { this._leaveReview(); if (this.state.selectedExam) this._loadExam(this.state.selectedExam); },
+    otherSubject() { this._leaveReview(); this._setSpecialty(this.state.specKey); this.showStep('sim-subjects', true, { specialtyKey: this.state.specKey }); },
+    _leaveReview() {
+        document.getElementById('review-side').style.display = 'none';
+        document.getElementById('exam-layout').classList.remove('exam-active');
+        document.getElementById('exam-iframe').src = 'about:blank';
+    },
+
+    _progressLine() {
+        const pool = this._pool(this.state.mode === 'term' ? 'term' : 'bac');
+        const hist = simStore.history().filter(h => h.status === 'done' && h.subject === this.state.subject.name && h.specKey === this.state.specKey && h.mode === this.state.mode);
+        const doneKeys = new Set(hist.map(h => h.examUrl));
+        const scored = hist.filter(h => h.score != null && h.max);
+        let t = '';
+        if (this.state.mode === 'exercise') {
+            t = hist.length ? 'حللتَ ' + simAr(hist.length, SIM_NOUN_EX) + ' في هذه المادة.' : 'لم تحلّ أي تمرين في هذه المادة بعد.';
+        } else {
+            const x = [...doneKeys].filter(k => pool.some(e => e.examUrl === k)).length;
+            const total = simAr(pool.length, SIM_NOUN_TOPIC);
+            t = x ? 'حللتَ ' + x + ' من أصل ' + total + ' في هذه المادة.' : 'لم تحلّ أي موضوع بعد من أصل ' + total + ' في هذه المادة.';
         }
+        if (scored.length) {
+            const avg = scored.reduce((s, h) => s + (h.score / h.max) * 20, 0) / scored.length;
+            t += ' متوسط علاماتك: ' + (Math.round(avg * 100) / 100) + ' / 20.';
+        }
+        return t;
     },
+
+    abandonExam() {
+        const s = this.state;
+        if (!s.isActive) return;
+        const spent = Math.min(s.totalSeconds, s.totalSeconds - s.remainingSeconds);
+        this.cleanup();
+        simStore.addAttempt(this._attempt('abandoned', spent));
+        this._track('exam_abandoned', { time_spent_seconds: spent, allowed_seconds: s.totalSeconds });
+    },
+
+    reset() { this.cleanup(); this._leaveReview(); this.showStep(this._homeStep()); },
+    scrollTo(id) { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); },
 
     cleanup() {
         this.state.isActive = false;
+        this.state.isPaused = false;
         clearInterval(this.state.timer);
+        this.state.timer = null;
         window.onbeforeunload = null;
+        this._unlockScreen();
+        try { sessionStorage.removeItem('bs_sim_live'); } catch (e) { }
+        simStore.clearActive();
+    },
+
+    /* ── resume after refresh / return ───────────────────────────────────── */
+    _activeRemaining(a) { return a.paused ? a.pausedRemaining : Math.ceil((a.endAt - Date.now()) / 1000); },
+
+    _boot() {
+        const a = simStore.active();
+        if (!a || !examData[a.specKey]) { simStore.clearActive(); return false; }
+        if (this._activeRemaining(a) <= 0) {
+            /* the clock ran out while the student was away */
+            this._restoreContext(a);
+            const att = { id: a.id, mode: a.mode, specKey: a.specKey, subject: this.state.subject.name, label: a.entry.label, examUrl: a.entry.examUrl, usedSec: a.totalSeconds, allowedSec: a.totalSeconds, status: 'abandoned', points: a.entry.points, ts: Date.now(), score: null, max: null };
+            simStore.addAttempt(att);
+            this.state.selectedExam = null;
+            return false;
+        }
+        let live = false;
+        try { live = sessionStorage.getItem('bs_sim_live') === '1'; } catch (e) { }
+        if (live) { this.resume(); return true; }
+        this.state.resumable = a;
+        return false;
+    },
+
+    _restoreContext(a) {
+        this.state.mode = a.mode;
+        this._setSpecialty(a.specKey);
+        this._setSubject(a.subjectIndex);
+        this.state.selectedExam = a.entry;
+    },
+
+    resume() {
+        const a = simStore.active();
+        if (!a) return;
+        this._restoreContext(a);
+        const s = this.state;
+        s.totalSeconds = a.totalSeconds;
+        s.isPaused = !!a.paused;
+        s.pausedRemaining = a.pausedRemaining || 0;
+        s.endAt = a.paused ? Date.now() + a.pausedRemaining * 1000 : a.endAt;
+        s.remainingSeconds = Math.max(0, this._activeRemaining(a));
+        s.attemptId = a.id; s.startedAt = a.startedAt;
+        s.isActive = true; s.warned = { 900: s.remainingSeconds <= 900, 300: s.remainingSeconds <= 300 };
+        document.getElementById('meta-spec').innerText = s.specialty.label;
+        document.getElementById('meta-sub').innerText = s.subject.name;
+        document.getElementById('meta-dur').innerText = this.formatDuration(Math.round(a.totalSeconds / 60));
+        document.getElementById('exam-iframe').src = a.entry.examUrl || 'about:blank';
+        document.getElementById('exam-download-btn').href = a.entry.examUrl || '#';
+        try { sessionStorage.setItem('bs_sim_live', '1'); } catch (e) { }
+        this._enterExamScreen();
+        if (s.isPaused) {
+            document.getElementById('exam-layout').classList.add('is-paused');
+            document.getElementById('pause-btn').innerHTML = '<i class="fas fa-play"></i> استئناف';
+            document.getElementById('timer-badge-text').textContent = 'متوقف مؤقتاً';
+        }
+        this.renderTimer();
+        history.replaceState({ step: 'sim-exam' }, '', '');
+    },
+
+    discardResume() {
+        const a = simStore.active();
+        if (a) {
+            this._restoreContext(a);
+            simStore.addAttempt({ id: a.id, mode: a.mode, specKey: a.specKey, subject: this.state.subject.name, label: a.entry.label, examUrl: a.entry.examUrl, usedSec: Math.max(0, a.totalSeconds - Math.max(0, this._activeRemaining(a))), allowedSec: a.totalSeconds, status: 'abandoned', points: a.entry.points, ts: Date.now(), score: null, max: null });
+            this._track('exam_abandoned', { allowed_seconds: a.totalSeconds, where: 'discard_banner' });
+        }
+        this.state.resumable = null;
+        this._renderHomeExtras();
+    },
+
+    _renderHomeExtras() {
+        const box = document.getElementById('resume-banner');
+        if (box) {
+            const a = simStore.active();
+            if (a && !this.state.isActive && examData[a.specKey] && this._activeRemaining(a) > 0) {
+                const sub = examData[a.specKey].subjects[a.subjectIndex];
+                document.getElementById('resume-text').textContent = (sub ? sub.name : '') + ' — المتبقي ' + this.fmtSec(this._activeRemaining(a));
+                box.style.display = 'flex';
+            } else box.style.display = 'none';
+        }
+        const n = simStore.doneCount();
+        const st = document.getElementById('sim-stats');
+        if (st) { st.style.display = n ? 'flex' : 'none'; st.querySelector('b').textContent = simAr(n, SIM_NOUN_TEST); }
     }
 };
 
-// Initialize the app
-simApp.init();
+
 
 
 // ─── FERGANI EXTRA EXAMS — مواضيع الأستاذ فرقاني ────────────────────────────────────
@@ -883,3 +1741,19 @@ simApp.init();
 
     ['math','science','tech_elec','tech_civil','tech_mech','tech_process'].forEach(sp => add(gs(sp,'العلوم الفيزيائية'), physFERGANI));
 }());
+
+
+// ─── FIRST-TERM EXAMS (data in simulation-term.js) ────────────────────────────
+(function attachTermExams() {
+    if (typeof simTermData === 'undefined') return;
+    Object.keys(simTermData).forEach(spec => {
+        const sp = examData[spec];
+        if (!sp) return;
+        Object.keys(simTermData[spec]).forEach(name => {
+            const sub = sp.subjects.find(x => x.name === name);
+            if (sub) sub.termExams = simTermData[spec][name];
+        });
+    });
+}());
+
+simApp.init();
