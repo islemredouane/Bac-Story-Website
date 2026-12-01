@@ -1535,6 +1535,7 @@ const simApp = {
         const ex = this.state.mode === 'exercise';
         const items = [];
         items.push(['fa-random', ex ? 'تمرين آخر' : 'موضوع جديد لم أحلّه', ex ? 'ألصق رابط تمرين جديد' : 'نختار لك واحداً من نفس المادة', 'nextFresh']);
+        if (!ex) items.push(['fa-list-alt', 'اختر من القائمة', 'كل مواضيع المادة وحالتها', 'listAgain']);
         items.push(['fa-rotate-right', 'أعد المحاولة', ex ? 'نفس التمرين بمؤقت جديد' : 'نفس الموضوع بمؤقت جديد', 'retrySame']);
         items.push(['fa-book-open', 'مادة أخرى', 'نفس الشعبة', 'otherSubject']);
         items.push(['fa-share-alt', 'شارك نتيجتك', 'صورة جاهزة لتيليغرام وإنستغرام', 'shareResult']);

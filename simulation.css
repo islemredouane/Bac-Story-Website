@@ -1606,16 +1606,16 @@
     .sim-page .sim-exam-layout .sim-review-side { padding-top: 1rem; padding-bottom: 1rem; }
     .sim-page .sim-review-side .sim-rv-time { margin: .5rem 0 .7rem; }
     .sim-page .sim-review-side .sim-score-box { margin-bottom: .8rem; padding: .9rem 1rem; }
-    .sim-page .sim-rv-actions { gap: 9px; }
-    .sim-page .sim-rv-actions .sim-next-card { padding: 10px 13px; }
+    .sim-page .sim-rv-actions { gap: 8px; }
+    .sim-page .sim-rv-actions .sim-next-card { padding: 9px 13px; }
     .sim-page .sim-rv-actions .sim-next-ic { width: 34px; height: 34px; }
 }
 @media (min-width: 992px) and (max-height: 740px) {
     .sim-page .sim-review-side { padding-top: .8rem; padding-bottom: .8rem; }
     .sim-page .sim-review-side .sim-rv-time { margin: .1rem 0 .4rem; }
     .sim-page .sim-review-side .sim-score-box { margin-bottom: .6rem; padding: .7rem .9rem; }
-    .sim-page .sim-rv-actions { gap: 7px; }
-    .sim-page .sim-rv-actions .sim-next-card { padding: 8px 12px; }
+    .sim-page .sim-rv-actions { gap: 6px; }
+    .sim-page .sim-rv-actions .sim-next-card { padding: 7px 12px; }
     .sim-page .sim-rv-actions .sim-next-ic { width: 32px; height: 32px; }
 }
 
@@ -1629,13 +1629,13 @@
 .sim-page .sim-review-side .sim-rv-actions .sim-next-ic { width: 36px; height: 36px; font-size: 1rem; }
 .sim-page .sim-review-side .sim-rv-actions .sim-next-tx strong { font-size: .98rem; white-space: nowrap; }
 @media (min-width: 992px) and (max-height: 820px) {
-    .sim-page .sim-review-side .sim-rv-actions { gap: 9px; }
-    .sim-page .sim-review-side .sim-rv-actions .sim-next-card { padding: 10px 13px; }
+    .sim-page .sim-review-side .sim-rv-actions { gap: 8px; }
+    .sim-page .sim-review-side .sim-rv-actions .sim-next-card { padding: 9px 13px; }
     .sim-page .sim-review-side .sim-rv-actions .sim-next-ic { width: 34px; height: 34px; }
 }
 @media (min-width: 992px) and (max-height: 740px) {
-    .sim-page .sim-review-side .sim-rv-actions { gap: 7px; }
-    .sim-page .sim-review-side .sim-rv-actions .sim-next-card { padding: 8px 12px; }
+    .sim-page .sim-review-side .sim-rv-actions { gap: 6px; }
+    .sim-page .sim-review-side .sim-rv-actions .sim-next-card { padding: 7px 12px; }
     .sim-page .sim-review-side .sim-rv-actions .sim-next-ic { width: 32px; height: 32px; }
 }
 @media (max-width: 991px) { .sim-page .sim-review-side #review-score-slot { padding-block: 0 1.1rem; margin-block: 0; } }
