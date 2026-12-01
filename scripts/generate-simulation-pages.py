@@ -163,17 +163,38 @@ def faq_ld(qas):
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qas]}
 
 
+def stepper_html(idx, ups=None):
+    ups = ups or {}
+    labels = ['الشعبة', 'المادة', 'نوع المحاكاة', 'الموضوع', 'الانطلاق']
+    lis = []
+    for i, l in enumerate(labels):
+        inner = '<b>' + ('<i class="fas fa-check"></i>' if i < idx else str(i + 1)) + '</b><span>' + l + '</span>'
+        up = ups.get(i) if i < idx else None
+        if up:
+            inner = f'<a href="{up}" style="display:contents;color:inherit;text-decoration:none">{inner}</a>'
+        cls = 'done' if i < idx else ('current' if i == idx else '')
+        cur = ' aria-current="step"' if i == idx else ''
+        lis.append(f'<li class="{cls}"{cur}>{inner}</li>')
+    return ('<div id="sim-stepper" class="sim-stepper-wrap"><div class="container"><ol class="sim-stepper" aria-label="مراحل المحاكاة">'
+            + ''.join(lis) + '</ol></div></div>\n')
+
+
+def hero_html(label_ic, label, h1, sub):
+    return (f'<div class="sim-source-hero"><div class="sim-source-hero-label"><i class="{label_ic}"></i> {label}</div>'
+            f'<h1>{h1}</h1><p class="sim-source-hero-sub">{sub}</p></div>')
+
+
 def crumbs_html(items):
     out = []
     for i, (n, u) in enumerate(items):
         last = i == len(items) - 1
         out.append(f'<span aria-current="page">{esc(n)}</span>' if last else f'<a href="{u.replace(SITE, "") or "/"}">{esc(n)}</a>')
-    return ('<nav class="sim-crumbs" aria-label="مسار التصفح">' + ' <span aria-hidden="true">›</span> '.join(out) + '</nav>')
+    return ('<nav class="sim-crumbs sim-sr" aria-label="مسار التصفح">' + ' <span aria-hidden="true">›</span> '.join(out) + '</nav>')
 
 
 def faq_html(qas):
     items = ''.join(f'<details><summary><span>{esc(q)}</span> <i class="fas fa-plus"></i></summary><p>{esc(a)}</p></details>' for q, a in qas)
-    return f'<section class="sim-faq-wrap"><div class="modern-section-header"><h2><i class="fas fa-circle-question"></i> أسئلة شائعة</h2></div><div class="crc-faq">{items}</div></section>'
+    return f'<section class="sim-faq-wrap sim-sr"><div class="modern-section-header"><h2><i class="fas fa-circle-question"></i> أسئلة شائعة</h2></div><div class="crc-faq">{items}</div></section>'
 
 
 def write(rel, content):
@@ -221,9 +242,10 @@ def build_group(gslug, g, data):
         {'@type': 'ItemList', 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'name': STREAM_SHORT[k], 'url': f'{SITE}/simulation/{STREAM_SLUG[k]}'} for i, k in enumerate(g['streams'])]},
         breadcrumb(crumbs), faq_ld(qas)]
-    main = (f'<div class="resource-content active"><div class="container">{crumbs_html(crumbs)}'
-            f'<div class="modern-section-header"><h1><i class="{g["icon"]}"></i> {esc(g["h"])}</h1></div>'
-            f'<p class="sim-lead">{esc(g["intro"])}</p>'
+    gsub = 'اختر تخصصك' if gslug == 'technical' else 'اختر لغتك'
+    main = (stepper_html(0) + f'<div class="resource-content active"><div class="container">{crumbs_html(crumbs)}'
+            + hero_html(g['icon'], 'ماذا تريد أن تحل؟', esc(g['h']), gsub) +
+            f'<p class="sim-lead sim-sr">{esc(g["intro"])}</p>'
             f'<div class="field-selection sim-streams">{cards}</div>'
             f'{faq_html(qas)}'
             f'<div class="sim-back-row"><a class="modern-cta-btn" href="/simulation"><i class="fas fa-arrow-right"></i> العودة لاختيار الشعبة</a></div>'
@@ -261,7 +283,7 @@ def build_stream(key, data):
             f'<a class="sim-subject-card" href="/simulation/{slug}/{subject_slug(s["name"])}">'
             f'<div class="sim-subj-icon-wrap">{ico}</div>'
             f'<div class="sim-subj-info"><div class="sim-subj-name">{esc(s["name"])}</div>'
-            f'<div class="sim-subj-meta">{counts_html(len(s["term"]), len(s["bac"]))}</div></div>'
+            f'<div class="sim-subj-meta sim-sr">{counts_html(len(s["term"]), len(s["bac"]))}</div></div>'
             f'<div class="sim-subj-arrow"><i class="fas fa-arrow-left"></i></div></a>')
     qas = [
         (f'ما هي المواد المتوفرة في محاكاة شعبة {name}؟', 'المواد المتوفرة: ' + '، '.join(subs) + '.'),
@@ -275,9 +297,10 @@ def build_stream(key, data):
         breadcrumb(crumbs), faq_ld(qas)]
     back_href = f'/simulation/{group}' if group else '/simulation'
     back_txt = 'تغيير التخصص' if group else 'تغيير الشعبة'
-    main = (f'<div class="resource-content active"><div class="container">{crumbs_html(crumbs)}'
-            f'<div class="modern-section-header"><h1><i class="fas fa-graduation-cap"></i> <span class="sim-h1-text"><small>محاكاة البكالوريا 2027</small> شعبة {esc(name)}</span></h1></div>'
-            f'<p class="sim-lead">اختر المادة التي تريد أن تحاكي امتحانها. لكل مادة اختبارات الفصل الأول ومواضيع البكالوريا التجريبية، بمؤقت دقيق وتصحيح نموذجي بعد انتهائك.</p>'
+    ups = {0: back_href}
+    main = (stepper_html(1, ups) + f'<div class="resource-content active"><div class="container">{crumbs_html(crumbs)}'
+            + hero_html('fas fa-layer-group', 'اختر المادة', f'<span>شعبة</span> {esc(name)}', 'اختر المادة التي تريد أن تحاكي امتحانها') +
+            f'<p class="sim-lead sim-sr">اختر المادة التي تريد أن تحاكي امتحانها. لكل مادة اختبارات الفصل الأول ومواضيع البكالوريا التجريبية، بمؤقت دقيق وتصحيح نموذجي بعد انتهائك.</p>'
             f'<div class="sim-subject-grid">{"".join(cards)}</div>'
             f'{faq_html(qas)}'
             f'<div class="sim-back-row"><a class="modern-cta-btn" href="{back_href}"><i class="fas fa-arrow-right"></i> {back_txt}</a></div>'
@@ -340,7 +363,7 @@ def build_subject(key, si, data):
         sections.append(f'<h2>اختبارات الفصل الأول في {esc(sname)} ({t})</h2>{paper_list(s["term"])}')
     if b:
         sections.append(f'<details class="sim-paper-more"><summary><h2>مواضيع البكالوريا التجريبية في {esc(sname)} ({b})</h2><i class="fas fa-plus"></i></summary>{paper_list(s["bac"])}</details>')
-    seo = (f'<section class="sim-seo"><p class="sim-lead">محاكاة امتحان <b>{esc(sname)}</b> لشعبة <b>{esc(stream_name)}</b> بمؤقت دقيق، '
+    seo = (f'<section class="sim-seo sim-sr"><p class="sim-lead">محاكاة امتحان <b>{esc(sname)}</b> لشعبة <b>{esc(stream_name)}</b> بمؤقت دقيق، '
            f'ثم تصحيح نموذجي تقارن به إجاباتك. تُحفظ محاولاتك على جهازك فقط.</p>{"".join(sections)}</section>')
 
     graph = [

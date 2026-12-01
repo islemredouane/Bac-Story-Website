@@ -1012,7 +1012,14 @@ const simApp = {
             void pill.offsetWidth;
             pill.style.transition = ''; pill.style.left = to.l + 'px'; pill.style.width = to.w + 'px';
             prevSeg[k] = to;
+            sg.classList.toggle('is-ready', to.w > 0);
         });
+        if (!this._segFix) {
+            this._segFix = true;
+            const refit = () => { this._segFix = false; if (document.getElementById('exam-filters') && document.getElementById('exam-filters').children.length) this._renderExamList(); };
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { const w = document.querySelector('.sim-seg-pill'); if (w && !w.offsetWidth) refit(); else this._segFix = false; });
+            else this._segFix = false;
+        }
 
         grid.innerHTML = '';
         if (pool.length === 0) {
@@ -1528,12 +1535,14 @@ const simApp = {
         const ex = this.state.mode === 'exercise';
         const items = [];
         items.push(['fa-random', ex ? 'تمرين آخر' : 'موضوع جديد لم أحلّه', ex ? 'ألصق رابط تمرين جديد' : 'نختار لك واحداً من نفس المادة', 'nextFresh']);
-        if (!ex) items.push(['fa-list-alt', 'اختر من القائمة', 'كل مواضيع المادة وحالتها', 'listAgain']);
         items.push(['fa-rotate-right', 'أعد المحاولة', ex ? 'نفس التمرين بمؤقت جديد' : 'نفس الموضوع بمؤقت جديد', 'retrySame']);
         items.push(['fa-book-open', 'مادة أخرى', 'نفس الشعبة', 'otherSubject']);
         items.push(['fa-share-alt', 'شارك نتيجتك', 'صورة جاهزة لتيليغرام وإنستغرام', 'shareResult']);
+        items.push(['fa-home', 'الرئيسية', 'العودة إلى صفحة المحاكاة', 'goSimHome']);
         el.innerHTML = items.map(i => '<button type="button" class="sim-next-card" onclick="simApp.' + i[3] + '()"><span class="sim-next-ic"><i class="fas ' + i[0] + '"></i></span><span class="sim-next-tx"><strong>' + i[1] + '</strong>' + (compact ? '' : '<small>' + i[2] + '</small>') + '</span></button>').join('');
     },
+
+    goSimHome() { location.href = '/simulation'; },
 
     scrollToGuide(e) {
         if (e) e.preventDefault();

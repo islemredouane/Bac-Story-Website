@@ -1419,7 +1419,7 @@
 .sim-page .sim-review-side .sim-score-saved { color: #8ff0b6; }
 .sim-page .sim-rv-actions { display: flex; flex-direction: column; gap: 12px; position: relative; z-index: 1; }
 /* solid white action cards on the blue panel; the first one is the primary (orange) */
-.sim-page .sim-rv-actions .sim-next-card { position: relative; background: #fff; border: 0; padding: 9px 12px; border-radius: 16px; box-shadow: 0 6px 16px rgba(8, 20, 70, .22); transition: transform .2s ease, box-shadow .2s ease; }
+.sim-page .sim-rv-actions .sim-next-card { position: relative; background: #fff; border: 0; padding: 12px 14px; border-radius: 16px; box-shadow: 0 6px 16px rgba(8, 20, 70, .22); transition: transform .2s ease, box-shadow .2s ease; }
 .sim-page .sim-rv-actions .sim-next-card::after { content: '\2190'; margin-right: auto; font-weight: 900; color: var(--sim-blue-2); opacity: .55; transition: transform .2s ease, opacity .2s ease; }
 .sim-page .sim-rv-actions .sim-next-card:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(8, 20, 70, .3); }
 .sim-page .sim-rv-actions .sim-next-card:hover::after { transform: translateX(-3px); opacity: 1; }
@@ -1471,7 +1471,7 @@
 
 /* ── progress stepper ───────────────────────────────────────── */
 .sim-page .sim-stepper-wrap { margin: 0 0 -.4rem; }
-.sim-page .sim-stepper-wrap .container { margin-top: 1.2rem; padding-bottom: 0; }
+.sim-page .sim-stepper-wrap .container {  padding-bottom: 0; }
 .sim-page .sim-stepper { list-style: none; margin: 0 auto; padding: 8px 10px; max-width: 760px; display: flex; align-items: center; justify-content: space-between; gap: 4px; background: var(--sim-card); border: 1.5px solid var(--sim-line); border-radius: 999px; box-shadow: 0 6px 20px rgba(20, 34, 77, .05); }
 .sim-page .sim-stepper li { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--sim-muted); font-weight: 800; font-size: .84rem; position: relative; padding: 4px 6px; border-radius: 999px; transition: background .25s ease, color .25s ease; }
 .sim-page .sim-stepper li + li::before { content: ''; position: absolute; right: -4px; top: 50%; width: 8px; height: 2px; background: var(--sim-line); transform: translateY(-50%); }
@@ -1597,7 +1597,7 @@
 .sim-share-primary { color: #fff; background: linear-gradient(135deg, #ff6b35, #e8420e); box-shadow: 0 10px 22px rgba(232, 66, 14, .35); }
 .sim-share-btn { color: #fff; background: linear-gradient(135deg, #1a3a8f, #3d6ee0); box-shadow: 0 8px 18px rgba(44, 92, 197, .3); }
 .sim-share-primary:hover, .sim-share-btn:hover { transform: translateY(-2px); }
-.sim-share-note { margin: 1.1rem 0 0; font-size: .82rem; font-weight: 700; color: #6a7694; line-height: 1.7; }
+.sim-modal-card .sim-share-note, .sim-share-modal .sim-share-note { margin: 1.5rem 0 .2rem; padding-top: .2rem; font-size: .82rem; font-weight: 700; color: #6a7694; line-height: 1.7; }
 @media (min-width: 420px) { .sim-share-actions { grid-template-columns: 1fr 1fr; } .sim-share-primary { grid-column: 1 / -1; } }
 @media (prefers-reduced-motion: reduce) { .sim-page .sim-timer-side.sim-flash { animation: none; } }
 
@@ -1607,16 +1607,16 @@
     .sim-page .sim-review-side .sim-rv-time { margin: .5rem 0 .7rem; }
     .sim-page .sim-review-side .sim-score-box { margin-bottom: .8rem; padding: .9rem 1rem; }
     .sim-page .sim-rv-actions { gap: 9px; }
-    .sim-page .sim-rv-actions .sim-next-card { padding: 6px 12px; }
-    .sim-page .sim-rv-actions .sim-next-ic { width: 32px; height: 32px; }
+    .sim-page .sim-rv-actions .sim-next-card { padding: 10px 13px; }
+    .sim-page .sim-rv-actions .sim-next-ic { width: 34px; height: 34px; }
 }
 @media (min-width: 992px) and (max-height: 740px) {
     .sim-page .sim-review-side { padding-top: .8rem; padding-bottom: .8rem; }
     .sim-page .sim-review-side .sim-rv-time { margin: .1rem 0 .4rem; }
     .sim-page .sim-review-side .sim-score-box { margin-bottom: .6rem; padding: .7rem .9rem; }
     .sim-page .sim-rv-actions { gap: 7px; }
-    .sim-page .sim-rv-actions .sim-next-card { padding: 4px 10px; }
-    .sim-page .sim-rv-actions .sim-next-ic { width: 30px; height: 30px; }
+    .sim-page .sim-rv-actions .sim-next-card { padding: 8px 12px; }
+    .sim-page .sim-rv-actions .sim-next-ic { width: 32px; height: 32px; }
 }
 
 /* ── review panel rhythm: info on top, score centred in the free space, actions anchored at the bottom ── */
@@ -1625,18 +1625,18 @@
 .sim-page .sim-review-side #review-score-slot .sim-score-box { margin-bottom: 0; }
 /* the buttons keep the compact approved size, always one line, anchored at the bottom under the score card */
 .sim-page .sim-review-side .sim-rv-actions { margin-top: auto; gap: 12px; }
-.sim-page .sim-review-side .sim-rv-actions .sim-next-card { flex: 0 0 auto; padding: 9px 12px; }
+.sim-page .sim-review-side .sim-rv-actions .sim-next-card { flex: 0 0 auto; padding: 12px 14px; }
 .sim-page .sim-review-side .sim-rv-actions .sim-next-ic { width: 36px; height: 36px; font-size: 1rem; }
 .sim-page .sim-review-side .sim-rv-actions .sim-next-tx strong { font-size: .98rem; white-space: nowrap; }
 @media (min-width: 992px) and (max-height: 820px) {
     .sim-page .sim-review-side .sim-rv-actions { gap: 9px; }
-    .sim-page .sim-review-side .sim-rv-actions .sim-next-card { padding: 6px 12px; }
-    .sim-page .sim-review-side .sim-rv-actions .sim-next-ic { width: 32px; height: 32px; }
+    .sim-page .sim-review-side .sim-rv-actions .sim-next-card { padding: 10px 13px; }
+    .sim-page .sim-review-side .sim-rv-actions .sim-next-ic { width: 34px; height: 34px; }
 }
 @media (min-width: 992px) and (max-height: 740px) {
     .sim-page .sim-review-side .sim-rv-actions { gap: 7px; }
-    .sim-page .sim-review-side .sim-rv-actions .sim-next-card { padding: 4px 10px; }
-    .sim-page .sim-review-side .sim-rv-actions .sim-next-ic { width: 30px; height: 30px; }
+    .sim-page .sim-review-side .sim-rv-actions .sim-next-card { padding: 8px 12px; }
+    .sim-page .sim-review-side .sim-rv-actions .sim-next-ic { width: 32px; height: 32px; }
 }
 @media (max-width: 991px) { .sim-page .sim-review-side #review-score-slot { padding-block: 0 1.1rem; margin-block: 0; } }
 /* tall screens: use the room for bigger, easier touch targets instead of empty space */
@@ -1720,6 +1720,7 @@
     padding: .5rem 1.3rem; font-family: inherit; font-size: .9rem; font-weight: 700; color: var(--sim-muted); white-space: nowrap; transition: color .22s ease; }
 .sim-page .sim-seg-tab:hover { color: var(--sim-blue-2); }
 .sim-page .sim-seg-tab.is-on { color: #fff; }
+.sim-page .sim-seg:not(.is-ready) .sim-seg-tab.is-on { background: var(--sim-blue-2); border-radius: 999px; }
 @media (max-width: 600px) { .sim-page .sim-seg-tab { padding: .5rem .9rem; font-size: .8rem; } }
 
 /* short laptop screens (exam frame is not fixed there): keep a small breathing gap at the left/right screen edges.
@@ -1762,13 +1763,13 @@
 }
 
 /* Tighten the vertical rhythm: the global .container / .resource-content margins stacked up to ~170px of blank space between the stepper and the first card. */
-.sim-page .sim-stepper-wrap { margin: 0; }
-.sim-page .sim-stepper-wrap .container { margin: .9rem auto 0; padding-top: 0; padding-bottom: 0; }
+.sim-page .sim-stepper-wrap { margin: 0; padding-top: 2.6rem; }
+.sim-page .sim-stepper-wrap .container { margin: 0 auto; padding-top: 0; padding-bottom: 0; }
 .sim-page .resource-content { margin-top: .5rem; margin-bottom: 0; }
 .sim-page .resource-content > .container { margin: 0 auto; padding-top: .5rem; padding-bottom: 2.5rem; }
 .sim-page .sim-crumbs { margin: .4rem 0 .6rem; }
 @media (max-width: 640px) {
-    .sim-page .sim-stepper-wrap .container { margin-top: .7rem; }
+    .sim-page .sim-stepper-wrap { padding-top: 2rem; }
     .sim-page .resource-content > .container { padding-bottom: 5.5rem; }
 }
 
@@ -1828,7 +1829,6 @@
 
 .sim-page .sim-go-btn { margin: .2rem 0 0; padding: 16px; font-size: 1.12rem; }
 .sim-page .sim-back-link { align-self: center; display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border: 0; background: none; cursor: pointer; font-family: inherit; font-weight: 800; font-size: .92rem; color: var(--sim-muted); border-radius: 999px; transition: color .2s ease, background .2s ease; }
-.sim-page .sim-back-link:hover { color: var(--sim-blue-2); background: var(--sim-soft); }
 @media (max-width: 640px) {
     .sim-page .sim-prestart { padding: .6rem .8rem 2rem; }
     .sim-page .sim-prestart-card { padding: 0; border-radius: 24px; }
@@ -1849,3 +1849,6 @@
 .sim-page .sim-stepper li:has(a):hover { background: var(--sim-soft); }
 .sim-page .sim-stepper li:has(a:focus-visible) { outline: 2px solid var(--sim-blue-2); outline-offset: 2px; }
 .sim-page .sim-stepper li:not(.done):not(.current) { color: #6d7ba0; }
+
+/* SEO/AEO text: kept in the DOM for crawlers and screen readers, never painted */
+.sim-page .sim-sr { position: absolute !important; width: 1px; height: 1px; margin: -1px !important; padding: 0 !important; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
