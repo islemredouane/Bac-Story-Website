@@ -30,7 +30,7 @@
 <link rel="preload" href="/components/search?v=307da03145" as="fetch" crossorigin/>
 <link href="/style.css?v=a6fc6e25b3" rel="stylesheet"/>
 <link as="style" href="/fonts/fa/fa.css?v=1b58faf6ae" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
-<link href="/simulation.css?v=47037ab83c" rel="stylesheet"/>
+<link href="/simulation.css?v=61b60fd42f" rel="stylesheet"/>
 <noscript><link href="/fonts/fa/fa.css?v=1b58faf6ae" rel="stylesheet"/>
 </noscript>
 
@@ -457,7 +457,12 @@
 <div class="sim-exam-layout" id="exam-layout">
 <div class="sim-pdf-side">
 <div class="pdf-wrapper">
-<div class="pdf-iframe-wrap"><iframe allow="autoplay" allowfullscreen="" class="responsive-pdf" id="exam-iframe" src=""></iframe><div class="sim-pause-cover"><b class="sim-pause-ic big">❚❚</b><span>الاختبار متوقف مؤقتاً</span></div></div>
+<div class="sim-view-switch" id="sol-switch" data-view="sol" role="tablist" aria-label="عرض الموضوع أو التصحيح" style="display:none">
+<span class="sim-view-pill" aria-hidden="true"></span>
+<button type="button" class="sim-view-tab" data-v="exam" role="tab" onclick="simApp.setSolView('exam')"><i class="fas fa-file-lines"></i><span>الموضوع</span></button>
+<button type="button" class="sim-view-tab is-on" data-v="sol" role="tab" onclick="simApp.setSolView('sol')"><i class="fas fa-circle-check"></i><span>التصحيح</span></button>
+</div>
+<div class="pdf-iframe-wrap"><iframe allow="autoplay" allowfullscreen="" class="responsive-pdf" id="exam-iframe" src=""></iframe><iframe allow="autoplay" allowfullscreen="" class="responsive-pdf" id="exam-q-iframe" src="about:blank" style="display:none" title="الموضوع"></iframe><div class="sim-pause-cover"><b class="sim-pause-ic big">❚❚</b><span>الاختبار متوقف مؤقتاً</span></div></div>
 <div class="pdf-buttons">
 <button class="full-btn" type="button" onclick="toggleFullScreen(event)"><i class="fas fa-expand"></i> ملء الشاشة</button>
 <a class="down-btn" href="#" id="exam-download-btn" target="_blank" rel="noopener"><i class="fas fa-download"></i> تحميل</a>
@@ -519,7 +524,7 @@
 <script src="/components/shared.js?v=d1dd5b7946"></script>
 <script src="/script.js?v=091502d1e5"></script>
 <script src="/simulation-term.js?v=f25f10329e"></script>
-<script src="/simulation.js?v=5bfc00928a"></script>
+<script src="/simulation.js?v=592c4d1be4"></script>
 <!-- Sound Effects -->
 <audio id="end-sound" preload="auto" src="/Sonnerie_ecole.mp3"></audio>
 <script>

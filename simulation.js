@@ -1507,6 +1507,20 @@ const simApp = {
         if (box) box.style.display = 'block';
     },
 
+    /* solution screen: flip between the question paper and its correction (both stay loaded, so scroll positions survive) */
+    setSolView(v) {
+        const sw = document.getElementById('sol-switch'), sol = document.getElementById('exam-iframe'), q = document.getElementById('exam-q-iframe');
+        if (!sw || !sol || !q) return;
+        if (v === 'exam' && !this._examUrlForView) v = 'sol';
+        if (v === 'exam' && q.getAttribute('src') !== this._examUrlForView) q.src = this._examUrlForView;
+        sw.dataset.view = v;
+        sw.querySelectorAll('.sim-view-tab').forEach(t => { const on = t.dataset.v === v; t.classList.toggle('is-on', on); t.setAttribute('aria-selected', on ? 'true' : 'false'); });
+        sol.style.display = v === 'sol' ? '' : 'none';
+        q.style.display = v === 'exam' ? '' : 'none';
+        const a = document.getElementById('exam-download-btn');
+        if (a) a.href = (v === 'exam' ? this._examUrlForView : this._solUrl) || '#';
+    },
+
     backToResult() { this.showStep('sim-done', false); },
 
     showSolution() {
@@ -1524,6 +1538,11 @@ const simApp = {
         document.getElementById('sol-back-btn').style.display = 'inline-flex';
         document.getElementById('exam-iframe').src = solUrl;
         document.getElementById('exam-download-btn').href = solUrl;
+        this._solUrl = solUrl;
+        this._examUrlForView = (this.state.selectedExam && this.state.selectedExam.examUrl) || null;
+        const sw = document.getElementById('sol-switch');
+        if (sw) { sw.style.display = this._examUrlForView ? 'flex' : 'none'; }
+        this.setSolView('sol');
         this._focusLayout();
         this._track('solution_viewed');
     },
@@ -1588,6 +1607,10 @@ const simApp = {
         document.getElementById('review-side').style.display = 'none';
         document.getElementById('exam-layout').classList.remove('exam-active');
         document.getElementById('exam-iframe').src = 'about:blank';
+        const q = document.getElementById('exam-q-iframe'), sw = document.getElementById('sol-switch');
+        if (q) { q.src = 'about:blank'; q.style.display = 'none'; }
+        if (sw) sw.style.display = 'none';
+        document.getElementById('exam-iframe').style.display = '';
     },
 
     _progressLine() {

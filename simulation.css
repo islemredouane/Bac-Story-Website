@@ -1852,3 +1852,13 @@
 
 /* SEO/AEO text: kept in the DOM for crawlers and screen readers, never painted */
 .sim-page .sim-sr { position: absolute !important; width: 1px; height: 1px; margin: -1px !important; padding: 0 !important; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* solution screen: question / correction switch (same feel as the resources-page PDF switcher) */
+.sim-page .sim-view-switch { position: relative; display: flex; align-items: center; width: max-content; max-width: 100%; margin: 0 auto 10px; padding: 4px; background: #f1f5f9; border-radius: 999px; flex: none; overflow: hidden; }
+.sim-page .sim-view-pill { position: absolute; top: 4px; bottom: 4px; width: calc(50% - 4px); right: 4px; border-radius: 999px; background: #2c5cc5; box-shadow: 0 2px 8px rgba(44, 92, 195, .3); transition: right .28s cubic-bezier(.34, 1.56, .64, 1); pointer-events: none; z-index: 0; }
+.sim-page .sim-view-switch[data-view="sol"] .sim-view-pill { right: 50%; }
+.sim-page .sim-view-tab { position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 130px; padding: 0 1.4rem; height: 38px; margin: 0; border: 0; background: transparent; cursor: pointer; font-family: inherit; font-weight: 700; font-size: .9rem; line-height: 1; color: #64748b; border-radius: 999px; transition: color .22s ease; white-space: nowrap; user-select: none; }
+.sim-page .sim-view-tab i { display: block; line-height: 1; font-size: .9rem; transform: translateY(.7px); }
+.sim-page .sim-view-tab span { display: block; line-height: 1; transform: translateY(-.5px); }
+.sim-page .sim-view-tab.is-on { color: #fff; }
+@media (max-width: 480px) { .sim-page .sim-view-switch { width: 100%; } .sim-page .sim-view-tab { flex: 1; min-width: 0; padding: 0 .9rem; font-size: .85rem; } }
