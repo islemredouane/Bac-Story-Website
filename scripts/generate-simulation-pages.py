@@ -168,7 +168,7 @@ def stepper_html(idx, ups=None):
     labels = ['الشعبة', 'المادة', 'نوع المحاكاة', 'الموضوع', 'الانطلاق']
     lis = []
     for i, l in enumerate(labels):
-        inner = '<b>' + ('<i class="fas fa-check"></i>' if i < idx else str(i + 1)) + '</b><span>' + l + '</span>'
+        inner = '<b>' + ('<i class="fas fa-check"></i>' if i < idx else '<span class="sim-step-n">' + str(i + 1) + '</span>') + '</b><span>' + l + '</span>'
         up = ups.get(i) if i < idx else None
         if up:
             inner = f'<a href="{up}" style="display:contents;color:inherit;text-decoration:none">{inner}</a>'

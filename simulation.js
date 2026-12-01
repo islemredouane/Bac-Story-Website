@@ -916,7 +916,7 @@ const simApp = {
         box.style.display = 'block';
         box.innerHTML = '<div class="container"><ol class="sim-stepper" aria-label="مراحل المحاكاة">' + labels.map((l, i) => {
             const up = window.SIM_ROUTE && i < 2 && i < idx ? window.SIM_ROUTE['up' + i] : '';
-            const inner = '<b>' + (i < idx ? '<i class="fas fa-check"></i>' : (i + 1)) + '</b><span>' + l + '</span>';
+            const inner = '<b>' + (i < idx ? '<i class="fas fa-check"></i>' : '<span class="sim-step-n">' + (i + 1) + '</span>') + '</b><span>' + l + '</span>';
             return '<li class="' + (i < idx ? 'done' : i === idx ? 'current' : '') + '"' + (i === idx ? ' aria-current="step"' : '') + '>' + (up ? '<a href="' + up + '" style="display:contents;color:inherit;text-decoration:none">' + inner + '</a>' : inner) + '</li>';
         }).join('') + '</ol></div>';
     },

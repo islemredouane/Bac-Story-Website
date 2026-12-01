@@ -1795,7 +1795,11 @@
 
 /* Step numbers: Tajawal digits sit ~3.6px high in their line box, so nudge them to the true centre of the circle */
 .sim-page .sim-stepper li b { line-height: 1; }
-.sim-page .sim-stepper li b:not(:has(i)) { padding-top: 5px; box-sizing: border-box; }
+.sim-page .sim-stepper li b { display: grid; place-items: center; text-align: center; }
+.sim-page .sim-stepper li .sim-step-n { display: block; line-height: 1; text-align: center; }
+/* digits are centred on their real glyph height (not the font's line box) wherever the browser supports it */
+@supports (text-box: trim-both cap alphabetic) { .sim-page .sim-stepper li .sim-step-n { text-box: trim-both cap alphabetic; } }
+@supports not (text-box: trim-both cap alphabetic) { .sim-page .sim-stepper li b:not(:has(i)) { padding-top: 5px; box-sizing: border-box; } }
 
 /* ── Start-simulation card (pre-exam): header band + clear body ───────── */
 .sim-page .sim-prestart { padding: 1rem 1rem 2.5rem; }
