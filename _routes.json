@@ -49,7 +49,19 @@
     "/uni",
     "/uni.html",
     "/preview",
-    "/preview.html"
+    "/preview.html",
+    "/resources/books/ge/french/mounir-cheboua-resume",
+    "/resources/books/ge/french/mounir-cheboua-resume.html",
+    "/resources/books/le/french/mounir-cheboua-resume",
+    "/resources/books/le/french/mounir-cheboua-resume.html",
+    "/resources/books/lp/french/mounir-cheboua-resume",
+    "/resources/books/lp/french/mounir-cheboua-resume.html",
+    "/resources/books/math/french/mounir-cheboua-resume",
+    "/resources/books/math/french/mounir-cheboua-resume.html",
+    "/resources/books/sci/french/mounir-cheboua-resume",
+    "/resources/books/sci/french/mounir-cheboua-resume.html",
+    "/resources/books/tech/french/mounir-cheboua-resume",
+    "/resources/books/tech/french/mounir-cheboua-resume.html"
   ],
   "exclude": []
 }

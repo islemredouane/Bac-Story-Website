@@ -54,6 +54,12 @@ const GONE_FILES = new Set([
   '/resources/ge/math/salasil-al-mizan/proba',
   '/uni',
   '/preview',
+  '/resources/books/ge/french/mounir-cheboua-resume',
+  '/resources/books/le/french/mounir-cheboua-resume',
+  '/resources/books/lp/french/mounir-cheboua-resume',
+  '/resources/books/math/french/mounir-cheboua-resume',
+  '/resources/books/sci/french/mounir-cheboua-resume',
+  '/resources/books/tech/french/mounir-cheboua-resume',
 ]);
 
 function isGone(pathname) {
