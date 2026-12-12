@@ -3,7 +3,7 @@
   "groups": {
     "french": {
       "path": "/resources/{stream}/french/{slug}",
-      "heading": "كمّل مراجعتك للفرنسية — {shuba}",
+      "heading": "أكمل مراجعتك للفرنسية — {shuba}",
       "streams": [
         "ge",
         "le",
