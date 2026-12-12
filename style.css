@@ -1242,10 +1242,12 @@ body {
     /* Height of the fixed navbar */
 }
 
-/* The ad strip is paused (ads-config.js: strip[].active = false), so no room is reserved for it.
-   To bring it back, also restore this rule, or the page jumps down when the strip arrives (CLS 0.39 on desktop):
-     html:not(.ad-strip-off) body { padding-top: 127px; }   (127 = 75px navbar + 52px strip, AD_H in shared.js)
-   shared.js adds html.ad-strip-off whenever no strip is shown, which gives that room back. */
+/* Room for the ad strip (52px, AD_H in shared.js injectAdStrip) is reserved from the first paint,
+   so the page doesn't jump down when the strip is added (that jump scored CLS 0.39 on desktop).
+   shared.js adds html.ad-strip-off when no strip is shown, which gives the room back. */
+html:not(.ad-strip-off) body {
+    padding-top: 127px;
+}
 
 /* Page Transition */
 /* <main> is revealed as soon as the loader covers the screen (html.loader-up), so the browser
