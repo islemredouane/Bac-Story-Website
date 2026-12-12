@@ -17723,7 +17723,7 @@
   },
   {
     "title": "منهجية وتقنيات Le Compte Rendu في اللغة الفرنسية — تسيير واقتصاد",
-    "desc": "نماذج ومنهجية كتابة التقرير Le Compte Rendu للأستاذة سالي لجميع نصوص البكالوريا لـشعبة تسيير واقتصاد بكالوريا 2027.",
+    "desc": "منهجية Le Compte Rendu للأستاذة سالي لـشعبة تسيير واقتصاد بكالوريا 2027: ملف لكل وحدة، النص التاريخي والنص الحجاجي ونص النداء، تقرؤه أو تحمّله مباشرة.",
     "url": "/resources/ge/french/compte-rendu",
     "icon": "fas fa-chart-line",
     "specialty": "تسيير واقتصاد",
@@ -17736,6 +17736,61 @@
       "الفرنسية",
       "تسيير",
       "واقتصاد"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص التاريخي (Le texte d'histoire) — فرنسية تسيير واقتصاد",
+    "desc": "ملف Le compte rendu الخاص بـالنص التاريخي (Le texte d'histoire) للأستاذة سالي في اللغة الفرنسية لـشعبة تسيير واقتصاد بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/ge/french/history-compte-rendu",
+    "icon": "fas fa-chart-line",
+    "specialty": "تسيير واقتصاد",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte d'histoire",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "تسيير واقتصاد",
+      "بكالوريا 2027",
+      "texte d'histoire",
+      "النص التاريخي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص الحجاجي (Le texte argumentatif) — فرنسية تسيير واقتصاد",
+    "desc": "ملف Le compte rendu الخاص بـالنص الحجاجي (Le texte argumentatif) للأستاذة سالي في اللغة الفرنسية لـشعبة تسيير واقتصاد بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/ge/french/argumentative-compte-rendu",
+    "icon": "fas fa-chart-line",
+    "specialty": "تسيير واقتصاد",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte argumentatif",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "تسيير واقتصاد",
+      "بكالوريا 2027",
+      "texte argumentatif",
+      "النص الحجاجي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — نص النداء (L'appel) — فرنسية تسيير واقتصاد",
+    "desc": "ملف Le compte rendu الخاص بـنص النداء (L'appel) للأستاذة سالي في اللغة الفرنسية لـشعبة تسيير واقتصاد بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/ge/french/appeal-compte-rendu",
+    "icon": "fas fa-chart-line",
+    "specialty": "تسيير واقتصاد",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu L'appel",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "تسيير واقتصاد",
+      "بكالوريا 2027",
+      "l'appel",
+      "texte exhortatif",
+      "نص النداء"
     ]
   },
   {
@@ -20069,7 +20124,7 @@
   },
   {
     "title": "منهجية وتقنيات Le Compte Rendu في اللغة الفرنسية — لغات أجنبية",
-    "desc": "نماذج ومنهجية كتابة التقرير Le Compte Rendu للأستاذة سالي لجميع نصوص البكالوريا لـشعبة اللغات الأجنبية بكالوريا 2027.",
+    "desc": "منهجية Le Compte Rendu للأستاذة سالي لـشعبة لغات أجنبية بكالوريا 2027: ملف لكل وحدة، النص التاريخي والنص الحجاجي ونص النداء، تقرؤه أو تحمّله مباشرة.",
     "url": "/resources/le/french/compte-rendu",
     "icon": "fas fa-flag",
     "specialty": "لغات أجنبية",
@@ -20082,6 +20137,61 @@
       "الفرنسية",
       "لغات",
       "أجنبية"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص التاريخي (Le texte d'histoire) — فرنسية لغات أجنبية",
+    "desc": "ملف Le compte rendu الخاص بـالنص التاريخي (Le texte d'histoire) للأستاذة سالي في اللغة الفرنسية لـشعبة لغات أجنبية بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/le/french/history-compte-rendu",
+    "icon": "fas fa-flag",
+    "specialty": "لغات أجنبية",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte d'histoire",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "لغات أجنبية",
+      "بكالوريا 2027",
+      "texte d'histoire",
+      "النص التاريخي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص الحجاجي (Le texte argumentatif) — فرنسية لغات أجنبية",
+    "desc": "ملف Le compte rendu الخاص بـالنص الحجاجي (Le texte argumentatif) للأستاذة سالي في اللغة الفرنسية لـشعبة لغات أجنبية بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/le/french/argumentative-compte-rendu",
+    "icon": "fas fa-flag",
+    "specialty": "لغات أجنبية",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte argumentatif",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "لغات أجنبية",
+      "بكالوريا 2027",
+      "texte argumentatif",
+      "النص الحجاجي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — نص النداء (L'appel) — فرنسية لغات أجنبية",
+    "desc": "ملف Le compte rendu الخاص بـنص النداء (L'appel) للأستاذة سالي في اللغة الفرنسية لـشعبة لغات أجنبية بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/le/french/appeal-compte-rendu",
+    "icon": "fas fa-flag",
+    "specialty": "لغات أجنبية",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu L'appel",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "لغات أجنبية",
+      "بكالوريا 2027",
+      "l'appel",
+      "texte exhortatif",
+      "نص النداء"
     ]
   },
   {
@@ -22543,7 +22653,7 @@
   },
   {
     "title": "منهجية وتقنيات Le Compte Rendu في اللغة الفرنسية — آداب وفلسفة",
-    "desc": "نماذج ومنهجية كتابة التقرير Le Compte Rendu للأستاذة سالي لجميع نصوص البكالوريا لـشعبة آداب وفلسفة بكالوريا 2027.",
+    "desc": "منهجية Le Compte Rendu للأستاذة سالي لـشعبة آداب وفلسفة بكالوريا 2027: ملف لكل وحدة، النص التاريخي والنص الحجاجي ونص النداء، تقرؤه أو تحمّله مباشرة.",
     "url": "/resources/lp/french/compte-rendu",
     "icon": "fas fa-brain",
     "specialty": "آداب وفلسفة",
@@ -22556,6 +22666,61 @@
       "الفرنسية",
       "آداب",
       "وفلسفة"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص التاريخي (Le texte d'histoire) — فرنسية آداب وفلسفة",
+    "desc": "ملف Le compte rendu الخاص بـالنص التاريخي (Le texte d'histoire) للأستاذة سالي في اللغة الفرنسية لـشعبة آداب وفلسفة بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/lp/french/history-compte-rendu",
+    "icon": "fas fa-brain",
+    "specialty": "آداب وفلسفة",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte d'histoire",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "آداب وفلسفة",
+      "بكالوريا 2027",
+      "texte d'histoire",
+      "النص التاريخي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص الحجاجي (Le texte argumentatif) — فرنسية آداب وفلسفة",
+    "desc": "ملف Le compte rendu الخاص بـالنص الحجاجي (Le texte argumentatif) للأستاذة سالي في اللغة الفرنسية لـشعبة آداب وفلسفة بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/lp/french/argumentative-compte-rendu",
+    "icon": "fas fa-brain",
+    "specialty": "آداب وفلسفة",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte argumentatif",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "آداب وفلسفة",
+      "بكالوريا 2027",
+      "texte argumentatif",
+      "النص الحجاجي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — نص النداء (L'appel) — فرنسية آداب وفلسفة",
+    "desc": "ملف Le compte rendu الخاص بـنص النداء (L'appel) للأستاذة سالي في اللغة الفرنسية لـشعبة آداب وفلسفة بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/lp/french/appeal-compte-rendu",
+    "icon": "fas fa-brain",
+    "specialty": "آداب وفلسفة",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu L'appel",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "آداب وفلسفة",
+      "بكالوريا 2027",
+      "l'appel",
+      "texte exhortatif",
+      "نص النداء"
     ]
   },
   {
@@ -25291,7 +25456,7 @@
   },
   {
     "title": "منهجية وتقنيات Le Compte Rendu في اللغة الفرنسية — رياضيات",
-    "desc": "نماذج ومنهجية كتابة التقرير Le Compte Rendu للأستاذة سالي لجميع نصوص البكالوريا لـشعبة الرياضيات بكالوريا 2027.",
+    "desc": "منهجية Le Compte Rendu للأستاذة سالي لـشعبة رياضيات بكالوريا 2027: ملف لكل وحدة، النص التاريخي والنص الحجاجي ونص النداء، تقرؤه أو تحمّله مباشرة.",
     "url": "/resources/math/french/compte-rendu",
     "icon": "fas fa-calculator",
     "specialty": "رياضيات",
@@ -25304,6 +25469,61 @@
       "الفرنسية",
       "رياضيات",
       "بكالوريا"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص التاريخي (Le texte d'histoire) — فرنسية رياضيات",
+    "desc": "ملف Le compte rendu الخاص بـالنص التاريخي (Le texte d'histoire) للأستاذة سالي في اللغة الفرنسية لـشعبة رياضيات بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/math/french/history-compte-rendu",
+    "icon": "fas fa-calculator",
+    "specialty": "رياضيات",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte d'histoire",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "رياضيات",
+      "بكالوريا 2027",
+      "texte d'histoire",
+      "النص التاريخي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص الحجاجي (Le texte argumentatif) — فرنسية رياضيات",
+    "desc": "ملف Le compte rendu الخاص بـالنص الحجاجي (Le texte argumentatif) للأستاذة سالي في اللغة الفرنسية لـشعبة رياضيات بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/math/french/argumentative-compte-rendu",
+    "icon": "fas fa-calculator",
+    "specialty": "رياضيات",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte argumentatif",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "رياضيات",
+      "بكالوريا 2027",
+      "texte argumentatif",
+      "النص الحجاجي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — نص النداء (L'appel) — فرنسية رياضيات",
+    "desc": "ملف Le compte rendu الخاص بـنص النداء (L'appel) للأستاذة سالي في اللغة الفرنسية لـشعبة رياضيات بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/math/french/appeal-compte-rendu",
+    "icon": "fas fa-calculator",
+    "specialty": "رياضيات",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu L'appel",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "رياضيات",
+      "بكالوريا 2027",
+      "l'appel",
+      "texte exhortatif",
+      "نص النداء"
     ]
   },
   {
@@ -29064,7 +29284,7 @@
   },
   {
     "title": "منهجية وتقنيات Le Compte Rendu في اللغة الفرنسية — علوم تجريبية",
-    "desc": "نماذج ومنهجية كتابة التقرير Le Compte Rendu للأستاذة سالي لجميع نصوص البكالوريا لـشعبة العلوم التجريبية بكالوريا 2027.",
+    "desc": "منهجية Le Compte Rendu للأستاذة سالي لـشعبة علوم تجريبية بكالوريا 2027: ملف لكل وحدة، النص التاريخي والنص الحجاجي ونص النداء، تقرؤه أو تحمّله مباشرة.",
     "url": "/resources/sci/french/compte-rendu",
     "icon": "fas fa-flask",
     "specialty": "علوم تجريبية",
@@ -29077,6 +29297,61 @@
       "الفرنسية",
       "علوم",
       "تجريبية"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص التاريخي (Le texte d'histoire) — فرنسية علوم تجريبية",
+    "desc": "ملف Le compte rendu الخاص بـالنص التاريخي (Le texte d'histoire) للأستاذة سالي في اللغة الفرنسية لـشعبة علوم تجريبية بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/sci/french/history-compte-rendu",
+    "icon": "fas fa-flask",
+    "specialty": "علوم تجريبية",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte d'histoire",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "علوم تجريبية",
+      "بكالوريا 2027",
+      "texte d'histoire",
+      "النص التاريخي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص الحجاجي (Le texte argumentatif) — فرنسية علوم تجريبية",
+    "desc": "ملف Le compte rendu الخاص بـالنص الحجاجي (Le texte argumentatif) للأستاذة سالي في اللغة الفرنسية لـشعبة علوم تجريبية بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/sci/french/argumentative-compte-rendu",
+    "icon": "fas fa-flask",
+    "specialty": "علوم تجريبية",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte argumentatif",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "علوم تجريبية",
+      "بكالوريا 2027",
+      "texte argumentatif",
+      "النص الحجاجي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — نص النداء (L'appel) — فرنسية علوم تجريبية",
+    "desc": "ملف Le compte rendu الخاص بـنص النداء (L'appel) للأستاذة سالي في اللغة الفرنسية لـشعبة علوم تجريبية بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/sci/french/appeal-compte-rendu",
+    "icon": "fas fa-flask",
+    "specialty": "علوم تجريبية",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu L'appel",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "علوم تجريبية",
+      "بكالوريا 2027",
+      "l'appel",
+      "texte exhortatif",
+      "نص النداء"
     ]
   },
   {
@@ -33578,7 +33853,7 @@
   },
   {
     "title": "منهجية وتقنيات Le Compte Rendu في اللغة الفرنسية — تقني رياضي",
-    "desc": "نماذج ومنهجية كتابة التقرير Le Compte Rendu للأستاذة سالي لجميع نصوص البكالوريا لـشعبة التقني رياضي بكالوريا 2027.",
+    "desc": "منهجية Le Compte Rendu للأستاذة سالي لـشعبة تقني رياضي بكالوريا 2027: ملف لكل وحدة، النص التاريخي والنص الحجاجي ونص النداء، تقرؤه أو تحمّله مباشرة.",
     "url": "/resources/tech/french/compte-rendu",
     "icon": "fas fa-microchip",
     "specialty": "تقني رياضي",
@@ -33591,6 +33866,61 @@
       "الفرنسية",
       "تقني",
       "رياضي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص التاريخي (Le texte d'histoire) — فرنسية تقني رياضي",
+    "desc": "ملف Le compte rendu الخاص بـالنص التاريخي (Le texte d'histoire) للأستاذة سالي في اللغة الفرنسية لـشعبة تقني رياضي بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/tech/french/history-compte-rendu",
+    "icon": "fas fa-microchip",
+    "specialty": "تقني رياضي",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte d'histoire",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "تقني رياضي",
+      "بكالوريا 2027",
+      "texte d'histoire",
+      "النص التاريخي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — النص الحجاجي (Le texte argumentatif) — فرنسية تقني رياضي",
+    "desc": "ملف Le compte rendu الخاص بـالنص الحجاجي (Le texte argumentatif) للأستاذة سالي في اللغة الفرنسية لـشعبة تقني رياضي بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/tech/french/argumentative-compte-rendu",
+    "icon": "fas fa-microchip",
+    "specialty": "تقني رياضي",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu Le texte argumentatif",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "تقني رياضي",
+      "بكالوريا 2027",
+      "texte argumentatif",
+      "النص الحجاجي"
+    ]
+  },
+  {
+    "title": "Le compte rendu — نص النداء (L'appel) — فرنسية تقني رياضي",
+    "desc": "ملف Le compte rendu الخاص بـنص النداء (L'appel) للأستاذة سالي في اللغة الفرنسية لـشعبة تقني رياضي بكالوريا 2027: اقرأ الملف PDF أو حمّله، مع روابط لمراجعة باقي وحدات الفرنسية.",
+    "url": "/resources/tech/french/appeal-compte-rendu",
+    "icon": "fas fa-microchip",
+    "specialty": "تقني رياضي",
+    "keywords": [
+      "Le compte rendu",
+      "compte rendu L'appel",
+      "منهجية التقرير الفرنسي",
+      "الأستاذة سالي",
+      "اللغة الفرنسية",
+      "تقني رياضي",
+      "بكالوريا 2027",
+      "l'appel",
+      "texte exhortatif",
+      "نص النداء"
     ]
   },
   {

@@ -56,6 +56,24 @@
           "title": "مواضيع البكالوريا",
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع"
+        },
+        "history-compte-rendu": {
+          "icon": "fa-scroll",
+          "title": "Le compte rendu — النص التاريخي",
+          "desc": "Le texte d'histoire — الأستاذة سالي",
+          "cta": "افتح المنهجية"
+        },
+        "argumentative-compte-rendu": {
+          "icon": "fa-comment-dots",
+          "title": "Le compte rendu — النص الحجاجي",
+          "desc": "Le texte argumentatif — الأستاذة سالي",
+          "cta": "افتح المنهجية"
+        },
+        "appeal-compte-rendu": {
+          "icon": "fa-bullhorn",
+          "title": "Le compte rendu — نص النداء",
+          "desc": "L'appel — Le texte exhortatif — الأستاذة سالي",
+          "cta": "افتح المنهجية"
         }
       },
       "pages": {
@@ -63,7 +81,7 @@
           "badge": "التالي",
           "recommend": [
             "argumentative-text-summary",
-            "summaries",
+            "history-compte-rendu",
             "subject-plan",
             "bac-topics"
           ]
@@ -72,7 +90,7 @@
           "badge": "التالي",
           "recommend": [
             "appeal-text-summary",
-            "summaries",
+            "argumentative-compte-rendu",
             "subject-plan",
             "bac-topics"
           ]
@@ -81,7 +99,7 @@
           "badge": "مقترح",
           "recommend": [
             "summaries",
-            "compte-rendu",
+            "appeal-compte-rendu",
             "subject-plan",
             "bac-topics"
           ]
@@ -91,15 +109,6 @@
           "recommend": [
             "history-text-summary",
             "compte-rendu",
-            "subject-plan",
-            "bac-topics"
-          ]
-        },
-        "compte-rendu": {
-          "badge": "مقترح",
-          "recommend": [
-            "summaries",
-            "history-text-summary",
             "subject-plan",
             "bac-topics"
           ]
@@ -129,6 +138,33 @@
             "summaries",
             "compte-rendu",
             "subject-plan"
+          ]
+        },
+        "history-compte-rendu": {
+          "badge": "التالي",
+          "recommend": [
+            "argumentative-compte-rendu",
+            "history-text-summary",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "argumentative-compte-rendu": {
+          "badge": "التالي",
+          "recommend": [
+            "appeal-compte-rendu",
+            "argumentative-text-summary",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "appeal-compte-rendu": {
+          "badge": "مقترح",
+          "recommend": [
+            "summaries",
+            "appeal-text-summary",
+            "subject-plan",
+            "bac-topics"
           ]
         }
       }

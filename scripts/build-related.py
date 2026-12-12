@@ -11,6 +11,10 @@ import json, os, re, sys
 from html import escape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, 'scripts', 'related-resources.json'), encoding='utf8'))
+LATIN = re.compile(r"[A-Za-zÀ-ÿ'’]+(?: [A-Za-zÀ-ÿ'’]+)*")
+def text(s):
+    """Escape, and keep Latin phrases (Le compte rendu...) from scrambling inside right-to-left text."""
+    return LATIN.sub(lambda m: f'<bdi dir="ltr">{m.group(0)}</bdi>', escape(s, quote=False))
 START, END = '<!-- related:start -->', '<!-- related:end -->'
 
 def block(g, st, slug):
@@ -25,11 +29,11 @@ def block(g, st, slug):
             f'<a class="rec-card{" rec-card--featured" if feat else ""}" href="{href}" data-rec-from="{slug}" data-rec-to="{r}">'
             + (f'<span class="rec-card__badge">{escape(page["badge"])}</span>' if feat else '')
             + f'<span class="rec-card__icon"><i class="fas {c["icon"]}"></i></span>'
-            + f'<span class="rec-card__title">{escape(c["title"])}</span>'
-            + f'<span class="rec-card__desc">{escape(c["desc"])}</span>'
+            + f'<span class="rec-card__title">{text(c["title"])}</span>'
+            + f'<span class="rec-card__desc">{text(c["desc"])}</span>'
             + f'<span class="rec-card__go">{escape(c["cta"])} <i class="fas fa-arrow-left"></i></span></a>')
     return (f'{START}\n<section class="rec-section" aria-labelledby="rec-title">\n'
-            f'<div class="modern-section-header"><h2 id="rec-title">{escape(head)}</h2></div>\n'
+            f'<div class="modern-section-header"><h2 id="rec-title">{text(head)}</h2></div>\n'
             f'<div class="rec-cards">\n' + '\n'.join(cards) + f'\n</div>\n</section>\n{END}')
 
 def process(path, new_block):

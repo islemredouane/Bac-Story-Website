@@ -12674,6 +12674,8 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
 .rec-card--featured .rec-card__desc { color: rgba(255,255,255,.8); }
 .rec-card--featured:hover { border-color: transparent; box-shadow: 0 16px 36px rgba(38,96,216,.36); }
 .rec-card__badge { position: absolute; top: 14px; left: 14px; background: var(--secondary-color); color: #fff; font-size: .75rem; font-weight: 800; padding: .3rem .65rem .25rem; border-radius: 999px; box-shadow: 0 4px 12px rgba(255,107,53,.35); }
+.rec-cards--three { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .rec-cards--three { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } }
 @media (max-width: 900px) { .rec-cards { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .rec-cards { gap: .75rem; } .rec-card { padding: 1.1rem .9rem; } .rec-card__title { font-size: 1rem; } .rec-card__desc { font-size: .82rem; } }
 
