@@ -81,9 +81,7 @@
           "badge": "التالي",
           "recommend": [
             "argumentative-text-summary",
-            "appeal-text-summary",
             "summaries",
-            "compte-rendu",
             "subject-plan",
             "bac-topics"
           ]
@@ -92,9 +90,7 @@
           "badge": "التالي",
           "recommend": [
             "appeal-text-summary",
-            "history-text-summary",
             "summaries",
-            "compte-rendu",
             "subject-plan",
             "bac-topics"
           ]
@@ -103,8 +99,6 @@
           "badge": "مقترح",
           "recommend": [
             "summaries",
-            "history-text-summary",
-            "argumentative-text-summary",
             "compte-rendu",
             "subject-plan",
             "bac-topics"
@@ -114,8 +108,6 @@
           "badge": "ابدأ من هنا",
           "recommend": [
             "history-text-summary",
-            "argumentative-text-summary",
-            "appeal-text-summary",
             "compte-rendu",
             "subject-plan",
             "bac-topics"
@@ -126,8 +118,6 @@
           "recommend": [
             "summaries",
             "history-text-summary",
-            "argumentative-text-summary",
-            "appeal-text-summary",
             "subject-plan",
             "bac-topics"
           ]
@@ -137,8 +127,6 @@
           "recommend": [
             "history-text-summary",
             "summaries",
-            "compte-rendu",
-            "paragraphs",
             "subject-plan",
             "bac-topics"
           ]
@@ -148,8 +136,6 @@
           "recommend": [
             "summaries",
             "compte-rendu",
-            "history-text-summary",
-            "preparatory-topics",
             "subject-plan",
             "bac-topics"
           ]
@@ -160,8 +146,6 @@
             "bac-topics",
             "summaries",
             "compte-rendu",
-            "paragraphs",
-            "history-text-summary",
             "subject-plan"
           ]
         }
