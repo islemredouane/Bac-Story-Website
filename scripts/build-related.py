@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, 'scripts', 'related-resources.json'), encoding='utf8'))
 START, END = '<!-- related:start -->', '<!-- related:end -->'
 
-def block(group, g, st, slug):
+def block(g, st, slug):
     page = g['pages'][slug]
     head = g['heading'].format(shuba=CFG['shuba'][st])
     cards = []
@@ -30,7 +30,7 @@ def block(group, g, st, slug):
             + f'<span class="rec-card__go">{escape(c["cta"])} <i class="fas fa-arrow-left"></i></span></a>')
     return (f'{START}\n<section class="rec-section" aria-labelledby="rec-title">\n'
             f'<div class="modern-section-header"><h2 id="rec-title">{escape(head)}</h2></div>\n'
-            f'<div class="rec-cards{" rec-cards--six" if len(page["recommend"]) > 4 else ""}">\n' + '\n'.join(cards) + f'\n</div>\n</section>\n{END}')
+            f'<div class="rec-cards">\n' + '\n'.join(cards) + f'\n</div>\n</section>\n{END}')
 
 def process(path, new_block):
     h = open(path, encoding='utf8').read()
@@ -50,7 +50,7 @@ def main():
             for slug in g['pages']:
                 path = os.path.join(ROOT, g['path'].format(stream=st, slug=slug).lstrip('/') + '.html')
                 if not os.path.exists(path): continue
-                old, new = process(path, block(None, g, st, slug))
+                old, new = process(path, block(g, st, slug))
                 if old != new:
                     stale.append(os.path.relpath(path, ROOT))
                     if not check: open(path, 'w', encoding='utf8').write(new)

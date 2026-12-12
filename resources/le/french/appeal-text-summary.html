@@ -139,73 +139,10 @@
     <link rel="preload" href="/components/navbar?v=84a0e287f0" as="fetch" crossorigin/>
 <link rel="preload" href="/components/footer?v=e3063f17b9" as="fetch" crossorigin/>
 <link rel="preload" href="/components/search?v=307da03145" as="fetch" crossorigin/>
-<link rel="stylesheet" href="/style.css?v=d8d82e5d11">
+<link rel="stylesheet" href="/style.css?v=da8155b6c4">
     <link as="style" href="/fonts/fa/fa.css?v=1b58faf6ae" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
     <noscript><link href="/fonts/fa/fa.css?v=1b58faf6ae" rel="stylesheet"/>
     </noscript>
-    <style>
-        /* ── Premium PDF Switcher Bar ── */
-        .pdf-switcher-wrap {
-            text-align: center;
-            margin: 0 0 20px 0;
-            display: flex;
-            justify-content: center;
-            width: 100%;
-        }
-        .pdf-switcher-toggle {
-            display: inline-flex !important;
-            align-items: center;
-            position: relative;
-            vertical-align: top;
-            background: #f1f5f9;
-            border-radius: 999px;
-            padding: 4px;
-            gap: 0;
-            border: 1px solid rgba(44, 92, 197, 0.1);
-            max-width: 100%;
-            overflow-x: auto;
-            overflow-y: hidden;
-            white-space: nowrap;
-            -webkit-overflow-scrolling: touch;
-            scroll-behavior: smooth;
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-        .pdf-switcher-toggle::-webkit-scrollbar {
-            display: none;
-        }
-        .pdf-switcher-pill {
-            position: absolute;
-            top: 4px; bottom: 4px;
-            background: #2c5cc5;
-            border-radius: 999px;
-            transition: left 0.28s cubic-bezier(0.34,1.56,0.64,1), width 0.28s cubic-bezier(0.34,1.56,0.64,1);
-            box-shadow: 0 2px 8px rgba(44,92,195,0.3);
-            pointer-events: none;
-            z-index: 0;
-        }
-        .pdf-switcher-tab {
-            position: relative; z-index: 1;
-            margin: 0 !important;
-            padding: 0.5rem 1.4rem;
-            border: none; background: transparent; border-radius: 999px;
-            font-family: 'Tajawal', sans-serif; font-size: 0.9rem; font-weight: 700;
-            color: #64748b; cursor: pointer; white-space: nowrap;
-            transition: color 0.22s ease;
-            display: inline-flex; align-items: center; gap: 6px;
-            user-select: none;
-            flex-shrink: 0;
-            width: auto !important;
-            min-width: 0 !important;
-            box-shadow: none !important;
-        }
-        .pdf-switcher-tab.active {
-            color: #fff !important;
-        }
-        @media (max-width: 600px) {
-            .pdf-switcher-tab { padding: 0.5rem 0.9rem; font-size: 0.8rem; }
-        }
-    </style>
 </head>
 <body>
 <script>/* BAC STORY loader, drawn first so the screen is never blank while the page loads. Same markup as the fallback in components/shared.js: keep both in sync. If shared.js has not arrived after 6 s (bad network), it removes itself so the page still shows. If the visitor closed the ad strip (same key and 24 h as ads-config.js), it gives back the room style.css reserves for it. */(function(d){try{if(d.getElementById('page-loader'))return;var l=d.createElement('div');l.id='page-loader';l.className='page-loader';l.innerHTML='<div class="loader-orb"></div><div class="loader-orb loader-orb--2"></div><div class="loader-content"><div class="loader-letters"><span class="ll">B</span><span class="ll">A</span><span class="ll">C</span><span class="loader-gap"></span><span class="ll">S</span><span class="ll">T</span><span class="ll">O</span><span class="ll">R</span><span class="ll">Y</span></div><div class="loader-divider"><span></span></div><div class="loader-tagline">منصة التميز في البكالوريا</div><div class="loader-bar"><div class="loader-bar-fill"></div><div class="loader-bar-glow"></div></div></div>';d.body.insertBefore(l,d.body.firstChild);window.__bsLoaderAt=Date.now();try{var s=localStorage.getItem('bs_adstrip_v1');if(s&&Date.now()-JSON.parse(s).ts<864e5)d.documentElement.classList.add('ad-strip-off')}catch(e){}d.documentElement.classList.add('loader-up');setTimeout(function(){if(typeof hideLoader!=='function'&&l.parentNode){l.classList.add('loader-hiding');l.style.pointerEvents='none';setTimeout(function(){l.remove()},700)}},6000)}catch(e){}})(document)</script>
@@ -223,12 +160,6 @@
                     <i class="fab fa-telegram-plane"></i>
                     <span>انضم إلينا على التلغرام</span>
                 </a>
-                <div class="pdf-switcher-wrap" style="display:none">
-                    <div class="pdf-switcher-toggle" id="pdfTabBar">
-                        <span class="pdf-switcher-pill" id="pdfTabPill"></span>
-                        <button class="pdf-switcher-tab active" onclick="switchPdf(this, '1z-CuvKPLx3F8afd4UJ_uqIhSdGOX7POA')"><i class="fas fa-bullhorn"></i> L'appel</button>
-                    </div>
-                </div>
                 <div class="pdf-wrapper">
                     <div class="pdf-iframe-wrap">
                     <iframe id="pdfFrame" src="https://drive.google.com/file/d/1z-CuvKPLx3F8afd4UJ_uqIhSdGOX7POA/preview"
@@ -266,44 +197,6 @@
     <script defer src="/ads-config.js?v=63606edf9b"></script>
     <script defer src="/components/shared.js?v=69a80f8a56"></script>
     <script defer src="/script.js?v=091502d1e5"></script>
-    <script>
-        function updatePill(tab, animate) {
-            var bar = document.getElementById('pdfTabBar');
-            var pill = document.getElementById('pdfTabPill');
-            if (!bar || !pill || !tab) return;
-            if (!animate) pill.style.transition = 'none';
-            pill.style.left = tab.offsetLeft + 'px';
-            pill.style.width = tab.offsetWidth + 'px';
-            if (!animate) {
-                pill.offsetHeight;
-                pill.style.transition = '';
-            }
-        }
-        function switchPdf(tab, fileId) {
-            document.querySelectorAll('.pdf-switcher-tab').forEach(function(t) { t.classList.remove('active'); });
-            tab.classList.add('active');
-            updatePill(tab, true);
-            tab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-            var iframe = document.getElementById('pdfFrame');
-            if (iframe) {
-                iframe.src = 'https://drive.google.com/file/d/' + fileId + '/preview';
-            }
-            var downBtn = document.getElementById('downloadPdfBtn');
-            if (downBtn) {
-                downBtn.href = 'https://drive.google.com/uc?export=download&id=' + fileId;
-            }
-        }
-        document.addEventListener('DOMContentLoaded', function() {
-            var activeTab = document.querySelector('.pdf-switcher-tab.active');
-            if (activeTab) {
-                setTimeout(function() { updatePill(activeTab, false); }, 50);
-            }
-        });
-        window.addEventListener('resize', function() {
-            var activeTab = document.querySelector('.pdf-switcher-tab.active');
-            if (activeTab) updatePill(activeTab, false);
-        });
-    </script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6153c3a6dd54435780cd9d84f9f958f8"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

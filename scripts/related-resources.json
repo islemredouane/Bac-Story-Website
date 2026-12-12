@@ -1,5 +1,5 @@
 {
-  "_help": "Edit this file, then run: python3 scripts/build-related.py  (the hook runs --check). 'pages' lists, for each page slug under /resources/<stream>/french/, the recommended slugs in order. The first one is the highlighted card and gets 'badge'. A catalog entry may carry its own 'url' (with {stream}); otherwise the group's 'path' is used. Use 4 or 6 recommendations per page.",
+  "_help": "Edit this file, then run: python3 scripts/build-related.py  (the pre-commit hook runs --check). For each page slug under /resources/<stream>/french/, 'recommend' lists exactly 4 catalog keys in order; the first is the highlighted card and gets 'badge'. A catalog entry may carry its own 'url' (with {stream}); otherwise the group's 'path' is used.",
   "groups": {
     "french": {
       "path": "/resources/{stream}/french/{slug}",
@@ -42,24 +42,6 @@
           "title": "Le compte rendu",
           "desc": "منهجية وتقنيات الإجابة",
           "cta": "افتح المنهجية"
-        },
-        "program": {
-          "icon": "fa-list-check",
-          "title": "البرنامج السنوي",
-          "desc": "التدرج الرسمي لمادة الفرنسية",
-          "cta": "افتح البرنامج"
-        },
-        "paragraphs": {
-          "icon": "fa-paragraph",
-          "title": "فقرات ووضعيات إدماجية",
-          "desc": "تمارين الفقرات للفرنسية",
-          "cta": "افتح الملف"
-        },
-        "preparatory-topics": {
-          "icon": "fa-file-pen",
-          "title": "مواضيع تحضيرية",
-          "desc": "اختبارات الفصل الأول ومواضيع",
-          "cta": "افتح المواضيع"
         },
         "subject-plan": {
           "url": "/plans/subject-plans/french",
