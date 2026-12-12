@@ -691,43 +691,43 @@ button i, a i, .btn i {
     transform: translateX(-4px);
 }
 
-/* ── 3. References Booklet (Brand Sapphire Blue - Academic Authority) ── */
-.gcta-card--references {
+/* ── Remediation notebook card (Brand Sapphire Blue) ── */
+.gcta-card--notebook {
     background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
     box-shadow: 0 8px 28px rgba(44, 92, 197, 0.28);
     border: 1px solid rgba(255, 255, 255, 0.22);
 }
-.gcta-card--references:hover {
+.gcta-card--notebook:hover {
     box-shadow: 0 18px 44px rgba(44, 92, 197, 0.4) !important;
 }
-.gcta-card--references .gcta-icon-circle {
+.gcta-card--notebook .gcta-icon-circle {
     background: #ffffff;
     box-shadow: 0 4px 14px rgba(26, 58, 143, 0.2);
     color: #2c5cc5;
 }
-.gcta-card--references .gcta-icon-circle i {
+.gcta-card--notebook .gcta-icon-circle i {
     color: #2c5cc5;
 }
-.gcta-card--references .gcta-text strong {
+.gcta-card--notebook .gcta-text strong {
     color: #ffffff;
 }
-.gcta-card--references .gcta-text span {
+.gcta-card--notebook .gcta-text span {
     color: rgba(255, 255, 255, 0.88);
 }
-.gcta-card--references .gcta-btn {
+.gcta-card--notebook .gcta-btn {
     background: linear-gradient(135deg, #ffffff 0%, #f4f7ff 100%);
     color: #2c5cc5;
     font-weight: 800;
     border: 1px solid rgba(255, 255, 255, 0.85);
     box-shadow: 0 10px 24px rgba(26, 58, 143, 0.2), 0 2px 6px rgba(15, 23, 42, 0.05);
 }
-.gcta-card--references:hover .gcta-btn {
+.gcta-card--notebook:hover .gcta-btn {
     background: #ffffff;
     color: #1a3a8f;
     transform: translateY(-2px) scale(1.03);
     box-shadow: 0 12px 28px rgba(26, 58, 143, 0.3);
 }
-.gcta-card--references:hover .gcta-btn i.fa-arrow-left {
+.gcta-card--notebook:hover .gcta-btn i.fa-arrow-left {
     transform: translateX(-4px);
 }
 
@@ -811,30 +811,30 @@ button i, a i, .btn i {
     transform: translateX(-4px);
 }
 
-/* ── Arabic Excellence Plan (Deep Brand Navy + Orange accent: BAC STORY identity, distinct from the sapphire references card) ── */
-.gcta-card--arabic {
+/* ── Simulator card (Deep Brand Navy: BAC STORY identity, distinct from the sapphire notebook card) ── */
+.gcta-card--simulation {
     background: linear-gradient(135deg, #0f2060 0%, #1a3a8f 50%, #2c5cc5 100%);
     box-shadow: 0 8px 28px rgba(26, 58, 143, 0.3);
     border: 1px solid rgba(255, 255, 255, 0.22);
 }
-.gcta-card--arabic:hover {
+.gcta-card--simulation:hover {
     box-shadow: 0 18px 44px rgba(26, 58, 143, 0.45) !important;
 }
-.gcta-card--arabic .gcta-icon-circle {
+.gcta-card--simulation .gcta-icon-circle {
     background: #ffffff;
     box-shadow: 0 4px 14px rgba(15, 32, 96, 0.25);
     color: #ff6b35;
 }
-.gcta-card--arabic .gcta-icon-circle i {
+.gcta-card--simulation .gcta-icon-circle i {
     color: #ff6b35;
 }
-.gcta-card--arabic .gcta-text strong {
+.gcta-card--simulation .gcta-text strong {
     color: #ffffff;
 }
-.gcta-card--arabic .gcta-text span {
+.gcta-card--simulation .gcta-text span {
     color: rgba(255, 255, 255, 0.88);
 }
-.gcta-card--arabic .gcta-btn {
+.gcta-card--simulation .gcta-btn {
     background: linear-gradient(135deg, #ff6b35 0%, #ea580c 100%);
     color: #ffffff;
     font-weight: 800;
@@ -842,14 +842,14 @@ button i, a i, .btn i {
     box-shadow: 0 10px 24px rgba(234, 88, 12, 0.35), 0 2px 6px rgba(15, 23, 42, 0.08);
 }
 /* Higher specificity than the generic ".gcta-card:hover .gcta-btn" (white background), which comes later in the file */
-.gcta-card.gcta-card--arabic:hover .gcta-btn {
+.gcta-card.gcta-card--simulation:hover .gcta-btn {
     background: linear-gradient(135deg, #ff7a47 0%, #f06a1a 100%);
     color: #ffffff;
     border-color: rgba(255, 255, 255, 0.5);
     transform: translateY(-2px) scale(1.03);
     box-shadow: 0 12px 28px rgba(234, 88, 12, 0.45);
 }
-.gcta-card--arabic:hover .gcta-btn i.fa-arrow-left {
+.gcta-card--simulation:hover .gcta-btn i.fa-arrow-left {
     transform: translateX(-4px);
 }
 

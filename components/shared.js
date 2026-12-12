@@ -159,14 +159,14 @@ function injectGlobalCTA() {
             </div>
             <div class="gcta-btn">افتح الباقات <i class="fas fa-arrow-left"></i></div>
         </a>
-        <!-- 3. خطة التميز في الأدب العربي (Arabic Excellence Plan: all-stream study product, second slot for reach) -->
-        <a href="/plans/subject-plans/arabic" class="gcta-card gcta-card--arabic">
-            <div class="gcta-icon-circle"><i class="fas fa-feather-pointed"></i></div>
+        <!-- 3. محاكاة اختبار الفصل الأول (Simulator: newest feature, first-term tests are now) -->
+        <a href="/simulation" class="gcta-card gcta-card--simulation">
+            <div class="gcta-icon-circle"><i class="fas fa-stopwatch"></i></div>
             <div class="gcta-text">
-                <strong>خطة التميز في الأدب العربي</strong>
-                <span>فيديو وملف لكل درس، مواضيع التميز، ومتتبع البكالوريات من 2016 إلى 2026</span>
+                <strong>محاكاة اختبار الفصل الأول</strong>
+                <span>حل اختبارات الفصل الأول بمؤقت دقيق ثم قارن إجابتك بالتصحيح النموذجي</span>
             </div>
-            <div class="gcta-btn">افتح الخطة <i class="fas fa-arrow-left"></i></div>
+            <div class="gcta-btn">ابدأ المحاكاة <i class="fas fa-arrow-left"></i></div>
         </a>
         <!-- 4. حاسبة الحقوق (Free Candidate Fees Calculator) -->
         <a href="/tools/free-candidate-fees" class="gcta-card gcta-card--fees">
@@ -177,14 +177,14 @@ function injectGlobalCTA() {
             </div>
             <div class="gcta-btn">احسب حقوقك <i class="fas fa-arrow-left"></i></div>
         </a>
-        <!-- 5. كتيب المراجع (Approved References Booklet) -->
-        <a href="/plans/subject-plans/references" class="gcta-card gcta-card--references">
-            <div class="gcta-icon-circle"><i class="fas fa-book-bookmark"></i></div>
+        <!-- 5. دفتر معالجة النقائص (Remediation notebook: timely right after the first-term tests) -->
+        <a href="/plans/monthly/remediation-notebook" class="gcta-card gcta-card--notebook">
+            <div class="gcta-icon-circle"><i class="fas fa-pen-to-square"></i></div>
             <div class="gcta-text">
-                <strong>كُتيّب المراجع المعتمدة 2027</strong>
-                <span>أفضل أساتذة اليوتيوب لكل مادة وكل شعبة، وكيفاش تختار مصادرك</span>
+                <strong>دفتر معالجة النقائص</strong>
+                <span>دفتر PDF قابل للطباعة لتسجيل نقاط ضعفك بعد اختبارات الفصل الأول ومعالجتها</span>
             </div>
-            <div class="gcta-btn">تصفح الكُتيّب <i class="fas fa-arrow-left"></i></div>
+            <div class="gcta-btn">حمّل الدفتر <i class="fas fa-arrow-left"></i></div>
         </a>
         <!-- 6. تجارب المتفوقين (Top Rankers Experiences) -->
         <a href="/experiences" class="gcta-card gcta-card--experiences">
@@ -207,13 +207,15 @@ function injectGlobalCTA() {
     </div>
 </section>`;
 
-    // A page must not promote itself: drop the Arabic plan card (and one dot) on its own page.
-    if (/^\/plans\/subject-plans\/arabic\/?$/.test(location.pathname.replace(/\.html$/, ''))) {
-        const own = ph.querySelector('.gcta-card--arabic');
+    // A page must not promote itself: drop the card (and one dot) of the page we are on.
+    [[/^\/simulation(\/|$)/, '.gcta-card--simulation'],
+     [/^\/plans\/monthly\/remediation-notebook\/?$/, '.gcta-card--notebook']].forEach(function (r) {
+        if (!r[0].test(location.pathname.replace(/\.html$/, ''))) return;
+        const own = ph.querySelector(r[1]);
         const lastDot = ph.querySelector('#gcta-dots .gcta-dot:last-child');
         if (own) own.remove();
         if (lastDot) lastDot.remove();
-    }
+    });
 
     // Same rule for the Oqba 2027 pages: drop the Oqba card (and one dot) on /oqba/2027 and below.
     if (/^\/oqba\/2027(\/|$)/.test(location.pathname.replace(/\.html$/, ''))) {
