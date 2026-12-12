@@ -375,6 +375,10 @@
 /resources/:stream/tamazight /resources/:stream/Tamazi%C9%A3t 301
 /resources/:stream/tamazight/* /resources/:stream/Tamazi%C9%A3t/:splat 301
 
+# Sally French summaries were split into one page per unit on 12 Dec 2026 (every stream).
+# The old page opened on the history-text summary, so that is where it now points.
+/resources/:stream/french/sally-summaries /resources/:stream/french/history-text-summary 301
+
 # Any other old /resources/engineering/... page -> same path under /tech/ (rename of 21 Sep 2026).
 # Keep this last: the specific engineering rules above must win.
 /resources/engineering/* /resources/tech/:splat 301
