@@ -1,31 +1,179 @@
 {
-  "_help": "Edit this file, then run: python3 scripts/build-related.py  (the hook runs --check). 'pages' lists, for each page slug under /resources/<stream>/french/, the recommended slugs in order. The first one is the highlighted card and gets 'badge'.",
+  "_help": "Edit this file, then run: python3 scripts/build-related.py  (the hook runs --check). 'pages' lists, for each page slug under /resources/<stream>/french/, the recommended slugs in order. The first one is the highlighted card and gets 'badge'. A catalog entry may carry its own 'url' (with {stream}); otherwise the group's 'path' is used. Use 4 or 6 recommendations per page.",
   "groups": {
     "french": {
       "path": "/resources/{stream}/french/{slug}",
       "heading": "كمّل مراجعتك للفرنسية — {shuba}",
-      "streams": ["ge", "le", "lp", "math", "sci", "tech"],
+      "streams": [
+        "ge",
+        "le",
+        "lp",
+        "math",
+        "sci",
+        "tech"
+      ],
       "catalog": {
-        "history-text-summary": {"icon": "fa-scroll", "title": "ملخص النص التاريخي", "desc": "Le texte d'histoire — الأستاذة سالي", "cta": "افتح الملخص"},
-        "argumentative-text-summary": {"icon": "fa-comment-dots", "title": "ملخص النص الحجاجي", "desc": "Le texte argumentatif — الأستاذة سالي", "cta": "افتح الملخص"},
-        "appeal-text-summary": {"icon": "fa-bullhorn", "title": "ملخص نص النداء", "desc": "L'appel — Le texte exhortatif", "cta": "افتح الملخص"},
-        "summaries": {"icon": "fa-edit", "title": "ملخصات مفيدة وقواعد", "desc": "كراس نافع، القواعد، La révision finale", "cta": "تصفّح الملخصات"},
-        "compte-rendu": {"icon": "fa-file-alt", "title": "Le compte rendu", "desc": "منهجية وتقنيات الإجابة", "cta": "افتح المنهجية"},
-        "program": {"icon": "fa-list-check", "title": "البرنامج السنوي", "desc": "التدرج الرسمي لمادة الفرنسية", "cta": "افتح البرنامج"},
-        "paragraphs": {"icon": "fa-paragraph", "title": "فقرات ووضعيات إدماجية", "desc": "تمارين الفقرات للفرنسية", "cta": "افتح الملف"},
-        "preparatory-topics": {"icon": "fa-file-pen", "title": "مواضيع تحضيرية", "desc": "اختبارات الفصل الأول ومواضيع", "cta": "افتح المواضيع"}
+        "history-text-summary": {
+          "icon": "fa-scroll",
+          "title": "ملخص النص التاريخي",
+          "desc": "Le texte d'histoire — الأستاذة سالي",
+          "cta": "افتح الملخص"
+        },
+        "argumentative-text-summary": {
+          "icon": "fa-comment-dots",
+          "title": "ملخص النص الحجاجي",
+          "desc": "Le texte argumentatif — الأستاذة سالي",
+          "cta": "افتح الملخص"
+        },
+        "appeal-text-summary": {
+          "icon": "fa-bullhorn",
+          "title": "ملخص نص النداء",
+          "desc": "L'appel — Le texte exhortatif",
+          "cta": "افتح الملخص"
+        },
+        "summaries": {
+          "icon": "fa-edit",
+          "title": "ملخصات مفيدة وقواعد",
+          "desc": "كراس نافع، القواعد، La révision finale",
+          "cta": "تصفّح الملخصات"
+        },
+        "compte-rendu": {
+          "icon": "fa-file-alt",
+          "title": "Le compte rendu",
+          "desc": "منهجية وتقنيات الإجابة",
+          "cta": "افتح المنهجية"
+        },
+        "program": {
+          "icon": "fa-list-check",
+          "title": "البرنامج السنوي",
+          "desc": "التدرج الرسمي لمادة الفرنسية",
+          "cta": "افتح البرنامج"
+        },
+        "paragraphs": {
+          "icon": "fa-paragraph",
+          "title": "فقرات ووضعيات إدماجية",
+          "desc": "تمارين الفقرات للفرنسية",
+          "cta": "افتح الملف"
+        },
+        "preparatory-topics": {
+          "icon": "fa-file-pen",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات الفصل الأول ومواضيع",
+          "cta": "افتح المواضيع"
+        },
+        "subject-plan": {
+          "url": "/plans/subject-plans/french",
+          "icon": "fa-bullseye",
+          "title": "خطة التميز في الفرنسية",
+          "desc": "خطة مراجعة منظّمة للمادة",
+          "cta": "افتح الخطة"
+        },
+        "bac-topics": {
+          "url": "/topics/bac-topics",
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع"
+        }
       },
       "pages": {
-        "history-text-summary":       {"badge": "التالي",       "recommend": ["argumentative-text-summary", "appeal-text-summary", "summaries", "compte-rendu"]},
-        "argumentative-text-summary": {"badge": "التالي",       "recommend": ["appeal-text-summary", "history-text-summary", "summaries", "compte-rendu"]},
-        "appeal-text-summary":        {"badge": "مقترح",        "recommend": ["summaries", "history-text-summary", "argumentative-text-summary", "compte-rendu"]},
-        "summaries":                  {"badge": "ابدأ من هنا", "recommend": ["history-text-summary", "argumentative-text-summary", "appeal-text-summary", "compte-rendu"]},
-        "compte-rendu":               {"badge": "مقترح",        "recommend": ["summaries", "history-text-summary", "argumentative-text-summary", "appeal-text-summary"]},
-        "program":                    {"badge": "ابدأ من هنا", "recommend": ["history-text-summary", "summaries", "compte-rendu", "paragraphs"]},
-        "paragraphs":                 {"badge": "مقترح",        "recommend": ["summaries", "compte-rendu", "history-text-summary", "preparatory-topics"]},
-        "preparatory-topics":         {"badge": "مقترح",        "recommend": ["summaries", "compte-rendu", "paragraphs", "history-text-summary"]}
+        "history-text-summary": {
+          "badge": "التالي",
+          "recommend": [
+            "argumentative-text-summary",
+            "appeal-text-summary",
+            "summaries",
+            "compte-rendu",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "argumentative-text-summary": {
+          "badge": "التالي",
+          "recommend": [
+            "appeal-text-summary",
+            "history-text-summary",
+            "summaries",
+            "compte-rendu",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "appeal-text-summary": {
+          "badge": "مقترح",
+          "recommend": [
+            "summaries",
+            "history-text-summary",
+            "argumentative-text-summary",
+            "compte-rendu",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "summaries": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "history-text-summary",
+            "argumentative-text-summary",
+            "appeal-text-summary",
+            "compte-rendu",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "compte-rendu": {
+          "badge": "مقترح",
+          "recommend": [
+            "summaries",
+            "history-text-summary",
+            "argumentative-text-summary",
+            "appeal-text-summary",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "history-text-summary",
+            "summaries",
+            "compte-rendu",
+            "paragraphs",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "paragraphs": {
+          "badge": "مقترح",
+          "recommend": [
+            "summaries",
+            "compte-rendu",
+            "history-text-summary",
+            "preparatory-topics",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "preparatory-topics": {
+          "badge": "مقترح",
+          "recommend": [
+            "bac-topics",
+            "summaries",
+            "compte-rendu",
+            "paragraphs",
+            "history-text-summary",
+            "subject-plan"
+          ]
+        }
       }
     }
   },
-  "shuba": {"ge": "شعبة تسيير واقتصاد", "le": "شعبة لغات أجنبية", "lp": "شعبة آداب وفلسفة", "math": "شعبة رياضيات", "sci": "شعبة علوم تجريبية", "tech": "شعبة تقني رياضي"}
+  "shuba": {
+    "ge": "شعبة تسيير واقتصاد",
+    "le": "شعبة لغات أجنبية",
+    "lp": "شعبة آداب وفلسفة",
+    "math": "شعبة رياضيات",
+    "sci": "شعبة علوم تجريبية",
+    "tech": "شعبة تقني رياضي"
+  }
 }

@@ -20,7 +20,7 @@ def block(group, g, st, slug):
     for i, r in enumerate(page['recommend']):
         c = g['catalog'][r]
         feat = i == 0
-        href = g['path'].format(stream=st, slug=r)
+        href = c.get('url', g['path']).format(stream=st, slug=r)
         cards.append(
             f'<a class="rec-card{" rec-card--featured" if feat else ""}" href="{href}" data-rec-from="{slug}" data-rec-to="{r}">'
             + (f'<span class="rec-card__badge">{escape(page["badge"])}</span>' if feat else '')
@@ -30,7 +30,7 @@ def block(group, g, st, slug):
             + f'<span class="rec-card__go">{escape(c["cta"])} <i class="fas fa-arrow-left"></i></span></a>')
     return (f'{START}\n<section class="rec-section" aria-labelledby="rec-title">\n'
             f'<div class="modern-section-header"><h2 id="rec-title">{escape(head)}</h2></div>\n'
-            f'<div class="rec-cards">\n' + '\n'.join(cards) + f'\n</div>\n</section>\n{END}')
+            f'<div class="rec-cards{" rec-cards--six" if len(page["recommend"]) > 4 else ""}">\n' + '\n'.join(cards) + f'\n</div>\n</section>\n{END}')
 
 def process(path, new_block):
     h = open(path, encoding='utf8').read()
