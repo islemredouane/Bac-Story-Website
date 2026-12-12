@@ -932,11 +932,13 @@ const simApp = {
 
     selectSubject(i, push = true) {
         this._setSubject(i);
+        this._track('sim_subject_selected');
         this.showStep('sim-mode', push, { subjectIndex: i });
     },
 
     chooseMode(mode) {
         this.state.mode = mode;
+        this._track('sim_mode_selected');
         if (mode === 'bac') this.showStep('sim-source');
         else if (mode === 'term') this.showExamList();
         else this.showExerciseForm();
@@ -1062,6 +1064,7 @@ const simApp = {
         if (!pool.length) { simToast('لا توجد مواضيع متاحة لهذه المادة حالياً.', 'warning'); return; }
         const fresh = pool.filter(e => simStore.statusFor(e.examUrl) !== 'done');
         const src = fresh.length ? fresh : pool;
+        this._pickMethod = 'random';
         this._loadExam(src[Math.floor(Math.random() * src.length)]);
     },
 
@@ -1084,6 +1087,7 @@ const simApp = {
         const cs = sol ? this._checkUrl(sol, 'رابط التصحيح') : null;
         if (cs && !cs.ok) { simToast(cs.msg, 'warning'); return; }
         const term = this.state.mode === 'term';
+        this._pickMethod = 'custom_file';
         this._loadExam({
             label: term ? 'اختبار خاص' : 'موضوع خاص', source: 'custom', custom: true,
             examUrl: cu.url,
@@ -1128,6 +1132,7 @@ const simApp = {
         if (cs && !cs.ok) { simToast(cs.msg, 'warning'); return; }
         if (!this.state.exMin) { simToast('أدخل عدد النقاط أو اختر مدة.', 'warning'); return; }
         const p = parseFloat(document.getElementById('ex-points').value);
+        this._pickMethod = 'exercise';
         this._loadExam({
             label: 'تمرين واحد', source: 'exercise', custom: true,
             examUrl: cu.url,
@@ -1155,6 +1160,8 @@ const simApp = {
     _loadExam(entry) {
         const subj = this.state.subject;
         const mode = this.state.mode;
+        this._track('sim_exam_loaded', { detail: this._pickMethod || 'list' });
+        this._pickMethod = '';
         this.state.selectedExam = entry;
         const def = entry.duration || subj.duration;
         this.state.defaultMin = def;
@@ -1300,6 +1307,7 @@ const simApp = {
         if (!s.isActive || s.mode !== 'exercise') return;
         const layout = document.getElementById('exam-layout');
         const btn = document.getElementById('pause-btn');
+        this._track('sim_pause_toggled', { detail: s.isPaused ? 'resumed' : 'paused' });
         if (!s.isPaused) {
             s.isPaused = true; s.pausedRemaining = s.remainingSeconds;
             layout.classList.add('is-paused');
@@ -1513,6 +1521,7 @@ const simApp = {
         if (!sw || !sol || !q) return;
         if (v === 'exam' && !this._examUrlForView) v = 'sol';
         if (v === 'exam' && q.getAttribute('src') !== this._examUrlForView) q.src = this._examUrlForView;
+        if (sw.dataset.view !== v) this._track('sim_view_toggled', { detail: v === 'exam' ? 'question' : 'correction' });
         sw.dataset.view = v;
         sw.querySelectorAll('.sim-view-tab').forEach(t => { const on = t.dataset.v === v; t.classList.toggle('is-on', on); t.setAttribute('aria-selected', on ? 'true' : 'false'); });
         sol.style.display = v === 'sol' ? '' : 'none';
@@ -1562,7 +1571,7 @@ const simApp = {
         el.innerHTML = items.map(i => '<button type="button" class="sim-next-card" onclick="simApp.' + i[3] + '()"><span class="sim-next-ic"><i class="fas ' + i[0] + '"></i></span><span class="sim-next-tx"><strong>' + i[1] + '</strong>' + (compact ? '' : '<small>' + i[2] + '</small>') + '</span></button>').join('');
     },
 
-    goSimHome() { location.href = '/simulation'; },
+    goSimHome() { this._track('sim_home'); location.href = '/simulation'; },
 
     scrollToGuide(e) {
         if (e) e.preventDefault();
@@ -1587,7 +1596,7 @@ const simApp = {
             max: att.max || 20,
             used: this.fmtSec(att.usedSec) || '0 ث',
             allowed: this.fmtSec(att.allowedSec) || '',
-            track: method => this._track('result_shared', { method: method, has_score: att.score != null })
+            track: method => this._track('result_shared', { detail: method, has_score: att.score != null })
         });
     },
 
@@ -1598,11 +1607,12 @@ const simApp = {
         const pool = this._pool(mode).filter(e => e.examUrl !== cur);
         const fresh = pool.filter(e => simStore.statusFor(e.examUrl) !== 'done');
         if (!fresh.length) { simToast(pool.length ? 'حللت كل مواضيع هذه المادة! اختر منها لتعيد.' : 'لا توجد مواضيع أخرى بعد.', 'info'); this.listAgain(); return; }
+        this._pickMethod = 'next_fresh';
         this._loadExam(fresh[Math.floor(Math.random() * fresh.length)]);
     },
     listAgain() { this._leaveReview(); this.showExamList(); },
-    retrySame() { this._leaveReview(); if (this.state.selectedExam) this._loadExam(this.state.selectedExam); },
-    otherSubject() { this._leaveReview(); this._setSpecialty(this.state.specKey); this.showStep('sim-subjects', true, { specialtyKey: this.state.specKey }); },
+    retrySame() { this._leaveReview(); if (this.state.selectedExam) { this._pickMethod = 'retry'; this._loadExam(this.state.selectedExam); } },
+    otherSubject() { this._track('sim_other_subject'); this._leaveReview(); this._setSpecialty(this.state.specKey); this.showStep('sim-subjects', true, { specialtyKey: this.state.specKey }); },
     _leaveReview() {
         document.getElementById('review-side').style.display = 'none';
         document.getElementById('exam-layout').classList.remove('exam-active');
@@ -1687,6 +1697,7 @@ const simApp = {
     resume() {
         const a = simStore.active();
         if (!a) return;
+        this._track('sim_resumed');
         this._restoreContext(a);
         const s = this.state;
         s.totalSeconds = a.totalSeconds;
