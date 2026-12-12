@@ -530,6 +530,22 @@
             animation: hpSkelShimmer 1.5s ease-in-out infinite;
         }
 
+        /* Rating card skeleton (same shimmer as the comments wall and feedback page) */
+        .hp-avg-skel { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0.3rem 0 0.2rem; }
+        .hp-avg-skel > div {
+            border-radius: 8px;
+            background: linear-gradient(90deg, rgba(255,255,255,0.08) 25%, rgba(255,255,255,0.22) 50%, rgba(255,255,255,0.08) 75%);
+            background-size: 200% 100%;
+            animation: hpSkelShimmer 1.5s ease-in-out infinite;
+        }
+        .hp-avg-skel > div:nth-child(1) { width: 110px; height: 44px; border-radius: 12px; }
+        .hp-avg-skel > div:nth-child(2) { width: 150px; height: 18px; }
+        .hp-avg-skel > div:nth-child(3) { width: 190px; height: 14px; }
+        .hp-avg-skel > div:nth-child(4) { width: 120px; height: 36px; border-radius: 50px; margin-top: 6px; }
+        #hpAvgContent.hp-avg-in { animation: hpAvgFade .45s ease both; }
+        @keyframes hpAvgFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+        @media (prefers-reduced-motion: reduce) { .hp-avg-skel > div, #hpAvgContent.hp-avg-in { animation: none !important; } }
+
         @keyframes hpSkelShimmer {
             0% {
                 background-position: 200% 0;
@@ -1100,12 +1116,18 @@
                 <p>ماذا يقول تلاميذ البكالوريا الحاليون والناجحون عن منصة BAC STORY؟</p>
             </div>
             <!-- Rating card — filled by JS -->
-            <div class="fb-rating-card hp-reveal" id="hpRatingPill" style="display:none;margin-bottom:2rem;">
+            <div class="fb-rating-card hp-reveal" id="hpRatingPill" style="margin-bottom:2rem;">
                 <div
                     style="display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#ff6b35,#e8520f);color:#fff;font-family:'Tajawal',sans-serif;font-size:0.72rem;font-weight:900;padding:3px 12px;border-radius:50px;letter-spacing:0.3px;box-shadow:0 3px 10px rgba(232,82,15,0.35);margin-bottom:0.5rem;">
                     <i class="fas fa-signal" style="font-size:0.65rem;"></i> تقييم مباشر
                 </div>
-                <div id="hpAvgContent">
+                <div class="hp-avg-skel" id="hpAvgLoading">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+                <div id="hpAvgContent" style="display:none;">
                     <div class="fb-avg-num" id="hpRatingNum">—</div>
                     <div class="fb-avg-stars" id="hpRatingStars"></div>
                     <div class="fb-avg-count" id="hpRatingCount"></div>
@@ -1345,9 +1367,14 @@
                     }
                     starsEl.innerHTML = html;
                     document.getElementById('hpRatingCount').textContent = 'من ' + data.count + ' تقييم من التلاميذ';
+                    var ld = document.getElementById('hpAvgLoading'); if (ld) ld.remove();
+                    var ct = document.getElementById('hpAvgContent');
+                    ct.style.display = ''; ct.classList.add('hp-avg-in');
                     pill.style.display = 'flex';
                     injectRatingSchema(avg, data.count);
                 }
+
+                if (!(data.avg && data.count)) { var p0 = document.getElementById('hpRatingPill'); if (p0) p0.style.display = 'none'; }
 
                 var comments = (data.comments || []).filter(function (c) { return c.o || c.a; }).slice(0, WALL_CAP);
                 if (!comments.length) return;
@@ -1378,6 +1405,7 @@
                     .catch(function () {
                         var skel = document.getElementById('hpWallSkel');
                         if (skel) skel.remove();
+                        var p1 = document.getElementById('hpRatingPill'); if (p1) p1.style.display = 'none';
                     });
             }
 
