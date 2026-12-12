@@ -18,7 +18,7 @@ window.BAC_ADS = {
   strip: [
     {
       id:           'strip-sample-1',
-      active:       true,
+      active:       false,   // paused 2026-12-12: 28 days of GA4 showed ~7.4K clicks into /advertise from the strip, cards and links, almost all from students, i.e. curiosity, not advertisers. Read the note in style.css before turning it back on.
       sponsorLabel: 'إعلان مموّل',
       emoji:        '📚',
       headline:     'عندك خِدمة موجّهة لتلاميذ البكالوريا؟',

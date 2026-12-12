@@ -1954,7 +1954,7 @@ if (document.readyState === 'loading') {
         }
     } catch (e) {}
 
-    // file_download and advertise_click: one listener on the document, so it also covers buttons built later.
+    // file_download, advertise_click and advertise_contact: one listener on the document, so it also covers buttons built later.
     document.addEventListener('click', function (e) {
         try {
             var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
@@ -1967,6 +1967,18 @@ if (document.readyState === 'loading') {
                     event: 'advertise_click',
                     ad_location: a.classList.contains('ad-strip-cta') ? 'strip' : (a.classList.contains('ad-card-cta') ? 'card' : 'link'),
                     ad_target: href.slice(0, 200),
+                    link_text: text,
+                    page_path: location.pathname
+                });
+            }
+
+            // advertise_contact: a click on a contact button of the advertise page (Telegram or email).
+            // link_area says which button / package, so GA4 can show which offer gets asked about.
+            if (a.hasAttribute('data-ad-contact')) {
+                push({
+                    event: 'advertise_contact',
+                    link_area: 'advertise-' + a.getAttribute('data-ad-contact'),
+                    link_url: href.slice(0, 200),
                     link_text: text,
                     page_path: location.pathname
                 });
