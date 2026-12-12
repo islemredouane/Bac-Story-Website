@@ -8217,6 +8217,45 @@ body.pdf-body-lock [id="footer-placeholder"] {
     text-decoration: none;
 }
 
+/* Two hero buttons: plans (main) and the ad preview (secondary). Stack on phones. */
+.adp-hero-btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+    margin-bottom: 3.5rem;
+}
+
+.adp-hero-btns .adp-hero-btn {
+    margin-bottom: 0;
+}
+
+.adp-hero-btn--ghost {
+    background: #fff;
+    color: #2c5cc5;
+    border: 2px solid #2c5cc5;
+    box-shadow: none;
+}
+
+.adp-hero-btn--ghost:hover {
+    background: #eef3fc;
+    color: #2c5cc5;
+    box-shadow: none;
+}
+
+@media (max-width: 520px) {
+    .adp-hero-btns {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0 1.25rem;
+    }
+
+    .adp-hero-btns .adp-hero-btn {
+        justify-content: center;
+    }
+}
+
 .adp-stats-row {
     display: flex;
     justify-content: center;
