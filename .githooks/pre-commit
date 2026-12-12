@@ -9,6 +9,14 @@ if ! python3 scripts/stamp-versions.py --check >/dev/null 2>&1; then
     exit 1
 fi
 
+# 1b. The "recommended next" cards are generated from scripts/related-resources.json.
+if [ -f scripts/build-related.py ] && ! python3 scripts/build-related.py --check >/dev/null 2>&1; then
+    python3 scripts/build-related.py --check
+    echo
+    echo "Commit stopped: run  python3 scripts/build-related.py  then  git add -A  and commit again."
+    exit 1
+fi
+
 # 2. Every font is served from /fonts (Tajawal/Pattaya in style.css, Amiri/Cairo in
 #    fonts/amiri-cairo.css). A page copied from an old template can bring a Google Fonts link back.
 bad=$(grep -rl --include='*.html' 'fonts.googleapis.com' . \
