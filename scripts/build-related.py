@@ -19,7 +19,7 @@ START, END = '<!-- related:start -->', '<!-- related:end -->'
 
 def block(g, st, slug):
     page = g['pages'][slug]
-    head = g['heading'].format(shuba=CFG['shuba'][st])
+    head = g['heading'].format(shuba=CFG['shuba'].get(st, ''))
     cards = []
     for i, r in enumerate(page['recommend']):
         c = g['catalog'][r]
@@ -50,7 +50,7 @@ def main():
     check = '--check' in sys.argv
     stale = []
     for g in CFG['groups'].values():
-        for st in g['streams']:
+        for st in g.get('streams', [None]):
             for slug in g['pages']:
                 path = os.path.join(ROOT, g['path'].format(stream=st, slug=slug).lstrip('/') + '.html')
                 if not os.path.exists(path): continue

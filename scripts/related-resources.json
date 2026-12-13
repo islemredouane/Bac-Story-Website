@@ -168,6 +168,69 @@
           ]
         }
       }
+    },
+    "december-plans": {
+      "path": "/plans/monthly/{slug}",
+      "heading": "أكمل تحضيرك لشهر ديسمبر",
+      "catalog": {
+        "december": {
+          "icon": "fa-rotate-right",
+          "title": "خطة الإستدراك لشهر ديسمبر",
+          "desc": "ما تراجعه من الفصل الأول وما تتقنه هذا الشهر",
+          "cta": "افتح الخطة"
+        },
+        "december-organizer": {
+          "icon": "fa-clipboard-list",
+          "title": "منظم خطة الإستدراك",
+          "desc": "بلانر لتوزيع وقتك ومهامك بين المواد في اليوم",
+          "cta": "افتح المنظم"
+        },
+        "remediation-notebook": {
+          "icon": "fa-pen-to-square",
+          "title": "دفتر معالجة النقائص",
+          "desc": "سجّل نقاط ضعفك بعد اختبارات الفصل الأول",
+          "cta": "افتح الدفتر"
+        },
+        "november": {
+          "icon": "fa-calendar-alt",
+          "title": "خطة التميز لشهر نوفمبر",
+          "desc": "الخطة التي تتبعها خطة الإستدراك",
+          "cta": "افتح الخطة"
+        },
+        "organizer": {
+          "icon": "fa-medal",
+          "title": "منظم خطط التميز الشهرية",
+          "desc": "منظم لجميع الخطط الشهرية",
+          "cta": "افتح المنظم"
+        },
+        "subject-plans": {
+          "url": "/plans/subject-plans",
+          "icon": "fa-bullseye",
+          "title": "خطط التميز للمواد",
+          "desc": "خطة مراجعة منظّمة لكل مادة",
+          "cta": "تصفّح الخطط"
+        }
+      },
+      "pages": {
+        "december": {
+          "badge": "التالي",
+          "recommend": [
+            "december-organizer",
+            "remediation-notebook",
+            "november",
+            "subject-plans"
+          ]
+        },
+        "december-organizer": {
+          "badge": "التالي",
+          "recommend": [
+            "december",
+            "remediation-notebook",
+            "organizer",
+            "subject-plans"
+          ]
+        }
+      }
     }
   },
   "shuba": {
