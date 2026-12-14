@@ -22,7 +22,7 @@ window.BAC_ADS = {
       sponsorLabel: 'إعلان مموّل',
       emoji:        '📚',
       headline:     'عندك خدمة موجّهة لتلاميذ البكالوريا؟',
-      subline:      'عطلة الشتاء تبدأ الخميس 17 ديسمبر، وأكثر من 35 ألف زائر أسبوعياً يبحثون عن المراجعة. اعرض خدماتك أمامهم الآن',
+      subline:      'عطلة الشتاء تبدأ يوم الخميس 17 ديسمبر، وأكثر من 35 ألف زائر أسبوعياً يبحثون عن المراجعة. اعرض خدماتك أمامهم الآن',
       ctaText:      'أعلن معنا',
       ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=strip-winter',
       ctaTarget:    '_self',
