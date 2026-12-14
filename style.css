@@ -12464,7 +12464,7 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
     left: 50%;
     transform: translateX(-50%);
     font-family: 'Pattaya', sans-serif;
-    font-size: clamp(5rem, 15vw, 13rem);
+    font-size: clamp(2.5rem, 15vw, 13rem);
     line-height: 1;
     white-space: nowrap;
     color: rgba(255, 255, 255, 0.035);
@@ -12622,7 +12622,7 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
     .footer-arabic.footer-v2 .footer-bottom { flex-direction: column; justify-content: center; text-align: center; border-top: 0; padding-top: 0.5rem; }
     .footer-arabic.footer-v2 .footer-meta { justify-content: center; gap: 0 1.1rem; }
     .footer-arabic.footer-v2 .footer-meta a { display: inline-flex; align-items: center; min-height: 40px; }
-    .footer-arabic.footer-v2 .fv2-watermark { font-size: 5.5rem; bottom: 5.5rem; }
+    .footer-arabic.footer-v2 .fv2-watermark { font-size: min(5.5rem, 17vw); bottom: 5.5rem; }
 }
 
 
