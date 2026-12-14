@@ -231,6 +231,317 @@
           ]
         }
       }
+    },
+    "plans": {
+      "path": "/plans/{slug}",
+      "heading": "أكمل تحضيرك للبكالوريا",
+      "catalog": {
+        "monthly/september": {
+          "icon": "fa-calendar-alt",
+          "title": "خطة التميز لشهر سبتمبر",
+          "desc": "خطة المراجعة الشهرية",
+          "cta": "افتح الخطة"
+        },
+        "monthly/october": {
+          "icon": "fa-calendar-alt",
+          "title": "خطة التميز لشهر أكتوبر",
+          "desc": "أهم النقاط لجميع المواد والشعب",
+          "cta": "افتح الخطة"
+        },
+        "monthly/november": {
+          "icon": "fa-calendar-alt",
+          "title": "خطة التميز لشهر نوفمبر",
+          "desc": "أهم النقاط لجميع المواد والشعب",
+          "cta": "افتح الخطة"
+        },
+        "monthly/december": {
+          "icon": "fa-rotate-right",
+          "title": "خطة الإستدراك لشهر ديسمبر",
+          "desc": "ما تراجعه من الفصل الأول وما تتقنه هذا الشهر",
+          "cta": "افتح الخطة"
+        },
+        "monthly/december-organizer": {
+          "icon": "fa-clipboard-list",
+          "title": "منظم خطة الإستدراك",
+          "desc": "بلانر لتوزيع وقتك ومهامك بين المواد",
+          "cta": "افتح المنظم"
+        },
+        "monthly/remediation-notebook": {
+          "icon": "fa-pen-to-square",
+          "title": "دفتر معالجة النقائص",
+          "desc": "سجّل نقاط ضعفك بعد كل اختبار",
+          "cta": "افتح الدفتر"
+        },
+        "monthly/organizer": {
+          "icon": "fa-medal",
+          "title": "منظم خطط التميز الشهرية",
+          "desc": "منظم لجميع الخطط الشهرية",
+          "cta": "افتح المنظم"
+        },
+        "monthly/prerequisites": {
+          "icon": "fa-book-open",
+          "title": "كُتيّب المكتسبات القبلية",
+          "desc": "المكتسبات التي تحتاجها قبل المراجعة",
+          "cta": "افتح الكُتيّب"
+        },
+        "monthly/january": {
+          "icon": "fa-calendar-alt",
+          "title": "خطة التميز لشهر جانفي",
+          "desc": "خطة المراجعة الشهرية",
+          "cta": "افتح الخطة"
+        },
+        "monthly/february": {
+          "icon": "fa-calendar-alt",
+          "title": "خطة التميز لشهر فيفري",
+          "desc": "خطة المراجعة الشهرية",
+          "cta": "افتح الخطة"
+        },
+        "monthly/march": {
+          "icon": "fa-calendar-alt",
+          "title": "خطة التميز لشهر مارس",
+          "desc": "خطة المراجعة الشهرية",
+          "cta": "افتح الخطة"
+        },
+        "monthly/april": {
+          "icon": "fa-calendar-alt",
+          "title": "خطة التميز لشهر أفريل",
+          "desc": "خطة المراجعة الشهرية",
+          "cta": "افتح الخطة"
+        },
+        "subject-plans/references": {
+          "icon": "fa-book",
+          "title": "كُتيّب المراجع المعتمدة",
+          "desc": "المراجع المعتمدة لمواد البكالوريا",
+          "cta": "افتح الكُتيّب"
+        },
+        "subject-plans/arabic": {
+          "icon": "fa-pen-fancy",
+          "title": "خطة التميز في الأدب العربي",
+          "desc": "دروس وفيديوهات وملفات لكل درس",
+          "cta": "افتح الخطة"
+        },
+        "subject-plans/french": {
+          "icon": "fa-bullseye",
+          "title": "خطة التميز في الفرنسية",
+          "desc": "خطة مراجعة منظّمة للمادة",
+          "cta": "افتح الخطة"
+        },
+        "subject-plans/english": {
+          "icon": "fa-language",
+          "title": "خطة التميز في الإنجليزية",
+          "desc": "خطة مراجعة منظّمة للمادة",
+          "cta": "افتح الخطة"
+        },
+        "subject-plans/history-geography": {
+          "icon": "fa-globe",
+          "title": "خطة التميز في التاريخ والجغرافيا",
+          "desc": "خطة مراجعة منظّمة للمادة",
+          "cta": "افتح الخطة"
+        },
+        "subject-plans/islamic": {
+          "icon": "fa-mosque",
+          "title": "خطة التميز في العلوم الإسلامية",
+          "desc": "خطة مراجعة منظّمة للمادة",
+          "cta": "افتح الخطة"
+        },
+        "challenges/arabic": {
+          "icon": "fa-trophy",
+          "title": "تحدي التميز في الأدب العربي",
+          "desc": "12 يوماً للمحتوى المشترك و28 يوماً للآداب واللغات",
+          "cta": "افتح التحدي"
+        },
+        "challenges/memorization": {
+          "icon": "fa-brain",
+          "title": "تحدي التميز في مواد الحفظ",
+          "desc": "تحدي لمراجعة مواد الحفظ",
+          "cta": "افتح التحدي"
+        },
+        "subject-plans-hub": {
+          "url": "/plans/subject-plans",
+          "icon": "fa-bullseye",
+          "title": "خطط التميز للمواد",
+          "desc": "خطة مراجعة منظّمة لكل مادة",
+          "cta": "تصفّح الخطط"
+        },
+        "bac-topics": {
+          "url": "/topics/bac-topics",
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع"
+        },
+        "simulation": {
+          "url": "/simulation",
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اختبار الفصل الأول",
+          "desc": "اختبر نفسك في ظروف الاختبار",
+          "cta": "ابدأ المحاكاة"
+        }
+      },
+      "pages": {
+        "monthly/september": {
+          "badge": "التالي",
+          "recommend": [
+            "monthly/october",
+            "monthly/november",
+            "monthly/december",
+            "monthly/organizer"
+          ]
+        },
+        "monthly/october": {
+          "badge": "التالي",
+          "recommend": [
+            "monthly/november",
+            "monthly/december",
+            "monthly/remediation-notebook",
+            "monthly/organizer"
+          ]
+        },
+        "monthly/november": {
+          "badge": "التالي",
+          "recommend": [
+            "monthly/december",
+            "monthly/december-organizer",
+            "monthly/remediation-notebook",
+            "subject-plans-hub"
+          ]
+        },
+        "monthly/january": {
+          "badge": "التالي",
+          "recommend": [
+            "monthly/february",
+            "monthly/december",
+            "monthly/organizer",
+            "monthly/remediation-notebook"
+          ]
+        },
+        "monthly/february": {
+          "badge": "التالي",
+          "recommend": [
+            "monthly/march",
+            "monthly/january",
+            "monthly/december",
+            "monthly/organizer"
+          ]
+        },
+        "monthly/march": {
+          "badge": "التالي",
+          "recommend": [
+            "monthly/april",
+            "monthly/february",
+            "monthly/december",
+            "monthly/organizer"
+          ]
+        },
+        "monthly/april": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "monthly/march",
+            "monthly/organizer",
+            "subject-plans-hub"
+          ]
+        },
+        "monthly/organizer": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "monthly/december-organizer",
+            "monthly/remediation-notebook",
+            "monthly/prerequisites"
+          ]
+        },
+        "monthly/prerequisites": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "monthly/remediation-notebook",
+            "subject-plans/references",
+            "subject-plans-hub"
+          ]
+        },
+        "monthly/remediation-notebook": {
+          "badge": "التالي",
+          "recommend": [
+            "monthly/december",
+            "monthly/december-organizer",
+            "simulation",
+            "subject-plans-hub"
+          ]
+        },
+        "subject-plans/arabic": {
+          "badge": "مكمّل",
+          "recommend": [
+            "challenges/arabic",
+            "monthly/december",
+            "bac-topics",
+            "simulation"
+          ]
+        },
+        "subject-plans/french": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "bac-topics",
+            "simulation",
+            "subject-plans-hub"
+          ]
+        },
+        "subject-plans/english": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "bac-topics",
+            "simulation",
+            "subject-plans-hub"
+          ]
+        },
+        "subject-plans/history-geography": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "bac-topics",
+            "simulation",
+            "subject-plans-hub"
+          ]
+        },
+        "subject-plans/islamic": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "bac-topics",
+            "simulation",
+            "subject-plans-hub"
+          ]
+        },
+        "subject-plans/references": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "bac-topics",
+            "monthly/prerequisites",
+            "subject-plans-hub"
+          ]
+        },
+        "challenges/arabic": {
+          "badge": "مكمّل",
+          "recommend": [
+            "subject-plans/arabic",
+            "challenges/memorization",
+            "monthly/december",
+            "bac-topics"
+          ]
+        },
+        "challenges/memorization": {
+          "badge": "مكمّل",
+          "recommend": [
+            "challenges/arabic",
+            "subject-plans/history-geography",
+            "monthly/december",
+            "bac-topics"
+          ]
+        }
+      }
     }
   },
   "shuba": {
