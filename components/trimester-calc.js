@@ -278,7 +278,7 @@
         '<tfoot><tr><td>المجموع</td><td>' + r.coefs + '</td><td></td><td>' + r.points.toFixed(2) + '</td></tr></tfoot></table>' +
         '<div class="tc-rep-avg"><span>' + (partial ? 'المعدل الجزئي للفصل' : 'معدل الفصل الأول') + '</span><b id="tcRepAvg">0.00</b><i>/ 20</i></div>' +
         (partial ? '<div class="tc-rep-note">محسوب على ' + calc.items.length + ' من ' + calc.total + ' مواد</div>' : '') +
-        '<div class="tc-rep-note">حساب تقديري غير رسمي</div></div>' + footer();
+        '</div>' + footer();
     }
 
     function buildModern() {
