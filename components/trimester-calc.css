@@ -143,8 +143,9 @@ a.field-card { text-decoration: none; color: inherit; }
 .tc-rep-tbl tfoot td{background:#f4f7fe;font-weight:900;color:#1a3a8f;border-bottom:none}
 .tc-rep-avg{display:flex;align-items:baseline;justify-content:space-between;margin:.9rem 0 .2rem;padding:.7rem 1rem;background:#eef3fc;border-radius:12px}
 .tc-rep-avg span{font-weight:900;color:#1a3a8f}
-.tc-rep-avg b{font-size:1.9rem;font-weight:900;color:#1a3a8f;direction:ltr;margin-inline-start:auto;margin-inline-end:.4rem}
-.tc-rep-avg i{font-style:normal;font-weight:800;color:#94a3b8;direction:ltr;unicode-bidi:isolate}
+.tc-rep-score{display:inline-flex;align-items:baseline;gap:.35rem;direction:ltr;unicode-bidi:isolate}
+.tc-rep-avg b{font-size:1.9rem;font-weight:900;color:#1a3a8f;line-height:1}
+.tc-rep-avg i{font-style:normal;font-weight:800;color:#94a3b8;font-size:1rem}
 .tc-rep-note{text-align:center;font-size:.74rem;color:#7b8499;font-weight:700;margin:.25rem 0}
 .tc-mod{position:relative;width:100%;max-width:480px;border-radius:24px;overflow:hidden;color:#fff;text-align:center;padding:1.5rem 1.4rem 1.2rem;background:linear-gradient(135deg,#1a3a8f 0%,#2c5cc5 55%,#3d6ee0 100%);font-family:'Cairo','Tajawal',sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.24)}
 .tc-mod-glow{position:absolute;top:-60px;left:-50px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%)}

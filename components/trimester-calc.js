@@ -258,7 +258,7 @@
         '<div class="tc-rep-meta">' + meta.map(function (m) { return '<div><span>' + m[0] + '</span><b>' + m[1] + '</b></div>'; }).join('') + '</div>' +
         '<table class="tc-rep-tbl"><thead><tr><th>المادة</th><th>المعامل</th><th>المعدل</th><th>المجموع</th></tr></thead><tbody>' + rows + '</tbody>' +
         '<tfoot><tr><td>المجموع</td><td>' + r.coefs + '</td><td></td><td>' + r.points.toFixed(2) + '</td></tr></tfoot></table>' +
-        '<div class="tc-rep-avg"><span>' + (partial ? 'المعدل الجزئي للفصل' : 'معدل الفصل الأول') + '</span><b id="tcRepAvg">0.00</b><i>/ 20</i></div>' +
+        '<div class="tc-rep-avg"><span>' + (partial ? 'المعدل الجزئي للفصل' : 'معدل الفصل الأول') + '</span><div class="tc-rep-score"><b id="tcRepAvg">0.00</b><i>/ 20</i></div></div>' +
         (partial ? '<div class="tc-rep-note">محسوب على ' + calc.items.length + ' من ' + calc.total + ' مواد</div>' : '') +
         '</div>' + footer();
     }
