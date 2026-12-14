@@ -542,6 +542,3012 @@
           ]
         }
       }
+    },
+    "math-ge": {
+      "path": "/resources/{stream}/math/{slug}",
+      "heading": "أكمل مراجعتك للرياضيات — {shuba}",
+      "streams": [
+        "ge"
+      ],
+      "catalog": {
+        "dawal/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الدوال",
+          "desc": "ملخصات وحدة الدوال",
+          "cta": "افتح الملخصات"
+        },
+        "dawal/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الدوال",
+          "desc": "أفكار الوحدة في الدوال",
+          "cta": "افتح الأفكار"
+        },
+        "dawal/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الدوال",
+          "desc": "تمارين للتدرّب على الدوال",
+          "cta": "افتح التمارين"
+        },
+        "sequences/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات المتتاليات",
+          "desc": "ملخصات وحدة المتتاليات",
+          "cta": "افتح الملخصات"
+        },
+        "sequences/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة المتتاليات",
+          "desc": "أفكار الوحدة في المتتاليات",
+          "cta": "افتح الأفكار"
+        },
+        "sequences/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المتتاليات",
+          "desc": "تمارين للتدرّب على المتتاليات",
+          "cta": "افتح التمارين"
+        },
+        "proba/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الاحتمالات",
+          "desc": "ملخصات وحدة الاحتمالات",
+          "cta": "افتح الملخصات"
+        },
+        "proba/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الاحتمالات",
+          "desc": "أفكار الوحدة في الاحتمالات",
+          "cta": "افتح الأفكار"
+        },
+        "proba/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الاحتمالات",
+          "desc": "تمارين للتدرّب على الاحتمالات",
+          "cta": "افتح التمارين"
+        },
+        "ihsaa/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الإحصاء",
+          "desc": "ملخصات وحدة الإحصاء",
+          "cta": "افتح الملخصات"
+        },
+        "ihsaa/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الإحصاء",
+          "desc": "أفكار الوحدة في الإحصاء",
+          "cta": "افتح الأفكار"
+        },
+        "ihsaa/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الإحصاء",
+          "desc": "تمارين للتدرّب على الإحصاء",
+          "cta": "افتح التمارين"
+        },
+        "moktasabat/resume": {
+          "icon": "fa-book-open",
+          "title": "ملخص المكتسبات القبلية",
+          "desc": "المكتسبات التي تحتاجها قبل المراجعة",
+          "cta": "افتح الملخص"
+        },
+        "moktasabat/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المكتسبات القبلية",
+          "desc": "تمارين على المكتسبات القبلية",
+          "cta": "افتح التمارين"
+        },
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الرياضيات",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "preparation/part-1": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الأول — مواضيع تحضيرية",
+          "desc": "اختبارات ومواضيع الفصل الأول مع الحل",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/part-2": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الثاني — مواضيع تحضيرية",
+          "desc": "مواضيع الفصل الثاني",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/bac-blanc": {
+          "icon": "fa-file-signature",
+          "title": "البكالوريا التجريبية — مواضيع تحضيرية",
+          "desc": "مواضيع البكالوريا التجريبية",
+          "cta": "افتح المواضيع"
+        },
+        "foroud/part-1": {
+          "icon": "fa-file-alt",
+          "title": "فروض الفصل الأول",
+          "desc": "فروض مادة الرياضيات",
+          "cta": "افتح الفروض"
+        },
+        "foroud/part-2": {
+          "icon": "fa-file-alt",
+          "title": "فروض الفصل الثاني",
+          "desc": "فروض مادة الرياضيات",
+          "cta": "افتح الفروض"
+        },
+        "foroud/part-3": {
+          "icon": "fa-file-alt",
+          "title": "فروض الفصل الثالث",
+          "desc": "فروض مادة الرياضيات",
+          "cta": "افتح الفروض"
+        },
+        "excellence": {
+          "icon": "fa-trophy",
+          "title": "مواضيع التميز في الرياضيات",
+          "desc": "مواضيع للمتفوقين",
+          "cta": "افتح المواضيع"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية وأجنبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "elkhalil/dawal/exponential": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الدوال الأسية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/graphical-analysis": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — المناقشة البيانية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/logarithmic": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الدوال اللوغاريتمية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/ihsaa": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الإحصاء",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الاحتمالات",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — المتتاليات",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/exponential": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال الأسية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/logarithmic": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال اللوغاريتمية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/numerical": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال العددية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/primitive": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال الأصلية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/ihsaa": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الإحصاء",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الاحتمالات",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — المتتاليات",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        }
+      },
+      "pages": {
+        "dawal/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/ideas",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/exponential": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/dawal/logarithmic",
+            "merniz/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/graphical-analysis": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/sequences",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/logarithmic": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/dawal/graphical-analysis",
+            "merniz/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/ihsaa": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "merniz/ihsaa",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/ihsaa",
+            "merniz/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/probability",
+            "merniz/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "excellence": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/part-2",
+            "foroud/part-3",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/part-3",
+            "foroud/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/part-3": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "foroud/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "ihsaa/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "ihsaa/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "ihsaa/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "ihsaa/exercises",
+            "ihsaa/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "ihsaa/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "ihsaa/ideas",
+            "ihsaa/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/exponential": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/logarithmic",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/logarithmic": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/primitive",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/numerical": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/exponential",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/primitive": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/sequences",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/ihsaa": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "elkhalil/ihsaa",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/ihsaa",
+            "elkhalil/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/probability",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/resume",
+            "moktasabat/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "moktasabat/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/bac-blanc": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/part-2",
+            "preparation/bac-blanc",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/bac-blanc",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "ihsaa/resume",
+            "proba/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/exercises",
+            "proba/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/ideas",
+            "proba/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "moktasabat/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/resume",
+            "sequences/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/exercises",
+            "sequences/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/ideas",
+            "sequences/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
+    },
+    "math-le": {
+      "path": "/resources/{stream}/math/{slug}",
+      "heading": "أكمل مراجعتك للرياضيات — {shuba}",
+      "streams": [
+        "le"
+      ],
+      "catalog": {
+        "dawal/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الدوال",
+          "desc": "ملخصات وحدة الدوال",
+          "cta": "افتح الملخصات"
+        },
+        "dawal/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الدوال",
+          "desc": "تمارين للتدرّب على الدوال",
+          "cta": "افتح التمارين"
+        },
+        "sequences/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات المتتاليات",
+          "desc": "ملخصات وحدة المتتاليات",
+          "cta": "افتح الملخصات"
+        },
+        "sequences/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المتتاليات",
+          "desc": "تمارين للتدرّب على المتتاليات",
+          "cta": "افتح التمارين"
+        },
+        "algebra/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الحساب والموافقات",
+          "desc": "ملخصات وحدة الحساب والموافقات",
+          "cta": "افتح الملخصات"
+        },
+        "algebra/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الحساب والموافقات",
+          "desc": "تمارين للتدرّب على الحساب والموافقات",
+          "cta": "افتح التمارين"
+        },
+        "proba/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الاحتمالات والإحصاء",
+          "desc": "ملخصات وحدة الاحتمالات والإحصاء",
+          "cta": "افتح الملخصات"
+        },
+        "moktasabat/resume": {
+          "icon": "fa-book-open",
+          "title": "ملخص المكتسبات القبلية",
+          "desc": "المكتسبات التي تحتاجها قبل المراجعة",
+          "cta": "افتح الملخص"
+        },
+        "moktasabat/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المكتسبات القبلية",
+          "desc": "تمارين على المكتسبات القبلية",
+          "cta": "افتح التمارين"
+        },
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الرياضيات",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "preparation/part-1": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الأول — مواضيع تحضيرية",
+          "desc": "اختبارات ومواضيع الفصل الأول مع الحل",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/part-2": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الثاني — مواضيع تحضيرية",
+          "desc": "مواضيع الفصل الثاني",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/bac-blanc": {
+          "icon": "fa-file-signature",
+          "title": "البكالوريا التجريبية — مواضيع تحضيرية",
+          "desc": "مواضيع البكالوريا التجريبية",
+          "cta": "افتح المواضيع"
+        },
+        "foroud/part-1": {
+          "icon": "fa-file-alt",
+          "title": "فروض الفصل الأول",
+          "desc": "فروض مادة الرياضيات",
+          "cta": "افتح الفروض"
+        },
+        "foroud/part-2": {
+          "icon": "fa-file-alt",
+          "title": "فروض الفصل الثاني",
+          "desc": "فروض مادة الرياضيات",
+          "cta": "افتح الفروض"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية وأجنبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        }
+      },
+      "pages": {
+        "algebra/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/resume",
+            "algebra/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "algebra/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/exercises",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/exercises",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/part-2",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "foroud/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/resume",
+            "moktasabat/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "moktasabat/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/bac-blanc": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/part-2",
+            "preparation/bac-blanc",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/bac-blanc",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "program",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "moktasabat/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/resume",
+            "sequences/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/exercises",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
+    },
+    "math-lp": {
+      "path": "/resources/{stream}/math/{slug}",
+      "heading": "أكمل مراجعتك للرياضيات — {shuba}",
+      "streams": [
+        "lp"
+      ],
+      "catalog": {
+        "dawal/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الدوال",
+          "desc": "ملخصات وحدة الدوال",
+          "cta": "افتح الملخصات"
+        },
+        "dawal/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الدوال",
+          "desc": "تمارين للتدرّب على الدوال",
+          "cta": "افتح التمارين"
+        },
+        "sequences/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات المتتاليات",
+          "desc": "ملخصات وحدة المتتاليات",
+          "cta": "افتح الملخصات"
+        },
+        "sequences/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المتتاليات",
+          "desc": "تمارين للتدرّب على المتتاليات",
+          "cta": "افتح التمارين"
+        },
+        "algebra/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الحساب والموافقات",
+          "desc": "ملخصات وحدة الحساب والموافقات",
+          "cta": "افتح الملخصات"
+        },
+        "algebra/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الحساب والموافقات",
+          "desc": "تمارين للتدرّب على الحساب والموافقات",
+          "cta": "افتح التمارين"
+        },
+        "proba/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الاحتمالات والإحصاء",
+          "desc": "ملخصات وحدة الاحتمالات والإحصاء",
+          "cta": "افتح الملخصات"
+        },
+        "moktasabat/resume": {
+          "icon": "fa-book-open",
+          "title": "ملخص المكتسبات القبلية",
+          "desc": "المكتسبات التي تحتاجها قبل المراجعة",
+          "cta": "افتح الملخص"
+        },
+        "moktasabat/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المكتسبات القبلية",
+          "desc": "تمارين على المكتسبات القبلية",
+          "cta": "افتح التمارين"
+        },
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الرياضيات",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "preparation/part-1": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الأول — مواضيع تحضيرية",
+          "desc": "اختبارات ومواضيع الفصل الأول مع الحل",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/part-2": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الثاني — مواضيع تحضيرية",
+          "desc": "مواضيع الفصل الثاني",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/bac-blanc": {
+          "icon": "fa-file-signature",
+          "title": "البكالوريا التجريبية — مواضيع تحضيرية",
+          "desc": "مواضيع البكالوريا التجريبية",
+          "cta": "افتح المواضيع"
+        },
+        "foroud/part-1": {
+          "icon": "fa-file-alt",
+          "title": "فروض الفصل الأول",
+          "desc": "فروض مادة الرياضيات",
+          "cta": "افتح الفروض"
+        },
+        "foroud/part-2": {
+          "icon": "fa-file-alt",
+          "title": "فروض الفصل الثاني",
+          "desc": "فروض مادة الرياضيات",
+          "cta": "افتح الفروض"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية وأجنبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        }
+      },
+      "pages": {
+        "algebra/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/resume",
+            "algebra/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "algebra/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/exercises",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/exercises",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/part-2",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "foroud/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/resume",
+            "moktasabat/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "moktasabat/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/bac-blanc": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/part-2",
+            "preparation/bac-blanc",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/bac-blanc",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "program",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "moktasabat/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/resume",
+            "sequences/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/exercises",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
+    },
+    "math-math": {
+      "path": "/resources/{stream}/math/{slug}",
+      "heading": "أكمل مراجعتك للرياضيات — {shuba}",
+      "streams": [
+        "math"
+      ],
+      "catalog": {
+        "dawal/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الدوال",
+          "desc": "ملخصات وحدة الدوال",
+          "cta": "افتح الملخصات"
+        },
+        "dawal/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الدوال",
+          "desc": "أفكار الوحدة في الدوال",
+          "cta": "افتح الأفكار"
+        },
+        "dawal/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الدوال",
+          "desc": "تمارين للتدرّب على الدوال",
+          "cta": "افتح التمارين"
+        },
+        "sequences/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات المتتاليات",
+          "desc": "ملخصات وحدة المتتاليات",
+          "cta": "افتح الملخصات"
+        },
+        "sequences/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المتتاليات",
+          "desc": "تمارين للتدرّب على المتتاليات",
+          "cta": "افتح التمارين"
+        },
+        "algebra/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الأعداد والحساب",
+          "desc": "ملخصات وحدة الأعداد والحساب",
+          "cta": "افتح الملخصات"
+        },
+        "algebra/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الأعداد والحساب",
+          "desc": "أفكار الوحدة في الأعداد والحساب",
+          "cta": "افتح الأفكار"
+        },
+        "algebra/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الأعداد والحساب",
+          "desc": "تمارين للتدرّب على الأعداد والحساب",
+          "cta": "افتح التمارين"
+        },
+        "proba/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الاحتمالات",
+          "desc": "ملخصات وحدة الاحتمالات",
+          "cta": "افتح الملخصات"
+        },
+        "proba/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الاحتمالات",
+          "desc": "أفكار الوحدة في الاحتمالات",
+          "cta": "افتح الأفكار"
+        },
+        "proba/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الاحتمالات",
+          "desc": "تمارين للتدرّب على الاحتمالات",
+          "cta": "افتح التمارين"
+        },
+        "complex/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الأعداد المركبة",
+          "desc": "ملخصات وحدة الأعداد المركبة",
+          "cta": "افتح الملخصات"
+        },
+        "complex/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الأعداد المركبة",
+          "desc": "أفكار الوحدة في الأعداد المركبة",
+          "cta": "افتح الأفكار"
+        },
+        "complex/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الأعداد المركبة",
+          "desc": "تمارين للتدرّب على الأعداد المركبة",
+          "cta": "افتح التمارين"
+        },
+        "moktasabat/resume": {
+          "icon": "fa-book-open",
+          "title": "ملخص المكتسبات القبلية",
+          "desc": "المكتسبات التي تحتاجها قبل المراجعة",
+          "cta": "افتح الملخص"
+        },
+        "moktasabat/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المكتسبات القبلية",
+          "desc": "تمارين على المكتسبات القبلية",
+          "cta": "افتح التمارين"
+        },
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الرياضيات",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "preparation/part-1": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الأول — مواضيع تحضيرية",
+          "desc": "اختبارات ومواضيع الفصل الأول مع الحل",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/part-2": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الثاني — مواضيع تحضيرية",
+          "desc": "مواضيع الفصل الثاني",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/bac-blanc": {
+          "icon": "fa-file-signature",
+          "title": "البكالوريا التجريبية — مواضيع تحضيرية",
+          "desc": "مواضيع البكالوريا التجريبية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/foreign-bac": {
+          "icon": "fa-file-signature",
+          "title": "بكالوريات أجنبية — مواضيع تحضيرية",
+          "desc": "مواضيع بكالوريات أجنبية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية وأجنبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "elkhalil/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الأعداد المركبة",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/exponential": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الدوال الأسية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/graphical-analysis": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — المناقشة البيانية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/logarithmic": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الدوال اللوغاريتمية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/numbers-calculus": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الأعداد والحساب",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الاحتمالات",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — المتتاليات",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "merniz/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الأعداد المركبة",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/exponential": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال الأسية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/logarithmic": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال اللوغاريتمية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/numerical": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال العددية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/primitive": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال الأصلية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/numbers-calculus": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الأعداد والحساب",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الاحتمالات",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — المتتاليات",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الأعداد المركبة",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/exp-log": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال الأسية واللوغاريتمية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/numerical": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال العددية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/primitive": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال الأصلية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/numbers-calculus": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الأعداد والحساب",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الاحتمالات",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — المتتاليات",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        }
+      },
+      "pages": {
+        "algebra/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/resume",
+            "algebra/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "algebra/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/exercises",
+            "algebra/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "algebra/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/ideas",
+            "algebra/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "complex/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "complex/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "complex/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/exercises",
+            "complex/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "complex/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/ideas",
+            "complex/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/ideas",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "merniz/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/exponential": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/dawal/logarithmic",
+            "merniz/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/graphical-analysis": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/sequences",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/logarithmic": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/dawal/graphical-analysis",
+            "merniz/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/numbers-calculus": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/probability",
+            "merniz/numbers-calculus",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/complex-numbers",
+            "merniz/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/numbers-calculus",
+            "merniz/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "elkhalil/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/exponential": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/logarithmic",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/logarithmic": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/primitive",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/numerical": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/exponential",
+            "wahiba/dawal/numerical",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/primitive": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/sequences",
+            "wahiba/dawal/primitive",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/numbers-calculus": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/probability",
+            "elkhalil/numbers-calculus",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/complex-numbers",
+            "elkhalil/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/numbers-calculus",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/resume",
+            "moktasabat/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "moktasabat/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/bac-blanc": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/foreign-bac",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/foreign-bac": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/part-2",
+            "preparation/bac-blanc",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/bac-blanc",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/resume",
+            "proba/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/exercises",
+            "proba/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/ideas",
+            "proba/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "moktasabat/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/resume",
+            "sequences/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/exercises",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "elkhalil/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/exp-log": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/dawal/primitive",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/numerical": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/dawal/exp-log",
+            "merniz/dawal/numerical",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/primitive": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/sequences",
+            "merniz/dawal/primitive",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/numbers-calculus": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/probability",
+            "elkhalil/numbers-calculus",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/complex-numbers",
+            "elkhalil/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/numbers-calculus",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
+    },
+    "math-sci": {
+      "path": "/resources/{stream}/math/{slug}",
+      "heading": "أكمل مراجعتك للرياضيات — {shuba}",
+      "streams": [
+        "sci"
+      ],
+      "catalog": {
+        "dawal/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الدوال",
+          "desc": "ملخصات وحدة الدوال",
+          "cta": "افتح الملخصات"
+        },
+        "dawal/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الدوال",
+          "desc": "أفكار الوحدة في الدوال",
+          "cta": "افتح الأفكار"
+        },
+        "dawal/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الدوال",
+          "desc": "تمارين للتدرّب على الدوال",
+          "cta": "افتح التمارين"
+        },
+        "sequences/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات المتتاليات",
+          "desc": "ملخصات وحدة المتتاليات",
+          "cta": "افتح الملخصات"
+        },
+        "sequences/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المتتاليات",
+          "desc": "تمارين للتدرّب على المتتاليات",
+          "cta": "افتح التمارين"
+        },
+        "proba/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الاحتمالات",
+          "desc": "ملخصات وحدة الاحتمالات",
+          "cta": "افتح الملخصات"
+        },
+        "proba/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الاحتمالات",
+          "desc": "أفكار الوحدة في الاحتمالات",
+          "cta": "افتح الأفكار"
+        },
+        "proba/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الاحتمالات",
+          "desc": "تمارين للتدرّب على الاحتمالات",
+          "cta": "افتح التمارين"
+        },
+        "complex/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الأعداد المركبة",
+          "desc": "ملخصات وحدة الأعداد المركبة",
+          "cta": "افتح الملخصات"
+        },
+        "complex/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الأعداد المركبة",
+          "desc": "أفكار الوحدة في الأعداد المركبة",
+          "cta": "افتح الأفكار"
+        },
+        "complex/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الأعداد المركبة",
+          "desc": "تمارين للتدرّب على الأعداد المركبة",
+          "cta": "افتح التمارين"
+        },
+        "moktasabat/resume": {
+          "icon": "fa-book-open",
+          "title": "ملخص المكتسبات القبلية",
+          "desc": "المكتسبات التي تحتاجها قبل المراجعة",
+          "cta": "افتح الملخص"
+        },
+        "moktasabat/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المكتسبات القبلية",
+          "desc": "تمارين على المكتسبات القبلية",
+          "cta": "افتح التمارين"
+        },
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الرياضيات",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "preparation/part-1": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الأول — مواضيع تحضيرية",
+          "desc": "اختبارات ومواضيع الفصل الأول مع الحل",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/part-2": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الثاني — مواضيع تحضيرية",
+          "desc": "مواضيع الفصل الثاني",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/bac-blanc": {
+          "icon": "fa-file-signature",
+          "title": "البكالوريا التجريبية — مواضيع تحضيرية",
+          "desc": "مواضيع البكالوريا التجريبية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/foreign-bac": {
+          "icon": "fa-file-signature",
+          "title": "بكالوريات أجنبية — مواضيع تحضيرية",
+          "desc": "مواضيع بكالوريات أجنبية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية وأجنبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "elkhalil/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الأعداد المركبة",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/exponential": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الدوال الأسية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/graphical-analysis": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — المناقشة البيانية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/logarithmic": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الدوال اللوغاريتمية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الاحتمالات",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — المتتاليات",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "merniz/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الأعداد المركبة",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/exponential": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال الأسية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/logarithmic": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال اللوغاريتمية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/numerical": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال العددية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/primitive": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال الأصلية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الاحتمالات",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — المتتاليات",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الأعداد المركبة",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/exp-log": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال الأسية واللوغاريتمية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/numerical": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال العددية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/primitive": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال الأصلية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الاحتمالات",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — المتتاليات",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        }
+      },
+      "pages": {
+        "complex/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "complex/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "complex/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/exercises",
+            "complex/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "complex/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/ideas",
+            "complex/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/ideas",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "merniz/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/exponential": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/dawal/logarithmic",
+            "merniz/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/graphical-analysis": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/sequences",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/logarithmic": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/dawal/graphical-analysis",
+            "merniz/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/complex-numbers",
+            "merniz/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/probability",
+            "merniz/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "elkhalil/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/exponential": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/logarithmic",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/logarithmic": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/primitive",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/numerical": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/exponential",
+            "wahiba/dawal/numerical",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/primitive": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/sequences",
+            "wahiba/dawal/primitive",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/complex-numbers",
+            "elkhalil/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/probability",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/resume",
+            "moktasabat/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "moktasabat/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/bac-blanc": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/foreign-bac",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/foreign-bac": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/part-2",
+            "preparation/bac-blanc",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/bac-blanc",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/resume",
+            "proba/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/exercises",
+            "proba/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/ideas",
+            "proba/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "moktasabat/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/resume",
+            "sequences/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/exercises",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "elkhalil/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/exp-log": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/dawal/primitive",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/numerical": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/dawal/exp-log",
+            "merniz/dawal/numerical",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/primitive": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/sequences",
+            "merniz/dawal/primitive",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/complex-numbers",
+            "elkhalil/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/probability",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
+    },
+    "math-tech": {
+      "path": "/resources/{stream}/math/{slug}",
+      "heading": "أكمل مراجعتك للرياضيات — {shuba}",
+      "streams": [
+        "tech"
+      ],
+      "catalog": {
+        "dawal/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الدوال",
+          "desc": "ملخصات وحدة الدوال",
+          "cta": "افتح الملخصات"
+        },
+        "dawal/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الدوال",
+          "desc": "أفكار الوحدة في الدوال",
+          "cta": "افتح الأفكار"
+        },
+        "dawal/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الدوال",
+          "desc": "تمارين للتدرّب على الدوال",
+          "cta": "افتح التمارين"
+        },
+        "sequences/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات المتتاليات",
+          "desc": "ملخصات وحدة المتتاليات",
+          "cta": "افتح الملخصات"
+        },
+        "sequences/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المتتاليات",
+          "desc": "تمارين للتدرّب على المتتاليات",
+          "cta": "افتح التمارين"
+        },
+        "algebra/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الأعداد والحساب",
+          "desc": "ملخصات وحدة الأعداد والحساب",
+          "cta": "افتح الملخصات"
+        },
+        "algebra/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الأعداد والحساب",
+          "desc": "أفكار الوحدة في الأعداد والحساب",
+          "cta": "افتح الأفكار"
+        },
+        "algebra/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الأعداد والحساب",
+          "desc": "تمارين للتدرّب على الأعداد والحساب",
+          "cta": "افتح التمارين"
+        },
+        "proba/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الاحتمالات",
+          "desc": "ملخصات وحدة الاحتمالات",
+          "cta": "افتح الملخصات"
+        },
+        "proba/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الاحتمالات",
+          "desc": "أفكار الوحدة في الاحتمالات",
+          "cta": "افتح الأفكار"
+        },
+        "proba/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الاحتمالات",
+          "desc": "تمارين للتدرّب على الاحتمالات",
+          "cta": "افتح التمارين"
+        },
+        "complex/resume": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الأعداد المركبة",
+          "desc": "ملخصات وحدة الأعداد المركبة",
+          "cta": "افتح الملخصات"
+        },
+        "complex/ideas": {
+          "icon": "fa-lightbulb",
+          "title": "أفكار وحدة الأعداد المركبة",
+          "desc": "أفكار الوحدة في الأعداد المركبة",
+          "cta": "افتح الأفكار"
+        },
+        "complex/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين الأعداد المركبة",
+          "desc": "تمارين للتدرّب على الأعداد المركبة",
+          "cta": "افتح التمارين"
+        },
+        "moktasabat/resume": {
+          "icon": "fa-book-open",
+          "title": "ملخص المكتسبات القبلية",
+          "desc": "المكتسبات التي تحتاجها قبل المراجعة",
+          "cta": "افتح الملخص"
+        },
+        "moktasabat/exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل تمارين المكتسبات القبلية",
+          "desc": "تمارين على المكتسبات القبلية",
+          "cta": "افتح التمارين"
+        },
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الرياضيات",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "preparation/part-1": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الأول — مواضيع تحضيرية",
+          "desc": "اختبارات ومواضيع الفصل الأول مع الحل",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/part-2": {
+          "icon": "fa-file-signature",
+          "title": "الفصل الثاني — مواضيع تحضيرية",
+          "desc": "مواضيع الفصل الثاني",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/bac-blanc": {
+          "icon": "fa-file-signature",
+          "title": "البكالوريا التجريبية — مواضيع تحضيرية",
+          "desc": "مواضيع البكالوريا التجريبية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/foreign-bac": {
+          "icon": "fa-file-signature",
+          "title": "بكالوريات أجنبية — مواضيع تحضيرية",
+          "desc": "مواضيع بكالوريات أجنبية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية وأجنبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "elkhalil/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الأعداد المركبة",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/exponential": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الدوال الأسية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/graphical-analysis": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — المناقشة البيانية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/dawal/logarithmic": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الدوال اللوغاريتمية",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/numbers-calculus": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الأعداد والحساب",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — الاحتمالات",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "elkhalil/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ الخليل — المتتاليات",
+          "desc": "مجلة الأستاذ الخليل",
+          "cta": "افتح المجلة"
+        },
+        "merniz/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الأعداد المركبة",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/exponential": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال الأسية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/logarithmic": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال اللوغاريتمية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/numerical": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال العددية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/dawal/primitive": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الدوال الأصلية",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/numbers-calculus": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الأعداد والحساب",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — الاحتمالات",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "merniz/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذ مرنيز — المتتاليات",
+          "desc": "مجلة الأستاذ مرنيز",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/complex-numbers": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الأعداد المركبة",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/exp-log": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال الأسية واللوغاريتمية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/numerical": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال العددية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/dawal/primitive": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الدوال الأصلية",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/numbers-calculus": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الأعداد والحساب",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/probability": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — الاحتمالات",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        },
+        "wahiba/sequences": {
+          "icon": "fa-user-graduate",
+          "title": "مجلة الأستاذة وهيبة — المتتاليات",
+          "desc": "مجلة الأستاذة وهيبة",
+          "cta": "افتح المجلة"
+        }
+      },
+      "pages": {
+        "algebra/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/resume",
+            "algebra/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "algebra/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/exercises",
+            "algebra/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "algebra/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/ideas",
+            "algebra/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "complex/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "complex/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "complex/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/exercises",
+            "complex/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "complex/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/ideas",
+            "complex/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "dawal/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/ideas",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "merniz/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/exponential": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/dawal/logarithmic",
+            "merniz/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/graphical-analysis": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/sequences",
+            "dawal/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/dawal/logarithmic": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/dawal/graphical-analysis",
+            "merniz/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/numbers-calculus": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/probability",
+            "merniz/numbers-calculus",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/complex-numbers",
+            "merniz/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "elkhalil/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "elkhalil/numbers-calculus",
+            "merniz/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "elkhalil/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/exponential": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/logarithmic",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/logarithmic": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/primitive",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/numerical": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/dawal/exponential",
+            "wahiba/dawal/numerical",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/dawal/primitive": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/sequences",
+            "wahiba/dawal/primitive",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/numbers-calculus": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/probability",
+            "elkhalil/numbers-calculus",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/complex-numbers",
+            "elkhalil/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "merniz/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "merniz/numbers-calculus",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "dawal/resume",
+            "moktasabat/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "moktasabat/exercises",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/bac-blanc": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/foreign-bac",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/foreign-bac": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/part-2",
+            "preparation/bac-blanc",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/part-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/bac-blanc",
+            "preparation/part-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "complex/resume",
+            "proba/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/ideas": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/exercises",
+            "proba/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "proba/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "proba/ideas",
+            "proba/exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "moktasabat/resume",
+            "dawal/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "algebra/resume",
+            "sequences/resume",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "sequences/resume": {
+          "badge": "التالي",
+          "recommend": [
+            "sequences/exercises",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/complex-numbers": {
+          "badge": "مقترح",
+          "recommend": [
+            "preparation",
+            "elkhalil/complex-numbers",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/exp-log": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/dawal/primitive",
+            "elkhalil/dawal/exponential",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/numerical": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/dawal/exp-log",
+            "merniz/dawal/numerical",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/dawal/primitive": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/sequences",
+            "merniz/dawal/primitive",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/numbers-calculus": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/probability",
+            "elkhalil/numbers-calculus",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/probability": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/complex-numbers",
+            "elkhalil/probability",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "wahiba/sequences": {
+          "badge": "مقترح",
+          "recommend": [
+            "wahiba/numbers-calculus",
+            "elkhalil/sequences",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
     }
   },
   "shuba": {
