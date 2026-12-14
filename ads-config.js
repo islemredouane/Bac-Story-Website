@@ -52,7 +52,7 @@ window.BAC_ADS = {
       name:         'دورات المراجعة المكثفة في عطلة الشتاء',
       subject:      'أساتذة ومراكز الدعم',
       specialty:    null,
-      stat:         { value: '17 ديسمبر – 3 جانفي', label: 'عطلة الشتاء' },
+      stat:         { value: '17\u00a0ديسمبر –\u00a03\u00a0جانفي', label: 'عطلة الشتاء' },
       pitch:        'عطلة الشتاء هي أطول فرصة مراجعة قبل الفصل الثاني. كن أول خيار أمام تلاميذ البكالوريا الباحثين عن أستاذ أو دورة.',
       ctaText:      'احجز إعلانك',
       ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-winter-courses',

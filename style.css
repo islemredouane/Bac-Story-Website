@@ -7056,14 +7056,19 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 /* ================================================================
-   INLINE AD CARDS v2: glass + proof rail (standard) and photo card (rich).
+   INLINE AD CARDS v2: gradient card + white proof panel (standard) and photo card (rich).
    Layout follows the card's CONTAINER width (container queries), not the viewport.
    Standard: row from 621px, stacked below (rail becomes a top banner).
    Rich: row from 901px, stacked below.
    ================================================================ */
 
 .ad-card-wrap {
-    margin: 1.5rem 0 2rem;
+    --adc-ink: #1a3a8f;
+    --adc-brand: #2c5cc5;
+    --adc-text-2: #51607f;
+    --adc-line: #dbe5f7;
+    --adc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    margin: 24px 0 32px;
     direction: rtl;
     container-type: inline-size;
     container-name: adc;
@@ -7071,7 +7076,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 @media (max-width: 768px) {
     .ad-card-wrap {
-        margin-top: 0.4rem;
+        margin-top: 8px;
     }
 }
 
@@ -7080,76 +7085,47 @@ body.pdf-body-lock [id="footer-placeholder"] {
     display: flex;
     align-items: stretch;
     overflow: hidden;
-    border-radius: 22px;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(247, 249, 254, 0.8));
-    -webkit-backdrop-filter: blur(14px) saturate(140%);
-    backdrop-filter: blur(14px) saturate(140%);
-    border: 1px solid rgba(255, 255, 255, 0.9);
-    box-shadow: 0 14px 40px rgba(44, 92, 195, 0.12), inset 0 1px 0 #fff;
-    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s ease;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
+    box-shadow: 0 8px 24px rgba(16, 24, 40, 0.16);
 }
 
-.ad-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    padding: 1px;
-    pointer-events: none;
-    background: linear-gradient(135deg, rgba(44, 92, 197, 0.38), rgba(79, 127, 255, 0.08) 45%, rgba(255, 107, 53, 0.3));
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-}
-
-.ad-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 20px 48px rgba(44, 92, 195, 0.18), inset 0 1px 0 #fff;
-}
-
-/* Proof rail: icon + one persuasive figure (or the advertiser logo) */
+/* Proof panel: icon + one persuasive figure (or the advertiser logo) */
 .ad-card-rail {
-    position: relative;
-    flex: 0 0 132px;
+    flex: 0 0 136px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.3rem;
-    padding: 1rem 0.7rem;
+    gap: 4px;
+    padding: 16px 12px;
+    margin: 12px 12px 12px 0;
+    border-radius: 10px;
     text-align: center;
-    color: #fff;
-    background: linear-gradient(160deg, #1a3a8f 0%, #2c5cc5 60%, #3d6ee0 100%);
-}
-
-.ad-card-rail::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle at 20% 0%, rgba(255, 255, 255, 0.22), transparent 60%);
-    pointer-events: none;
+    color: var(--adc-ink);
+    background: #fff;
 }
 
 .ad-card-rail > i {
-    font-size: 1.3rem;
-    opacity: 0.92;
+    font-size: 1.25rem;
+    color: var(--adc-brand);
 }
 
 .ad-card-rail b {
     font-family: 'Tajawal', sans-serif;
-    font-size: 1.7rem;
-    font-weight: 900;
-    line-height: 1.05;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
     font-variant-numeric: tabular-nums;
     unicode-bidi: isolate;
 }
 
 .ad-card-rail small {
     font-family: 'Tajawal', sans-serif;
-    font-size: 0.72rem;
-    font-weight: 700;
-    line-height: 1.35;
-    opacity: 0.88;
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--adc-text-2);
 }
 
 .ad-card.no-stat .ad-card-rail {
@@ -7157,21 +7133,19 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 .ad-card.no-stat .ad-card-rail > i {
-    font-size: 1.6rem;
+    font-size: 1.5rem;
 }
 
 .ad-card-logo-tile {
-    position: relative;
-    z-index: 1;
     width: 64px;
     height: 64px;
-    border-radius: 18px;
+    border-radius: 12px;
     overflow: hidden;
     background: #fff;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 0 0 1px var(--adc-line);
 }
 
 .ad-card-logo-img {
@@ -7186,19 +7160,18 @@ body.pdf-body-lock [id="footer-placeholder"] {
     min-width: 0;
     display: flex;
     align-items: center;
-    gap: 1.2rem;
-    padding: 1.45rem 1.5rem 1.25rem;
+    gap: 20px;
+    padding: 24px;
 }
 
 .ad-card-sponsor {
     position: absolute;
-    top: 0.55rem;
-    left: 0.85rem;
+    top: 8px;
+    left: 16px;
     font-family: 'Tajawal', sans-serif;
-    font-size: 0.62rem;
-    font-weight: 800;
-    color: #94a3b8;
-    letter-spacing: 0.2px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.8);
 }
 
 .ad-card-body {
@@ -7208,38 +7181,37 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 .ad-card-name {
     font-family: 'Tajawal', sans-serif;
-    font-size: 1.08rem;
-    font-weight: 900;
-    line-height: 1.35;
-    color: #1a3a8f;
-    margin: 0 0 0.4rem;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #fff;
+    margin: 0 0 8px;
     text-wrap: balance;
 }
 
 .ad-card-meta {
     display: flex;
-    gap: 0.4rem;
+    gap: 8px;
     flex-wrap: wrap;
-    margin-bottom: 0.5rem;
+    margin-bottom: 8px;
 }
 
 .ad-card-subject,
 .ad-card-specialty {
     font-family: 'Tajawal', sans-serif;
-    font-size: 0.72rem;
-    font-weight: 800;
-    color: #2c5cc5;
-    background: rgba(44, 92, 197, 0.09);
-    border: 1px solid rgba(44, 92, 197, 0.18);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--adc-brand);
+    background: #fff;
     border-radius: 999px;
-    padding: 2px 10px;
+    padding: 2px 12px;
 }
 
 .ad-card-pitch {
     font-family: 'Tajawal', sans-serif;
-    font-size: 0.88rem;
+    font-size: 0.9375rem;
     line-height: 1.7;
-    color: #475569;
+    color: #e4ecfb;
     margin: 0;
     max-width: 70ch;
     text-wrap: pretty;
@@ -7248,7 +7220,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 .ad-card-actions {
     display: flex;
     align-items: center;
-    gap: 0.55rem;
+    gap: 8px;
     flex-shrink: 0;
 }
 
@@ -7256,20 +7228,19 @@ body.pdf-body-lock [id="footer-placeholder"] {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.55rem;
+    gap: 8px;
     min-height: 44px;
-    padding: 0.65rem 1.25rem;
+    padding: 12px 24px;
     border-radius: 999px;
-    background: linear-gradient(135deg, #ff6b35, #e8420e);
+    background: #ff6b35;
     color: #fff;
     font-family: 'Tajawal', sans-serif;
-    font-size: 0.9rem;
-    font-weight: 800;
+    font-size: 0.9375rem;
+    font-weight: 700;
     text-decoration: none;
     white-space: nowrap;
     flex-shrink: 0;
-    box-shadow: 0 8px 20px rgba(255, 107, 53, 0.35);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transition: background-color 0.15s var(--adc-ease), transform 0.15s var(--adc-ease);
 }
 
 .ad-card-cta i {
@@ -7277,11 +7248,20 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 .ad-card-cta:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 26px rgba(255, 107, 53, 0.45);
+    background: #e8420e;
     color: #fff;
     text-decoration: none;
 }
+
+.ad-card-cta:active {
+    transform: scale(0.98);
+}
+
+.ad-card-cta:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
 
 .ad-card-cta-secondary {
     display: inline-flex;
@@ -7318,10 +7298,11 @@ body.pdf-body-lock [id="footer-placeholder"] {
     box-shadow: 0 6px 16px rgba(193, 53, 132, 0.18);
 }
 
-/* Compact (container <= 620px): stacked, rail becomes a top banner, button full width */
+/* Compact (container <= 620px): stacked, panel becomes a top banner, button full width */
 @container adc (max-width: 620px) {
     .ad-card {
         flex-direction: column;
+        padding-top: 24px;
     }
 
     .ad-card-rail,
@@ -7329,48 +7310,41 @@ body.pdf-body-lock [id="footer-placeholder"] {
         flex: none;
         flex-direction: row;
         justify-content: flex-start;
-        gap: 0.65rem;
-        padding: 0.7rem 1.1rem;
+        gap: 12px;
+        padding: 12px 16px;
+        margin: 0 12px;
         text-align: right;
     }
 
     .ad-card-rail > i {
-        font-size: 1.1rem;
+        font-size: 1.125rem;
     }
 
     .ad-card-rail b {
         font-size: 1.25rem;
     }
 
-    .ad-card-rail small {
-        font-size: 0.74rem;
-    }
-
     .ad-card-logo-tile {
         width: 44px;
         height: 44px;
-        border-radius: 13px;
+        border-radius: 8px;
     }
 
     .ad-card-main {
+        position: static;
         flex-direction: column;
         align-items: stretch;
-        gap: 0.9rem;
-        padding: 1.05rem 1.1rem 1.15rem;
+        gap: 16px;
+        padding: 16px;
     }
 
     .ad-card-sponsor {
-        position: static;
-        align-self: flex-start;
-        margin: -0.15rem 0 -0.35rem;
+        top: 8px;
+        left: 16px;
     }
 
     .ad-card-name {
-        font-size: 1.02rem;
-    }
-
-    .ad-card-pitch {
-        font-size: 0.86rem;
+        font-size: 1.0625rem;
     }
 
     .ad-card-actions {
@@ -7382,38 +7356,45 @@ body.pdf-body-lock [id="footer-placeholder"] {
         min-width: 0;
     }
 
-    /* no figure: drop the banner, keep a brand accent line */
+    /* no figure: drop the banner */
     .ad-card.no-stat:not(.has-logo) {
-        border-top: 4px solid #2c5cc5;
+        padding-top: 0;
     }
 
     .ad-card.no-stat:not(.has-logo) .ad-card-rail {
         display: none;
     }
+
+    .ad-card.no-stat:not(.has-logo) .ad-card-sponsor {
+        position: static;
+        align-self: flex-start;
+        margin: 0 0 -8px;
+    }
 }
 
 @container adc (max-width: 350px) {
     .ad-card {
-        border-radius: 18px;
+        border-radius: 16px;
     }
 
     .ad-card-main {
-        padding: 0.95rem 0.95rem 1.05rem;
+        padding: 16px 12px;
     }
 
     .ad-card-name {
-        font-size: 0.98rem;
+        font-size: 1rem;
     }
 
     .ad-card-pitch {
-        font-size: 0.83rem;
+        font-size: 0.875rem;
         line-height: 1.65;
     }
 
     .ad-card-rail {
-        padding: 0.6rem 0.95rem;
+        padding: 8px 12px;
     }
 }
+
 
 /* ================================================================
    RICH AD CARD (layout: 'rich-bg'): advertiser photo + HTML overlay
