@@ -274,7 +274,6 @@
         '<circle cx="75" cy="75" r="62" fill="none" stroke="#ff6b35" stroke-width="11" stroke-linecap="round" stroke-dasharray="' + circ.toFixed(2) + '" stroke-dashoffset="' + off.toFixed(2) + '" transform="rotate(-90 75 75)"/></svg>' +
         '<div class="tc-mod-num"><b id="tcModAvg">0.00</b><span>من 20</span></div></div>' +
         '<div class="tc-mod-chips"><div><b>' + r.points.toFixed(2) + '</b><span>مجموع النقاط</span></div><div><b>' + r.coefs + '</b><span>مجموع المعاملات</span></div><div><b>' + calc.items.length + '</b><span>مواد محسوبة</span></div></div>' +
-        (best ? '<div class="tc-mod-bw"><div class="up"><span>الأقوى</span><b>' + esc(best.card.name) + ' · ' + best.avg.toFixed(2) + '</b></div><div class="dn"><span>الأضعف</span><b>' + esc(worst.card.name) + ' · ' + worst.avg.toFixed(2) + '</b></div></div>' : '') +
         '<div class="tc-mod-foot">bac-story.com' + '</div>';
     }
 

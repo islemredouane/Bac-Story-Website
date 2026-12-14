@@ -156,10 +156,6 @@ a.field-card { text-decoration: none; color: inherit; }
 .tc-mod-chips div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.6rem .2rem}
 .tc-mod-chips b{display:block;font-size:1.1rem;font-weight:900;direction:ltr}
 .tc-mod-chips span{font-size:.68rem;color:rgba(255,255,255,.72);font-weight:700}
-.tc-mod-bw{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.3rem;text-align:right}
-.tc-mod-bw div{border-radius:14px;padding:.55rem .7rem;font-size:.78rem;line-height:1.5}
-.tc-mod-bw .up{background:rgba(39,174,96,.22)}.tc-mod-bw .dn{background:rgba(255,107,53,.24)}
-.tc-mod-bw span{display:block;font-size:.66rem;opacity:.8;font-weight:700}.tc-mod-bw b{font-weight:800}
 .tc-mod-foot{margin-top:.9rem;font-size:.72rem;letter-spacing:.5px;color:rgba(255,255,255,.7);font-weight:700}
 
 .tc-others{max-width:900px;margin:0 auto 2rem;padding:0 1rem;font-size:.88rem;color:#64748b;text-align:right;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}
