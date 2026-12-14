@@ -76,7 +76,7 @@
       };
     });
     var firstIn = $('tcFirst'), lastIn = $('tcLast');
-    var calc = { items: [], total: 0, res: null, rows: [] }, best = null, worst = null;
+    var calc = { items: [], total: 0, res: null, rows: [] };
 
     function activeFields(c) { return c.dev === 2 ? ['cc', 'd1', 'd2', 'ex'] : c.dev === 1 ? ['cc', 'd1', 'ex'] : ['cc', 'ex']; }
 
@@ -150,12 +150,6 @@
       }
       if (!items.length) return;
       calc = { items: items, total: total, res: trimesterAverage(items), rows: rows };
-      best = worst = null;
-      if (items.length > 1) {
-        best = items.reduce(function (a, b) { return b.avg > a.avg ? b : a; });
-        worst = items.reduce(function (a, b) { return b.avg < a.avg ? b : a; });
-        if (best.avg === worst.avg) best = worst = null;
-      }
       track();
       openShare('report');
     }

@@ -772,45 +772,6 @@ button i, a i, .btn i {
 }
 
 /* ── 5. Contribute Resources (Ocean Sky / Teal - Community & Sharing) ── */
-.gcta-card--contribute {
-    background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 48%, #0ea5e9 100%);
-    box-shadow: 0 8px 28px rgba(2, 132, 199, 0.28);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-}
-.gcta-card--contribute:hover {
-    box-shadow: 0 18px 44px rgba(2, 132, 199, 0.42) !important;
-}
-.gcta-card--contribute .gcta-icon-circle {
-    background: #ffffff;
-    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.2);
-    color: #0284c7;
-}
-.gcta-card--contribute .gcta-icon-circle i {
-    color: #0284c7;
-}
-.gcta-card--contribute .gcta-text strong {
-    color: #ffffff;
-}
-.gcta-card--contribute .gcta-text span {
-    color: rgba(255, 255, 255, 0.90);
-}
-.gcta-card--contribute .gcta-btn {
-    background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
-    color: #0284c7;
-    font-weight: 800;
-    border: 1px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 10px 24px rgba(2, 132, 199, 0.2), 0 2px 6px rgba(15, 23, 42, 0.05);
-}
-.gcta-card--contribute:hover .gcta-btn {
-    background: #ffffff;
-    color: #0369a1;
-    transform: translateY(-2px) scale(1.03);
-    box-shadow: 0 12px 28px rgba(2, 132, 199, 0.3);
-}
-.gcta-card--contribute:hover .gcta-btn i.fa-arrow-left {
-    transform: translateX(-4px);
-}
-
 /* ── Simulator card (Deep Brand Navy: BAC STORY identity, distinct from the sapphire notebook card) ── */
 .gcta-card--simulation {
     background: linear-gradient(135deg, #0f2060 0%, #1a3a8f 50%, #2c5cc5 100%);
@@ -894,57 +855,10 @@ button i, a i, .btn i {
 }
 
 /* ── Legacy Card Styles (Preserved for compatibility) ── */
-.gcta-card--moktasabat {
-    background: linear-gradient(135deg, #ff6b35 0%, #ea580c 100%);
-    box-shadow: 0 8px 28px rgba(234, 88, 12, 0.28);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-}
-.gcta-card--plans {
-    background: linear-gradient(135deg, #7c3a00 0%, #c4600a 45%, #ff6b35 100%);
-    box-shadow: 0 8px 28px rgba(196, 96, 10, 0.17);
-}
-.gcta-card--resources {
-    background: linear-gradient(135deg, #0f2060 0%, #1a3a8f 45%, #2c5cc5 100%);
-    box-shadow: 0 8px 28px rgba(26, 58, 143, 0.17);
-}
 .gcta-card--oqba {
     background: linear-gradient(135deg, #1e1b4b 0%, #312e81 45%, #4f46e5 100%);
     box-shadow: 0 8px 28px rgba(79, 70, 229, 0.15);
 }
-.gcta-card--news {
-    background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 45%, #2aabee 100%);
-    box-shadow: 0 8px 28px rgba(2, 132, 199, 0.22);
-}
-.gcta-card--feedback {
-    background:
-        linear-gradient(120deg, #7a4f00 0%, #b8860b 30%, #d4a017 55%, #c8920e 75%, #8b6200 100%);
-    box-shadow:
-        0 2px 0 rgba(255,255,255,0.12) inset,
-        0 -1px 0 rgba(0,0,0,0.25) inset,
-        0 10px 36px rgba(180, 130, 0, 0.4),
-        0 2px 8px rgba(0, 0, 0, 0.25);
-    border: 1px solid rgba(255, 220, 80, 0.35);
-}
-.gcta-card--feedback::before {
-    background:
-        radial-gradient(ellipse at 70% 0%, rgba(255, 240, 140, 0.28) 0%, transparent 60%),
-        linear-gradient(180deg, rgba(255,255,255,0.08) 0%, transparent 50%);
-}
-.gcta-card--feedback:hover {
-    box-shadow:
-        0 2px 0 rgba(255,255,255,0.14) inset,
-        0 -1px 0 rgba(0,0,0,0.25) inset,
-        0 18px 48px rgba(180, 130, 0, 0.5),
-        0 4px 12px rgba(0, 0, 0, 0.28) !important;
-    transform: translateY(-3px) !important;
-}
-.gcta-card--feedback .gcta-icon-circle {
-    background: rgba(0, 0, 0, 0.18);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(255,220,80,0.3);
-    color: #fff3b0;
-}
-.gcta-card--feedback .gcta-icon-circle i { color: #fff3b0; }
-
 .gcta-icon-circle {
     width: 52px;
     height: 52px;
@@ -1204,14 +1118,6 @@ body {
     width: 100%;
     z-index: 1000;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.navbar::before {
-    display: none;
-}
-
-.navbar::after {
-    display: none;
 }
 
 .navbar .container {
@@ -1714,14 +1620,6 @@ body.search-active .mobile-bottom-bar,
         box-shadow: -5px 0 30px rgba(0, 0, 0, 0.12);
         border-radius: 0;
         gap: 0.5rem;
-    }
-
-    .nav-links::before {
-        display: none;
-    }
-
-    .nav-links::after {
-        display: none;
     }
 
     .menu-close {
@@ -2423,7 +2321,7 @@ body:has(> #page-loader:not(.loader-hiding)) .hp-wall-skel-card {
     justify-content: center;
     align-items: center;
     gap: 0.85rem;
-    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
+    background: linear-gradient(135deg, #1a3a8f 0%, #2660d8 60%, #4a82f5 100%);
     color: white;
     font-family: 'Tajawal', sans-serif;
     padding: 1.8rem 1rem;
@@ -2439,7 +2337,7 @@ body:has(> #page-loader:not(.loader-hiding)) .hp-wall-skel-card {
     position: relative;
     overflow: hidden;
     z-index: 1;
-    box-shadow: 0 8px 24px rgba(26, 58, 143, 0.18);
+    box-shadow: 0 12px 30px rgba(38, 96, 216, 0.28);
 }
 
 /* badge-wrapped buttons (.btn-container > div > .main-btn) sit one flex level deeper,
@@ -2483,8 +2381,8 @@ body:has(> #page-loader:not(.loader-hiding)) .hp-wall-skel-card {
     width: 52px;
     height: 52px;
     border-radius: 14px;
-    background: rgba(255, 255, 255, 0.18);
-    border: 1.5px solid rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.16);
+    border: 0;
     color: white;
     display: flex;
     align-items: center;
@@ -2493,7 +2391,6 @@ body:has(> #page-loader:not(.loader-hiding)) .hp-wall-skel-card {
     position: relative;
     z-index: 1;
     transition: transform 0.3s ease, background 0.3s ease;
-    backdrop-filter: blur(4px);
     margin-bottom: 0;
     flex-shrink: 0;
 }
@@ -2510,22 +2407,9 @@ i > .fi {
     background-position: center;
 }
 
-.main-btn::before {
-    content: '';
-    position: absolute;
-    top: -40px;
-    right: -40px;
-    width: 120px;
-    height: 120px;
-    background: rgba(255, 255, 255, 0.08);
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: 0;
-}
-
 .main-btn:hover {
     transform: translateY(-5px);
-    box-shadow: 0 16px 40px rgba(26, 58, 143, 0.27);
+    box-shadow: 0 16px 36px rgba(38, 96, 216, 0.36);
 }
 
 .main-btn:hover i,
@@ -3280,14 +3164,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
     overflow: hidden;
 }
 
-.compact-timer::before {
-    display: none;
-}
-
-.compact-timer::after {
-    display: none;
-}
-
 .compact-timer p {
     font-size: 1.4rem;
     color: white;
@@ -3533,10 +3409,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
     background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 70%);
     filter: blur(30px);
     pointer-events: none;
-}
-
-.share-card__hero::after {
-    display: none;
 }
 
 /* White icon circle — same DNA as gcta-icon-circle */
@@ -3853,10 +3725,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
     background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 70%);
     filter: blur(30px);
     pointer-events: none;
-}
-
-.calculator-header::after {
-    display: none;
 }
 
 .calculator-header h2,
@@ -4246,14 +4114,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
     overflow: hidden;
 }
 
-.result-section::before {
-    display: none;
-}
-
-.result-section::after {
-    display: none;
-}
-
 .result-section.visible {
     display: block;
     animation: resultReveal 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
@@ -4285,6 +4145,10 @@ body.pdf-body-lock [id="footer-placeholder"] {
     z-index: 1;
     text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
     font-family: 'Tajawal', sans-serif;
+}
+
+.result-note {
+    color: rgba(255, 255, 255, 0.85);
 }
 
 .result-label {
@@ -4361,96 +4225,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
     border-color: #2c5cc5;
     box-shadow: 0 0 0 3px rgba(44, 92, 197, 0.07);
     background: #ffffff;
-}
-
-/* ═══════════════════════════════════════════════════════
-   REVEAL PICKER (inside result-section)
-═══════════════════════════════════════════════════════ */
-.reveal-picker {
-    margin-top: 2rem;
-    position: relative;
-    z-index: 1;
-}
-
-.reveal-picker-label {
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 0.95rem;
-    font-weight: 700;
-    margin-bottom: 0.9rem;
-    letter-spacing: 0.3px;
-}
-
-.reveal-picker-cards {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.85rem;
-}
-
-@media (max-width: 500px) {
-    .reveal-picker-cards {
-        grid-template-columns: 1fr;
-    }
-}
-
-.reveal-pick-card {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    background: rgba(255, 255, 255, 0.13);
-    border: 1.5px solid rgba(255, 255, 255, 0.25);
-    border-radius: 14px;
-    padding: 1rem 1.1rem;
-    cursor: pointer;
-    transition: background 0.22s, transform 0.18s, border-color 0.22s;
-    text-align: right;
-    backdrop-filter: blur(6px);
-}
-
-.reveal-pick-card:hover {
-    background: rgba(255, 255, 255, 0.22);
-    border-color: rgba(255, 213, 79, 0.6);
-    transform: translateY(-3px);
-}
-
-.reveal-pick-card:active {
-    transform: translateY(0);
-}
-
-.rpc-icon {
-    font-size: 1.7rem;
-    flex-shrink: 0;
-    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.2));
-}
-
-.rpc-content {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-}
-
-.rpc-title {
-    font-size: 0.92rem;
-    font-weight: 800;
-    color: #fff;
-    line-height: 1.2;
-}
-
-.rpc-desc {
-    font-size: 0.75rem;
-    color: rgba(255, 255, 255, 0.65);
-    line-height: 1.3;
-}
-
-.rpc-arrow {
-    color: rgba(255, 213, 79, 0.8);
-    font-size: 0.85rem;
-    flex-shrink: 0;
-    transition: transform 0.2s;
-}
-
-.reveal-pick-card:hover .rpc-arrow {
-    transform: translateX(-4px);
 }
 
 /* ═══════════════════════════════════════════════════════
@@ -5783,10 +5557,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
     min-width: 200px;
     position: relative;
     overflow: hidden;
-}
-
-.about-founder-left::before {
-    display: none;
 }
 
 .about-founder-avatar {
@@ -9020,10 +8790,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
     pointer-events: none;
 }
 
-.uni-hero::after {
-    display: none;
-}
-
 .uni-hero h2 {
     font-size: clamp(1.6rem, 4.5vw, 2.3rem);
     font-weight: 900;
@@ -10232,14 +9998,12 @@ a.spec-detail-btn {
 
 /* Floating tooltip for scroll-top and share buttons */
 .scroll-top-btn,
-.uni-share-btn,
-.mobile-bottom-bar .bottom-nav-add {
+.uni-share-btn {
     overflow: visible;
 }
 
 .scroll-top-btn::after,
-.uni-share-btn::after,
-.mobile-bottom-bar .bottom-nav-add::after {
+.uni-share-btn::after {
     content: attr(data-tooltip);
     position: absolute;
     left: calc(100% + 12px);
@@ -10262,8 +10026,7 @@ a.spec-detail-btn {
 }
 
 .scroll-top-btn::before,
-.uni-share-btn::before,
-.mobile-bottom-bar .bottom-nav-add::before {
+.uni-share-btn::before {
     content: '';
     position: absolute;
     left: calc(100% + 6px);
@@ -10281,22 +10044,16 @@ a.spec-detail-btn {
 }
 
 .scroll-top-btn:hover::after,
-.uni-share-btn:hover::after,
-.mobile-bottom-bar .bottom-nav-add:hover::after,
-.mobile-bottom-bar .bottom-nav-add:focus-visible::after {
+.uni-share-btn:hover::after {
     opacity: 1;
     transform: translateY(-50%) translateX(0);
 }
 
 .scroll-top-btn:hover::before,
-.uni-share-btn:hover::before,
-.mobile-bottom-bar .bottom-nav-add:hover::before,
-.mobile-bottom-bar .bottom-nav-add:focus-visible::before {
+.uni-share-btn:hover::before {
     opacity: 1;
     transform: translateY(-50%) translateX(0);
 }
-
-/* The + sits in the bottom bar, so its tooltip opens ABOVE it (colours/shape come from the shared rules above) */
 
 .uni-share-btn {
     position: fixed;
@@ -11469,12 +11226,6 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
     align-items: center;
     text-align: center;
 }
-.fb-rating-card::before {
-    display: none;
-}
-.fb-rating-card::after {
-    display: none;
-}
 .fb-avg-num {
     font-size: 3.6rem;
     font-weight: 900;
@@ -11696,10 +11447,6 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
     background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 70%);
     filter: blur(30px);
     pointer-events: none;
-}
-
-.moktasabat-guide-card::after {
-    display: none;
 }
 
 .moktasabat-guide-card > * {

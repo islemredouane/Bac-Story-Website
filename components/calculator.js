@@ -122,7 +122,6 @@ function selectField(field) {
     }
     document.querySelector('.calculator-header h2').textContent = `حساب معدل البكالوريا - ${getFieldName(field)}`;
     document.querySelector('.calculator-header p').textContent = 'أدخل علاماتك';
-    document.getElementById('resultSection').style.display = 'none';
     localStorage.setItem('calculatorState', field + 'Subjects');
 }
 
@@ -130,7 +129,6 @@ function calculateAverage(field) {
     let totalScore = 0;
     let totalCoefficient = 0;
     let hasError = false;
-    let subjectCount = 0;
     let firstErrorInput = null;
 
     const fieldCoefficients = coefficients[field];
@@ -181,7 +179,6 @@ function calculateAverage(field) {
         } else {
             totalScore += value * coefficient;
             totalCoefficient += coefficient;
-            subjectCount++;
         }
     }
 
@@ -197,24 +194,12 @@ function calculateAverage(field) {
 
     const average = totalScore / totalCoefficient;
 
-    const avgEl = document.getElementById('calculatedAverage');
-    if (avgEl) avgEl.textContent = average.toFixed(2);
-    const tpEl = document.getElementById('totalPoints');
-    if (tpEl) tpEl.textContent = totalScore.toFixed(2);
-    const tcEl = document.getElementById('totalCoeffs');
-    if (tcEl) tcEl.textContent = totalCoefficient;
-    const scEl = document.getElementById('subjectCount');
-    if (scEl) scEl.textContent = subjectCount;
-
     // Store reveal data
     bsRevealData.firstName = (document.getElementById('calcFirstName') || {}).value?.trim() || '';
     bsRevealData.lastName  = (document.getElementById('calcLastName')  || {}).value?.trim() || '';
     bsRevealData.average   = average;
     bsRevealData.mention   = bsGetMention(average);
     bsRevealData.specialty = getFieldName(field);
-
-    const rsEl = document.getElementById('resultSection');
-    if (rsEl) rsEl.style.display = 'none';
 
     showReveal();
 
@@ -405,8 +390,6 @@ function _buildGazetteContent() {
 }
 
 /* keep old names as aliases for any external calls */
-function showOEBReveal() { showReveal(); }
-function showGazetteReveal() { showReveal(); bsSwitchTab('gazette'); }
 
 /* ── CAPTURE HELPER ──────────────────────────── */
 async function _bsCapture(elementId) {
@@ -585,15 +568,6 @@ function resetForm() {
     const lnInput = document.getElementById('calcLastName');
     if (lnInput) lnInput.value = '';
 
-    document.getElementById('resultSection').style.display = 'none';
-    const avgEl = document.getElementById('calculatedAverage');
-    if (avgEl) avgEl.textContent = '0.00';
-    const tpEl = document.getElementById('totalPoints');
-    if (tpEl) tpEl.textContent = '0';
-    const tcEl = document.getElementById('totalCoeffs');
-    if (tcEl) tcEl.textContent = '0';
-    const scEl = document.getElementById('subjectCount');
-    if (scEl) scEl.textContent = '0';
 }
 
 function initSampleData() {

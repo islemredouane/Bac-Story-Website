@@ -92,9 +92,6 @@ function showSection(id, push = true) {
             if (headerP) headerP.textContent = 'اختر شعبتك لحساب المعدل';
         }
 
-        const resultSection = document.getElementById('resultSection');
-        if (resultSection) resultSection.style.display = 'none';
-
         calculatorState = id;
         id = 'calculator';
     }

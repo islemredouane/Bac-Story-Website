@@ -58,25 +58,11 @@ a.field-card { text-decoration: none; color: inherit; }
     line-height: 1.85;
     color: rgba(255,255,255,0.9);
 }
-.calc-hero-note {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    margin: 1.1rem auto 0;
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: rgba(255,255,255,0.7);
-}
-.calc-hero-note i { color: #ff6b35; font-size: 0.8rem; }
 @media (max-width: 480px) {
     .calc-hero { padding: 2.4rem 1.4rem 2.1rem; border-radius: 22px; }
 }
 
 /* ═══ حاسبة معدل الفصل | BAC STORY ═══ */
-.tc-breadcrumb{display:flex;align-items:center;gap:.5rem;font-size:.9rem;color:#64748b;margin:1rem 0 .4rem;flex-wrap:wrap}
-.tc-breadcrumb a{color:#2c5cc5;text-decoration:none;font-weight:600}
-.tc-breadcrumb a:hover{text-decoration:underline}
-.tc-breadcrumb span{color:#94a3b8}
 
 .tc-alert{margin:1rem 0 1.4rem}
 .tc-card[hidden],.tc-field[hidden],.tc-add-dev[hidden]{display:none!important}
@@ -107,22 +93,6 @@ a.field-card { text-decoration: none; color: inherit; }
 /* error sits inside the card flow (not floating) so it never overlaps the next card */
 .tc-card .error-message{position:relative;top:auto;right:auto;left:auto;grid-column:1/-1;margin-top:.85rem;z-index:auto}
 
-/* content sections */
-.tc-section{max-width:900px;margin:0 auto 2rem;padding:0 1rem;text-align:right}
-.tc-section h2{font-size:1.35rem;font-weight:900;color:#1a3a8f;margin:0 0 .9rem}
-.tc-section p,.tc-section li{line-height:1.95;color:#334155}
-.tc-steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
-.tc-steps li{counter-increment:s;position:relative;padding:.9rem 3.2rem .9rem 1rem;background:#fff;border:1.5px solid rgba(44,92,197,.12);border-radius:14px}
-.tc-steps li::before{content:counter(s);position:absolute;right:.9rem;top:.8rem;width:1.8rem;height:1.8rem;border-radius:50%;background:linear-gradient(135deg,#1a3a8f,#3d6ee0);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.9rem}
-.tc-example{margin:1rem 0 0;padding:1rem 1.2rem;background:#eef3fc;border-radius:14px;font-weight:700;color:#1a3a8f;line-height:2}
-.tc-example bdi{direction:ltr;unicode-bidi:isolate}
-.tc-tbl-wrap{overflow-x:auto;border:1.5px solid rgba(44,92,197,.14);border-radius:14px;background:#fff}
-.tc-coef-tbl{width:100%;border-collapse:collapse;font-size:.92rem;min-width:420px}
-.tc-coef-tbl th,.tc-coef-tbl td{padding:.7rem .9rem;text-align:center;border-bottom:1px solid #eef0f8}
-.tc-coef-tbl th{background:#f4f7fe;color:#1a3a8f;font-weight:800}
-.tc-coef-tbl td:first-child,.tc-coef-tbl th:first-child{text-align:right}
-.tc-coef-tbl tfoot td{font-weight:900;color:#1a3a8f;background:#f4f7fe;border-bottom:none}
-.tc-note{font-size:.84rem;color:#64748b;margin-top:.7rem}
 /* share overlay */
 .tc-wrap{display:none;flex-direction:column;align-items:center;gap:14px;width:100%;max-width:480px;margin-top:8px}
 .tc-wrap .bs-oeb-card{animation:none}
@@ -161,18 +131,11 @@ a.field-card { text-decoration: none; color: inherit; }
 .tc-mod-chips span{font-size:.68rem;color:rgba(255,255,255,.72);font-weight:700}
 .tc-mod-foot{margin-top:.9rem;font-size:.72rem;letter-spacing:.5px;color:rgba(255,255,255,.7);font-weight:700}
 
-.tc-others{max-width:900px;margin:0 auto 2rem;padding:0 1rem;font-size:.88rem;color:#64748b;text-align:right;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}
-.tc-others a{color:#2c5cc5;font-weight:700;text-decoration:none}
-.tc-others a:hover{text-decoration:underline}
 @media (max-width:760px){.tc-grid{grid-template-columns:1fr}}
 @media (max-width:520px){
-  .tc-bw{grid-template-columns:1fr}
   .tc-fields{gap:.4rem}.tc-lbl{font-size:.68rem}
   .tc-card.subject-card{padding:1.15rem 1rem}
-  .tc-stats>div{padding:.7rem .2rem}.tc-stats b{font-size:1.1rem}
 }
-.tc-stats span{display:block;line-height:1.35;margin-top:.15rem}
-.tc-result>.btn.reset{width:fit-content;min-width:200px;margin:1.5rem auto 0!important;flex:none}
 .rec-section{padding-inline:1rem}
 .tc-faq-wrap{margin-top:3rem;width:100%;box-sizing:border-box}
 .tc-faq-head{display:flex;justify-content:center;text-align:center;margin-bottom:2rem}
