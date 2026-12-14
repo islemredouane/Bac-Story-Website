@@ -9034,9 +9034,9 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 /* ── University Hero Banner ───────────────────────────── */
 .uni-hero {
-    background: linear-gradient(135deg, var(--primary-color) 0%, var(--gradient-color) 100%);
-    border-radius: 20px;
-    padding: 2.5rem 2rem;
+    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 100%);
+    border-radius: 28px;
+    padding: 3rem 2rem 2.7rem;
     color: white;
     margin-bottom: 2rem;
     position: relative;
@@ -9050,29 +9050,22 @@ body.pdf-body-lock [id="footer-placeholder"] {
 .uni-hero::before {
     content: '';
     position: absolute;
-    top: -40%;
-    right: -10%;
-    width: 280px;
-    height: 280px;
-    background: rgba(255, 255, 255, 0.06);
-    border-radius: 50%;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(760px, 90%);
+    height: 260px;
+    background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 70%);
+    filter: blur(30px);
     pointer-events: none;
 }
 
 .uni-hero::after {
-    content: '';
-    position: absolute;
-    bottom: -35%;
-    left: -8%;
-    width: 200px;
-    height: 200px;
-    background: rgba(255, 255, 255, 0.04);
-    border-radius: 50%;
-    pointer-events: none;
+    display: none;
 }
 
 .uni-hero h2 {
-    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-size: clamp(1.6rem, 4.5vw, 2.3rem);
     font-weight: 900;
     margin-bottom: 0.85rem;
     position: relative;
@@ -9100,8 +9093,10 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 .uni-hero-chip {
-    background: rgba(255, 255, 255, 0.15);
-    border: 1.5px solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     color: white;
     padding: 0.52rem 1.2rem;
     border-radius: 50px;
@@ -10472,7 +10467,8 @@ a.spec-detail-btn {
     }
 
     .uni-hero {
-        padding: 1.8rem 1.3rem;
+        padding: 2.4rem 1.4rem 2.1rem;
+        border-radius: 22px;
     }
 
     .uni-hero h2 {
