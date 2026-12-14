@@ -17,14 +17,14 @@ window.BAC_ADS = {
   // Rotates every 6 s. Set active: false to pause without deleting.
   strip: [
     {
-      id:           'strip-sample-1',
+      id:           'strip-winter',
       active:       true,
       sponsorLabel: 'إعلان مموّل',
       emoji:        '📚',
-      headline:     'عندك خِدمة موجّهة لتلاميذ البكالوريا؟',
-      subline:      'أكثر من 35 ألف زائر يزورون المنصة أسبوعياً واختبارات الفصل الأول على الأبواب، اعرض خدماتك أمامهم الآن',
+      headline:     'عندك دورات أو خدمة موجّهة لتلاميذ البكالوريا؟',
+      subline:      'عطلة الشتاء تبدأ الخميس 17 ديسمبر، وأكثر من 35 ألف زائر أسبوعياً يبحثون عن المراجعة. اعرض خدماتك أمامهم الآن',
       ctaText:      'أعلن معنا',
-      ctaHref:      '/advertise',
+      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=strip-winter',
       ctaTarget:    '_self',
       badge:        null
     }
@@ -42,20 +42,20 @@ window.BAC_ADS = {
 
   rotatingCards: [
     {
-      id:           'card-orientation',
+      id:           'card-winter-courses',
       active:       true,
       priority:     2,
       type:         'courses',
       sponsorLabel: 'محتوى مدعوم',
       avatarIcon:   'fas fa-chalkboard-teacher',
       avatarColor:  '#2c5cc5',
-      name:         'دورات الدعم والمراجعة المكثفة',
-      subject:      'جميع الشعب والمواد',
+      name:         'دورات المراجعة المكثفة في عطلة الشتاء',
+      subject:      'أساتذة ومراكز الدعم',
       specialty:    null,
-      stat:         { value: 'ديسمبر', label: 'اختبارات الفصل الأول' },
-      pitch:        'اختبارات الفصل الأول على الأبواب وعطلة الشتاء بعدها، وتلاميذ بكالوريا 2027 يبحثون عن أساتذة ودورات مراجعة. كن أول خيار أمامهم.',
+      stat:         { value: '17 ديسمبر – 3 جانفي', label: 'عطلة الشتاء' },
+      pitch:        'عطلة الشتاء هي أطول فرصة مراجعة قبل الفصل الثاني. كن أول خيار أمام تلاميذ البكالوريا الباحثين عن أستاذ أو دورة.',
       ctaText:      'احجز إعلانك',
-      ctaHref:      '/advertise',
+      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-winter-courses',
       ctaTarget:    '_self'
     },
     {
@@ -70,9 +70,9 @@ window.BAC_ADS = {
       subject:      'جميع المواد والشعب',
       specialty:    null,
       stat:         { value: '{days}', label: '{days_unit} للبكالوريا' },
-      pitch:        'تلاميذ البكالوريا يبحثون يومياً عن الملخصات والدورات. استهدفهم عبر المنصة وقناة التلغرام (+24 ألف متابع).',
+      pitch:        'تلاميذ البكالوريا يبحثون يومياً عن الملخصات والدورات. استهدفهم عبر المنصة وقناة التلغرام (+25 ألف متابع).',
       ctaText:      'أعلن معنا',
-      ctaHref:      '/advertise',
+      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-bac2027',
       ctaTarget:    '_self'
     },
     {
@@ -86,10 +86,10 @@ window.BAC_ADS = {
       name:         'مدارس اللغات والتطوير الأكاديمي',
       subject:      'لغات ودورات تدريبية',
       specialty:    null,
-      stat:         { value: 'الشتاء', label: 'وقت تعلّم جديد' },
+      stat:         { value: '17 يوماً', label: 'عطلة الشتاء' },
       pitch:        'عطلة الشتاء فرصة لتقوية اللغات الأجنبية قبل الفصل الثاني. اعرض برامجك أمام تلاميذ البكالوريا.',
       ctaText:      'تعرف على الباقات',
-      ctaHref:      '/advertise',
+      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-languages',
       ctaTarget:    '_self'
     },
     {
@@ -103,10 +103,10 @@ window.BAC_ADS = {
       name:         'منصة تعليمية أو تطبيق دراسي؟',
       subject:      'جميع المستويات والشعب',
       specialty:    null,
-      stat:         { value: '+100K', label: 'طالب على المنصة' },
-      pitch:        'اعرض تطبيقك أو منصتك أو محتواك الرقمي أمام أكثر من 100,000 طالب يستعدون للبكالوريا.',
+      stat:         { value: '+35 ألف', label: 'زائر أسبوعياً' },
+      pitch:        'اعرض تطبيقك أو منصتك أو محتواك الرقمي أمام طلاب يستعدون للبكالوريا، على الموقع وقناة التلغرام (+25 ألف متابع).',
       ctaText:      'تعرف على الباقات',
-      ctaHref:      '/advertise',
+      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-platform',
       ctaTarget:    '_self'
     }
   ],
