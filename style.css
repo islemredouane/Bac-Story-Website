@@ -2620,43 +2620,6 @@ a.view-all-btn:visited {
     }
 }
 
-.correct-btn::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: var(--primary-color);
-    z-index: -1;
-    opacity: 0;
-    transition: opacity 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
-    border-radius: var(--border-radius);
-    border: none;
-}
-
-.correct-btn:hover::before {
-    opacity: 1;
-    border-radius: inherit;
-}
-
-.correct-btn::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: var(--primary-color);
-    z-index: -2;
-    border-radius: var(--border-radius);
-    transition: opacity 0.5s ease;
-}
-
-.correct-btn:hover::after {
-    opacity: 0;
-}
-
 /*pdf viewer styles*/
 
 .pdf-wrapper {
