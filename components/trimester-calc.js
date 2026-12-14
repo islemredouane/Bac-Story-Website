@@ -72,7 +72,7 @@
         err: el.querySelector('.error-message')
       };
     });
-    var firstIn = $('tcFirst'), lastIn = $('tcLast'), panel = $('tcResult');
+    var firstIn = $('tcFirst'), lastIn = $('tcLast');
     var calc = { items: [], total: 0, res: null, rows: [] }, best = null, worst = null;
 
     function activeFields(c) { return c.dev === 2 ? ['cc', 'd1', 'd2', 'ex'] : ['cc', 'd1', 'ex']; }
@@ -133,7 +133,6 @@
         rows.push({ name: c.name, coef: c.coef, avg: r.avg, ok: true });
       });
       if (firstBad) {
-        panel.classList.remove('visible');
         var card = firstBad.closest('.tc-card');
         card.scrollIntoView({ behavior: 'smooth', block: 'center' });
         setTimeout(function () { try { firstBad.focus({ preventScroll: true }); } catch (e) {} }, 350);
@@ -147,23 +146,8 @@
         worst = items.reduce(function (a, b) { return b.avg < a.avg ? b : a; });
         if (best.avg === worst.avg) best = worst = null;
       }
-      render();
       track();
-      loadH2C().catch(function () {});
-      panel.classList.add('visible');
-      setTimeout(function () { panel.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 60);
-    }
-
-    function render() {
-      var r = calc.res;
-      countUp('tcAvg', r.average);
-      $('tcPts').textContent = r.points.toFixed(2);
-      $('tcCoefs').textContent = String(r.coefs);
-      $('tcCount').textContent = String(calc.items.length);
-      $('tcMsg').textContent = r.average >= 10 ? 'معدلك الفصلي فوق 10/20، واصل بنفس الوتيرة' : 'معدلك الفصلي تحت 10/20، ركّز على المواد الأقل علامة';
-      $('tcBest').textContent = best ? best.card.name + ' · ' + best.avg.toFixed(2) : '—';
-      $('tcWorst').textContent = worst ? worst.card.name + ' · ' + worst.avg.toFixed(2) : '—';
-      $('tcBw').hidden = !best;
+      openShare('report');
     }
 
     /* ── saved grades ── */
@@ -209,14 +193,13 @@
       if (!c) return;
       if (t.classList.contains('tc-coef-in')) { if (t.value !== '') setCoef(c, t.value); }
       else clearCardError(c);
-      panel.classList.remove('visible');
       save();
     });
     function endCoefEdit(c) { c.el.classList.remove('editing-coef'); c.coefIn.value = String(c.coef); }
     app.addEventListener('click', function (e) {
       var c = cardOf(e.target); if (!c) return;
       if (e.target.closest('.tc-add-dev')) { c.dev = 2; applyDevoirs(c); c.ins.d2.focus(); save(); }
-      else if (e.target.closest('.tc-rm')) { c.dev = 1; applyDevoirs(c); panel.classList.remove('visible'); save(); }
+      else if (e.target.closest('.tc-rm')) { c.dev = 1; applyDevoirs(c); save(); }
       else if (e.target.closest('.tc-coef-btn')) { c.el.classList.add('editing-coef'); c.coefIn.focus(); c.coefIn.select(); }
     });
     app.addEventListener('focusout', function (e) { if (e.target.classList && e.target.classList.contains('tc-coef-in')) { var c = cardOf(e.target); if (c) endCoefEdit(c); } });
@@ -234,12 +217,11 @@
         c.dev = c.baseDev; setCoef(c, c.baseCoef); applyDevoirs(c);
       });
       firstIn.value = ''; lastIn.value = '';
-      panel.classList.remove('visible'); tracked = false;
+      tracked = false;
       try { localStorage.removeItem(storeKey); } catch (e) {}
       window.scrollTo({ top: app.getBoundingClientRect().top + window.pageYOffset - 80, behavior: 'smooth' });
     }
     $('tcReset').addEventListener('click', resetAll);
-    $('tcReset2').addEventListener('click', resetAll);
 
     /* ── share ───────────────────────────────────────────────────────────── */
     var overlay = $('tcOverlay'), tab = 'report', h2cPromise = null;
@@ -289,7 +271,7 @@
         '<div class="tc-mod-brand"><span class="bs-oeb-brand-name">BAC STORY</span><span class="tc-mod-tag">منصة التميز في البكالوريا</span></div>' +
         '<div class="tc-mod-head"><div class="tc-mod-kicker">معدل الفصل الأول</div><div class="tc-mod-sub">' + esc(streamName) + (nm ? ' · ' + esc(nm) : '') + '</div></div>' +
         '<div class="tc-mod-ring"><svg viewBox="0 0 150 150" width="210" height="210" aria-hidden="true"><circle cx="75" cy="75" r="62" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="11"/>' +
-        '<circle cx="75" cy="75" r="62" fill="none" stroke="#ff8a5c" stroke-width="11" stroke-linecap="round" stroke-dasharray="' + circ.toFixed(2) + '" stroke-dashoffset="' + off.toFixed(2) + '" transform="rotate(-90 75 75)"/></svg>' +
+        '<circle cx="75" cy="75" r="62" fill="none" stroke="#ff6b35" stroke-width="11" stroke-linecap="round" stroke-dasharray="' + circ.toFixed(2) + '" stroke-dashoffset="' + off.toFixed(2) + '" transform="rotate(-90 75 75)"/></svg>' +
         '<div class="tc-mod-num"><b id="tcModAvg">0.00</b><span>من 20</span></div></div>' +
         '<div class="tc-mod-chips"><div><b>' + r.points.toFixed(2) + '</b><span>مجموع النقاط</span></div><div><b>' + r.coefs + '</b><span>مجموع المعاملات</span></div><div><b>' + calc.items.length + '</b><span>مواد محسوبة</span></div></div>' +
         (best ? '<div class="tc-mod-bw"><div class="up"><span>الأقوى</span><b>' + esc(best.card.name) + ' · ' + best.avg.toFixed(2) + '</b></div><div class="dn"><span>الأضعف</span><b>' + esc(worst.card.name) + ' · ' + worst.avg.toFixed(2) + '</b></div></div>' : '') +
@@ -324,8 +306,6 @@
       try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_share_open', calc_type: 'trimester', bac_stream: stream }); } catch (e) {}
     }
     function closeShare() { overlay.style.display = 'none'; document.body.style.overflow = ''; }
-    $('tcPickReport').addEventListener('click', function () { openShare('report'); });
-    $('tcPickModern').addEventListener('click', function () { openShare('modern'); });
     $('tcClose').addEventListener('click', closeShare);
     overlay.addEventListener('click', function (e) { if (e.target === overlay) closeShare(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay.style.display === 'flex') closeShare(); });

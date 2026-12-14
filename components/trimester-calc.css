@@ -111,22 +111,6 @@ a.field-card { text-decoration: none; color: inherit; }
 /* error sits inside the card flow (not floating) so it never overlaps the next card */
 .tc-card .error-message{position:relative;top:auto;right:auto;left:auto;grid-column:1/-1;margin-top:.85rem;z-index:auto}
 
-/* result (uses the bac calculator's .result-section / .result-value / reveal picker) */
-.tc-result .result-value{direction:ltr;unicode-bidi:isolate;display:flex;justify-content:center;align-items:baseline;gap:.5rem}
-.tc-result .result-value small{font-size:1.3rem;font-weight:700;opacity:.65;-webkit-text-fill-color:currentColor}
-.tc-msg{position:relative;z-index:1;margin:.6rem auto 0;max-width:520px;color:rgba(255,255,255,.88);font-size:.95rem;line-height:1.8;font-weight:600}
-.tc-stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin-top:1.6rem}
-.tc-stats>div{padding:.8rem .4rem;border-radius:14px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px)}
-.tc-stats b{display:block;font-size:1.25rem;font-weight:900;color:#fff;direction:ltr}
-.tc-stats span{font-size:.76rem;font-weight:700;color:rgba(255,255,255,.72)}
-.tc-bw{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:.7rem;text-align:right}
-.tc-bw[hidden]{display:none}
-.tc-bw>div{padding:.7rem 1rem;border-radius:14px;font-size:.85rem;line-height:1.6;color:#fff;border:1px solid rgba(255,255,255,.22)}
-.tc-bw .up{background:rgba(39,174,96,.28)}.tc-bw .dn{background:rgba(255,107,53,.3)}
-.tc-bw span{display:block;font-size:.72rem;font-weight:800;opacity:.8}.tc-bw b{font-weight:800}
-button.reveal-pick-card{font-family:inherit;color:inherit;width:100%}
-button.reveal-pick-card .rpc-title,button.reveal-pick-card .rpc-desc{display:block}
-
 /* content sections */
 .tc-section{max-width:900px;margin:0 auto 2rem;padding:0 1rem;text-align:right}
 .tc-section h2{font-size:1.35rem;font-weight:900;color:#1a3a8f;margin:0 0 .9rem}
@@ -152,7 +136,7 @@ button.reveal-pick-card .rpc-title,button.reveal-pick-card .rpc-desc{display:blo
 .tc-rep-meta div{display:flex;gap:.4rem;align-items:baseline;border-bottom:1px dashed #e5e9f4;padding:.25rem 0}
 .tc-rep-meta span{color:#64748b;font-weight:700;white-space:nowrap}.tc-rep-meta b{color:#111;font-weight:800}
 .tc-rep-tbl{width:100%;border-collapse:collapse;font-size:.83rem}
-.tc-rep-tbl th{background:#1a3a8f;color:#fff;padding:.45rem .3rem;font-weight:800}
+.tc-rep-tbl th{background:linear-gradient(135deg,#1a3a8f,#2c5cc5);color:#fff;padding:.45rem .3rem;font-weight:800}
 .tc-rep-tbl th:first-child,.tc-rep-tbl td.n{text-align:right;padding-right:.6rem}
 .tc-rep-tbl td{padding:.4rem .3rem;text-align:center;border-bottom:1px solid #eef0f8;color:#111;font-weight:700}
 .tc-rep-tbl tr.na td{color:#a0a8b8}
@@ -162,7 +146,7 @@ button.reveal-pick-card .rpc-title,button.reveal-pick-card .rpc-desc{display:blo
 .tc-rep-avg b{font-size:1.9rem;font-weight:900;color:#1a3a8f;direction:ltr;margin-inline-start:auto;margin-inline-end:.4rem}
 .tc-rep-avg i{font-style:normal;font-weight:800;color:#94a3b8;direction:ltr;unicode-bidi:isolate}
 .tc-rep-note{text-align:center;font-size:.74rem;color:#7b8499;font-weight:700;margin:.25rem 0}
-.tc-mod{position:relative;width:100%;max-width:480px;border-radius:24px;overflow:hidden;color:#fff;text-align:center;padding:1.5rem 1.4rem 1.2rem;background:linear-gradient(160deg,#0f2660 0%,#1a3a8f 45%,#2c5cc5 100%);font-family:'Cairo','Tajawal',sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.24)}
+.tc-mod{position:relative;width:100%;max-width:480px;border-radius:24px;overflow:hidden;color:#fff;text-align:center;padding:1.5rem 1.4rem 1.2rem;background:linear-gradient(135deg,#1a3a8f 0%,#2c5cc5 55%,#3d6ee0 100%);font-family:'Cairo','Tajawal',sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.24)}
 .tc-mod-glow{position:absolute;top:-60px;left:-50px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%)}
 .tc-mod>*{position:relative}.tc-mod>.tc-mod-glow{position:absolute}
 .tc-mod-brand{display:flex;flex-direction:column;align-items:center;direction:ltr;gap:0}

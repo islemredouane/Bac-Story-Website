@@ -46,7 +46,7 @@
 <noscript><link href="/fonts/fa/fa.css?v=1b58faf6ae" rel="stylesheet"/>
 </noscript>
 <link rel="stylesheet" href="/fonts/amiri-cairo.css?v=ab8dfd9f44">
-<link rel="stylesheet" href="/components/trimester-calc.css?v=a2e437cdd7">
+<link rel="stylesheet" href="/components/trimester-calc.css?v=0643f7f8e7">
 </head>
 <body>
 <script>/* BAC STORY loader, drawn first so the screen is never blank while the page loads. Same markup as the fallback in components/shared.js: keep both in sync. If shared.js has not arrived after 6 s (bad network), it removes itself so the page still shows. If the visitor closed the ad strip (same key and 24 h as ads-config.js), it gives back the room style.css reserves for it. */(function(d){try{if(d.getElementById('page-loader'))return;var l=d.createElement('div');l.id='page-loader';l.className='page-loader';l.innerHTML='<div class="loader-orb"></div><div class="loader-orb loader-orb--2"></div><div class="loader-content"><div class="loader-letters"><span class="ll">B</span><span class="ll">A</span><span class="ll">C</span><span class="loader-gap"></span><span class="ll">S</span><span class="ll">T</span><span class="ll">O</span><span class="ll">R</span><span class="ll">Y</span></div><div class="loader-divider"><span></span></div><div class="loader-tagline">منصة التميز في البكالوريا</div><div class="loader-bar"><div class="loader-bar-fill"></div><div class="loader-bar-glow"></div></div></div>';d.body.insertBefore(l,d.body.firstChild);window.__bsLoaderAt=Date.now();try{var s=localStorage.getItem('bs_adstrip_v1');if(s&&Date.now()-JSON.parse(s).ts<864e5)d.documentElement.classList.add('ad-strip-off')}catch(e){}d.documentElement.classList.add('loader-up');setTimeout(function(){if(typeof hideLoader!=='function'&&l.parentNode){l.classList.add('loader-hiding');l.style.pointerEvents='none';setTimeout(function(){l.remove()},700)}},6000)}catch(e){}})(document)</script>
@@ -83,25 +83,6 @@
             </div>
         </div>
 
-        <div class="result-section tc-result" id="tcResult" aria-live="polite">
-            <div class="result-label">معدلك في الفصل الأول</div>
-            <div class="result-value"><span id="tcAvg">0.00</span><small>/ 20</small></div>
-            <p class="tc-msg" id="tcMsg"></p>
-            <div class="tc-stats">
-                <div><b id="tcPts">0</b><span>مجموع النقاط</span></div>
-                <div><b id="tcCoefs">0</b><span>مجموع المعاملات</span></div>
-                <div><b id="tcCount">0</b><span>مواد محسوبة</span></div>
-            </div>
-            <div class="tc-bw" id="tcBw" hidden><div class="up"><span>أقوى مادة</span><b id="tcBest">—</b></div><div class="dn"><span>أضعف مادة</span><b id="tcWorst">—</b></div></div>
-            <div class="reveal-picker">
-                <p class="reveal-picker-label">🎉 اختر كيف تشارك نتيجتك</p>
-                <div class="reveal-picker-cards">
-                    <button type="button" class="reveal-pick-card" id="tcPickReport"><span class="rpc-icon">🧾</span><span class="rpc-content"><span class="rpc-title">كشف النقاط</span><span class="rpc-desc">جدول المواد والمعاملات والمعدل</span></span><i class="fas fa-arrow-left rpc-arrow"></i></button>
-                    <button type="button" class="reveal-pick-card" id="tcPickModern"><span class="rpc-icon">🏅</span><span class="rpc-content"><span class="rpc-title">بطاقة المعدل</span><span class="rpc-desc">بطاقة عصرية جاهزة للنشر</span></span><i class="fas fa-arrow-left rpc-arrow"></i></button>
-                </div>
-            </div>
-            <button type="button" class="btn reset" id="tcReset2" style="margin-top:1.5rem"><i class="fas fa-redo"></i> حساب جديد</button>
-        </div>
         <div id="tcOverlay" class="bs-reveal-overlay" style="display:none" role="dialog" aria-modal="true" aria-label="مشاركة معدل الفصل">
   <div class="bs-reveal-shell">
     <div class="bs-tab-row">
@@ -109,7 +90,7 @@
       <div class="bs-tab-bar">
         <div class="bs-tab-pill" id="tcPill"></div>
         <button type="button" class="bs-tab-btn active" id="tcTabReport"><i class="fas fa-file-alt"></i> كشف النقاط</button>
-        <button type="button" class="bs-tab-btn" id="tcTabModern"><i class="fas fa-medal"></i> بطاقة المعدل</button>
+        <button type="button" class="bs-tab-btn" id="tcTabModern"><i class="fas fa-medal"></i> بطاقة عصرية</button>
       </div>
     </div>
     <div class="tc-wrap" id="tcWrapReport" style="display:flex">
@@ -177,7 +158,7 @@
 <script src="/ads-config.js?v=63606edf9b"></script>
 <script src="/components/shared.js?v=610d1376fe"></script>
 <script src="/script.js?v=091502d1e5"></script>
-<script src="/components/trimester-calc.js?v=a0bc091aa6"></script>
+<script src="/components/trimester-calc.js?v=2113b43cd9"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6153c3a6dd54435780cd9d84f9f958f8"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
