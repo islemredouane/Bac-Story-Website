@@ -11729,7 +11729,7 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
     padding: 2.2rem 2rem;
     margin: 1.5rem auto 2.5rem auto;
     color: #ffffff;
-    box-shadow: 0 16px 44px rgba(26, 58, 143, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+    box-shadow: 0 16px 44px rgba(26, 58, 143, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
     overflow: hidden;
     text-align: right;
     max-width: 900px;
@@ -11740,25 +11740,23 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
 .moktasabat-guide-card::before {
     content: '';
     position: absolute;
-    top: -60px;
-    left: -40px;
-    width: 200px;
-    height: 200px;
-    background: rgba(255, 255, 255, 0.08);
-    border-radius: 50%;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(760px, 90%);
+    height: 260px;
+    background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 70%);
+    filter: blur(30px);
     pointer-events: none;
 }
 
 .moktasabat-guide-card::after {
-    content: '';
-    position: absolute;
-    bottom: -60px;
-    right: -40px;
-    width: 180px;
-    height: 180px;
-    background: rgba(255, 255, 255, 0.05);
-    border-radius: 50%;
-    pointer-events: none;
+    display: none;
+}
+
+.moktasabat-guide-card > * {
+    position: relative;
+    z-index: 1;
 }
 
 .mgc-badge {
