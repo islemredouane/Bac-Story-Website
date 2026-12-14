@@ -3897,30 +3897,24 @@ body.pdf-body-lock [id="footer-placeholder"] {
     position: relative;
     overflow: hidden;
     border-radius: var(--border-radius) var(--border-radius) 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .calculator-header::before {
     content: '';
     position: absolute;
-    top: -60px;
-    right: -50px;
-    width: 200px;
-    height: 200px;
-    background: rgba(255, 255, 255, 0.07);
-    border-radius: 50%;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(760px, 90%);
+    height: 260px;
+    background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 70%);
+    filter: blur(30px);
     pointer-events: none;
 }
 
 .calculator-header::after {
-    content: '';
-    position: absolute;
-    bottom: -70px;
-    left: -40px;
-    width: 220px;
-    height: 220px;
-    background: rgba(255, 255, 255, 0.04);
-    border-radius: 50%;
-    pointer-events: none;
+    display: none;
 }
 
 .calculator-header h2,
@@ -12687,7 +12681,7 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
 .rec-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; padding: 1.4rem 1.25rem 1.2rem; border-radius: 20px; background: linear-gradient(180deg, #ffffff, #f7f9fe); border: 1px solid #e6ebf5; box-shadow: 0 8px 24px rgba(44,92,195,.08); text-decoration: none !important; color: inherit; transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
 .rec-card:hover { transform: translateY(-4px); border-color: rgba(44,92,195,.35); box-shadow: 0 14px 32px rgba(44,92,195,.16); }
 .rec-card__icon { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: rgba(44,92,195,.10); color: var(--primary-color); font-size: 1.3rem; margin-bottom: .35rem; }
-.rec-card__title { font-size: 1.12rem; font-weight: 800; color: #1a3a8f; line-height: 1.3; }
+.rec-card__title { font-size: 1.12rem; font-weight: 800; color: #2c5cc5; line-height: 1.3; }
 .rec-card__desc { font-size: .9rem; font-weight: 500; color: #6b7280; line-height: 1.55; flex: 1; }
 .rec-card__go { margin-top: .4rem; font-size: .9rem; font-weight: 800; color: var(--primary-color); display: inline-flex; align-items: center; gap: .4rem; }
 .rec-card__go i { font-size: .8rem; transition: transform .22s ease; }
@@ -12702,3 +12696,6 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
 @media (max-width: 480px) { .rec-cards { gap: .75rem; } .rec-card { padding: 1.1rem .9rem; } .rec-card__title { font-size: 1rem; } .rec-card__desc { font-size: .82rem; } }
 
 /* rev 2026-12-12 */
+
+/* Share button under the calculators (same look as the countdown page's share button) */
+.calc-share { text-align: center; margin: 1.5rem auto 2.5rem; }

@@ -14,23 +14,16 @@ a.field-card { text-decoration: none; color: inherit; }
 .calc-hero::before {
     content: '';
     position: absolute;
-    top: -90px; left: -70px;
-    width: 280px; height: 280px;
-    background: radial-gradient(circle, rgba(255,255,255,0.14) 0%, transparent 70%);
-    border-radius: 50%;
-    filter: blur(16px);
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(760px, 90%);
+    height: 260px;
+    background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 70%);
+    filter: blur(30px);
     pointer-events: none;
 }
-.calc-hero::after {
-    content: '';
-    position: absolute;
-    bottom: -90px; right: -60px;
-    width: 240px; height: 240px;
-    background: radial-gradient(circle, rgba(255,107,53,0.16) 0%, transparent 70%);
-    border-radius: 50%;
-    filter: blur(16px);
-    pointer-events: none;
-}
+.calc-hero::after { display: none; }
 .calc-hero > * { position: relative; z-index: 1; }
 .calc-hero-badge {
     display: inline-flex;
