@@ -67,7 +67,7 @@ setTimeout(function () {
 // script runs, in parallel, so the navbar/footer/search are usually ready by DOMContentLoaded.
 const _NAVBAR_URL = '/components/navbar?v=2040285a61';
 const _FOOTER_URL = '/components/footer?v=ff17625ae8';
-const _SEARCH_URL = '/components/search?v=307da03145';
+const _SEARCH_URL = '/components/search?v=9b67700ee6';
 const _componentFetches = {};
 
 // Resolves to the component's HTML text. The body is read right away (inside this chain) so the
@@ -877,10 +877,14 @@ function setupSearch() {
             setTimeout(() => searchInput.focus(), 300);
             if (!searchInput.value.trim()) renderRecent();
         } else {
-            searchInput.value = '';
-            searchResults.innerHTML = PLACEHOLDER;
-            clearSearch.classList.remove('visible');
-            hideRecent();
+            // reset after the fade-out so the panel does not change while it is closing
+            setTimeout(() => {
+                if (searchOverlay.classList.contains('active')) return;
+                searchInput.value = '';
+                searchResults.innerHTML = PLACEHOLDER;
+                clearSearch.classList.remove('visible');
+                hideRecent();
+            }, 320);
         }
     };
 

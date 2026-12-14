@@ -1,107 +1,48 @@
 <style>
 /* ── Recent searches ───────────────────────────────────── */
-.search-recent-section {
-    padding: 0 1.25rem .5rem;
-}
-.search-section-label {
-    font-size: .72rem;
-    color: var(--text-muted, #888);
-    text-transform: uppercase;
-    letter-spacing: .06em;
-    margin-bottom: .5rem;
-    padding-right: .25rem;
-}
-.recent-searches-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .4rem;
-}
+.search-recent-section { margin-bottom: 1.25rem; }
+.recent-searches-list { display: flex; flex-wrap: wrap; gap: .5rem; }
 .recent-search-item {
-    display: inline-flex;
-    align-items: center;
-    gap: .35rem;
-    background: var(--card-bg, rgba(255,255,255,.06));
-    border: 1px solid var(--border-color, rgba(255,255,255,.1));
-    border-radius: 2rem;
-    padding: .3rem .75rem;
-    font-size: .82rem;
-    color: var(--text-secondary, #ccc);
-    cursor: pointer;
+    display: inline-flex; align-items: center; gap: .4rem;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); border-radius: 2rem;
+    padding: .4rem .9rem; font: inherit; font-size: .85rem; font-weight: 600; color: #fff; cursor: pointer;
     transition: background .18s, color .18s;
 }
-.recent-search-item:hover {
-    background: var(--accent-color, #2c5cc5);
-    color: #fff;
-    border-color: transparent;
-}
-.recent-search-item i { font-size: .72rem; opacity: .7; }
+.recent-search-item:hover { background: #fff; color: #1a3a8f; border-color: transparent; }
+.recent-search-item i { font-size: .72rem; opacity: .8; }
 
 /* ── Keyboard-focused result ───────────────────────────── */
-.search-result-item.is-focused {
-    background: var(--accent-color, #2c5cc5) !important;
-    color: #fff !important;
-}
-.search-result-item.is-focused p,
-.search-result-item.is-focused i {
-    color: rgba(255,255,255,.8) !important;
-}
+.search-result-item.is-focused { background: #fff !important; color: #1a3a8f !important; border-color: #fff !important; }
+.search-result-item.is-focused p { color: #5b6a8c !important; opacity: 1 !important; }
+.search-result-item.is-focused i { color: #ff6b35 !important; }
 
 /* ── Search Highlight ───────────────────────────────────── */
-mark.search-highlight {
-    background: rgba(255, 193, 7, 0.28);
-    color: inherit;
-    font-weight: 700;
-    padding: 0.05em 0.2em;
-    border-radius: 3px;
-}
-.search-result-item.is-focused mark.search-highlight {
-    background: rgba(255, 255, 255, 0.35);
-    color: #fff;
-}
-
-/* ── Shortcut hint in footer ───────────────────────────── */
-.search-shortcut-hint {
-    display: inline-flex;
-    align-items: center;
-    gap: .3rem;
-    font-size: .72rem;
-    color: var(--text-muted, #888);
-}
-.search-shortcut-hint kbd {
-    display: inline-block;
-    padding: .1rem .35rem;
-    border: 1px solid var(--border-color, rgba(255,255,255,.2));
-    border-radius: .25rem;
-    font-size: .68rem;
-    font-family: monospace;
-    background: var(--card-bg, rgba(255,255,255,.06));
-    color: var(--text-muted, #aaa);
-    line-height: 1.4;
-}
+mark.search-highlight { background: #ffd166; color: #1a3a8f; font-weight: 800; padding: 0.05em 0.25em; border-radius: 4px; }
+.search-result-item.is-focused .result-specialty-badge { background: rgba(44, 92, 197, 0.13); color: #2c5cc5; border-color: rgba(44, 92, 197, 0.25); }
 </style>
 
-<div id="searchOverlay" class="search-overlay">
+<div id="searchOverlay" class="search-overlay" role="dialog" aria-modal="true" aria-label="البحث في BAC STORY">
     <div class="search-container">
         <div class="search-header">
             <div class="search-input-wrapper">
                 <i class="fas fa-search"></i>
                 <input type="text" id="searchInput" placeholder="ابحث في BAC STORY..." autocomplete="off" spellcheck="false">
-                <button id="clearSearch" class="clear-btn"><i class="fas fa-times"></i></button>
+                <button id="clearSearch" class="clear-btn" type="button" aria-label="مسح"><i class="fas fa-times"></i></button>
             </div>
-            <button id="closeSearch" class="close-search-btn" aria-label="Close search">&times;</button>
+            <button id="closeSearch" class="close-search-btn" type="button" aria-label="إغلاق البحث">&times;</button>
         </div>
 
         <div class="search-quick-links">
             <div class="quick-links-grid">
-                <a href="/topics" class="quick-link-item">المواضيع</a>
-                <a href="/resources/math" class="quick-link-item">الرياضيات</a>
-                <a href="/university#university-section" class="quick-link-item">التخصصات</a>
-                <a href="/tools/calculator" class="quick-link-item">حاسبة المعدل</a>
+                <a href="/topics" class="quick-link-item"><i class="fas fa-layer-group"></i> المواضيع</a>
+                <a href="/resources/math" class="quick-link-item"><i class="fas fa-square-root-alt"></i> الرياضيات</a>
+                <a href="/university#university-section" class="quick-link-item"><i class="fas fa-graduation-cap"></i> التخصصات</a>
+                <a href="/tools/calculator" class="quick-link-item"><i class="fas fa-calculator"></i> حاسبة المعدل</a>
             </div>
         </div>
 
         <div id="searchRecentSection" class="search-recent-section" style="display:none;">
-            <div class="search-section-label">عمليات البحث الأخيرة</div>
+            <div class="search-section-title">عمليات البحث الأخيرة</div>
             <div id="recentSearchesList" class="recent-searches-list"></div>
         </div>
 
