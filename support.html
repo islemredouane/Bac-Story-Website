@@ -414,18 +414,34 @@
 .sup-ajr-dua i{color:#ff6b35;margin-left:.4rem}
 @media(max-width:600px){.sup-ajr{padding:2rem 1.1rem;border-radius:24px}.sup-ajr-hadith{padding:1.1rem}}
 @media(max-width:560px){.sup-lede-points li{flex-direction:column!important;align-items:center!important;text-align:center!important;gap:.6rem!important}.sup-lede-points li div{text-align:center}.sup-lede-points b,.sup-lede-points span{display:block;text-align:center}}
-.sup-how-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;max-width:960px;margin:3.4rem auto 0}
-.sup-how-grid::before{content:'';position:absolute;top:0;right:16%;left:16%;height:2px;background:repeating-linear-gradient(90deg,#b9caef 0 8px,transparent 8px 16px)}
-.sup-how-step{position:relative;background:#fff;border:1px solid #dbe5f7;border-radius:24px;padding:0 1.4rem 1.7rem;text-align:center;box-shadow:0 10px 30px rgba(26,58,143,.07)}
-.sup-how-num{width:56px;height:56px;border-radius:50%;margin:-28px auto 1.1rem;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1a3a8f,#2c5cc5);color:#fff;font-weight:800;font-size:1.05rem;border:4px solid #fff;box-shadow:0 8px 20px rgba(44,92,197,.35)}
-.sup-how-ico{width:44px;height:44px;border-radius:14px;margin:0 auto .9rem;display:flex;align-items:center;justify-content:center;background:#eef3fc;color:#2c5cc5;font-size:1.05rem}
-.sup-how-step h3{margin:0 0 .5rem;color:#1a3a8f;font-size:1.15rem;font-weight:800}
-.sup-how-step p{margin:0;color:#51607f;line-height:1.9;font-size:.95rem}
-.sup-how-step--end .sup-how-num{background:linear-gradient(135deg,#ff6b35,#e8420e);box-shadow:0 8px 20px rgba(255,107,53,.35)}
-.sup-how-step--end .sup-how-ico{background:#fff1ea;color:#e8420e}
 .sup-how-note{max-width:760px;margin:1.8rem auto 0;display:flex;align-items:flex-start;gap:.85rem;background:#eef3fc;border:1px solid #dbe5f7;border-radius:18px;padding:1rem 1.25rem;color:#1a3a8f;line-height:1.9;font-size:.95rem}
 .sup-how-note i{color:#2c5cc5;margin-top:.45rem}
-@media(max-width:760px){.sup-how-grid{grid-template-columns:1fr;gap:2.8rem;margin-top:3rem}.sup-how-grid::before{top:0;bottom:0;right:auto;left:50%;width:2px;height:auto;background:repeating-linear-gradient(180deg,#b9caef 0 8px,transparent 8px 16px)}}
+.sup-winner::after{content:'';position:absolute;top:-90px;left:-70px;width:220px;height:220px;background:radial-gradient(circle,color-mix(in srgb,var(--w-c) 20%,transparent) 0%,transparent 70%);border-radius:50%;pointer-events:none}
+.sup-flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1000px;margin:2.4rem auto 0}
+.sup-flow-step{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #dbe5f7;border-radius:24px;padding:1.1rem 1.1rem 1.6rem;box-shadow:0 1px 2px rgba(26,58,143,.05),0 14px 36px rgba(26,58,143,.07);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s cubic-bezier(.22,1,.36,1)}
+.sup-flow-step:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(26,58,143,.06),0 22px 44px rgba(26,58,143,.12)}
+.sup-flow-vis{position:relative;height:136px;border-radius:18px;margin-bottom:1.15rem;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(#d3def4 1px,transparent 1.4px) 0 0/16px 16px,linear-gradient(180deg,#f6f9ff,#eaf0fc);border:1px solid #e3eaf8}
+.sup-flow-head{display:flex;align-items:center;gap:.6rem;margin:0 .35rem .45rem}
+.sup-flow-n{font-size:2.1rem;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1.6px #2c5cc5;font-variant-numeric:tabular-nums}
+.sup-flow-k{font-size:.8rem;font-weight:700;color:#2c5cc5;background:#eef3fc;border-radius:999px;padding:.2rem .7rem}
+.sup-flow-step h3{margin:0 .35rem .4rem;color:#1a3a8f;font-size:1.2rem;font-weight:800}
+.sup-flow-step p{margin:0 .35rem;color:#51607f;line-height:1.9;font-size:.95rem}
+.sup-flow-arrow{position:absolute;top:68px;left:-30px;z-index:2;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;color:#2c5cc5;border:1px solid #dbe5f7;box-shadow:0 6px 16px rgba(26,58,143,.12);font-size:.85rem}
+.sup-vis-pill{direction:ltr;display:flex;align-items:center;gap:.6rem;background:#fff;border:1px solid #dbe5f7;border-radius:14px;padding:.45rem .45rem .45rem .8rem;box-shadow:0 8px 22px rgba(26,58,143,.1);font-weight:700;color:#1a3a8f;font-size:.88rem;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.sup-vis-pill b{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:#2c5cc5;color:#fff;font-size:.8rem}
+.sup-vis-toast{position:absolute;bottom:14px;right:16px;display:flex;align-items:center;gap:.35rem;background:#16a34a;color:#fff;border-radius:999px;padding:.22rem .7rem;font-size:.75rem;font-weight:700;box-shadow:0 6px 14px rgba(22,163,74,.3)}
+.sup-vis-tag{position:absolute;top:12px;left:14px;font-size:.72rem;font-weight:700;color:#2c5cc5;background:#fff;border:1px solid #dbe5f7;border-radius:8px;padding:.1rem .45rem}
+.sup-vis-app{width:min(200px,80%);background:#fff;border:1px solid #dbe5f7;border-radius:16px;padding:.6rem;box-shadow:0 10px 26px rgba(26,58,143,.12);display:flex;flex-direction:column;gap:.4rem}
+.sup-vis-row{display:flex;align-items:center;justify-content:space-between;background:#f4f7fd;border-radius:9px;padding:.3rem .55rem;font-size:.74rem;color:#51607f}
+.sup-vis-row b{direction:ltr;color:#1a3a8f;font-variant-numeric:tabular-nums}
+.sup-vis-row i{display:inline-block;width:2px;height:.9em;background:#2c5cc5}
+.sup-vis-send{display:flex;align-items:center;justify-content:center;gap:.35rem;background:linear-gradient(135deg,#1a3a8f 0%,#2c5cc5 55%,#3d6ee0 100%);color:#fff;border-radius:9px;padding:.35rem;font-size:.76rem;font-weight:700}
+.sup-flow-step--end .sup-flow-vis{background:radial-gradient(#ffd9c7 1px,transparent 1.4px) 0 0/16px 16px,linear-gradient(180deg,#fff9f5,#ffefe6);border-color:#ffe0d1}
+.sup-flow-step--end .sup-flow-n{-webkit-text-stroke-color:#e8420e}
+.sup-flow-step--end .sup-flow-k{color:#e8420e;background:#fff1ea}
+.sup-vis-heart{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff6b35,#e8420e);color:#fff;font-size:1.6rem;box-shadow:0 0 0 12px rgba(255,107,53,.14),0 0 0 26px rgba(255,107,53,.07),0 12px 26px rgba(232,66,14,.35);margin-top:-14px}
+.sup-vis-chip{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#e8420e;border:1px solid #ffd9c7;border-radius:999px;padding:.18rem .75rem;font-size:.75rem;font-weight:700}
+@media(max-width:760px){.sup-flow{grid-template-columns:1fr;gap:2.2rem;max-width:460px}.sup-flow-arrow{top:auto;bottom:-31px;left:50%;transform:translateX(-50%) rotate(-90deg)}}
 .sup-bs{font-family:'Pattaya',sans-serif!important;font-weight:400!important;letter-spacing:0}
 .sup-join{margin-top:3rem;margin-bottom:1rem}
 .sup-join-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem}
@@ -485,11 +501,25 @@
 
 <section class="sup-how">
 <div class="modern-section-header"><h2><i class="fas fa-list-ol"></i> كيف تتبرع؟</h2></div>
-<div class="sup-how-grid">
-<div class="sup-how-step sup-reveal"><div class="sup-how-num">1</div><div class="sup-how-ico"><i class="far fa-copy"></i></div><h3>انسخ الرقم</h3><p>اضغط على الرقم لنسخه: RIP، أو رقم الحساب والمفتاح.</p></div>
-<div class="sup-how-step sup-reveal"><div class="sup-how-num">2</div><div class="sup-how-ico"><i class="fas fa-paper-plane"></i></div><h3>حوّل المبلغ</h3><p>من تطبيق بريدي موب أو من أي مكتب بريد، بالمبلغ الذي تريده.</p></div>
-<div class="sup-how-step sup-how-step--end sup-reveal"><div class="sup-how-num">3</div><div class="sup-how-ico"><i class="fas fa-heart"></i></div><h3>جزاك الله خيراً</h3><p>جزاك الله خيراً على دعمك، فقد ساهمت في إبقاء التعليم مجانياً لكل التلاميذ.</p></div>
-</div>
+<ol class="sup-flow">
+<li class="sup-flow-step sup-reveal">
+<div class="sup-flow-vis" aria-hidden="true"><span class="sup-vis-tag">RIP</span><div class="sup-vis-pill">0079 9999 0042 …<b><i class="far fa-copy"></i></b></div><span class="sup-vis-toast"><i class="fas fa-check"></i> تم النسخ</span></div>
+<div class="sup-flow-head"><span class="sup-flow-n">01</span><span class="sup-flow-k">الخطوة الأولى</span></div>
+<h3>انسخ الرقم</h3><p>اضغط على الرقم لنسخه: RIP، أو رقم الحساب والمفتاح.</p>
+<span class="sup-flow-arrow" aria-hidden="true"><i class="fas fa-arrow-left"></i></span>
+</li>
+<li class="sup-flow-step sup-reveal">
+<div class="sup-flow-vis" aria-hidden="true"><div class="sup-vis-app"><div class="sup-vis-row"><span>إلى</span><b>RIP …4209</b></div><div class="sup-vis-row"><span>المبلغ</span><i></i></div><div class="sup-vis-send"><i class="fas fa-paper-plane"></i> تحويل</div></div></div>
+<div class="sup-flow-head"><span class="sup-flow-n">02</span><span class="sup-flow-k">الخطوة الثانية</span></div>
+<h3>حوّل المبلغ</h3><p>من تطبيق بريدي موب أو من أي مكتب بريد، بالمبلغ الذي تريده.</p>
+<span class="sup-flow-arrow" aria-hidden="true"><i class="fas fa-arrow-left"></i></span>
+</li>
+<li class="sup-flow-step sup-flow-step--end sup-reveal">
+<div class="sup-flow-vis" aria-hidden="true"><span class="sup-vis-heart"><i class="fas fa-heart"></i></span><span class="sup-vis-chip">صدقة جارية</span></div>
+<div class="sup-flow-head"><span class="sup-flow-n">03</span><span class="sup-flow-k">الخطوة الأخيرة</span></div>
+<h3>جزاك الله خيراً</h3><p>جزاك الله خيراً على دعمك، فقد ساهمت في إبقاء التعليم مجانياً لكل التلاميذ.</p>
+</li>
+</ol>
 <p class="sup-how-note"><i class="fas fa-circle-info"></i><span>يغطي الدعم تكاليف تشغيل المنصة (الدومين والتخزين والأدوات)، وتحديث المصادر والخطط الشهرية، وتطوير أدوات جديدة للتلاميذ.</span></p>
 </section>
 
