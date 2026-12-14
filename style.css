@@ -4094,27 +4094,21 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 .subject-card {
-    background:
-        linear-gradient(180deg, transparent, rgba(44, 92, 197, 0.4), #2c5cc5) right / 4px 100% no-repeat,
-        white;
-    border-radius: 18px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(247, 249, 254, 0.88));
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
     padding: 1.4rem;
     transition: var(--transition-smooth);
-    border: 1.5px solid rgba(44, 92, 197, 0.1);
-    box-shadow: 0 4px 20px rgba(44, 92, 197, 0.04);
+    border: 1px solid #e6ebf5;
+    box-shadow: 0 8px 24px rgba(44, 92, 195, 0.08);
     position: relative;
-}
-
-.subject-card.optional {
-    background:
-        linear-gradient(180deg, transparent, rgba(243, 156, 18, 0.4), #f39c12) right / 4px 100% no-repeat,
-        white;
 }
 
 .subject-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(44, 92, 197, 0.08);
-    border-color: rgba(44, 92, 197, 0.25);
+    box-shadow: 0 14px 32px rgba(44, 92, 195, 0.16);
+    border-color: rgba(44, 92, 195, 0.35);
 }
 
 .subject-header {
@@ -4390,23 +4384,14 @@ body.pdf-body-lock [id="footer-placeholder"] {
     margin: 1.8rem 2rem;
     /* Added 1.8rem top margin to create a gap between it and the header */
     padding: 1.5rem;
-    background: #ffffff;
-    border-radius: 16px;
-    border: 1.5px solid #e2e8f0;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(247, 249, 254, 0.88));
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid #e6ebf5;
+    box-shadow: 0 8px 24px rgba(44, 92, 195, 0.08);
     position: relative;
     overflow: hidden;
-}
-
-.calc-name-row::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 4px;
-    height: 100%;
-    background: linear-gradient(180deg, transparent, rgba(44, 92, 197, 0.4), #2c5cc5);
-    border-radius: 0 16px 16px 0;
 }
 
 @media (max-width: 768px) {
