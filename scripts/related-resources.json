@@ -7198,6 +7198,934 @@
           ]
         }
       }
+    },
+    "eng-civil": {
+      "path": "/resources/{stream}/civil-engineering/{slug}",
+      "heading": "أكمل مراجعتك في الهندسة المدنية — {shuba}",
+      "streams": [
+        "tech"
+      ],
+      "catalog": {
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الهندسة المدنية",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "moktasabat": {
+          "icon": "fa-book-open",
+          "title": "المكتسبات القبلية",
+          "desc": "المكتسبات التي تحتاجها قبل المراجعة",
+          "cta": "افتح الملخص"
+        },
+        "resumes/comprehensive-top-student": {
+          "icon": "fa-file-alt",
+          "title": "ملخص شامل من إعداد طالبة متفوقة",
+          "desc": "ملخصات للمراجعة",
+          "cta": "افتح الملخصات"
+        },
+        "resumes/kahla-mouad": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الأستاذ كحلة معاذ",
+          "desc": "ملخصات للمراجعة",
+          "cta": "افتح الملخصات"
+        },
+        "resumes/laws": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات قوانين الهندسة المدنية",
+          "desc": "ملخصات للمراجعة",
+          "cta": "افتح الملخصات"
+        },
+        "resumes/other": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات ومذكرات متنوعة",
+          "desc": "ملخصات للمراجعة",
+          "cta": "افتح الملخصات"
+        },
+        "resumes/top-student": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات طالبة متفوقة",
+          "desc": "ملخصات للمراجعة",
+          "cta": "افتح الملخصات"
+        },
+        "exercises/area-calculations": {
+          "icon": "fa-pen-to-square",
+          "title": "تطبيقات وتمارين حساب المساحات",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/enhena-applications": {
+          "icon": "fa-pen-to-square",
+          "title": "تطبيقات وتمارين الإنحناء البسيط",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/enhena-kahla": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل الإنحناء البسيط للأستاذ كحلة معاذ",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/mothalathiya-applications": {
+          "icon": "fa-pen-to-square",
+          "title": "تطبيقات وتمارين الأنظمة المثلثية",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/mothalathiya-kahla": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل الأنظمة المثلثية للأستاذ كحلة معاذ",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/other": {
+          "icon": "fa-pen-to-square",
+          "title": "تمارين وتطبيقات متنوعة",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/roads-cross": {
+          "icon": "fa-pen-to-square",
+          "title": "تطبيقات وتمارين الطرقات - المقطع العرضي",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/roads-kahla": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل الطرقات للأستاذ كحلة معاذ",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/roads-longitudinal": {
+          "icon": "fa-pen-to-square",
+          "title": "تطبيقات وتمارين الطرقات - المقطع الطولي",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/rodod-af3al": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل وتمارين ردود الأفعال",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/tahrid-applications": {
+          "icon": "fa-pen-to-square",
+          "title": "تطبيقات وتمارين التحريض البسيط",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/tahridat-kahla": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل التحريضات البسيطة للأستاذ كحلة معاذ",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "exercises/topographie-kahla": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل الطبوغرافيا للأستاذ كحلة معاذ",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "unit-conversion": {
+          "icon": "fa-right-left",
+          "title": "ملفات وفيديوهات تحويل الوحدات",
+          "desc": "ملفات وفيديوهات تحويل الوحدات",
+          "cta": "افتح الملفات"
+        },
+        "preparation/term-1": {
+          "icon": "fa-file-signature",
+          "title": "إختبارات ومواضيع الفصل الأول",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/term-2": {
+          "icon": "fa-file-signature",
+          "title": "إختبارات ومواضيع الفصل الثاني",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/experimental": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع وبكالوريات تجريبية",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        }
+      },
+      "pages": {
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "moktasabat",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "moktasabat": {
+          "badge": "التالي",
+          "recommend": [
+            "resumes/comprehensive-top-student",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "resumes/comprehensive-top-student": {
+          "badge": "التالي",
+          "recommend": [
+            "resumes/kahla-mouad",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "resumes/kahla-mouad": {
+          "badge": "التالي",
+          "recommend": [
+            "resumes/laws",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "resumes/laws": {
+          "badge": "التالي",
+          "recommend": [
+            "resumes/other",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "resumes/other": {
+          "badge": "التالي",
+          "recommend": [
+            "resumes/top-student",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "resumes/top-student": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/area-calculations",
+            "resumes/comprehensive-top-student",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/area-calculations": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/enhena-applications",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/enhena-applications": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/enhena-kahla",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/enhena-kahla": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/mothalathiya-applications",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/mothalathiya-applications": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/mothalathiya-kahla",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/mothalathiya-kahla": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/other",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/other": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/roads-cross",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/roads-cross": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/roads-kahla",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/roads-kahla": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/roads-longitudinal",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/roads-longitudinal": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/rodod-af3al",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/rodod-af3al": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/tahrid-applications",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/tahrid-applications": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/tahridat-kahla",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/tahridat-kahla": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/topographie-kahla",
+            "unit-conversion",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises/topographie-kahla": {
+          "badge": "التالي",
+          "recommend": [
+            "unit-conversion",
+            "preparation/term-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "unit-conversion": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-1",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/term-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-2",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/term-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/experimental",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/experimental": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-1",
+            "exercises/area-calculations",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
+    },
+    "eng-electrical": {
+      "path": "/resources/{stream}/electrical-engineering/{slug}",
+      "heading": "أكمل مراجعتك في الهندسة الكهربائية — {shuba}",
+      "streams": [
+        "tech"
+      ],
+      "catalog": {
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الهندسة الكهربائية",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "resumes": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الهندسة الكهربائية",
+          "desc": "ملخصات للمراجعة",
+          "cta": "افتح الملخصات"
+        },
+        "exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل وتمارين الهندسة الكهربائية",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "activities": {
+          "icon": "fa-flask",
+          "title": "أنشطة وتطبيقات دروس الهندسة الكهربائية",
+          "desc": "أنشطة وتطبيقات الدروس",
+          "cta": "افتح الأنشطة"
+        },
+        "annales": {
+          "icon": "fa-box-archive",
+          "title": "حوليات الهندسة الكهربائية",
+          "desc": "حوليات الامتحانات السابقة",
+          "cta": "افتح الحوليات"
+        },
+        "foroud/term-1": {
+          "icon": "fa-file-lines",
+          "title": "فروض الفصل الأول",
+          "desc": "فروض للتدرّب",
+          "cta": "افتح الفروض"
+        },
+        "foroud/term-2": {
+          "icon": "fa-file-lines",
+          "title": "فروض الفصل الثاني",
+          "desc": "فروض للتدرّب",
+          "cta": "افتح الفروض"
+        },
+        "preparation/term-1": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية الفصل الأول",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/term-2": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية الفصل الثاني",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/experimental": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا التجريبية",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        }
+      },
+      "pages": {
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "resumes",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "resumes": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises",
+            "program",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "activities",
+            "preparation/term-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "activities": {
+          "badge": "التالي",
+          "recommend": [
+            "annales",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "annales": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/term-1",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/term-1": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/term-2",
+            "preparation/term-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/term-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-1",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/term-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-2",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/term-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/experimental",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/experimental": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-1",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
+    },
+    "eng-mechanical": {
+      "path": "/resources/{stream}/mechanical-engineering/{slug}",
+      "heading": "أكمل مراجعتك في الهندسة الميكانيكية — {shuba}",
+      "streams": [
+        "tech"
+      ],
+      "catalog": {
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة الهندسة الميكانيكية",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "resumes": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات الهندسة الميكانيكية",
+          "desc": "ملخصات للمراجعة",
+          "cta": "افتح الملخصات"
+        },
+        "top-students": {
+          "icon": "fa-star",
+          "title": "ملخصات المتفوقين",
+          "desc": "ملخصات الطلبة المتفوقين",
+          "cta": "افتح الملخصات"
+        },
+        "common-questions": {
+          "icon": "fa-circle-question",
+          "title": "الأسئلة الشائعة في البكالوريا",
+          "desc": "الأسئلة الشائعة في البكالوريا",
+          "cta": "افتح الأسئلة"
+        },
+        "exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل وتمارين الهندسة الميكانيكية",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "theoretical-questions": {
+          "icon": "fa-circle-question",
+          "title": "الأسئلة النظرية",
+          "desc": "الأسئلة النظرية",
+          "cta": "افتح الأسئلة"
+        },
+        "technical-drawing": {
+          "icon": "fa-pencil-ruler",
+          "title": "الرسم التقني",
+          "desc": "الرسم التقني",
+          "cta": "افتح الملف"
+        },
+        "foroud/term-1": {
+          "icon": "fa-file-lines",
+          "title": "فروض الفصل الأول",
+          "desc": "فروض للتدرّب",
+          "cta": "افتح الفروض"
+        },
+        "exams/term-1": {
+          "icon": "fa-file-signature",
+          "title": "اختبارات الفصل الأول",
+          "desc": "اختبارات فصلية",
+          "cta": "افتح الاختبارات"
+        },
+        "exams/term-2": {
+          "icon": "fa-file-signature",
+          "title": "اختبارات الفصل الثاني",
+          "desc": "اختبارات فصلية",
+          "cta": "افتح الاختبارات"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية وباقة التميز",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        }
+      },
+      "pages": {
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "resumes",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "resumes": {
+          "badge": "التالي",
+          "recommend": [
+            "top-students",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "top-students": {
+          "badge": "التالي",
+          "recommend": [
+            "common-questions",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "common-questions": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises",
+            "resumes",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "theoretical-questions",
+            "exams/term-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "theoretical-questions": {
+          "badge": "التالي",
+          "recommend": [
+            "technical-drawing",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "technical-drawing": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/term-1",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/term-1": {
+          "badge": "التالي",
+          "recommend": [
+            "exams/term-1",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exams/term-1": {
+          "badge": "التالي",
+          "recommend": [
+            "exams/term-2",
+            "preparation",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exams/term-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation": {
+          "badge": "التالي",
+          "recommend": [
+            "exams/term-1",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
+    },
+    "eng-road": {
+      "path": "/resources/{stream}/road-engineering/{slug}",
+      "heading": "أكمل مراجعتك في هندسة الطرائق — {shuba}",
+      "streams": [
+        "tech"
+      ],
+      "catalog": {
+        "program": {
+          "icon": "fa-list-check",
+          "title": "برنامج مادة هندسة الطرائق",
+          "desc": "ما يجب مراجعته في المادة",
+          "cta": "افتح البرنامج"
+        },
+        "resumes": {
+          "icon": "fa-file-alt",
+          "title": "ملخصات هندسة الطرائق",
+          "desc": "ملخصات للمراجعة",
+          "cta": "افتح الملخصات"
+        },
+        "exercises": {
+          "icon": "fa-pen-to-square",
+          "title": "سلاسل وتمارين هندسة الطرائق",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
+        },
+        "foroud/term-1": {
+          "icon": "fa-file-lines",
+          "title": "فروض الفصل الأول",
+          "desc": "فروض للتدرّب",
+          "cta": "افتح الفروض"
+        },
+        "foroud/term-2": {
+          "icon": "fa-file-lines",
+          "title": "فروض الفصل الثاني",
+          "desc": "فروض للتدرّب",
+          "cta": "افتح الفروض"
+        },
+        "foroud/term-3": {
+          "icon": "fa-file-lines",
+          "title": "فروض الفصل الثالث",
+          "desc": "فروض للتدرّب",
+          "cta": "افتح الفروض"
+        },
+        "preparation/term-1": {
+          "icon": "fa-file-signature",
+          "title": "اختبارات الفصل الأول",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/term-2": {
+          "icon": "fa-file-signature",
+          "title": "اختبارات الفصل الثاني",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation/experimental": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع وبكالوريات تجريبية",
+          "desc": "مواضيع تحضيرية",
+          "cta": "افتح المواضيع"
+        },
+        "preparation": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع تحضيرية",
+          "desc": "اختبارات وبكالوريات تجريبية",
+          "cta": "تصفّح المواضيع"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "bac-topics": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع البكالوريا",
+          "desc": "مواضيع السنوات السابقة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        }
+      },
+      "pages": {
+        "program": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "resumes",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "resumes": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises",
+            "program",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "exercises": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/term-1",
+            "preparation/term-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/term-1": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/term-2",
+            "preparation/term-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/term-2": {
+          "badge": "التالي",
+          "recommend": [
+            "foroud/term-3",
+            "preparation/term-1",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "foroud/term-3": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-1",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/term-1": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-2",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/term-2": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/experimental",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        },
+        "preparation/experimental": {
+          "badge": "التالي",
+          "recommend": [
+            "preparation/term-1",
+            "exercises",
+            "plans",
+            "bac-topics"
+          ]
+        }
+      }
     }
   },
   "shuba": {
