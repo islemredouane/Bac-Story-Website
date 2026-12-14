@@ -12266,4 +12266,13 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
 /* rev 2026-12-12 */
 
 /* Share button under the calculators (same look as the countdown page's share button) */
-.calc-share { text-align: center; margin: 1.5rem auto 2.5rem; }
+/* Calculator actions: back (solid brand blue, like every other button) and share (white with a blue border), side by side, stacked on phones */
+.calc-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .9rem; margin: 1.5rem auto 2.5rem; }
+.calc-act { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: .75rem 1.7rem; border: 0; border-radius: 999px; font-family: 'Tajawal', sans-serif; font-size: 1rem; font-weight: 800; line-height: 1.25; color: #fff; text-decoration: none; white-space: nowrap; cursor: pointer; box-sizing: border-box; transition: transform .2s ease, box-shadow .2s ease; }
+.calc-act:hover { transform: translateY(-2px); color: #fff; }
+.calc-act--share { background: #fff; color: #2c5cc5; border: 2px solid #2c5cc5; box-shadow: 0 8px 24px rgba(44, 92, 197, .14); }
+.calc-act--share:hover { color: #2c5cc5; background: #f3f7ff; box-shadow: 0 12px 30px rgba(44, 92, 197, .22); }
+.calc-act--back { border: 2px solid var(--primary-color); background: var(--primary-color); box-shadow: 0 8px 24px rgba(44, 92, 197, .22); }
+.calc-act--back:hover { box-shadow: 0 12px 30px rgba(44, 92, 197, .3); }
+.calc-act:focus-visible { outline: 3px solid #ff6b35; outline-offset: 3px; }
+@media (max-width: 560px) { .calc-actions { flex-direction: column; align-items: stretch; max-width: 420px; padding-inline: 1rem; } .calc-act { width: 100%; white-space: normal; } }
