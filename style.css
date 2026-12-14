@@ -4074,20 +4074,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
     box-shadow: 0 6px 16px rgba(225, 29, 72, 0.27);
 }
 
-.result-section .btn.reset {
-    background: rgba(255, 255, 255, 0.18);
-    color: white;
-    border: 1.5px solid rgba(255, 255, 255, 0.3);
-    backdrop-filter: blur(6px);
-    position: relative;
-    z-index: 1;
-}
-
-.result-section .btn.reset:hover {
-    background: rgba(255, 255, 255, 0.28);
-    color: white;
-}
-
 .btn.back {
     background: linear-gradient(135deg, #f39c12, #e67e22);
     color: white;
@@ -4099,63 +4085,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
 .btn.back:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 16px rgba(243, 156, 18, 0.27);
-}
-
-/* Result Section */
-.result-section {
-    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
-    border-radius: 24px;
-    box-shadow: 0 12px 40px rgba(26, 58, 143, 0.21);
-    padding: 3rem 2.5rem;
-    text-align: center;
-    margin-top: 2rem;
-    display: none;
-    position: relative;
-    overflow: hidden;
-}
-
-.result-section.visible {
-    display: block;
-    animation: resultReveal 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-}
-
-@keyframes resultReveal {
-    from {
-        opacity: 0;
-        transform: translateY(28px) scale(0.96);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
-}
-
-.result-value {
-    font-size: clamp(4rem, 10vw, 6rem);
-    font-weight: 900;
-    color: white;
-    margin: 0.4rem 0 0.2rem;
-    background: none;
-    -webkit-background-clip: unset;
-    background-clip: unset;
-    -webkit-text-fill-color: white;
-    line-height: 1;
-    position: relative;
-    z-index: 1;
-    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-    font-family: 'Tajawal', sans-serif;
-}
-
-.result-note {
-    color: rgba(255, 255, 255, 0.85);
-}
-
-.result-label {
-    color: rgba(255, 255, 255, 0.7);
-    margin-bottom: 0.4rem;
-    font-size: 0.85rem;
-    font-weight: 600;
 }
 
 /* ═══════════════════════════════════════════════════════
@@ -6340,14 +6269,6 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
     .subjects-grid>* {
         flex: 0 0 100%;
-    }
-
-    .result-section {
-        padding: 1.5rem;
-    }
-
-    .result-value {
-        font-size: 2.5rem;
     }
 
     .field-selection {

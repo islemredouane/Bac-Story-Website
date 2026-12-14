@@ -1,0 +1,26 @@
+/* BAC STORY | shared result card (share overlay + modern card) used by the trimester and weighted calculators */
+.rc-wrap{display:none;flex-direction:column;align-items:center;gap:14px;width:100%;max-width:480px;margin-top:8px}
+.rc-wrap .bs-oeb-card{animation:none}
+.rc-mod{position:relative;width:100%;max-width:480px;border-radius:24px;overflow:hidden;color:#fff;text-align:center;padding:1.5rem 1.4rem 1.2rem;background:linear-gradient(135deg,#1a3a8f 0%,#2c5cc5 55%,#3d6ee0 100%);font-family:'Cairo','Tajawal',sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.24)}
+.rc-mod-glow{position:absolute;top:-70px;left:0;right:0;height:220px;background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.18),rgba(255,255,255,0) 70%);pointer-events:none}
+.rc-mod>*{position:relative}.rc-mod>.rc-mod-glow{position:absolute;top:-70px;left:0;right:0;height:220px;background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.18),rgba(255,255,255,0) 70%);pointer-events:none}
+.rc-mod-brand{display:flex;flex-direction:column;align-items:center;direction:ltr;gap:0}
+.rc-mod-tag{font-size:.65rem;color:rgba(255,255,255,.65);font-weight:600}
+.rc-mod-head{margin:.9rem 0 .4rem}
+.rc-mod-kicker{font-size:1.25rem;font-weight:900}
+.rc-mod-sub{font-size:.86rem;color:rgba(255,255,255,.78);font-weight:700;margin-top:.15rem}
+.rc-mod-ring{position:relative;width:210px;height:210px;margin:.4rem auto .6rem}
+.rc-mod-ring svg{display:block;width:100%;height:100%}
+.rc-mod-num{position:absolute;inset:0}
+.rc-mod-num b{position:absolute;left:0;right:0;top:50%;margin-top:-1.5rem;height:3rem;font-size:3rem;font-weight:900;line-height:3rem;text-align:center;direction:ltr}
+.rc-mod-num span{position:absolute;left:0;right:0;top:50%;margin-top:1.8rem;font-size:.85rem;line-height:1;color:rgba(255,255,255,.78);font-weight:700;text-align:center}
+.rc-mod-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.6rem 0}
+.rc-mod-chips div{background:#fff;border-top:3px solid #ff6b35;border-radius:14px;padding:.65rem .3rem .6rem;box-shadow:0 8px 20px rgba(8,24,80,.28)}
+.rc-mod-chips b{display:block;font-size:1.15rem;font-weight:900;direction:ltr;color:#1a3a8f}
+.rc-mod-chips span{font-size:.68rem;color:#2c5cc5;font-weight:700}
+.rc-mod-foot{margin-top:.9rem;font-size:.72rem;letter-spacing:.5px;color:rgba(255,255,255,.7);font-weight:700}
+
+/* single-view overlay used by the weighted calculator: only a close button above the card */
+.rc-wrap.rc-only{display:flex}
+.rc-mod-chips.rc-2{grid-template-columns:repeat(2,1fr)}
+.rc-mod-chips.rc-4{grid-template-columns:repeat(2,1fr)}

@@ -41,7 +41,8 @@
 <link rel="preload" href="/components/navbar?v=2040285a61" as="fetch" crossorigin/>
 <link rel="preload" href="/components/footer?v=ff17625ae8" as="fetch" crossorigin/>
 <link rel="preload" href="/components/search?v=307da03145" as="fetch" crossorigin/>
-<link rel="stylesheet" href="/style.css?v=3aea185fe3">
+<link rel="stylesheet" href="/style.css?v=6a94f4ce78">
+<link rel="stylesheet" href="/components/result-card.css?v=aaafa8747e">
 <link as="style" href="/fonts/fa/fa.css?v=1b58faf6ae" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
 <noscript><link href="/fonts/fa/fa.css?v=1b58faf6ae" rel="stylesheet"/>
 </noscript>
@@ -71,7 +72,7 @@
                             <div class="subject-name">معدل البكالوريا</div>
                         </div>
                         <div class="grade-input-container">
-                            <input type="number" id="wc-bac" class="grade-input" min="0" max="20" step="0.01" placeholder="أدخل معدل الباك" oninput="wcValidate(this)">
+                            <input type="text" inputmode="decimal" autocomplete="off" maxlength="5" id="wc-bac" class="grade-input" placeholder="أدخل معدل الباك" oninput="wcValidate(this)">
                             <span class="error-message" id="err-wc-bac"></span>
                         </div>
                     </div>
@@ -80,7 +81,7 @@
                             <div class="subject-name">نقطة الرياضيات</div>
                         </div>
                         <div class="grade-input-container">
-                            <input type="number" id="wc-math" class="grade-input" min="0" max="20" step="0.01" placeholder="أدخل علامة الرياضيات" oninput="wcValidate(this)">
+                            <input type="text" inputmode="decimal" autocomplete="off" maxlength="5" id="wc-math" class="grade-input" placeholder="أدخل علامة الرياضيات" oninput="wcValidate(this)">
                             <span class="error-message" id="err-wc-math"></span>
                         </div>
                     </div>
@@ -89,7 +90,7 @@
                             <div class="subject-name">نقطة التكنولوجيا</div>
                         </div>
                         <div class="grade-input-container">
-                            <input type="number" id="wc-tech" class="grade-input" min="0" max="20" step="0.01" placeholder="أدخل علامة التكنولوجيا" oninput="wcValidate(this)">
+                            <input type="text" inputmode="decimal" autocomplete="off" maxlength="5" id="wc-tech" class="grade-input" placeholder="أدخل علامة التكنولوجيا" oninput="wcValidate(this)">
                             <span class="error-message" id="err-wc-tech"></span>
                         </div>
                     </div>
@@ -99,15 +100,6 @@
                         احسب المعدل الموزون
                     </button>
                 </div>
-            </div>
-        </div>
-
-        <!-- Result -->
-        <div id="wc-result" class="result-section">
-            <div class="result-card">
-                <div class="result-label">المعدل الموزون (بالرياضيات والتكنولوجيا)</div>
-                <div class="result-value" id="wc-result-value">--</div>
-                <p class="result-note" id="wc-result-note" style="margin-top:8px;font-size:0.9rem;opacity:0.75;">الصيغة: (معدل الباك × 2 + (رياضيات + تكنولوجيا) ÷ 2) ÷ 3</p>
             </div>
         </div>
 
@@ -125,8 +117,17 @@
 <script defer src="/components/shared.js?v=6f8d882348"></script>
 <script defer src="/script.js?v=412684a64f"></script>
 <script defer src="/components/calc-share.js?v=df7be04c38"></script>
+<script defer src="/components/weighted-result.js?v=0a662ea3e6"></script>
 <script>
+function wcNorm(v) {
+    v = v.replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 1632); })
+         .replace(/[۰-۹]/g, function (d) { return String(d.charCodeAt(0) - 1776); })
+         .replace(/[,،٫]/g, '.').replace(/[^0-9.]/g, '');
+    var dot = v.indexOf('.');
+    return dot === -1 ? v : v.slice(0, dot + 1) + v.slice(dot + 1).replace(/\./g, '');
+}
 function wcValidate(input) {
+    input.value = wcNorm(input.value);
     const val = parseFloat(input.value);
     const err = document.getElementById('err-' + input.id) || input.parentElement.querySelector('.error-message');
     const card = input.closest('.subject-card');
@@ -139,6 +140,7 @@ function wcValidate(input) {
     }
 }
 function wcValidateStrict(input) {
+    input.value = wcNorm(input.value);
     const val = parseFloat(input.value);
     const err = document.getElementById('err-' + input.id) || input.parentElement.querySelector('.error-message');
     const card = input.closest('.subject-card');
@@ -177,10 +179,7 @@ function wcCalculateMathTech() {
     const tech = parseFloat(techEl.value);
     const avg = (bac * 2 + (math + tech) / 2) / 3;
     const rounded = (Math.round(avg * 100) / 100).toFixed(2);
-    document.getElementById('wc-result-value').textContent = rounded;
-    const result = document.getElementById('wc-result');
-    result.classList.add('visible');
-    result.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    WCResult.show(rounded);
 }
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6153c3a6dd54435780cd9d84f9f958f8"}'></script><!-- End Cloudflare Web Analytics -->

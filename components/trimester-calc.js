@@ -283,14 +283,14 @@
       var r = calc.res, circ = 2 * Math.PI * 62, off = circ * (1 - Math.min(1, r.average / 20));
       var nm = fullName();
       $('tcModernCard').innerHTML =
-        '<div class="tc-mod-glow"></div>' +
-        '<div class="tc-mod-brand"><span class="bs-oeb-brand-name">BAC STORY</span><span class="tc-mod-tag">منصة التميز في البكالوريا</span></div>' +
-        '<div class="tc-mod-head"><div class="tc-mod-kicker">معدل الفصل الأول</div><div class="tc-mod-sub">' + esc(streamName) + (nm ? ' · ' + esc(nm) : '') + '</div></div>' +
-        '<div class="tc-mod-ring"><svg viewBox="0 0 150 150" width="210" height="210" aria-hidden="true"><circle cx="75" cy="75" r="62" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="11"/>' +
+        '<div class="rc-mod-glow"></div>' +
+        '<div class="rc-mod-brand"><span class="bs-oeb-brand-name">BAC STORY</span><span class="rc-mod-tag">منصة التميز في البكالوريا</span></div>' +
+        '<div class="rc-mod-head"><div class="rc-mod-kicker">معدل الفصل الأول</div><div class="rc-mod-sub">' + esc(streamName) + (nm ? ' · ' + esc(nm) : '') + '</div></div>' +
+        '<div class="rc-mod-ring"><svg viewBox="0 0 150 150" width="210" height="210" aria-hidden="true"><circle cx="75" cy="75" r="62" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="11"/>' +
         '<circle cx="75" cy="75" r="62" fill="none" stroke="#ff6b35" stroke-width="11" stroke-linecap="round" stroke-dasharray="' + circ.toFixed(2) + '" stroke-dashoffset="' + off.toFixed(2) + '" transform="rotate(-90 75 75)"/></svg>' +
-        '<div class="tc-mod-num"><b id="tcModAvg">0.00</b><span>من 20</span></div></div>' +
-        '<div class="tc-mod-chips"><div><b>' + r.points.toFixed(2) + '</b><span>مجموع النقاط</span></div><div><b>' + r.coefs + '</b><span>مجموع المعاملات</span></div><div><b>' + calc.items.length + '</b><span>مواد محسوبة</span></div></div>' +
-        '<div class="tc-mod-foot">bac-story.com' + '</div>';
+        '<div class="rc-mod-num"><b id="tcModAvg">0.00</b><span>من 20</span></div></div>' +
+        '<div class="rc-mod-chips"><div><b>' + r.points.toFixed(2) + '</b><span>مجموع النقاط</span></div><div><b>' + r.coefs + '</b><span>مجموع المعاملات</span></div><div><b>' + calc.items.length + '</b><span>مواد محسوبة</span></div></div>' +
+        '<div class="rc-mod-foot">bac-story.com' + '</div>';
     }
 
     function countUp(id, target) {
