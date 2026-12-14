@@ -6623,9 +6623,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.quick-link-item i { font-size: .85rem; color: #ffb59a; transition: color .2s ease; }
-
-.quick-link-item:hover i { color: #ff6b35; }
+.quick-link-item i { font-size: .85rem; color: #ff6b35; }
 
 .quick-link-item:hover {
     background: white;
@@ -7232,7 +7230,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
     min-height: 44px;
     padding: 12px 24px;
     border-radius: 999px;
-    background: #ff6b35;
+    background: linear-gradient(135deg, #ff6b35, #e8420e);
     color: #fff;
     font-family: 'Tajawal', sans-serif;
     font-size: 0.9375rem;
@@ -7240,7 +7238,8 @@ body.pdf-body-lock [id="footer-placeholder"] {
     text-decoration: none;
     white-space: nowrap;
     flex-shrink: 0;
-    transition: background-color 0.15s var(--adc-ease), transform 0.15s var(--adc-ease);
+    box-shadow: 0 8px 20px rgba(255, 107, 53, 0.35);
+    transition: transform 0.25s var(--adc-ease), box-shadow 0.25s var(--adc-ease);
 }
 
 .ad-card-cta i {
@@ -7248,7 +7247,8 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 .ad-card-cta:hover {
-    background: #e8420e;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(255, 107, 53, 0.45);
     color: #fff;
     text-decoration: none;
 }
