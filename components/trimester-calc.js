@@ -1,6 +1,7 @@
 /* BAC STORY | حاسبة معدل الفصل | المحرك + بطاقات المشاركة
  *
  * معدل المادة   = (التقويم المستمر + معدل الفروض + 2 × الاختبار) ÷ 4
+ *                  (الفروض اختيارية: بدون فرض يصبح (التقويم + 2 × الاختبار) ÷ 3)
  * معدل الفصل    = مجموع (معدل المادة × المعامل) ÷ مجموع المعاملات
  *
  * The page HTML (tools/trimester-calculator/*.html) is rendered by the generator, so the subject
@@ -20,6 +21,7 @@
   function r2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
 
   function subjectAverage(cc, devoirs, ex) {
+    if (!devoirs.length) return (cc + 2 * ex) / 3;
     var sum = 0, i;
     for (i = 0; i < devoirs.length; i++) sum += devoirs[i];
     var dAvg = sum / devoirs.length;
@@ -57,6 +59,7 @@
     var LABEL = { cc: 'التقويم', d1: 'الفرض', d2: 'الفرض الثاني', ex: 'الاختبار' };
     var $ = function (id) { return document.getElementById(id); };
 
+    function devOf(el) { var n = parseInt(el.getAttribute('data-dev'), 10); return n === 1 || n === 2 ? n : 0; }
     var cards = [].slice.call(app.querySelectorAll('.tc-card')).map(function (el) {
       var ins = {}, wraps = {};
       [].slice.call(el.querySelectorAll('.tc-field')).forEach(function (w) {
@@ -65,7 +68,7 @@
       return {
         el: el, key: el.getAttribute('data-key'), name: el.getAttribute('data-name'),
         coef: parseFloat(el.getAttribute('data-coef')), baseCoef: parseFloat(el.getAttribute('data-coef')),
-        baseDev: parseInt(el.getAttribute('data-dev'), 10) || 1, dev: parseInt(el.getAttribute('data-dev'), 10) || 1,
+        baseDev: devOf(el), dev: devOf(el),
         optional: el.getAttribute('data-opt') === '1', ins: ins, wraps: wraps,
         addBtn: el.querySelector('.tc-add-dev'), rmBtn: el.querySelector('.tc-rm'),
         coefBtn: el.querySelector('.tc-coef-btn'), coefTxt: el.querySelector('.tc-coef'), coefIn: el.querySelector('.tc-coef-in'),
@@ -75,12 +78,19 @@
     var firstIn = $('tcFirst'), lastIn = $('tcLast');
     var calc = { items: [], total: 0, res: null, rows: [] }, best = null, worst = null;
 
-    function activeFields(c) { return c.dev === 2 ? ['cc', 'd1', 'd2', 'ex'] : ['cc', 'd1', 'ex']; }
+    function activeFields(c) { return c.dev === 2 ? ['cc', 'd1', 'd2', 'ex'] : c.dev === 1 ? ['cc', 'd1', 'ex'] : ['cc', 'ex']; }
 
+    /* both homeworks are opt-in: 0, 1 or 2 are shown; a homework that is not added is not counted */
     function applyDevoirs(c) {
-      c.wraps.d2.hidden = c.dev !== 2;
-      c.addBtn.hidden = c.dev === 2;
-      if (c.dev !== 2) c.ins.d2.value = '';
+      c.wraps.d1.hidden = c.dev < 1;
+      c.wraps.d2.hidden = c.dev < 2;
+      c.addBtn.hidden = c.dev >= 2;
+      c.addBtn.classList.toggle('wide', c.dev === 0);
+      var lbl = c.dev === 0 ? 'إضافة فرض' : 'فرض ثانٍ';
+      c.addBtn.querySelector('span').textContent = lbl;
+      c.addBtn.setAttribute('aria-label', c.dev === 0 ? 'إضافة فرض' : 'إضافة فرض ثانٍ');
+      if (c.dev < 2) c.ins.d2.value = '';
+      if (c.dev < 1) c.ins.d1.value = '';
     }
 
     /* ── errors (same classes as the bac calculator: .error-message / .input-error / .card-error) ── */
@@ -112,7 +122,7 @@
       if (empty.length) {
         return { status: 'error', msg: 'أكمل: ' + empty.map(function (x) { return LABEL[x]; }).join('، '), bad: empty.map(function (x) { return c.ins[x]; }) };
       }
-      var ds = [vals.d1]; if (c.dev === 2) ds.push(vals.d2);
+      var ds = []; if (c.dev >= 1) ds.push(vals.d1); if (c.dev === 2) ds.push(vals.d2);
       return { status: 'ok', avg: r2(subjectAverage(vals.cc, ds, vals.ex)) };
     }
 
@@ -167,7 +177,7 @@
         cards.forEach(function (c) {
           var o = (d.v || {})[c.key] || {};
           FIELDS.forEach(function (f) { if (o[f] != null) c.ins[f].value = o[f]; });
-          if (d.dev && (d.dev[c.key] === 1 || d.dev[c.key] === 2)) c.dev = d.dev[c.key];
+          if (d.dev && (d.dev[c.key] === 0 || d.dev[c.key] === 1 || d.dev[c.key] === 2)) c.dev = d.dev[c.key];
           if (d.coef && d.coef[c.key] != null) setCoef(c, d.coef[c.key]);
         });
         firstIn.value = d.fn || ''; lastIn.value = d.ln || '';
@@ -191,6 +201,14 @@
       var t = e.target, c = cardOf(t);
       if (t === firstIn || t === lastIn) { save(); return; }
       if (!c) return;
+      if (t.classList.contains('tc-in')) {
+        /* accept a decimal comma (12,5), Arabic comma and Arabic-Indic digits: normalise to 12.5 */
+        var v = t.value.replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 1632); })
+                       .replace(/[۰-۹]/g, function (d) { return String(d.charCodeAt(0) - 1776); })
+                       .replace(/[,،٫]/g, '.').replace(/[^0-9.]/g, '');
+        var dot = v.indexOf('.'); if (dot !== -1) v = v.slice(0, dot + 1) + v.slice(dot + 1).replace(/\./g, '');
+        if (v !== t.value) t.value = v;
+      }
       if (t.classList.contains('tc-coef-in')) { if (t.value !== '') setCoef(c, t.value); }
       else clearCardError(c);
       save();
@@ -198,8 +216,12 @@
     function endCoefEdit(c) { c.el.classList.remove('editing-coef'); c.coefIn.value = String(c.coef); }
     app.addEventListener('click', function (e) {
       var c = cardOf(e.target); if (!c) return;
-      if (e.target.closest('.tc-add-dev')) { c.dev = 2; applyDevoirs(c); c.ins.d2.focus(); save(); }
-      else if (e.target.closest('.tc-rm')) { c.dev = 1; applyDevoirs(c); save(); }
+      if (e.target.closest('.tc-add-dev')) { c.dev = Math.min(2, c.dev + 1); applyDevoirs(c); c.ins[c.dev === 2 ? 'd2' : 'd1'].focus(); save(); }
+      else if (e.target.closest('.tc-rm')) {
+        var which = e.target.closest('.tc-field').getAttribute('data-f');
+        if (which === 'd1' && c.dev === 2) c.ins.d1.value = c.ins.d2.value;   /* removing the first keeps the second one's mark */
+        c.dev = Math.max(0, c.dev - 1); applyDevoirs(c); clearCardError(c); save();
+      }
       else if (e.target.closest('.tc-coef-btn')) { c.el.classList.add('editing-coef'); c.coefIn.focus(); c.coefIn.select(); }
     });
     app.addEventListener('focusout', function (e) { if (e.target.classList && e.target.classList.contains('tc-coef-in')) { var c = cardOf(e.target); if (c) endCoefEdit(c); } });

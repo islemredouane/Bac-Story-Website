@@ -98,6 +98,9 @@ a.field-card { text-decoration: none; color: inherit; }
 .tc-field .grade-input::-webkit-outer-spin-button,.tc-field .grade-input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .tc-add-dev{display:flex;align-items:center;justify-content:center;gap:.3rem;height:2.95rem;padding:0 .2rem;border:1.5px dashed rgba(44,92,197,.35);border-radius:12px;background:transparent;color:#2c5cc5;font-family:inherit;font-size:.7rem;font-weight:800;cursor:pointer;transition:background .2s ease,border-color .2s ease}
 .tc-add-dev i{font-size:.62rem}
+.tc-add-dev.wide{grid-column:span 2}
+.tc-field[data-f=ex]{grid-column:4}
+.tc-field .grade-input{text-align:center}
 .tc-add-dev:hover{background:rgba(44,92,197,.06);border-color:#2c5cc5}
 .tc-rm{position:absolute;top:1.15rem;left:-6px;width:1.15rem;height:1.15rem;display:grid;place-items:center;padding:0;border:1.5px solid #e2e8f0;border-radius:50%;background:#fff;color:#94a3b8;font-size:.55rem;cursor:pointer;z-index:2;transition:color .2s ease,border-color .2s ease}
 .tc-rm:hover{color:#e11d48;border-color:#fca5a5}
