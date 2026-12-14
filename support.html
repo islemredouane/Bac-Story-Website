@@ -414,11 +414,21 @@
 .sup-ajr-dua i{color:#ff6b35;margin-left:.4rem}
 @media(max-width:600px){.sup-ajr{padding:2rem 1.1rem;border-radius:24px}.sup-ajr-hadith{padding:1.1rem}}
 @media(max-width:560px){.sup-lede-points li{flex-direction:column!important;align-items:center!important;text-align:center!important;gap:.6rem!important}.sup-lede-points li div{text-align:center}.sup-lede-points b,.sup-lede-points span{display:block;text-align:center}}
-.sup-how-note{max-width:760px;margin:1.8rem auto 0;display:flex;align-items:flex-start;gap:.85rem;background:#eef3fc;border:1px solid #dbe5f7;border-radius:18px;padding:1rem 1.25rem;color:#1a3a8f;line-height:1.9;font-size:.95rem}
-.sup-how-note i{color:#2c5cc5;margin-top:.45rem}
 .sup-winner::after{content:'';position:absolute;top:-90px;left:-70px;width:220px;height:220px;background:radial-gradient(circle,color-mix(in srgb,var(--w-c) 20%,transparent) 0%,transparent 70%);border-radius:50%;pointer-events:none}
+.sup-how{position:relative;isolation:isolate}
+.sup-how::before{content:'';position:absolute;z-index:-1;inset:4.5rem 0 0;pointer-events:none;background:radial-gradient(38% 46% at 82% 30%,rgba(44,92,197,.16),transparent 70%),radial-gradient(30% 40% at 18% 34%,rgba(255,107,53,.14),transparent 70%),radial-gradient(34% 40% at 50% 92%,rgba(61,110,224,.12),transparent 70%)}
+.sup-fund{max-width:1000px;margin:1.75rem auto 0;border-radius:24px;padding:1.4rem;background:radial-gradient(circle at 0 0,rgba(44,92,197,.14) 0,transparent 260px),rgba(255,255,255,.62);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1.5px solid rgba(255,255,255,.7);box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 14px 36px rgba(26,58,143,.08)}
+.sup-fund-head{display:flex;align-items:center;gap:.75rem;margin-bottom:1.1rem}
+.sup-fund-ico{flex:none;width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,#1a3a8f 0%,#2c5cc5 55%,#3d6ee0 100%);box-shadow:0 8px 18px rgba(44,92,197,.3)}
+.sup-fund-head h3{margin:0;color:#1a3a8f;font-size:1.15rem;font-weight:800}
+.sup-fund-head p{margin:.1rem 0 0;color:#51607f;font-size:.9rem}
+.sup-fund-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.85rem}
+.sup-fund-list li{display:flex;align-items:center;gap:.7rem;background:rgba(255,255,255,.8);border:1px solid #dbe5f7;border-radius:16px;padding:.8rem .9rem;color:#1a3a8f;font-weight:700;font-size:.93rem;line-height:1.6}
+.sup-fund-list li i{flex:none;width:36px;height:36px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:#eef3fc;color:#2c5cc5;font-size:.95rem}
+.sup-fund-list li small{display:block;color:#51607f;font-weight:500;font-size:.82rem}
+@media(max-width:760px){.sup-fund{max-width:460px}.sup-fund-list{grid-template-columns:1fr}}
 .sup-flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1000px;margin:2.4rem auto 0}
-.sup-flow-step{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #dbe5f7;border-radius:24px;padding:1.1rem 1.1rem 1.6rem;box-shadow:0 1px 2px rgba(26,58,143,.05),0 14px 36px rgba(26,58,143,.07);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s cubic-bezier(.22,1,.36,1)}
+.sup-flow-step{position:relative;display:flex;flex-direction:column;background:radial-gradient(circle at 0 0,color-mix(in srgb,var(--f-c,#2c5cc5) 18%,transparent) 0,transparent 230px),rgba(255,255,255,.62);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1.5px solid rgba(255,255,255,.7);border-radius:24px;padding:1.1rem 1.1rem 1.6rem;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 14px 36px rgba(26,58,143,.08);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s cubic-bezier(.22,1,.36,1)}
 .sup-flow-step:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(26,58,143,.06),0 22px 44px rgba(26,58,143,.12)}
 .sup-flow-vis{position:relative;height:136px;border-radius:18px;margin-bottom:1.15rem;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(#d3def4 1px,transparent 1.4px) 0 0/16px 16px,linear-gradient(180deg,#f6f9ff,#eaf0fc);border:1px solid #e3eaf8}
 .sup-flow-head{display:flex;align-items:center;gap:.6rem;margin:0 .35rem .45rem}
@@ -437,6 +447,7 @@
 .sup-vis-row i{display:inline-block;width:2px;height:.9em;background:#2c5cc5}
 .sup-vis-send{display:flex;align-items:center;justify-content:center;gap:.35rem;background:linear-gradient(135deg,#1a3a8f 0%,#2c5cc5 55%,#3d6ee0 100%);color:#fff;border-radius:9px;padding:.35rem;font-size:.76rem;font-weight:700}
 .sup-flow-step--end .sup-flow-vis{background:radial-gradient(#ffd9c7 1px,transparent 1.4px) 0 0/16px 16px,linear-gradient(180deg,#fff9f5,#ffefe6);border-color:#ffe0d1}
+.sup-flow-step--end{--f-c:#ff6b35}
 .sup-flow-step--end .sup-flow-n{-webkit-text-stroke-color:#e8420e}
 .sup-flow-step--end .sup-flow-k{color:#e8420e;background:#fff1ea}
 .sup-vis-heart{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff6b35,#e8420e);color:#fff;font-size:1.6rem;box-shadow:0 0 0 12px rgba(255,107,53,.14),0 0 0 26px rgba(255,107,53,.07),0 12px 26px rgba(232,66,14,.35);margin-top:-14px}
@@ -520,7 +531,14 @@
 <h3>جزاك الله خيراً</h3><p>جزاك الله خيراً على دعمك، فقد ساهمت في إبقاء التعليم مجانياً لكل التلاميذ.</p>
 </li>
 </ol>
-<p class="sup-how-note"><i class="fas fa-circle-info"></i><span>يغطي الدعم تكاليف تشغيل المنصة (الدومين والتخزين والأدوات)، وتحديث المصادر والخطط الشهرية، وتطوير أدوات جديدة للتلاميذ.</span></p>
+<div class="sup-fund sup-reveal">
+<div class="sup-fund-head"><span class="sup-fund-ico"><i class="fas fa-hand-holding-heart"></i></span><div><h3>أين يذهب دعمك؟</h3><p>يغطي دعمك ثلاثة أمور أساسية:</p></div></div>
+<ul class="sup-fund-list">
+<li><i class="fas fa-globe"></i><span>تكاليف تشغيل المنصة<small>الدومين والتخزين والأدوات</small></span></li>
+<li><i class="fas fa-rotate"></i><span>تحديث المصادر<small>والخطط الشهرية</small></span></li>
+<li><i class="fas fa-laptop-code"></i><span>أدوات جديدة<small>لخدمة التلاميذ</small></span></li>
+</ul>
+</div>
 </section>
 
 <section class="sup-join sup-reveal">
