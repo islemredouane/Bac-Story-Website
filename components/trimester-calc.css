@@ -108,7 +108,8 @@ a.field-card { text-decoration: none; color: inherit; }
 .tc-add-dev:hover{background:rgba(44,92,197,.06);border-color:#2c5cc5}
 .tc-rm{position:absolute;top:1.15rem;left:-6px;width:1.15rem;height:1.15rem;display:grid;place-items:center;padding:0;border:1.5px solid #e2e8f0;border-radius:50%;background:#fff;color:#94a3b8;font-size:.55rem;cursor:pointer;z-index:2;transition:color .2s ease,border-color .2s ease}
 .tc-rm:hover{color:#e11d48;border-color:#fca5a5}
-.tc-card .error-message{top:calc(100% + 6px)}
+/* error sits inside the card flow (not floating) so it never overlaps the next card */
+.tc-card .error-message{position:relative;top:auto;right:auto;left:auto;grid-column:1/-1;margin-top:.85rem;z-index:auto}
 
 /* result (uses the bac calculator's .result-section / .result-value / reveal picker) */
 .tc-result .result-value{direction:ltr;unicode-bidi:isolate;display:flex;justify-content:center;align-items:baseline;gap:.5rem}
