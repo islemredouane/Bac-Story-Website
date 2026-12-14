@@ -7302,7 +7302,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 @container adc (max-width: 620px) {
     .ad-card {
         flex-direction: column;
-        padding-top: 24px;
+        padding-top: 40px;
     }
 
     .ad-card-rail,
@@ -7339,8 +7339,9 @@ body.pdf-body-lock [id="footer-placeholder"] {
     }
 
     .ad-card-sponsor {
-        top: 8px;
+        top: 12px;
         left: 16px;
+        line-height: 16px;
     }
 
     .ad-card-name {
