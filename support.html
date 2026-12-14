@@ -426,6 +426,7 @@
 .sup-how-note{max-width:760px;margin:1.8rem auto 0;display:flex;align-items:flex-start;gap:.85rem;background:#eef3fc;border:1px solid #dbe5f7;border-radius:18px;padding:1rem 1.25rem;color:#1a3a8f;line-height:1.9;font-size:.95rem}
 .sup-how-note i{color:#2c5cc5;margin-top:.45rem}
 @media(max-width:760px){.sup-how-grid{grid-template-columns:1fr;gap:2.8rem;margin-top:3rem}.sup-how-grid::before{top:0;bottom:0;right:auto;left:50%;width:2px;height:auto;background:repeating-linear-gradient(180deg,#b9caef 0 8px,transparent 8px 16px)}}
+.sup-bs{font-family:'Pattaya',sans-serif!important;font-weight:400!important;letter-spacing:0}
 .sup-join{margin-top:3rem;margin-bottom:1rem}
 .sup-join-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem}
 .sup-join-btn{border:0;cursor:pointer;font-family:inherit}
@@ -445,8 +446,8 @@
 <section class="sup-lede">
 <div class="sup-lede-main">
 <span class="sup-lede-badge"><i class="fas fa-heart"></i> منصة مجانية بالكامل</span>
-<h1><span class="sup-lede-kick">ادعم المنصة</span>BAC STORY مجانية، يصنعها <em>طلاب متفوقون</em></h1>
-<p class="sup-lede-lead">يقف خلف <b>BAC STORY</b> فريق من الطلاب المتفوقين (معدلات +17) من مختلف الشعب، نعمل لتبقى كل المصادر والخطط مجانية لجميع تلاميذ البكالوريا. إن أفادتك المنصة وأردت دعمها، فمساهمتك تصنع فرقاً.</p>
+<h1><span class="sup-lede-kick">ادعم المنصة</span><span class="sup-bs">BAC STORY</span> مجانية، يصنعها <em>طلاب متفوقون</em></h1>
+<p class="sup-lede-lead">يقف خلف <b class="sup-bs">BAC STORY</b> فريق من الطلاب المتفوقين (معدلات +17) من مختلف الشعب، نعمل لتبقى كل المصادر والخطط مجانية لجميع تلاميذ البكالوريا. إن أفادتك المنصة وأردت دعمها، فمساهمتك تصنع فرقاً.</p>
 <p class="sup-lede-thanks">التبرع اختياري تماماً ولا يمنح أي امتياز. وإن لم تستطع، فمشاركة المنصة مع زميل دعم لنا أيضاً.</p>
 </div>
 <ul class="sup-lede-points">
@@ -495,7 +496,7 @@
 <section class="sup-join sup-reveal">
 <span class="sup-join-eyebrow"><i class="fas fa-share-alt"></i> لا تستطيع التبرع؟</span>
 <h2>شاركنا مع <em>زميل</em></h2>
-<p>مشاركة <b>BAC STORY</b> مع زملائك أو في مجموعات القسم تصل بنا إلى تلاميذ أكثر، وهذا دعم حقيقي لنا.</p>
+<p>مشاركة <b class="sup-bs">BAC STORY</b> مع زملائك أو في مجموعات القسم تصل بنا إلى تلاميذ أكثر، وهذا دعم حقيقي لنا.</p>
 <div class="sup-join-actions"><button class="sup-join-btn" type="button" id="supShare"><i class="fas fa-share-alt"></i> شارك رابط الموقع</button><a class="sup-join-btn sup-join-btn--tg" href="https://t.me/islembacdz" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i> قناة التلغرام</a></div>
 </section>
 
@@ -523,10 +524,10 @@
  });});
  var sh=document.getElementById('supShare');
  if(sh){sh.addEventListener('click',function(){
-  var u='https://www.bac-story.com',tx='BAC STORY: منصة مجانية للتحضير للبكالوريا';
+  var u='https://www.bac-story.com',tx='<span class="sup-bs">BAC STORY</span>: منصة مجانية للتحضير للبكالوريا';
   (window.dataLayer=window.dataLayer||[]).push({event:'support_share'});
   function cp(){var l=toast.querySelector('span'),old=l.textContent;l.textContent='تم نسخ رابط الموقع';if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(show,function(){fb(u);show()});}else{fb(u);show();}setTimeout(function(){l.textContent=old},2200);}
-  if(navigator.share){navigator.share({title:'BAC STORY',text:tx,url:u}).catch(function(e){if(e&&e.name!=='AbortError')cp()});}else{cp();}
+  if(navigator.share){navigator.share({title:'<span class="sup-bs">BAC STORY</span>',text:tx,url:u}).catch(function(e){if(e&&e.name!=='AbortError')cp()});}else{cp();}
  });}
  var items=document.querySelectorAll('.sup-reveal');
  function all(){items.forEach(function(e){e.classList.add('in')})}
