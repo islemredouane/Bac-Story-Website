@@ -250,22 +250,26 @@ The Algerian Baccalaureate comprises six distinct academic streams:
    - URL: https://www.bac-story.com/tools/calculator
    - Functionality: Computes student general averages across all 6 streams with dynamic coefficient weighting, physical education exemption support, and official ministerial report card generation.
 
-2. **University Weighted Average Calculator (حاسبة المعدل الموزون للجامعة)**
+2. **First Trimester Average Calculator (حاسبة معدل الفصل الأول)**
+   - URL: https://www.bac-story.com/tools/trimester-calculator
+   - Functionality: Computes the trimester average for 3AS students in all six streams (per-stream pages under /tools/trimester-calculator/): subject average = (continuous assessment + homework average + 2 × exam) ÷ 4, trimester average = sum of (subject average × coefficient) ÷ sum of coefficients. Supports a second homework per subject, editable coefficients, optional Amazigh and exempt physical education, and exports a shareable report card or summary card.
+
+3. **University Weighted Average Calculator (حاسبة المعدل الموزون للجامعة)**
    - URL: https://www.bac-story.com/tools/weighted-calc
    - Functionality: Computes the official composite weighted score (المعدل الموزون) required by the Algerian Ministry of Higher Education (MESRS) for competitive university admission:
      - Medicine, Pharmacy, Dentistry: Formula incorporating overall Bac average and Science/Math marks.
      - National Higher Schools (Polytechnics, ESI): Formula weighting Math and Physics scores.
      - Architecture: Formula weighting Mathematics and overall average.
 
-3. **Translation Specialty Weighted Average Calculator (حاسبة المعدل الموزون لتخصص الترجمة)**
+4. **Translation Specialty Weighted Average Calculator (حاسبة المعدل الموزون لتخصص الترجمة)**
    - URL: https://www.bac-story.com/tools/weighted-calc/translation
    - Functionality: Specialized tool for Foreign Languages and Literature candidates calculating admission eligibility for University Institutes of Translation across Algeria.
 
-4. **Exam Countdown Timer (عداد الوقت المتبقي للبكالوريا)**
+5. **Exam Countdown Timer (عداد الوقت المتبقي للبكالوريا)**
    - URL: https://www.bac-story.com/tools/countdown
    - Functionality: Real-time countdown clock tracking days, hours, and minutes until the official exam date.
 
-5. **Official Baccalaureate Answer Sheet & Margin Guide (ورقة الإجابة الرسمية للبكالوريا)**
+6. **Official Baccalaureate Answer Sheet & Margin Guide (ورقة الإجابة الرسمية للبكالوريا)**
    - URL: https://www.bac-story.com/tools/exam-sheet
    - Sub-guides:
      - Organization Guide: https://www.bac-story.com/tools/exam-sheet/exam-sheet-organization
@@ -274,7 +278,7 @@ The Algerian Baccalaureate comprises six distinct academic streams:
    - Free-Candidate Registration Fees Calculator (حاسبة حقوق تسجيل المترشحين الأحرار): https://www.bac-story.com/tools/free-candidate-fees
      - Functionality: Shows the BAC registration fee a free candidate pays under the grid in force since the 2026 session: candidates without the BAC pay 3,000 DZD for the 1st or 2nd attempt, 5,000 for the 3rd, 10,000 for the 4th and 20,000 from the 5th; BAC holders retaking it pay 5,000 for the 2nd attempt, 10,000 for the 3rd and 20,000 from the 4th. Payment is online only with the Algérie Poste Edahabia card on bac.onec.dz.
 
-6. **Interactive Exam Simulation (محاكاة امتحان البكالوريا)**
+7. **Interactive Exam Simulation (محاكاة امتحان البكالوريا)**
    - URL: https://www.bac-story.com/simulation
    - Functionality: Free exam simulator for BAC 2027. The student picks a stream and a subject, then runs first-term exams or mock BAC papers against a precise timer (or a single exercise with its own suggested time), reads the PDF paper and compares with the model solution. The timer survives a reload and resumes where it stopped.
    - Pages by stream:

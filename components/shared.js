@@ -65,8 +65,8 @@ setTimeout(function () {
 // ─── COMPONENT INJECTOR ───────────────────────────────────────────────────────
 // Component URLs (?v= is set by scripts/stamp-versions.py). They are requested as soon as this
 // script runs, in parallel, so the navbar/footer/search are usually ready by DOMContentLoaded.
-const _NAVBAR_URL = '/components/navbar?v=84a0e287f0';
-const _FOOTER_URL = '/components/footer?v=0405bda100';
+const _NAVBAR_URL = '/components/navbar?v=f2d1d808c8';
+const _FOOTER_URL = '/components/footer?v=871f70d37c';
 const _SEARCH_URL = '/components/search?v=307da03145';
 const _componentFetches = {};
 
@@ -835,7 +835,7 @@ function setupSearch() {
     // only when a visitor opens or hovers the search button, so ordinary page
     // loads stay light. After editing /search-index.json, run scripts/stamp-versions.py
     // so the ?v= below changes and browsers fetch the new copy.
-    const SEARCH_INDEX_URL = '/search-index.json?v=b821402c6f';
+    const SEARCH_INDEX_URL = '/search-index.json?v=ca56443c8b';
     let navSearchData = null;
     let searchIndexPromise = null;
     const loadSearchIndex = () => {
