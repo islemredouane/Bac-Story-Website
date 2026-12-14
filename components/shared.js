@@ -66,7 +66,7 @@ setTimeout(function () {
 // Component URLs (?v= is set by scripts/stamp-versions.py). They are requested as soon as this
 // script runs, in parallel, so the navbar/footer/search are usually ready by DOMContentLoaded.
 const _NAVBAR_URL = '/components/navbar?v=2040285a61';
-const _FOOTER_URL = '/components/footer?v=871f70d37c';
+const _FOOTER_URL = '/components/footer?v=ff17625ae8';
 const _SEARCH_URL = '/components/search?v=307da03145';
 const _componentFetches = {};
 
