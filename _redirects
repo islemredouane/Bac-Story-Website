@@ -10,6 +10,12 @@
 /icon-192.png /app-icon-192.png 301
 /icon-512.png /app-icon-512.png 301
 
+# English plan: one shared page for all streams (like French/Arabic)
+/resources/tech/english/plan /plans/subject-plans/english 301
+/resources/sci/english/plan /plans/subject-plans/english 301
+/resources/ge/english/plan /plans/subject-plans/english 301
+/resources/math/english/plan /plans/subject-plans/english 301
+
 # Cloudflare Pages 301 Redirects for BAC 2025
 /bac-2025 /topics/bac-2025 301
 
