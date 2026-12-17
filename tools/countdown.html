@@ -62,6 +62,15 @@
 .cd-progress__date i { margin-left: .3rem; }
 
 
+.cd-hol { max-width: 680px; margin: 0 auto 3rem; padding: 2.25rem 2rem; }
+.cd-hol[hidden] { display: none; }
+.cd-hol .cd-hol__title { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; flex-wrap: wrap; margin-bottom: 1.75rem; font-size: 1.25rem; }
+.cd-hol .cd-hol__title span { color: #fff; padding: 0; }
+.cd-hol .cd-hol__title i { color: var(--secondary-color); }
+.cd-hol .cd-progress { margin-top: 1.75rem; }
+.cd-hol .cd-hol__flake { color: #bfe3ff; flex: none; }
+.cd-hol__cta { position: relative; z-index: 1; margin-top: 1.5rem; }
+.cd-hol__cta .modern-cta-btn { background: #fff; color: #1a3a8f !important; box-shadow: 0 8px 24px rgba(10,30,90,.28); }
 .cd-share { text-align: center; margin: -0.5rem auto 3rem; }
 .cd-section { margin: 1rem auto 3rem; max-width: 1000px; }
 .cd-actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
@@ -88,6 +97,8 @@
 
 @media (max-width: 900px) { .cd-actions { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) {
+    .cd-hol { padding: 1.75rem 1rem; }
+    .cd-hol .cd-hol__title { font-size: 1.05rem; margin-bottom: 1.4rem; }
     .cd-progress { margin-top: 1.5rem; }
     .cd-progress__row { justify-content: center; text-align: center; }
     .cd-actions { gap: .75rem; }
@@ -135,6 +146,26 @@
         <!-- Share: opens the site's existing share card (script.js, window._openShareCard) -->
         <div class="cd-share">
             <button type="button" class="modern-cta-btn" id="cd-share" data-cd-track="share"><i class="fas fa-share-nodes"></i> شارك العداد مع أصدقائك</button>
+        </div>
+
+        <!-- Winter holiday countdown (self-hides after the holiday ends; dates are in the script below) -->
+        <div class="compact-timer cd-hol" id="cd-hol" hidden>
+            <p class="cd-hol__title"><span id="cd-hol-title">عطلة الشتاء</span></p>
+            <div class="timer-numbers">
+                <div class="time-block"><div class="timer-number" id="t-days-h">--</div><div class="timer-label">يوم</div></div>
+                <div class="time-block"><div class="timer-number" id="t-hours-h">--</div><div class="timer-label">ساعات</div></div>
+                <div class="time-block"><div class="timer-number" id="t-min-h">--</div><div class="timer-label">دقيقة</div></div>
+                <div class="time-block"><div class="timer-number" id="t-sec-h">--</div><div class="timer-label">ثانية</div></div>
+            </div>
+            <div class="cd-progress" id="cd-hol-progress">
+                <div class="cd-progress__row">
+                    <span class="cd-progress__weeks"><svg class="cd-hol__flake" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.2 7l15.6 10M19.8 7 4.2 17"/><path d="M9.5 3.8 12 6.3l2.5-2.5M9.5 20.2 12 17.7l2.5 2.5M2.6 10.6l3.4.9-.9 3.4M21.4 13.4l-3.4-.9.9-3.4M2.6 13.4l3.4-.9-.9-3.4M21.4 10.6l-3.4.9.9 3.4"/></svg> <span id="cd-hol-left">--</span></span>
+                    <span class="cd-progress__pct">مضى <b id="cd-hol-pct" dir="ltr">--</b> من العطلة</span>
+                </div>
+                <div class="cd-progress__track" role="progressbar" aria-label="ما مضى من عطلة الشتاء" aria-valuemin="0" aria-valuemax="100" id="cd-hol-bar"><div class="cd-progress__fill" id="cd-hol-fill"></div></div>
+                <div class="cd-progress__date"><i class="fas fa-calendar-days"></i> <span id="cd-hol-date">--</span></div>
+            </div>
+            <div class="cd-hol__cta"><a class="modern-cta-btn" href="/plans/monthly/december" data-cd-track="holiday_december_plan"><i class="fas fa-calendar-check"></i> خطة الإستدراك لشهر ديسمبر</a></div>
         </div>
 
         <section class="cd-section" aria-labelledby="cd-start-title">
@@ -214,6 +245,10 @@
     var target = new Date(2027, 5, 13, 8, 30, 0);
     try { var c = TIMERS_CONFIG.filter(function (t) { return t.suffix === '3'; })[0]; if (c) target = c.target; } catch (e) {}
     var schoolStart = new Date(2026, 8, 21); // first school day 2026-2027 (21 September 2026)
+    // Winter holiday 2026-2027 (Ministry calendar): from Thursday evening 17 Dec 2026 to Sunday morning 3 Jan 2027.
+    // Change only these two dates for another year. The card shows 7 days before the start and hides itself after the end.
+    var holStart = new Date(2026, 11, 17, 17, 0, 0);
+    var holEnd = new Date(2027, 0, 3, 8, 0, 0);
     var PAGE = 'https://www.bac-story.com/tools/countdown';
     var DAYS = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
     var MONTHS = ['جانفي', 'فيفري', 'مارس', 'أفريل', 'ماي', 'جوان', 'جويلية', 'أوت', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
@@ -249,8 +284,32 @@
         $('cd-fill').style.width = pct + '%';
         $('cd-bar').setAttribute('aria-valuenow', pct);
     }
+    function pad(n) { return n < 10 ? '0' + n : '' + n; }
+    function holiday() {
+        var card = $('cd-hol'), now = new Date();
+        if (!card) return;
+        if (now >= holEnd || now < new Date(holStart.getTime() - 7 * 86400000)) { card.hidden = true; return; }
+        card.hidden = false;
+        var before = now < holStart, to = before ? holStart : holEnd;
+        var diff = Math.max(0, to - now), s = Math.floor(diff / 1000);
+        $('t-days-h').textContent = Math.floor(s / 86400);
+        $('t-hours-h').textContent = pad(Math.floor(s % 86400 / 3600));
+        $('t-min-h').textContent = pad(Math.floor(s % 3600 / 60));
+        $('t-sec-h').textContent = pad(s % 60);
+        var r = before ? 0 : Math.min(1, (now - holStart) / (holEnd - holStart));
+        var pct = (r * 100).toFixed(2), dLeft = Math.max(0, Math.floor(diff / 86400000));
+        $('cd-hol-title').textContent = before ? 'عطلة الشتاء تبدأ بعد' : 'عطلة الشتاء تنتهي بعد';
+        $('cd-hol-left').textContent = before ? 'العطلة على الأبواب' : (dLeft === 0 ? 'آخر يوم من العطلة' : 'باقي ' + count(dLeft, 'يوم', 'يومان', 'أيام', 'يوماً') + ' من العطلة');
+        $('cd-hol-pct').textContent = pct + '%';
+        $('cd-hol-fill').style.width = pct + '%';
+        $('cd-hol-bar').setAttribute('aria-valuenow', pct);
+        $('cd-hol-date').textContent = before
+            ? 'تبدأ مساء ' + DAYS[holStart.getDay()] + ' ' + holStart.getDate() + ' ' + MONTHS[holStart.getMonth()] + ' ' + holStart.getFullYear()
+            : 'تنتهي صباح ' + DAYS[holEnd.getDay()] + ' ' + holEnd.getDate() + ' ' + MONTHS[holEnd.getMonth()] + ' ' + holEnd.getFullYear();
+    }
     render();
-    setInterval(render, 1000);
+    holiday();
+    setInterval(function () { render(); holiday(); }, 1000);
 
     // Telegram's share link always shows the link above the text. For the countdown we send
     // the whole message with the link at the end as one text, so it reads in the right order.
