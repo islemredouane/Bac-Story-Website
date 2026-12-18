@@ -365,14 +365,32 @@ Keep them when changing the shared parts:
 
 ## <img src=".github/assets/icons/scale.svg" width="26" height="26" align="absmiddle" alt=""> License and content rights
 
-| | |
-|---|---|
-| **Code and design** | &copy; 2026 Redouane Mohamed Islem. **All rights reserved.** The code, layout, design and text of this repository may not be copied, reused or redistributed without written permission (see [`LICENSE`](LICENSE)). |
-| **Study documents** | Summaries, exercises, exams and books linked to or hosted on the site remain the property of their authors. |
-| **Name and logo** | *BAC STORY* and its logo are reserved and may not be used without permission. |
-| **Contribute** | Have a document to share? Use the [contribute page](https://www.bac-story.com/contribute). |
-| **Security** | To report a vulnerability, write privately to [contact@bac-story.com](mailto:contact@bac-story.com) rather than opening a public issue (see [`SECURITY.md`](SECURITY.md)). |
-| **Credits** | Fonts: Tajawal, Pattaya, Amiri and Cairo, all under the SIL Open Font License (licence files in `fonts/`). Icons: Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT), plus Lucide (ISC) for the README artwork. |
+<table>
+<tr>
+<td width="22%" valign="top"><b>Code and design</b></td>
+<td>&copy; 2026 Redouane Mohamed Islem. <b>All rights reserved.</b> The code, layout, design and text of this repository may not be copied, reused or redistributed without written permission (see <a href="LICENSE"><code>LICENSE</code></a>).</td>
+</tr>
+<tr>
+<td valign="top"><b>Study documents</b></td>
+<td>Summaries, exercises, exams and books linked to or hosted on the site remain the property of their authors.</td>
+</tr>
+<tr>
+<td valign="top"><b>Name and logo</b></td>
+<td><i>BAC STORY</i> and its logo are reserved and may not be used without permission.</td>
+</tr>
+<tr>
+<td valign="top"><b>Credits</b></td>
+<td>Fonts: Tajawal, Pattaya, Amiri and Cairo, under the SIL Open Font License (licence files in <code>fonts/</code>).<br>Icons: Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT), and Lucide (ISC) for the README artwork.</td>
+</tr>
+<tr>
+<td valign="top"><b>Contribute</b></td>
+<td>Have a document to share? Use the <a href="https://www.bac-story.com/contribute">contribute page</a>.</td>
+</tr>
+<tr>
+<td valign="top"><b>Security</b></td>
+<td>To report a vulnerability, write privately to <a href="mailto:contact@bac-story.com">contact@bac-story.com</a> rather than opening a public issue (see <a href="SECURITY.md"><code>SECURITY.md</code></a>).</td>
+</tr>
+</table>
 
 <br>
 
