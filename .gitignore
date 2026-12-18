@@ -40,3 +40,5 @@ preview-site.bat
 # Python cache
 __pycache__/
 *.pyc
+
+local-backups/
