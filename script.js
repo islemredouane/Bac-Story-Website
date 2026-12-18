@@ -423,7 +423,7 @@ if (contactForm) {
             var overlay = document.createElement('div');
             overlay.className = 'pdf-logo-overlay';
             var img = document.createElement('img');
-            img.src = '/apple-touch-icon.png';
+            img.src = '/apple-touch-icon.png?v=6c85931a06';
             img.alt = 'BAC STORY';
             img.loading = 'lazy';
             overlay.appendChild(img);
