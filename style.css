@@ -3140,20 +3140,24 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 @media (max-width: 600px) {
     .oqba-note {
-        padding: 1rem 1.1rem;
-        padding-inline-start: 4.1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+        padding: 1.1rem 1.15rem 1.2rem;
         min-height: 0;
         border-radius: 18px;
         font-size: 0.92rem;
     }
     .oqba-note::before {
-        inset-inline-start: 0.85rem;
-        top: 1rem;
+        position: static;
+        flex: none;
         width: 38px;
         height: 38px;
         border-radius: 12px;
         font-size: 1rem;
     }
+    .oqba-note strong { margin-bottom: 0; }
 }
 
 /* Timer Styles */
