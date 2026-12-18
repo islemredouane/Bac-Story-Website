@@ -231,6 +231,7 @@
 <script>(function(){try{
 var BASE=Date.UTC(2026,10,29),DAY=864e5,HOUR=36e5,day=BASE,cap=120;
 while(Date.now()>=day+21*HOUR&&cap-->0){day+=DAY}
+while(((new Date(day).getUTCDay()+2)%7)<2&&cap-->0){day+=DAY}
 var dt=new Date(day),wd=dt.getUTCDay(),dNum=dt.getUTCDate(),mo=dt.getUTCMonth(),yr=dt.getUTCFullYear();
 var WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var MO=['جانفي','فيفري','مارس','أفريل','ماي','جوان','جويلية','أوت','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
