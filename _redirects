@@ -385,6 +385,11 @@
 # The old page opened on the history-text summary, so that is where it now points.
 /resources/:stream/french/sally-summaries /resources/:stream/french/history-text-summary 301
 
+# Duplicate history-only hub pages removed: the real hub is hist-geo (history + geography).
+/resources/math/history /resources/math/hist-geo 301
+/resources/sci/history /resources/sci/hist-geo 301
+/resources/tech/history /resources/tech/hist-geo 301
+
 # Any other old /resources/engineering/... page -> same path under /tech/ (rename of 21 Sep 2026).
 # Keep this last: the specific engineering rules above must win.
 /resources/engineering/* /resources/tech/:splat 301
