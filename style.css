@@ -3097,20 +3097,64 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 /* Oqba note box: auto-height, readable on phones */
 .oqba-note {
+    position: relative;
     max-width: 900px;
     margin: 1.5rem auto;
-    padding: 1rem 1.25rem;
-    background: #f8f9fa;
-    border: 1px solid #dbe4f7;
-    border-right: 4px solid var(--primary-color);
-    border-radius: 10px;
+    padding: 1.15rem 1.5rem 1.15rem 1.5rem;
+    padding-inline-start: 5rem;
+    min-height: 4.5rem;
+    background: #fff;
+    border: 1.5px solid rgba(44, 92, 195, 0.09);
+    border-radius: 20px;
+    box-shadow: 0 6px 28px rgba(44, 92, 195, 0.06), 0 2px 6px rgba(0, 0, 0, 0.03);
     text-align: right;
     line-height: 1.9;
     font-size: 0.95rem;
     font-weight: 500;
     color: #334155;
 }
-.oqba-note strong { color: var(--primary-color); margin-inline-end: 0.35rem; }
+.oqba-note::before {
+    content: "\f05a";
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    inset-inline-start: 1.1rem;
+    top: 1.15rem;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
+    color: #fff;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 16px rgba(26, 58, 143, 0.22);
+}
+.oqba-note strong {
+    display: block;
+    margin-bottom: 0.1rem;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--primary-color);
+}
+@media (max-width: 600px) {
+    .oqba-note {
+        padding: 1rem 1.1rem;
+        padding-inline-start: 4.1rem;
+        min-height: 0;
+        border-radius: 18px;
+        font-size: 0.92rem;
+    }
+    .oqba-note::before {
+        inset-inline-start: 0.85rem;
+        top: 1rem;
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        font-size: 1rem;
+    }
+}
 
 /* Timer Styles */
 /* Modern Timer Redesign */
