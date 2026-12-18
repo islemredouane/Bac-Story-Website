@@ -24,6 +24,10 @@
   ! Cache-Control
   Cache-Control: no-cache
 
+# The web app manifest is always revalidated, so a new icon or colour reaches installed apps.
+/manifest.json
+  Cache-Control: no-cache
+
 /*.jpg
   Cache-Control: public, max-age=31536000, immutable
 

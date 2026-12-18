@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bac-story-v36';
+const CACHE_NAME = 'bac-story-v37';
 
 // Install: nothing is pre-downloaded. Pages link CSS/JS/components with ?v=<content hash>, and
 // a cached file only matches the exact address a page asks for, so the old fixed list ('/style.css',
@@ -43,6 +43,10 @@ self.addEventListener('fetch', (event) => {
   //    only when someone searches, and the browser's own cache keeps it already.
   const path = new URL(req.url).pathname;
   if (path.startsWith('/api/') || path === '/search-index.json') return;
+
+  // The web app manifest (name, icons, colours) must always come from the network, so an installed
+  // app picks up a new icon instead of the copy this cache kept.
+  if (path === '/manifest.json') return;
 
   // 4. Stale-While-Revalidate for sub-resources (CSS, JS, images, component HTML)
   event.respondWith(
