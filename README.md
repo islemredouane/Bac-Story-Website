@@ -1,42 +1,46 @@
 <div align="center">
 
+<img src="app-icon-512.png" alt="BAC STORY logo" width="104" height="104">
+
+<br>
+
 <a href="https://www.bac-story.com">
-  <img src=".github/assets/banner.webp" alt="BAC STORY — منصة التميز في البكالوريا. The free, all-in-one preparation platform for the Algerian Baccalaureate." width="100%">
+  <img src=".github/assets/banner.webp" alt="BAC STORY, منصة التميز في البكالوريا. The free, all-in-one preparation platform for the Algerian Baccalaureate." width="100%">
 </a>
 
 <br>
 
 [![Website](https://img.shields.io/badge/www.bac--story.com-live-2C5CC3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.bac-story.com)
-[![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://pages.cloudflare.com)
-[![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)](#-performance--caching)
-[![Telegram](https://img.shields.io/badge/Telegram-@islembacdz-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/islembacdz)
+[![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-1A3A8F?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://pages.cloudflare.com)
+[![PWA](https://img.shields.io/badge/PWA-installable-FF6B35?style=for-the-badge&logo=pwa&logoColor=white)](#performance--caching)
+[![Telegram](https://img.shields.io/badge/Telegram-@islembacdz-2C5CC3?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/islembacdz)
 
 **Summaries · past exams with solutions · books · revision plans · BAC simulation · grade calculators · university guide**<br>
 for all six streams of the Algerian Baccalaureate, in Arabic, free, on any phone.
 
 [**Visit the site**](https://www.bac-story.com) &nbsp;·&nbsp;
-[Features](#-features) &nbsp;·&nbsp;
-[Architecture](#-architecture) &nbsp;·&nbsp;
-[SEO](#-seo--ai-discoverability) &nbsp;·&nbsp;
-[Analytics](#-analytics--monitoring) &nbsp;·&nbsp;
-[Develop](#-development)
+[Features](#features) &nbsp;·&nbsp;
+[Architecture](#architecture) &nbsp;·&nbsp;
+[SEO](#seo--ai-discoverability) &nbsp;·&nbsp;
+[Analytics](#analytics--monitoring) &nbsp;·&nbsp;
+[Performance](#performance--caching)
 
 </div>
 
 <br>
 
-<img src=".github/assets/stats.webp" alt="By the numbers, November 2026: 2,718 HTML pages (2,591 indexable URLs in the sitemap), 3,200+ PDF documents, 260 university guides, 2,732 search entries. Last 28 days: 54.4K Google clicks (up 30%), 1.01M impressions, 41.5K visitors, 68% on mobile, 97% of Google clicks from Algeria, 2,490 pages on Google and 4.4K Bing clicks." width="100%">
+<img src=".github/assets/stats.webp" alt="By the numbers, December 2026: 2,920 HTML pages (2,788 indexable URLs in the sitemap), 3,700+ study documents, 260 university guides, 2,940 search entries. Audience, 19 November to 16 December 2026: 175K Google clicks (up 152% on the previous 28 days), 2.87M impressions, average position 5.2, 119K visitors and 278K sessions, 71% of Google clicks on mobile, 98% of Google clicks from Algeria, 2,740 pages indexed on Google, and on Bing (18 Nov to 16 Dec) 6.7K clicks and 49.5K Copilot citations." width="100%">
 
 <br>
 
-## ✦ Overview
+## <img src=".github/assets/icons/layout-dashboard.svg" width="26" height="26" align="absmiddle" alt=""> Overview
 
 **BAC STORY** (باك ستوري) is an Arabic-first study platform for students preparing the Algerian
 Baccalaureate. It puts everything a student needs in one place, organised by stream
 (شعبة) and subject, and it costs nothing to use.
 
-It is a **hand-built static site**: plain HTML, CSS and JavaScript, no framework and no bundler (one small script stamps
-cache versions before each commit).
+It is a **hand-built static site**: plain HTML, CSS and JavaScript, no framework and no bundler (small Python scripts
+stamp cache versions and build the "recommended next" cards before each commit).
 It is served from **Cloudflare's edge**, the study documents are streamed from **Google Drive**,
 the images come from **Cloudflare R2**, and a few **Pages Functions** handle the forms.
 The result is fast on a cheap phone and a mobile connection, and it installs as an app.
@@ -48,27 +52,28 @@ Repeat visits load styles, scripts and images from the device cache.
 
 <br>
 
-## ✦ Features
+## <img src=".github/assets/icons/layers-3.svg" width="26" height="26" align="absmiddle" alt=""> Features
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📚 Study resources
+### <img src=".github/assets/icons/book-open.svg" width="26" height="26" align="absmiddle" alt=""> Study resources
 Summaries, exercises, mind maps and revision packs for every subject of every stream,
-with a built-in PDF viewer and one-tap download.<br>
-<sub>`/resources/{math,sci,tech,ge,le,lp}` · 1,500+ pages</sub>
+with a built-in PDF viewer, one-tap download and "recommended next" cards under each file.<br>
+<sub>`/resources/{math,sci,tech,ge,le,lp}` · 1,600+ pages</sub>
 
-### 📝 BAC exams archive
+### <img src=".github/assets/icons/file-text.svg" width="26" height="26" align="absmiddle" alt=""> BAC exams archive
 Official BAC 2024, 2025 and 2026 papers with solutions, the channel's own trial exams,
 older archives and monthly *excellence topics* (مواضيع التميز) with a file switcher.<br>
 <sub>`/topics` · `/bac-2026` · 700+ pages</sub>
 
-### 📖 Books
-External books (Bournane, Oqba Ibn Nafi and others) per stream and subject.<br>
-<sub>`/resources/books` · `/oqba` · 390+ pages</sub>
+### <img src=".github/assets/icons/library-big.svg" width="26" height="26" align="absmiddle" alt=""> Books and Oqba packs
+External books (Bournane and others) per stream and subject, textbooks with their solutions,
+and the Oqba Ibn Nafi exam packs for 2023 to 2027.<br>
+<sub>`/resources/books` · `/oqba` · 420+ pages</sub>
 
-### 🧭 University guide
+### <img src=".github/assets/icons/graduation-cap.svg" width="26" height="26" align="absmiddle" alt=""> University guide
 260 speciality and school guides (*grandes écoles*, ENS, medicine, paramedical…),
 admission averages and the orientation process.<br>
 <sub>`/university` · `/orientation`</sub>
@@ -76,26 +81,34 @@ admission averages and the orientation process.<br>
 </td>
 <td width="50%" valign="top">
 
-### 🧪 BAC simulation
+### <img src=".github/assets/icons/timer.svg" width="26" height="26" align="absmiddle" alt=""> BAC simulation
 A timed exam room with the official duration for each subject and stream,
 a pool of real and trial papers, focus mode and a solution viewer.<br>
-<sub>`/simulation`</sub>
+<sub>`/simulation` · 100+ pages</sub>
 
-### 🧮 Tools
+### <img src=".github/assets/icons/calculator.svg" width="26" height="26" align="absmiddle" alt=""> Tools
 - **Grade calculator** for every stream, with the official coefficients and a shareable result
+- **First-term average calculator** for the third year
 - **Weighted average calculator** for 6 university fields
+- **Free-candidate fees calculator** for BAC 2027
 - **Countdown** to the BAC exam
 - **Official answer sheets** to practise on<br>
 <sub>`/tools`</sub>
 
-### 🗓️ Plans and challenges
-Monthly excellence plans, per-subject plans and revision challenges.<br>
+### <img src=".github/assets/icons/calendar-check.svg" width="26" height="26" align="absmiddle" alt=""> Plans and challenges
+Monthly excellence plans, the December remediation plan with its daily organizer and
+remediation notebook, per-subject plans and revision challenges.<br>
 <sub>`/plans`</sub>
 
-### 🤝 Community
+### <img src=".github/assets/icons/newspaper.svg" width="26" height="26" align="absmiddle" alt=""> News
+Official BAC 2027 updates, such as registration dates and curriculum changes.<br>
+<sub>`/news` · `/bac-2027-curriculum-changes`</sub>
+
+### <img src=".github/assets/icons/users.svg" width="26" height="26" align="absmiddle" alt=""> Community
 Stories from top students (تجارب المتفوقين), the graduation honours page,
-resource sharing (files upload straight to Drive) and a feedback form.<br>
-<sub>`/experiences` · `/contribute` · `/feedback`</sub>
+resource sharing (files upload straight to Drive), a feedback form and a page to
+support or advertise on the platform.<br>
+<sub>`/experiences` · `/contribute` · `/feedback` · `/support` · `/advertise`</sub>
 
 </td>
 </tr>
@@ -107,13 +120,13 @@ resource sharing (files upload straight to Drive) and a feedback form.<br>
 
 <br>
 
-## ✦ Architecture
+## <img src=".github/assets/icons/server.svg" width="26" height="26" align="absmiddle" alt=""> Architecture
 
 ```mermaid
 flowchart LR
-    U(["📱 Student<br>browser + service worker"])
+    U(["Student<br>browser + service worker"])
 
-    subgraph CF["☁️ Cloudflare"]
+    subgraph CF["Cloudflare"]
         direction TB
         P["<b>Pages</b><br>static HTML · CSS · JS<br>_headers · _redirects"]
         F["<b>Pages Functions</b><br>_middleware.js<br>/api/feedback · /api/upload"]
@@ -139,8 +152,9 @@ flowchart LR
 | Layer | What it does |
 |---|---|
 | **Static pages** | Every page is a real `.html` file. Cloudflare Pages serves `page.html` as the clean URL `/page`. |
-| **Shared components** | `components/shared.js` injects the navbar, footer and search box into each page, runs the search engine, the page loader, the popups and the share button. |
+| **Shared components** | `components/shared.js` injects the navbar, footer and search box into each page, runs the search engine, the page loader, the popups, the ad strip and cards, and the share button. |
 | **Documents** | PDFs live in Google Drive and open in an embedded viewer, with a direct download button. Pages with several files use a switcher instead of one page per file. |
+| **Recommended next** | `scripts/build-related.py` writes the cards under each PDF viewer as plain HTML from `scripts/related-resources.json`, so there is no JavaScript at runtime. |
 | **Images** | Served from a Cloudflare R2 bucket. |
 | **Forms** | `functions/api/feedback.js` and `functions/api/upload.js` proxy to Google Apps Script. Uploads go to Drive in resumable chunks, through the function, to avoid CORS limits. |
 | **Edge rules** | `functions/_middleware.js` sends the old `pages.dev` address to `www`, hides internal files, and answers `410 Gone` for removed sections. |
@@ -152,20 +166,21 @@ flowchart LR
 
 <br>
 
-## ✦ Project structure
+## <img src=".github/assets/icons/folder-tree.svg" width="26" height="26" align="absmiddle" alt=""> Project structure
 
 ```text
 .
-├── index.html, about.html, …          21 top-level pages
+├── index.html, about.html, …          23 top-level pages
 ├── resources/                         study resources per stream, plus books/
 ├── topics/                            BAC 2024–2025, excellence topics, channel exams, archives
 ├── bac-2026/                          BAC 2026 papers and solutions per stream
 ├── university/                        university guide, speciality/ pages (260)
-├── tools/                             calculator/, weighted-calc/, countdown, exam-sheet/
-├── plans/  oqba/                      revision plans · Oqba Ibn Nafi packs
+├── tools/                             calculator/, weighted-calc/, trimester-calculator/, countdown, exam-sheet/
+├── simulation/                        one page per BAC simulation exam
+├── plans/  oqba/  news/               revision plans · Oqba Ibn Nafi packs · BAC 2027 news
 │
 ├── components/
-│   ├── shared.js                      component loader, search engine, popups, share, loader
+│   ├── shared.js                      component loader, search engine, popups, ads, share, loader
 │   ├── navbar.html  footer.html  search.html
 │   └── calculator.js                  grade calculator logic
 ├── style.css                          design system (colours, radii, shadows, components)
@@ -175,43 +190,49 @@ flowchart LR
 │   ├── _middleware.js                 redirects, blocked files, 410 Gone
 │   └── api/  feedback.js  upload.js   form backends (proxy to Apps Script)
 ├── _headers                           cache and security headers
-├── _redirects                         330+ redirects (old URLs, /tg/ links)
+├── _redirects                         340+ redirects (old URLs, /tg/ links)
 ├── _routes.json                       which paths run Functions
 │
 ├── sitemap.xml  robots.txt            search engines
 ├── llms.txt  llms-full.txt            AI assistants (llmstxt.org)
 ├── search-index.json                  data for the site search
 ├── manifest.json  sw.js               installable app and asset cache
-├── app-icon-*.png                     installed-app icons: rounded corners (any) + full-bleed Android versions (maskable)
+├── app-icon-*.png  apple-touch-icon.png  favicon*   app icons (see Design system)
 ├── fonts/fa/                          the site's own Font Awesome (only the icons it uses)
 ├── fonts/tajawal/  fonts/pattaya/     the text fonts (Google Fonts v12 files, OFL licences inside)
-├── fonts/amiri/  fonts/cairo/        calculator fonts (+ fonts/amiri-cairo.css), OFL licences inside
-├── images/flags/                     the country flags used on the language pages
-└── scripts/generate-sitemap.py        rebuilds sitemap.xml from the real pages
-    scripts/build-fa-subset.py         rebuilds fonts/fa/ from the icons the pages use
-    scripts/stamp-versions.py          sets every ?v= to the linked file's content hash
-    .githooks/pre-commit               refuses a commit with stale ?v= links or a Google Fonts link
-    .github/workflows/check-versions.yml  the same ?v= check on every push
-    .github/assets/src/                the README images (HTML sources)
+├── fonts/amiri/  fonts/cairo/         calculator fonts (+ fonts/amiri-cairo.css), OFL licences inside
+├── images/flags/                      the country flags used on the language pages
+│
+├── scripts/
+│   ├── generate-sitemap.py            rebuilds sitemap.xml from the real pages
+│   ├── stamp-versions.py              sets every ?v= to the linked file's content hash
+│   ├── build-related.py               writes the "recommended next" cards (data: related-resources.json)
+│   ├── build-fa-subset.py             rebuilds fonts/fa/ from the icons the pages use
+│   ├── generate-simulation-pages.py   builds the simulation exam pages
+│   └── indexnow.py                    tells Bing which pages changed after a deploy
+├── .githooks/pre-commit               refuses stale ?v= links, stale related cards or a Google Fonts link
+└── .github/
+    ├── workflows/                     check-versions.yml (?v= check) · indexnow.yml (ping after deploy)
+    └── assets/                        the README images, their icons and HTML sources (src/)
 ```
 
 <br>
 
-## ✦ Design system
+## <img src=".github/assets/icons/palette.svg" width="26" height="26" align="absmiddle" alt=""> Design system
 
 | Element | Choice |
 |---|---|
 | **Colours** | Primary blue `#2C5CC3` (deep `#1A3A8F`) · accent orange `#FF6B35` · success `#28A745` · text `#212529` |
-| **Type** | **Tajawal** for all Arabic UI · **Pattaya** for the *BAC STORY* wordmark · Font Awesome 6 icons. All served from `fonts/` (declared at the top of `style.css`), not Google Fonts; the calculator pages also use **Amiri** and **Cairo** from `fonts/amiri-cairo.css`. Tajawal comes in 400/500/700/900: `font-weight: 800` is drawn with the 900 face on purpose (as it always was); only `simulation.html` and `experiences.html` load a real 800. |
+| **Type** | **Tajawal** for all Arabic UI · **Pattaya** for the *BAC STORY* wordmark · Font Awesome 6 icons. All served from `fonts/` (declared at the top of `style.css`), not Google Fonts; the calculator pages also use Amiri and Cairo. |
 | **Shape** | Rounded cards and pills (radius 8–18 px, pills 999 px), soft blue shadows, gradient hero blocks |
 | **Layout** | Right-to-left, mobile first, with a bottom tab bar on phones |
-| **App icon** | `app-icon-*.png`: rounded corners at 22.37 % of the width (the iOS app-icon shape) on a transparent background, so it looks the same on computers and phones; `app-icon-maskable-*.png` are full-bleed (logo at 80 %) for Android, which cuts its own shape |
+| **App icons** | The Bs logo is centred in every size. `app-icon-192/512.png` sit in a rounded-corner box on a transparent background; `app-icon-maskable-*.png` and `apple-touch-icon.png` are opaque squares (the OS rounds them, and a circular crop keeps the logo whole); `favicon*` are circles. The maskable 512 px file is also the one to use as a profile picture on social networks. |
 
 All tokens are CSS variables at the top of `style.css` (`--primary-color`, `--secondary-color`, `--radius-*`, `--shadow-*`).
 
 <br>
 
-## ✦ SEO & AI discoverability
+## <img src=".github/assets/icons/search-check.svg" width="26" height="26" align="absmiddle" alt=""> SEO & AI discoverability
 
 <details open>
 <summary><b>What is in place</b></summary>
@@ -221,10 +242,12 @@ All tokens are CSS variables at the top of `style.css` (`--primary-color`, `--se
 |---|---|
 | **Sitemap** | `scripts/generate-sitemap.py` lists only real, indexable pages whose canonical points to themselves; `lastmod` comes from git. |
 | **Canonical URLs** | Identical files published under several streams point to one canonical copy (the one Google already chose), so search engines don't see duplicates. |
+| **Titles** | Subject hubs follow `مادة X للسنة الثالثة ثانوي - شعبة Y | BAC STORY`, and inner pages that exist in several streams carry the stream name, so every tab title is unique. |
 | **Structured data** | JSON-LD on every page: `EducationalOrganization`, `BreadcrumbList`, `FAQPage`, `LearningResource`, `Book`, `CollectionPage`… validated against the schema.org vocabulary. |
-| **Real links** | Navigation uses real `<a href>` links styled as buttons, so crawlers can follow them (the speciality grid is next, see the roadmap). |
-| **robots.txt** | *Answers yes, training no*: search engines and AI assistants are welcome; crawlers that only collect AI training data are blocked. `/api/` is not crawled. |
+| **Real links** | Navigation uses real `<a href>` links styled as buttons, so crawlers can follow them. |
+| **robots.txt** | *Answers yes, training no*: it carries `Content-Signal: search=yes, ai-input=yes, ai-train=no`, search engines and AI assistants are welcome, and named crawlers that only collect AI training data are blocked. `/api/` is not crawled. |
 | **llms.txt** | `llms.txt` (short index) and `llms-full.txt` (full guide) describe the site for AI assistants. |
+| **IndexNow** | A GitHub Action (`indexnow.yml`) sends the changed pages to Bing after each deploy, once the new version is live. |
 | **Redirects** | Renamed pages keep their traffic through `301` redirects; removed sections answer `410 Gone`. |
 | **Telegram links** | Share `bac-story.com/tg/<page>`: it redirects to `<page>` with UTM tags, so Telegram visits show up in Analytics. |
 
@@ -237,7 +260,7 @@ All tokens are CSS variables at the top of `style.css` (`--primary-color`, `--se
 
 <br>
 
-## ✦ Analytics & monitoring
+## <img src=".github/assets/icons/bar-chart-3.svg" width="26" height="26" align="absmiddle" alt=""> Analytics & monitoring
 
 | Tool | Used for |
 |---|---|
@@ -261,6 +284,7 @@ All tokens are CSS variables at the top of `style.css` (`--primary-color`, `--se
 | `search` | a visitor stops typing in the site search (term, number of results, stream) | `components/shared.js` |
 | `page_not_found` | the 404 page is shown (the wrong address, where the visitor came from) | `components/shared.js` |
 | `bac_stream_detected` | a page that belongs to one stream opens (`bac_stream`: science, math, tech, management, literature, languages) | `components/shared.js` |
+| `advertise_contact` | a contact button (Telegram or email) of the advertise page is clicked (`link_area` says which package) | `components/shared.js` |
 | `nav_click` | a link in the navbar, its menus, the mobile drawer or the floating bottom bar (`link_text`, `link_url`, `link_area` e.g. `menu: المصادر`, `bottom_bar`, `logo`, `top_link`) | `components/shared.js` |
 | `footer_link_click` | a footer link (`link_text`, `link_url`, `link_area` e.g. `footer: الأدوات`, `footer: bottom`, `footer: social`). Replaces GTM's automatic `footer_click`, which had no column information | `components/shared.js` |
 | `pdf_view` | a study file finishes loading in the Google Drive viewer, once per file (file URL, file name, page, stream) | `components/shared.js` |
@@ -270,7 +294,7 @@ Each event needs a trigger and a GA4 event tag in Tag Manager. `bac_stream` is a
 
 <br>
 
-## ✦ Performance & caching
+## <img src=".github/assets/icons/gauge.svg" width="26" height="26" align="absmiddle" alt=""> Performance & caching
 
 | Asset | Browser cache |
 |---|---|
@@ -278,17 +302,19 @@ Each event needs a trigger and a GA4 event tag in Tag Manager. `bac_stream` is a
 | Fonts (`fonts/`: Font Awesome, Tajawal, Pattaya, Amiri, Cairo) | 1 year, `immutable` (a changed font gets a new file name or `?v=`) |
 | CSS, JS, navbar/footer/search, `search-index.json` | 1 week (every link carries `?v=<content hash>`) |
 | HTML pages | always revalidated, so new content shows at once |
+| `manifest.json` | always revalidated, so a new icon or colour reaches installed apps |
 | `sw.js` | never cached |
 
-The **service worker** (`sw.js`) never touches page navigations. It caches CSS, JS, images and
+The **service worker** (`sw.js`) never touches page navigations or the manifest. It caches CSS, JS, images and
 components the first time a page uses them, serves them from that cache afterwards and refreshes
 them in the background. That makes repeat visits instant and helps on a weak connection.
 
 - Nothing is downloaded in advance (no precache list): files are cached when a page first asks for them.
 - When a new `?v=` version of a file is cached, the older versions of that file are deleted, so the
   cache keeps one copy per file.
-- `/api/` and `search-index.json` (1.8 MB, only fetched when someone searches) are left to the browser.
-- After changing `sw.js` itself, raise `CACHE_NAME` (`bac-story-v34` → `v35`): the old cache is then deleted.
+- `/api/` and `search-index.json` (about 2 MB, only fetched when someone searches) are left to the browser.
+- After changing `sw.js` itself, raise `CACHE_NAME` (now `bac-story-v37`): the old cache is then deleted.
+- The installed app has a stable identity (`id` and `scope` are `/`), so updating the icon does not create a second app.
 
 > [!CAUTION]
 > **Images and fonts are cached for a year and never re-checked.** To change one, give the new file
@@ -337,102 +363,40 @@ Keep them when changing the shared parts:
 
 <br>
 
-## ✦ Development
+## <img src=".github/assets/icons/scale.svg" width="26" height="26" align="absmiddle" alt=""> License and content rights
 
-**Run locally** (the same engine as production, with `_headers`, `_redirects` and Functions):
-
-```bash
-npx wrangler pages dev .
-# → http://localhost:8788
-```
-
-**Deploy:** push to the production branch **`(root)`**. Cloudflare Pages builds and publishes it automatically.
-
-**Rebuild the sitemap** after adding or removing pages:
-
-```bash
-python scripts/generate-sitemap.py
-```
-
-**Rebuild the icons** after using a Font Awesome icon the site never used before (a new `fa-…` class).
-The site serves only the icons it uses (~40 KB instead of ~300 KB from cdnjs). If you forget, the
-new icon still shows (the page loads the full Font Awesome and names the icon in the console), it is just slower there.
-
-```bash
-pip install fonttools brotli
-python scripts/build-fa-subset.py
-```
-
-<details>
-<summary><b>Checklist for a new page</b></summary>
-<br>
-
-1. Copy a sibling page so the `<head>` (fonts, GTM, `shared.js`, styles) stays identical.
-2. Give it its own `<title>`, `<meta name="description">`, `<link rel="canonical">`, `og:url` and JSON-LD.
-3. Link to it from its parent page with a real `<a href>` (not `onclick`).
-4. Add it to `search-index.json` so the site search finds it.
-5. Run `scripts/generate-sitemap.py`, and add it to `llms.txt` if it is a main page.
-   Don't add a Google Fonts link: the fonts come from `style.css` (the pre-commit hook refuses it).
-6. If it replaces an old URL, add a `301` in `_redirects` (exact rules above the wildcard section).
-7. Run `python3 scripts/stamp-versions.py` before committing (the pre-commit hook checks it).
-
-</details>
-
-<details>
-<summary><b>Maintaining this README</b></summary>
-<br>
-
-The banner, the numbers card and the preview are HTML files in `.github/assets/src/`. They load the
-site's own font files through `src/fonts.css` (no Google Fonts), and the numbers card reuses the
-site's stats-card style (`.crc-stat`):
-
-1. Edit `banner.html`, `stats.html` or `preview.html` (refresh the numbers from Search Console and Analytics).
-2. For `preview.html`, take two screenshots of the homepage at 2× into `src/shots/`: `desktop.png` (1440×900) and `mobile.png` (390×844),
-   with the loader gone, popups closed and the title's looping shine (`.shiny-text`) stopped, so the whole title shows. `src/shots/` is in `.gitignore`: only the rendered images are committed.
-3. Render the `.banner`, `.card` or `.stage` element at 2× (for example with Playwright), resize to 1760 px wide, and save it as
-   `banner.webp`, `stats.webp` and `preview.webp` in `.github/assets/`.
-
-</details>
+| | |
+|---|---|
+| **Code and design** | &copy; 2026 Redouane Mohamed Islem. **All rights reserved.** The code, layout, design and text of this repository may not be copied, reused or redistributed without written permission (see [`LICENSE`](LICENSE)). |
+| **Study documents** | Summaries, exercises, exams and books linked to or hosted on the site remain the property of their authors. |
+| **Name and logo** | *BAC STORY* and its logo are reserved and may not be used without permission. |
+| **Contribute** | Have a document to share? Use the [contribute page](https://www.bac-story.com/contribute). |
+| **Security** | To report a vulnerability, write privately to [contact@bac-story.com](mailto:contact@bac-story.com) rather than opening a public issue (see [`SECURITY.md`](SECURITY.md)). |
+| **Credits** | Fonts: Tajawal, Pattaya, Amiri and Cairo, all under the SIL Open Font License (licence files in `fonts/`). Icons: Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT), plus Lucide (ISC) for the README artwork. |
 
 <br>
 
-## ✦ Roadmap
-
-- [ ] Unique titles and descriptions for the 260 speciality pages, plus real links from the speciality grid
-- [ ] Sharper titles and snippets for the calculator and the countdown, which get many impressions but few clicks
-- [ ] Turn on IndexNow (Cloudflare *Crawler Hints*) so Bing and others see changes at once
-- [ ] Check `page_view` counting on multi-section pages (`/university` shows about 37 views per visitor)
-- [ ] Earn real backlinks from education sites and partners
-- [ ] Compress the heaviest university photos
-- [ ] Split `style.css` (330 KB) per page type, so a page downloads only the styles it uses
-- [ ] Load the Google Drive viewer after the page has loaded, to speed up the PDF pages on phones
-
-<br>
-
-## ✦ Contact
-
-<table>
-<tr>
-<td>
-
-**Redouane Mohamed Islem** — founder and developer
-
-📢 Telegram channel: [@islembacdz](https://t.me/islembacdz) &nbsp;·&nbsp;
-💬 Contact: [@bacstorycontact](https://t.me/bacstorycontact) &nbsp;·&nbsp;
-✉️ [contact@bac-story.com](mailto:contact@bac-story.com)<br>
-📸 [Instagram](https://www.instagram.com/bacstory.co?xtok=OWF2OTN6bHVqdnl5&utm_source=qr) &nbsp;·&nbsp;
-🎵 [TikTok](https://www.tiktok.com/@bacstory.platform) &nbsp;·&nbsp;
-📘 [Facebook](https://www.facebook.com/share/1EMz54rJGz/)
-
-</td>
-</tr>
-</table>
+## <img src=".github/assets/icons/mail.svg" width="26" height="26" align="absmiddle" alt=""> Contact
 
 <div align="center">
+
+<img src=".github/assets/contact/header.webp" alt="Get in touch, تواصل معنا. Redouane Mohamed Islem, founder and developer." width="100%">
+<br><br>
+
+<a href="https://t.me/islembacdz"><img src=".github/assets/contact/telegram.webp" alt="Telegram channel @islembacdz" width="32%"></a>
+<a href="https://t.me/bacstorycontact"><img src=".github/assets/contact/contact.webp" alt="Direct contact on Telegram @bacstorycontact" width="32%"></a>
+<a href="mailto:contact@bac-story.com"><img src=".github/assets/contact/email.webp" alt="Email contact@bac-story.com" width="32%"></a>
 <br>
-<img src="favicon.png" width="56" alt="BAC STORY logo">
+<a href="https://www.instagram.com/bacstory.co?xtok=OWF2OTN6bHVqdnl5&utm_source=qr"><img src=".github/assets/contact/instagram.webp" alt="Instagram @bacstory.co" width="32%"></a>
+<a href="https://www.tiktok.com/@bacstory.platform"><img src=".github/assets/contact/tiktok.webp" alt="TikTok @bacstory.platform" width="32%"></a>
+<a href="https://www.facebook.com/share/1EMz54rJGz/"><img src=".github/assets/contact/facebook.webp" alt="Facebook page" width="32%"></a>
+
+</div>
+
 <br>
-<sub><b>BAC STORY</b> · © 2026 · Study documents remain the property of their authors.</sub>
-<br>
-<sub dir="rtl">منصة التميز في البكالوريا</sub>
+
+<a href="https://www.bac-story.com"><img src=".github/assets/footer.webp" alt="BAC STORY, منصة التميز في البكالوريا. © 2026. Study documents remain the property of their authors." width="100%"></a>
+
+<div align="center">
+<sub><a href="#"><img src=".github/assets/icons/arrow-up.svg" width="14" height="14" align="absmiddle" alt=""> Back to top</a></sub>
 </div>
