@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="app-icon-512.png" alt="BAC STORY logo" width="104" height="104">
-
-<br>
-
 <a href="https://www.bac-story.com">
   <img src=".github/assets/banner.webp" alt="BAC STORY, منصة التميز في البكالوريا. The free, all-in-one preparation platform for the Algerian Baccalaureate." width="100%">
 </a>
@@ -365,22 +361,73 @@ Keep them when changing the shared parts:
 
 ## <img src=".github/assets/icons/scale.svg" width="26" height="26" align="absmiddle" alt=""> License and content rights
 
+**&copy; 2026 Redouane Mohamed Islem. All rights reserved.** Full terms are in [`LICENSE`](LICENSE).
+
 <table>
 <tr>
-<td width="22%" valign="top"><b>Code and design</b></td>
-<td>&copy; 2026 Redouane Mohamed Islem. <b>All rights reserved.</b> The code, layout, design and text of this repository may not be copied, reused or redistributed without written permission (see <a href="LICENSE"><code>LICENSE</code></a>).</td>
+<td width="50%" valign="top">
+
+### Code and design
+- The code, layout, design and text of this repository may not be copied, reused or redistributed without written permission.
+- Permission requests: [contact@bac-story.com](mailto:contact@bac-story.com)
+
+</td>
+<td width="50%" valign="top">
+
+### Study documents
+- Summaries, exercises, exams and books linked to or hosted on the site remain the property of their authors.
+- They are not covered by this licence.
+
+</td>
 </tr>
 <tr>
-<td valign="top"><b>Study documents</b></td>
-<td>Summaries, exercises, exams and books linked to or hosted on the site remain the property of their authors.</td>
+<td valign="top">
+
+### Name and logo
+- *BAC STORY* and its logo are reserved.
+- Do not use them without permission.
+
+</td>
+<td valign="top">
+
+### Contribute
+- Have a document to share? Use the [contribute page](https://www.bac-story.com/contribute).
+
+</td>
 </tr>
 <tr>
-<td valign="top"><b>Name and logo</b></td>
-<td><i>BAC STORY</i> and its logo are reserved and may not be used without permission.</td>
+<td valign="top">
+
+### Security
+- Report a vulnerability privately to [contact@bac-story.com](mailto:contact@bac-story.com), not in a public issue.
+- Details and scope: [`SECURITY.md`](SECURITY.md)
+
+</td>
+<td valign="top">
+
+### Credits
+- **Fonts:** Tajawal, Pattaya, Amiri and Cairo, under the SIL Open Font License (licence files in `fonts/`).
+- **Icons:** Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT), and Lucide (ISC) for the README artwork.
+
+</td>
 </tr>
-<tr>
-<td valign="top"><b>Credits</b></td>
-<td>Fonts: Tajawal, Pattaya, Amiri and Cairo, under the SIL Open Font License (licence files in <code>fonts/</code>).<br>Icons: Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT), and Lucide (ISC) for the README artwork.</td>
+</table>
+
+<br><br>
+
+<img src=".github/assets/license/code.webp" alt="Code and design: all rights reserved. The code, layout, design and text may not be copied, reused or redistributed without written permission." width="32%">
+<img src=".github/assets/license/docs.webp" alt="Study documents: summaries, exercises, exams and books linked to or hosted on the site remain the property of their authors." width="32%">
+<img src=".github/assets/license/name.webp" alt="Name and logo: BAC STORY and its logo are reserved and may not be used without permission." width="32%">
+<br>
+<a href="https://www.bac-story.com/contribute"><img src=".github/assets/license/contribute.webp" alt="Contribute: share a document on the site" width="32%"></a>
+<a href="SECURITY.md"><img src=".github/assets/license/security.webp" alt="Security report: report a vulnerability privately to contact@bac-story.com" width="32%"></a>
+<a href="LICENSE"><img src=".github/assets/license/licence.webp" alt="Read the licence: LICENSE and SECURITY.md" width="32%"></a>
+
+<sub><b>Credits</b> &nbsp;·&nbsp; Fonts: Tajawal, Pattaya, Amiri and Cairo under the SIL Open Font License (licence files in <code>fonts/</code>) &nbsp;·&nbsp; Icons: Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT) and Lucide (ISC) for the README artwork</sub>
+
+</div>
+
+<br>Icons: Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT), and Lucide (ISC) for the README artwork.</td>
 </tr>
 <tr>
 <td valign="top"><b>Contribute</b></td>
