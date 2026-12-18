@@ -1,4 +1,4 @@
-# Security policy
+# <img src=".github/assets/icons/shield-check.svg" width="28" height="28" align="absmiddle" alt=""> Security policy
 
 ## Reporting a vulnerability
 

@@ -367,14 +367,14 @@ Keep them when changing the shared parts:
 <tr>
 <td width="50%" valign="top">
 
-### Code and design
+### <img src=".github/assets/icons/code.svg" width="26" height="26" align="absmiddle" alt=""> Code and design
 - The code, layout, design and text of this repository may not be copied, reused or redistributed without written permission.
 - Permission requests: [contact@bac-story.com](mailto:contact@bac-story.com)
 
 </td>
 <td width="50%" valign="top">
 
-### Study documents
+### <img src=".github/assets/icons/book-open.svg" width="26" height="26" align="absmiddle" alt=""> Study documents
 - Summaries, exercises, exams and books linked to or hosted on the site remain the property of their authors.
 - They are not covered by this licence.
 
@@ -383,14 +383,14 @@ Keep them when changing the shared parts:
 <tr>
 <td valign="top">
 
-### Name and logo
+### <img src=".github/assets/icons/copyright.svg" width="26" height="26" align="absmiddle" alt=""> Name and logo
 - *BAC STORY* and its logo are reserved.
 - Do not use them without permission.
 
 </td>
 <td valign="top">
 
-### Contribute
+### <img src=".github/assets/icons/file-up.svg" width="26" height="26" align="absmiddle" alt=""> Contribute
 - Have a document to share? Use the [contribute page](https://www.bac-story.com/contribute).
 
 </td>
@@ -398,44 +398,18 @@ Keep them when changing the shared parts:
 <tr>
 <td valign="top">
 
-### Security
+### <img src=".github/assets/icons/shield-check.svg" width="26" height="26" align="absmiddle" alt=""> Security
 - Report a vulnerability privately to [contact@bac-story.com](mailto:contact@bac-story.com), not in a public issue.
 - Details and scope: [`SECURITY.md`](SECURITY.md)
 
 </td>
 <td valign="top">
 
-### Credits
+### <img src=".github/assets/icons/award.svg" width="26" height="26" align="absmiddle" alt=""> Credits
 - **Fonts:** Tajawal, Pattaya, Amiri and Cairo, under the SIL Open Font License (licence files in `fonts/`).
 - **Icons:** Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT), and Lucide (ISC) for the README artwork.
 
 </td>
-</tr>
-</table>
-
-<br><br>
-
-<img src=".github/assets/license/code.webp" alt="Code and design: all rights reserved. The code, layout, design and text may not be copied, reused or redistributed without written permission." width="32%">
-<img src=".github/assets/license/docs.webp" alt="Study documents: summaries, exercises, exams and books linked to or hosted on the site remain the property of their authors." width="32%">
-<img src=".github/assets/license/name.webp" alt="Name and logo: BAC STORY and its logo are reserved and may not be used without permission." width="32%">
-<br>
-<a href="https://www.bac-story.com/contribute"><img src=".github/assets/license/contribute.webp" alt="Contribute: share a document on the site" width="32%"></a>
-<a href="SECURITY.md"><img src=".github/assets/license/security.webp" alt="Security report: report a vulnerability privately to contact@bac-story.com" width="32%"></a>
-<a href="LICENSE"><img src=".github/assets/license/licence.webp" alt="Read the licence: LICENSE and SECURITY.md" width="32%"></a>
-
-<sub><b>Credits</b> &nbsp;·&nbsp; Fonts: Tajawal, Pattaya, Amiri and Cairo under the SIL Open Font License (licence files in <code>fonts/</code>) &nbsp;·&nbsp; Icons: Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT) and Lucide (ISC) for the README artwork</sub>
-
-</div>
-
-<br>Icons: Font Awesome Free 6.5.1 (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT), and Lucide (ISC) for the README artwork.</td>
-</tr>
-<tr>
-<td valign="top"><b>Contribute</b></td>
-<td>Have a document to share? Use the <a href="https://www.bac-story.com/contribute">contribute page</a>.</td>
-</tr>
-<tr>
-<td valign="top"><b>Security</b></td>
-<td>To report a vulnerability, write privately to <a href="mailto:contact@bac-story.com">contact@bac-story.com</a> rather than opening a public issue (see <a href="SECURITY.md"><code>SECURITY.md</code></a>).</td>
 </tr>
 </table>
 
