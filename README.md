@@ -361,7 +361,7 @@ Keep them when changing the shared parts:
 
 ## <img src=".github/assets/icons/scale.svg" width="26" height="26" align="absmiddle" alt=""> License and content rights
 
-**&copy; 2026 Redouane Mohamed Islem. All rights reserved.** Full terms are in [`LICENSE`](LICENSE).
+**&copy; 2026 Redouane Mohamed Islem. All rights reserved.** Full terms are in [`LICENSE.md`](LICENSE.md).
 
 <table>
 <tr>
