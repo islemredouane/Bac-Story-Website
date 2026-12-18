@@ -8126,6 +8126,1617 @@
           ]
         }
       }
+    },
+    "oqba": {
+      "path": "/oqba/{slug}",
+      "heading": "تابع تحضيرك مع باقات عقبة بن نافع",
+      "catalog": {
+        "p:2027": {
+          "url": "/oqba/2027",
+          "icon": "fa-calendar-alt",
+          "title": "باقات عقبة بن نافع 2027",
+          "desc": "كل مواد وشعب دورة 2027 في صفحة واحدة",
+          "cta": "افتح الباقة"
+        },
+        "p:2026": {
+          "url": "/oqba/2026",
+          "icon": "fa-calendar-alt",
+          "title": "باقات عقبة بن نافع 2026",
+          "desc": "كل مواد وشعب دورة 2026 في صفحة واحدة",
+          "cta": "افتح الباقة"
+        },
+        "res:all-years": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين كل المواد",
+          "desc": "اختر شعبتك والمادة لتصل إلى الملخصات والتمارين",
+          "cta": "ابدأ المراجعة"
+        },
+        "plan:index": {
+          "url": "/plans/subject-plans",
+          "icon": "fa-bullseye",
+          "title": "خطط التميز للمواد",
+          "desc": "خطة مراجعة منظّمة لكل مادة",
+          "cta": "تصفّح الخطط"
+        },
+        "p:2026/arabic": {
+          "url": "/oqba/2026/arabic",
+          "icon": "fa-pen-nib",
+          "title": "اللغة العربية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/arabic": {
+          "url": "/oqba/2025/arabic",
+          "icon": "fa-pen-nib",
+          "title": "اللغة العربية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:arabic": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين اللغة العربية",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "plan:arabic": {
+          "url": "/plans/subject-plans/arabic",
+          "icon": "fa-bullseye",
+          "title": "خطة مراجعة اللغة العربية",
+          "desc": "خطة تميز منظّمة تقسّم المادة على أسابيع المراجعة",
+          "cta": "افتح الخطة"
+        },
+        "p:2027/civil-engineering": {
+          "url": "/oqba/2027/civil-engineering",
+          "icon": "fa-hard-hat",
+          "title": "الهندسة المدنية — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/civil-engineering": {
+          "url": "/oqba/2026/civil-engineering",
+          "icon": "fa-hard-hat",
+          "title": "الهندسة المدنية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:tech/civil-engineering": {
+          "url": "/resources/tech/civil-engineering",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين الهندسة المدنية — شعبة تقني رياضي",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/electrical-engineering": {
+          "url": "/oqba/2027/electrical-engineering",
+          "icon": "fa-car-battery",
+          "title": "الهندسة الكهربائية — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/electrical-engineering": {
+          "url": "/oqba/2026/electrical-engineering",
+          "icon": "fa-car-battery",
+          "title": "الهندسة الكهربائية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:tech/electrical-engineering": {
+          "url": "/resources/tech/electrical-engineering",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين الهندسة الكهربائية — شعبة تقني رياضي",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/english": {
+          "url": "/oqba/2027/english",
+          "icon": "fa-language",
+          "title": "اللغة الإنجليزية — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/english": {
+          "url": "/oqba/2026/english",
+          "icon": "fa-language",
+          "title": "اللغة الإنجليزية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:english": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين اللغة الإنجليزية",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "plan:english": {
+          "url": "/plans/subject-plans/english",
+          "icon": "fa-bullseye",
+          "title": "خطة مراجعة اللغة الإنجليزية",
+          "desc": "خطة تميز منظّمة تقسّم المادة على أسابيع المراجعة",
+          "cta": "افتح الخطة"
+        },
+        "p:2026/french": {
+          "url": "/oqba/2026/french",
+          "icon": "fa-language",
+          "title": "اللغة الفرنسية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/french": {
+          "url": "/oqba/2025/french",
+          "icon": "fa-language",
+          "title": "اللغة الفرنسية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:french": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين اللغة الفرنسية",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "plan:french": {
+          "url": "/plans/subject-plans/french",
+          "icon": "fa-bullseye",
+          "title": "خطة مراجعة اللغة الفرنسية",
+          "desc": "خطة تميز منظّمة تقسّم المادة على أسابيع المراجعة",
+          "cta": "افتح الخطة"
+        },
+        "p:2027/history-geography": {
+          "url": "/oqba/2027/history-geography",
+          "icon": "fa-globe-americas",
+          "title": "التاريخ و الجغرافيا — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/history-geography": {
+          "url": "/oqba/2026/history-geography",
+          "icon": "fa-globe-americas",
+          "title": "التاريخ و الجغرافيا — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:history-geography": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين التاريخ و الجغرافيا",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "plan:history-geography": {
+          "url": "/plans/subject-plans/history-geography",
+          "icon": "fa-bullseye",
+          "title": "خطة مراجعة التاريخ و الجغرافيا",
+          "desc": "خطة تميز منظّمة تقسّم المادة على أسابيع المراجعة",
+          "cta": "افتح الخطة"
+        },
+        "p:2027/islamics": {
+          "url": "/oqba/2027/islamics",
+          "icon": "fa-mosque",
+          "title": "العلوم الإسلامية — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/islamics": {
+          "url": "/oqba/2026/islamics",
+          "icon": "fa-mosque",
+          "title": "العلوم الإسلامية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:islamics": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين العلوم الإسلامية",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "plan:islamic": {
+          "url": "/plans/subject-plans/islamic",
+          "icon": "fa-bullseye",
+          "title": "خطة مراجعة العلوم الإسلامية",
+          "desc": "خطة تميز منظّمة تقسّم المادة على أسابيع المراجعة",
+          "cta": "افتح الخطة"
+        },
+        "p:2027/math": {
+          "url": "/oqba/2027/math",
+          "icon": "fa-calculator",
+          "title": "الرياضيات — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/math": {
+          "url": "/oqba/2026/math",
+          "icon": "fa-calculator",
+          "title": "الرياضيات — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:math": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين الرياضيات",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/math/math": {
+          "url": "/oqba/2027/math/math",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة رياضيات) — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/math/math": {
+          "url": "/oqba/2026/math/math",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة رياضيات) — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:math/math": {
+          "url": "/resources/math/math",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين الرياضيات — شعبة رياضيات",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/math/science": {
+          "url": "/oqba/2027/math/science",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة علوم تجريبية) — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/math/science": {
+          "url": "/oqba/2026/math/science",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة علوم تجريبية) — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:sci/math": {
+          "url": "/resources/sci/math",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين الرياضيات — شعبة علوم تجريبية",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/math/technical": {
+          "url": "/oqba/2027/math/technical",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة تقني رياضي) — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/math/technical": {
+          "url": "/oqba/2026/math/technical",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة تقني رياضي) — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:tech/math": {
+          "url": "/resources/tech/math",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين الرياضيات — شعبة تقني رياضي",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/mechanical-engineering": {
+          "url": "/oqba/2027/mechanical-engineering",
+          "icon": "fa-cogs",
+          "title": "الهندسة الميكانيكية — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/mechanical-engineering": {
+          "url": "/oqba/2026/mechanical-engineering",
+          "icon": "fa-cogs",
+          "title": "الهندسة الميكانيكية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:tech/mechanical-engineering": {
+          "url": "/resources/tech/mechanical-engineering",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين الهندسة الميكانيكية — شعبة تقني رياضي",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/methods-engineering": {
+          "url": "/oqba/2027/methods-engineering",
+          "icon": "fa-road",
+          "title": "هندسة الطرائق — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/methods-engineering": {
+          "url": "/oqba/2026/methods-engineering",
+          "icon": "fa-road",
+          "title": "هندسة الطرائق — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:tech/road-engineering": {
+          "url": "/resources/tech/road-engineering",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين هندسة الطرائق — شعبة تقني رياضي",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/physics": {
+          "url": "/oqba/2027/physics",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/physics": {
+          "url": "/oqba/2026/physics",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:physics": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين العلوم الفيزيائية",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/physics/math": {
+          "url": "/oqba/2027/physics/math",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة رياضيات) — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/physics/math": {
+          "url": "/oqba/2026/physics/math",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة رياضيات) — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:math/physics": {
+          "url": "/resources/math/physics",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين العلوم الفيزيائية — شعبة رياضيات",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/physics/science": {
+          "url": "/oqba/2027/physics/science",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة علوم تجريبية) — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/physics/science": {
+          "url": "/oqba/2026/physics/science",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة علوم تجريبية) — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:sci/physics": {
+          "url": "/resources/sci/physics",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين العلوم الفيزيائية — شعبة علوم تجريبية",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/physics/technical": {
+          "url": "/oqba/2027/physics/technical",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة تقني رياضي) — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/physics/technical": {
+          "url": "/oqba/2026/physics/technical",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة تقني رياضي) — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:tech/physics": {
+          "url": "/resources/tech/physics",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين العلوم الفيزيائية — شعبة تقني رياضي",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/science": {
+          "url": "/oqba/2027/science",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/science": {
+          "url": "/oqba/2026/science",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:science": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين العلوم الطبيعية",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/science/math": {
+          "url": "/oqba/2027/science/math",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية (شعبة رياضيات) — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/science/math": {
+          "url": "/oqba/2026/science/math",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية (شعبة رياضيات) — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:math/science": {
+          "url": "/resources/math/science",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين العلوم الطبيعية — شعبة رياضيات",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2027/science/science": {
+          "url": "/oqba/2027/science/science",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية (شعبة علوم تجريبية) — باقة 2027",
+          "desc": "ملفات دورة 2027 الأحدث، وتُضاف إليها الاختبارات فور صدورها",
+          "cta": "افتح الباقة"
+        },
+        "p:2026/science/science": {
+          "url": "/oqba/2026/science/science",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية (شعبة علوم تجريبية) — باقة 2026",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2026 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:sci/science": {
+          "url": "/resources/sci/science",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين العلوم الطبيعية — شعبة علوم تجريبية",
+          "desc": "ملخصات وأفكار وتمارين مرتبة حسب الدروس لمراجعة المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "p:2025/philosophy": {
+          "url": "/oqba/2025/philosophy",
+          "icon": "fa-brain",
+          "title": "الفلسفة — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "res:all:philosophy": {
+          "url": "/resources",
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين الفلسفة",
+          "desc": "اختر شعبتك لتصل إلى ملخصات وتمارين المادة",
+          "cta": "ابدأ المراجعة"
+        },
+        "tool:countdown": {
+          "url": "/tools/countdown",
+          "icon": "fa-hourglass-half",
+          "title": "العدّ التنازلي للبكالوريا",
+          "desc": "كم بقي من الأيام على كل مرحلة من مراحل التحضير",
+          "cta": "افتح العداد"
+        },
+        "p:2024/arabic": {
+          "url": "/oqba/2024/arabic",
+          "icon": "fa-pen-nib",
+          "title": "اللغة العربية — باقة 2024",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2024 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2024/french": {
+          "url": "/oqba/2024/french",
+          "icon": "fa-language",
+          "title": "اللغة الفرنسية — باقة 2024",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2024 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2024/philosophy": {
+          "url": "/oqba/2024/philosophy",
+          "icon": "fa-brain",
+          "title": "الفلسفة — باقة 2024",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2024 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025": {
+          "url": "/oqba/2025",
+          "icon": "fa-calendar-alt",
+          "title": "باقات عقبة بن نافع 2025",
+          "desc": "كل مواد وشعب دورة 2025 في صفحة واحدة",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/civil-engineering": {
+          "url": "/oqba/2025/civil-engineering",
+          "icon": "fa-hard-hat",
+          "title": "الهندسة المدنية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/electrical-engineering": {
+          "url": "/oqba/2025/electrical-engineering",
+          "icon": "fa-car-battery",
+          "title": "الهندسة الكهربائية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/english": {
+          "url": "/oqba/2025/english",
+          "icon": "fa-language",
+          "title": "اللغة الإنجليزية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/history-geography": {
+          "url": "/oqba/2025/history-geography",
+          "icon": "fa-globe-americas",
+          "title": "التاريخ و الجغرافيا — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/islamics": {
+          "url": "/oqba/2025/islamics",
+          "icon": "fa-mosque",
+          "title": "العلوم الإسلامية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/math": {
+          "url": "/oqba/2025/math",
+          "icon": "fa-calculator",
+          "title": "الرياضيات — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/math/math": {
+          "url": "/oqba/2025/math/math",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة رياضيات) — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/math/science": {
+          "url": "/oqba/2025/math/science",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة علوم تجريبية) — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/math/technical": {
+          "url": "/oqba/2025/math/technical",
+          "icon": "fa-calculator",
+          "title": "الرياضيات (شعبة تقني رياضي) — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/mechanical-engineering": {
+          "url": "/oqba/2025/mechanical-engineering",
+          "icon": "fa-cogs",
+          "title": "الهندسة الميكانيكية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/methods-engineering": {
+          "url": "/oqba/2025/methods-engineering",
+          "icon": "fa-road",
+          "title": "هندسة الطرائق — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/physics": {
+          "url": "/oqba/2025/physics",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/physics/math": {
+          "url": "/oqba/2025/physics/math",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة رياضيات) — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/physics/science": {
+          "url": "/oqba/2025/physics/science",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة علوم تجريبية) — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/physics/technical": {
+          "url": "/oqba/2025/physics/technical",
+          "icon": "fa-atom",
+          "title": "العلوم الفيزيائية (شعبة تقني رياضي) — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/science": {
+          "url": "/oqba/2025/science",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/science/math": {
+          "url": "/oqba/2025/science/math",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية (شعبة رياضيات) — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        },
+        "p:2025/science/science": {
+          "url": "/oqba/2025/science/science",
+          "icon": "fa-dna",
+          "title": "العلوم الطبيعية (شعبة علوم تجريبية) — باقة 2025",
+          "desc": "مواضيع ونماذج اختبارات لدورة 2025 بصيغة PDF",
+          "cta": "افتح الباقة"
+        }
+      },
+      "pages": {
+        "2023": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027",
+            "p:2026",
+            "res:all-years",
+            "plan:index"
+          ]
+        },
+        "2023/arabic": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2026/arabic",
+            "p:2025/arabic",
+            "res:all:arabic",
+            "plan:arabic"
+          ]
+        },
+        "2023/civil-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/civil-engineering",
+            "p:2026/civil-engineering",
+            "res:tech/civil-engineering",
+            "plan:index"
+          ]
+        },
+        "2023/electrical-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/electrical-engineering",
+            "p:2026/electrical-engineering",
+            "res:tech/electrical-engineering",
+            "plan:index"
+          ]
+        },
+        "2023/english": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/english",
+            "p:2026/english",
+            "res:all:english",
+            "plan:english"
+          ]
+        },
+        "2023/french": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2026/french",
+            "p:2025/french",
+            "res:all:french",
+            "plan:french"
+          ]
+        },
+        "2023/history-geography": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/history-geography",
+            "p:2026/history-geography",
+            "res:all:history-geography",
+            "plan:history-geography"
+          ]
+        },
+        "2023/islamics": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/islamics",
+            "p:2026/islamics",
+            "res:all:islamics",
+            "plan:islamic"
+          ]
+        },
+        "2023/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math",
+            "p:2026/math",
+            "res:all:math",
+            "plan:index"
+          ]
+        },
+        "2023/math/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/math",
+            "p:2026/math/math",
+            "res:math/math",
+            "plan:index"
+          ]
+        },
+        "2023/math/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/science",
+            "p:2026/math/science",
+            "res:sci/math",
+            "plan:index"
+          ]
+        },
+        "2023/math/technical": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/technical",
+            "p:2026/math/technical",
+            "res:tech/math",
+            "plan:index"
+          ]
+        },
+        "2023/mechanical-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/mechanical-engineering",
+            "p:2026/mechanical-engineering",
+            "res:tech/mechanical-engineering",
+            "plan:index"
+          ]
+        },
+        "2023/methods-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/methods-engineering",
+            "p:2026/methods-engineering",
+            "res:tech/road-engineering",
+            "plan:index"
+          ]
+        },
+        "2023/physics": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics",
+            "p:2026/physics",
+            "res:all:physics",
+            "plan:index"
+          ]
+        },
+        "2023/physics/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/math",
+            "p:2026/physics/math",
+            "res:math/physics",
+            "plan:index"
+          ]
+        },
+        "2023/physics/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/science",
+            "p:2026/physics/science",
+            "res:sci/physics",
+            "plan:index"
+          ]
+        },
+        "2023/physics/technical": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/technical",
+            "p:2026/physics/technical",
+            "res:tech/physics",
+            "plan:index"
+          ]
+        },
+        "2023/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science",
+            "p:2026/science",
+            "res:all:science",
+            "plan:index"
+          ]
+        },
+        "2023/science/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science/math",
+            "p:2026/science/math",
+            "res:math/science",
+            "plan:index"
+          ]
+        },
+        "2023/science/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science/science",
+            "p:2026/science/science",
+            "res:sci/science",
+            "plan:index"
+          ]
+        },
+        "2024": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027",
+            "p:2026",
+            "res:all-years",
+            "plan:index"
+          ]
+        },
+        "2024/arabic": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2026/arabic",
+            "p:2025/arabic",
+            "res:all:arabic",
+            "plan:arabic"
+          ]
+        },
+        "2024/civil-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/civil-engineering",
+            "p:2026/civil-engineering",
+            "res:tech/civil-engineering",
+            "plan:index"
+          ]
+        },
+        "2024/electrical-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/electrical-engineering",
+            "p:2026/electrical-engineering",
+            "res:tech/electrical-engineering",
+            "plan:index"
+          ]
+        },
+        "2024/english": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/english",
+            "p:2026/english",
+            "res:all:english",
+            "plan:english"
+          ]
+        },
+        "2024/french": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2026/french",
+            "p:2025/french",
+            "res:all:french",
+            "plan:french"
+          ]
+        },
+        "2024/history-geography": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/history-geography",
+            "p:2026/history-geography",
+            "res:all:history-geography",
+            "plan:history-geography"
+          ]
+        },
+        "2024/islamics": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/islamics",
+            "p:2026/islamics",
+            "res:all:islamics",
+            "plan:islamic"
+          ]
+        },
+        "2024/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math",
+            "p:2026/math",
+            "res:all:math",
+            "plan:index"
+          ]
+        },
+        "2024/math/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/math",
+            "p:2026/math/math",
+            "res:math/math",
+            "plan:index"
+          ]
+        },
+        "2024/math/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/science",
+            "p:2026/math/science",
+            "res:sci/math",
+            "plan:index"
+          ]
+        },
+        "2024/math/technical": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/technical",
+            "p:2026/math/technical",
+            "res:tech/math",
+            "plan:index"
+          ]
+        },
+        "2024/mechanical-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/mechanical-engineering",
+            "p:2026/mechanical-engineering",
+            "res:tech/mechanical-engineering",
+            "plan:index"
+          ]
+        },
+        "2024/methods-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/methods-engineering",
+            "p:2026/methods-engineering",
+            "res:tech/road-engineering",
+            "plan:index"
+          ]
+        },
+        "2024/philosophy": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2025/philosophy",
+            "res:all:philosophy",
+            "plan:index",
+            "tool:countdown"
+          ]
+        },
+        "2024/physics": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics",
+            "p:2026/physics",
+            "res:all:physics",
+            "plan:index"
+          ]
+        },
+        "2024/physics/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/math",
+            "p:2026/physics/math",
+            "res:math/physics",
+            "plan:index"
+          ]
+        },
+        "2024/physics/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/science",
+            "p:2026/physics/science",
+            "res:sci/physics",
+            "plan:index"
+          ]
+        },
+        "2024/physics/technical": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/technical",
+            "p:2026/physics/technical",
+            "res:tech/physics",
+            "plan:index"
+          ]
+        },
+        "2024/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science",
+            "p:2026/science",
+            "res:all:science",
+            "plan:index"
+          ]
+        },
+        "2025": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027",
+            "p:2026",
+            "res:all-years",
+            "plan:index"
+          ]
+        },
+        "2025/arabic": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2026/arabic",
+            "p:2024/arabic",
+            "res:all:arabic",
+            "plan:arabic"
+          ]
+        },
+        "2025/civil-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/civil-engineering",
+            "p:2026/civil-engineering",
+            "res:tech/civil-engineering",
+            "plan:index"
+          ]
+        },
+        "2025/electrical-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/electrical-engineering",
+            "p:2026/electrical-engineering",
+            "res:tech/electrical-engineering",
+            "plan:index"
+          ]
+        },
+        "2025/english": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/english",
+            "p:2026/english",
+            "res:all:english",
+            "plan:english"
+          ]
+        },
+        "2025/french": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2026/french",
+            "p:2024/french",
+            "res:all:french",
+            "plan:french"
+          ]
+        },
+        "2025/history-geography": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/history-geography",
+            "p:2026/history-geography",
+            "res:all:history-geography",
+            "plan:history-geography"
+          ]
+        },
+        "2025/islamics": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/islamics",
+            "p:2026/islamics",
+            "res:all:islamics",
+            "plan:islamic"
+          ]
+        },
+        "2025/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math",
+            "p:2026/math",
+            "res:all:math",
+            "plan:index"
+          ]
+        },
+        "2025/math/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/math",
+            "p:2026/math/math",
+            "res:math/math",
+            "plan:index"
+          ]
+        },
+        "2025/math/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/science",
+            "p:2026/math/science",
+            "res:sci/math",
+            "plan:index"
+          ]
+        },
+        "2025/math/technical": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/technical",
+            "p:2026/math/technical",
+            "res:tech/math",
+            "plan:index"
+          ]
+        },
+        "2025/mechanical-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/mechanical-engineering",
+            "p:2026/mechanical-engineering",
+            "res:tech/mechanical-engineering",
+            "plan:index"
+          ]
+        },
+        "2025/methods-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/methods-engineering",
+            "p:2026/methods-engineering",
+            "res:tech/road-engineering",
+            "plan:index"
+          ]
+        },
+        "2025/philosophy": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2024/philosophy",
+            "res:all:philosophy",
+            "plan:index",
+            "tool:countdown"
+          ]
+        },
+        "2025/physics": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics",
+            "p:2026/physics",
+            "res:all:physics",
+            "plan:index"
+          ]
+        },
+        "2025/physics/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/math",
+            "p:2026/physics/math",
+            "res:math/physics",
+            "plan:index"
+          ]
+        },
+        "2025/physics/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/science",
+            "p:2026/physics/science",
+            "res:sci/physics",
+            "plan:index"
+          ]
+        },
+        "2025/physics/technical": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/technical",
+            "p:2026/physics/technical",
+            "res:tech/physics",
+            "plan:index"
+          ]
+        },
+        "2025/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science",
+            "p:2026/science",
+            "res:all:science",
+            "plan:index"
+          ]
+        },
+        "2025/science/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science/math",
+            "p:2026/science/math",
+            "res:math/science",
+            "plan:index"
+          ]
+        },
+        "2025/science/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science/science",
+            "p:2026/science/science",
+            "res:sci/science",
+            "plan:index"
+          ]
+        },
+        "2026": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027",
+            "p:2025",
+            "res:all-years",
+            "plan:index"
+          ]
+        },
+        "2026/arabic": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2025/arabic",
+            "p:2024/arabic",
+            "res:all:arabic",
+            "plan:arabic"
+          ]
+        },
+        "2026/civil-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/civil-engineering",
+            "p:2025/civil-engineering",
+            "res:tech/civil-engineering",
+            "plan:index"
+          ]
+        },
+        "2026/electrical-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/electrical-engineering",
+            "p:2025/electrical-engineering",
+            "res:tech/electrical-engineering",
+            "plan:index"
+          ]
+        },
+        "2026/english": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/english",
+            "p:2025/english",
+            "res:all:english",
+            "plan:english"
+          ]
+        },
+        "2026/french": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2025/french",
+            "p:2024/french",
+            "res:all:french",
+            "plan:french"
+          ]
+        },
+        "2026/history-geography": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/history-geography",
+            "p:2025/history-geography",
+            "res:all:history-geography",
+            "plan:history-geography"
+          ]
+        },
+        "2026/islamics": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/islamics",
+            "p:2025/islamics",
+            "res:all:islamics",
+            "plan:islamic"
+          ]
+        },
+        "2026/islamics/experimental": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/islamics",
+            "p:2025/islamics",
+            "res:all:islamics",
+            "plan:islamic"
+          ]
+        },
+        "2026/islamics/term-2": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/islamics",
+            "p:2025/islamics",
+            "res:all:islamics",
+            "plan:islamic"
+          ]
+        },
+        "2026/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math",
+            "p:2025/math",
+            "res:all:math",
+            "plan:index"
+          ]
+        },
+        "2026/math/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/math",
+            "p:2025/math/math",
+            "res:math/math",
+            "plan:index"
+          ]
+        },
+        "2026/math/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/science",
+            "p:2025/math/science",
+            "res:sci/math",
+            "plan:index"
+          ]
+        },
+        "2026/math/technical": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/math/technical",
+            "p:2025/math/technical",
+            "res:tech/math",
+            "plan:index"
+          ]
+        },
+        "2026/mechanical-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/mechanical-engineering",
+            "p:2025/mechanical-engineering",
+            "res:tech/mechanical-engineering",
+            "plan:index"
+          ]
+        },
+        "2026/methods-engineering": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/methods-engineering",
+            "p:2025/methods-engineering",
+            "res:tech/road-engineering",
+            "plan:index"
+          ]
+        },
+        "2026/physics": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics",
+            "p:2025/physics",
+            "res:all:physics",
+            "plan:index"
+          ]
+        },
+        "2026/physics/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/math",
+            "p:2025/physics/math",
+            "res:math/physics",
+            "plan:index"
+          ]
+        },
+        "2026/physics/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/science",
+            "p:2025/physics/science",
+            "res:sci/physics",
+            "plan:index"
+          ]
+        },
+        "2026/physics/technical": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/physics/technical",
+            "p:2025/physics/technical",
+            "res:tech/physics",
+            "plan:index"
+          ]
+        },
+        "2026/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science",
+            "p:2025/science",
+            "res:all:science",
+            "plan:index"
+          ]
+        },
+        "2026/science/math": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science/math",
+            "p:2025/science/math",
+            "res:math/science",
+            "plan:index"
+          ]
+        },
+        "2026/science/science": {
+          "badge": "الأحدث",
+          "recommend": [
+            "p:2027/science/science",
+            "p:2025/science/science",
+            "res:sci/science",
+            "plan:index"
+          ]
+        },
+        "2027": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026",
+            "p:2025",
+            "res:all-years",
+            "plan:index"
+          ]
+        },
+        "2027/civil-engineering": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/civil-engineering",
+            "p:2025/civil-engineering",
+            "res:tech/civil-engineering",
+            "plan:index"
+          ]
+        },
+        "2027/electrical-engineering": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/electrical-engineering",
+            "p:2025/electrical-engineering",
+            "res:tech/electrical-engineering",
+            "plan:index"
+          ]
+        },
+        "2027/english": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/english",
+            "p:2025/english",
+            "res:all:english",
+            "plan:english"
+          ]
+        },
+        "2027/history-geography": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/history-geography",
+            "p:2025/history-geography",
+            "res:all:history-geography",
+            "plan:history-geography"
+          ]
+        },
+        "2027/islamics": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/islamics",
+            "p:2025/islamics",
+            "res:all:islamics",
+            "plan:islamic"
+          ]
+        },
+        "2027/math": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/math",
+            "p:2025/math",
+            "res:all:math",
+            "plan:index"
+          ]
+        },
+        "2027/math/math": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/math/math",
+            "p:2025/math/math",
+            "res:math/math",
+            "plan:index"
+          ]
+        },
+        "2027/math/science": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/math/science",
+            "p:2025/math/science",
+            "res:sci/math",
+            "plan:index"
+          ]
+        },
+        "2027/math/technical": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/math/technical",
+            "p:2025/math/technical",
+            "res:tech/math",
+            "plan:index"
+          ]
+        },
+        "2027/mechanical-engineering": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/mechanical-engineering",
+            "p:2025/mechanical-engineering",
+            "res:tech/mechanical-engineering",
+            "plan:index"
+          ]
+        },
+        "2027/methods-engineering": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/methods-engineering",
+            "p:2025/methods-engineering",
+            "res:tech/road-engineering",
+            "plan:index"
+          ]
+        },
+        "2027/physics": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/physics",
+            "p:2025/physics",
+            "res:all:physics",
+            "plan:index"
+          ]
+        },
+        "2027/physics/math": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/physics/math",
+            "p:2025/physics/math",
+            "res:math/physics",
+            "plan:index"
+          ]
+        },
+        "2027/physics/science": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/physics/science",
+            "p:2025/physics/science",
+            "res:sci/physics",
+            "plan:index"
+          ]
+        },
+        "2027/physics/technical": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/physics/technical",
+            "p:2025/physics/technical",
+            "res:tech/physics",
+            "plan:index"
+          ]
+        },
+        "2027/science": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/science",
+            "p:2025/science",
+            "res:all:science",
+            "plan:index"
+          ]
+        },
+        "2027/science/math": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/science/math",
+            "p:2025/science/math",
+            "res:math/science",
+            "plan:index"
+          ]
+        },
+        "2027/science/science": {
+          "badge": "التالي",
+          "recommend": [
+            "p:2026/science/science",
+            "p:2025/science/science",
+            "res:sci/science",
+            "plan:index"
+          ]
+        }
+      }
     }
   },
   "shuba": {

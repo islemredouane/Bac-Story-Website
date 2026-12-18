@@ -42,8 +42,12 @@ def process(path, new_block):
         n = re.sub(re.escape(START) + r'.*?' + re.escape(END), lambda m: new_block, h, count=1, flags=re.S)
     else:
         m = re.search(r'class="pdf-viewer".*?</section>\n', h, re.S)
-        if not m: raise SystemExit(f'{path}: no .pdf-viewer section')
-        n = h[:m.end()] + new_block + '\n' + h[m.end():]
+        if m:
+            n = h[:m.end()] + new_block + '\n' + h[m.end():]
+        else:  # hub pages without a viewer: just before the closing "back" button
+            backs = list(re.finditer(r'<div style="text-align:center[^>]*>\s*<a class="modern-cta-btn"', h))
+            if not backs: raise SystemExit(f'{path}: no .pdf-viewer section and no back button')
+            n = h[:backs[-1].start()] + new_block + '\n' + h[backs[-1].start():]
     return h, n
 
 def main():
