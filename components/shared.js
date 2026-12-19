@@ -1955,8 +1955,13 @@ if (document.readyState === 'loading') {
     }
     var stream = streamFromPath();
 
-    // bac_stream: once per page, only on pages that belong to a stream. GTM stores it as a user property.
-    if (stream) push({ event: 'bac_stream_detected', bac_stream: stream });
+    // bac_stream: only on pages that belong to a stream, and once per stream per browser session (it was 12% of all events).
+    // GTM stores it as a user property, so repeating it on every page adds nothing to the user counts.
+    if (stream) {
+        var seenKey = 'bs_stream_seen_' + stream, seen = false;
+        try { seen = sessionStorage.getItem(seenKey) === '1'; if (!seen) sessionStorage.setItem(seenKey, '1'); } catch (e) {}
+        if (!seen) push({ event: 'bac_stream_detected', bac_stream: stream });
+    }
 
     // page_not_found: the 404 page keeps the wrong address in the URL, so this tells us which links are broken.
     try {
