@@ -1936,10 +1936,22 @@ if (document.readyState === 'loading') {
     }
 
     // Same stream names the grade calculator already sends as bac_stream.
-    var STREAMS = { sci: 'science', math: 'math', matheleme: 'math', tech: 'tech', ge: 'management', lp: 'literature', le: 'languages' };
+    var STREAMS = { sci: 'science', math: 'math', matheleme: 'math', tech: 'tech', ge: 'management', lp: 'literature', le: 'languages',
+                    science: 'science', management: 'management', literature: 'literature', languages: 'languages' };
     function streamFromPath() {
-        var m = location.pathname.match(/^\/(?:resources|bac-2026)\/([a-z]+)(?:\/|$)/);
-        return (m && STREAMS[m[1]]) || '';
+        var path = location.pathname, own = Object.prototype.hasOwnProperty;
+        // /resources/<stream>/..., /bac-2026/<stream>/... and the hub pages /resources/<stream>.html, /bac-2026/<stream>.html
+        var m = path.match(/^\/(?:resources|bac-2026)\/([a-z]+)(?:\/|\.html$|$)/);
+        if (m && own.call(STREAMS, m[1])) return STREAMS[m[1]];
+        // /topics/achbal-eloma/<subject>-<stream>.html or all2026-<stream>.html: the stream is the last word of the file name
+        var f = path.match(/^\/topics\/achbal-eloma\/[^\/]*-([a-z]+)\.html$/);
+        if (f) return own.call(STREAMS, f[1]) ? STREAMS[f[1]] : '';
+        // /topics/<collection>/<stream>/... and /resources/books/<stream>/...: first path segment that is a stream name
+        if (/^\/(?:topics|resources\/books)\//.test(path)) {
+            var parts = path.split('/');
+            for (var i = 2; i < parts.length; i++) { var seg = parts[i].replace(/\.html$/, ''); if (own.call(STREAMS, seg)) return STREAMS[seg]; }
+        }
+        return '';
     }
     var stream = streamFromPath();
 
