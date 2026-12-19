@@ -104,7 +104,6 @@ function getFieldName(field) {
 }
 
 function selectField(field) {
-    try { (window.dataLayer = window.dataLayer || []).push({ event: 'bac_stream_detected', bac_stream: field }); } catch (e) {}
     document.getElementById('fieldSelection').style.display = 'none';
     const nameRow = document.getElementById('calcNameRow');
     if (nameRow) nameRow.style.display = 'grid';
@@ -744,6 +743,8 @@ document.addEventListener('DOMContentLoaded', function () {
     // Wire up calculate button via JS as well (belt-and-suspenders fix
     // in case any browser blocks inline onclick on the stream pages)
     const stream = getCurrentStream();
+    // Each calculator page belongs to one stream: count it toward BAC stream.
+    try { if (stream) (window.dataLayer = window.dataLayer || []).push({ event: 'bac_stream_detected', bac_stream: stream }); } catch (e) {}
     if (stream) {
         document.querySelectorAll('.btn.calculate').forEach(btn => {
             btn.addEventListener('click', function () {

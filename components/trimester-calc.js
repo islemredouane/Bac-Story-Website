@@ -55,6 +55,8 @@
     var stream = app.getAttribute('data-stream');
     var streamName = app.getAttribute('data-stream-name');
     var storeKey = 'bs_tc2_' + stream;
+    // Each trimester calculator page belongs to one stream: count it toward BAC stream.
+    try { if (stream) (window.dataLayer = window.dataLayer || []).push({ event: 'bac_stream_detected', bac_stream: stream }); } catch (e) {}
     var FIELDS = ['cc', 'd1', 'd2', 'ex'];
     var LABEL = { cc: 'التقويم', d1: 'الفرض', d2: 'الفرض الثاني', ex: 'الاختبار' };
     var $ = function (id) { return document.getElementById(id); };
