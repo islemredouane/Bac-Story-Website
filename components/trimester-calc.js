@@ -188,7 +188,7 @@
     var tracked = false;
     function track() {
       if (tracked) return; tracked = true;
-      try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_result', calc_type: 'trimester', bac_stream: stream }); } catch (e) {}
+      try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_result', calc_type: 'trimester', calculator: 'trimester', bac_stream: stream }); } catch (e) {}
     }
 
     /* ── events ── */
@@ -320,7 +320,7 @@
       buildReport(); buildModern(); loadH2C().catch(function () {});
       overlay.style.display = 'flex'; document.body.style.overflow = 'hidden';
       showTab(t || 'report');
-      try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_share_open', calc_type: 'trimester', bac_stream: stream }); } catch (e) {}
+      try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_share_open', calc_type: 'trimester', calculator: 'trimester', bac_stream: stream }); } catch (e) {}
     }
     function closeShare() { overlay.style.display = 'none'; document.body.style.overflow = ''; }
     $('tcClose').addEventListener('click', closeShare);
@@ -354,7 +354,7 @@
     function bind(btnId, elId, prefix, mode) {
       $(btnId).addEventListener('click', function () {
         var btn = this, name = fileName(prefix);
-        try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_share', calc_type: 'trimester', bac_stream: stream, share_style: elId === 'tcReportCard' ? 'report' : 'modern', share_action: mode }); } catch (e) {}
+        try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_share', calc_type: 'trimester', calculator: 'trimester', bac_stream: stream, share_style: elId === 'tcReportCard' ? 'report' : 'modern', share_action: mode }); } catch (e) {}
         act(btn, '<i class="fas fa-spinner fa-spin"></i> جاري التحضير...', function () {
           return capture(elId).then(function (canvas) {
             if (mode === 'save') { download(canvas, name); return; }

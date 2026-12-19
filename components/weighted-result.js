@@ -83,7 +83,7 @@
   }
 
   function track(ev, extra) {
-    try { var o = { event: ev, calc_type: 'weighted', weighted_field: location.pathname.split('/').pop() }; for (var k in extra) o[k] = extra[k]; (window.dataLayer = window.dataLayer || []).push(o); } catch (e) {}
+    try { var o = { event: ev, calc_type: 'weighted', calculator: 'weighted', weighted_field: location.pathname.split('/').pop() }; for (var k in extra) o[k] = extra[k]; (window.dataLayer = window.dataLayer || []).push(o); } catch (e) {}
   }
 
   function show(avgStr) {

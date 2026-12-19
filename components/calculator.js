@@ -204,7 +204,7 @@ function calculateAverage(field) {
     showReveal();
 
     // Analytics key event (via Google Tag Manager). Stream only, no personal data.
-    try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_result', bac_stream: field }); } catch (e) {}
+    try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_result', calculator: 'bac_average', bac_stream: field }); } catch (e) {}
 
     localStorage.setItem('calculatorState', field + 'Subjects');
 }
@@ -450,6 +450,7 @@ async function _bsCapture(elementId) {
 /* ── DOWNLOAD AS IMAGE ───────────────────────── */
 function bsDownloadImage(elementId, filename) {
     if (typeof html2canvas === 'undefined') return;
+    try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_share', calculator: 'bac_average', bac_stream: getCurrentStream() || undefined, share_action: 'save' }); } catch (e) {}
     const btn = event.currentTarget;
     btn.classList.add('loading');
     btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري الحفظ...';
@@ -471,6 +472,7 @@ function bsDownloadImage(elementId, filename) {
 /* ── SHARE IMAGE ─────────────────────────────── */
 function bsShareImage(elementId, filename) {
     if (typeof html2canvas === 'undefined') return;
+    try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_share', calculator: 'bac_average', bac_stream: getCurrentStream() || undefined, share_action: 'share' }); } catch (e) {}
     const btn = event.currentTarget;
     const origHTML = btn.innerHTML;
     btn.classList.add('loading');
