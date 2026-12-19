@@ -702,7 +702,9 @@ const simApp = {
             event: name, event_category: 'Simulation',
             mode: this.state.mode,
             specialty: this.state.specialty ? this.state.specialty.label : '',
-            subject: this.state.subject ? this.state.subject.name : ''
+            subject: this.state.subject ? this.state.subject.name : '',
+            /* ties start, finish, score and solution events of one sitting together, so they can be counted per attempt */
+            attempt_id: /^(exam_|solution_viewed|sim_pause|sim_view)/.test(name) ? (this.state.attemptId || undefined) : undefined
         }, extra || {}));
     },
     fmtSec(sec) {
@@ -1268,12 +1270,14 @@ const simApp = {
         s.isActive = true; s.isPaused = false; s.pausedRemaining = 0; s.warned = {};
         s.attemptId = 'a' + Date.now();
         s.startedAt = Date.now();
+        s.resumedAttempt = false;
+        /* sent first, before any screen, sound or history work that could throw and lose the event */
+        this._track('exam_started', { allowed_seconds: s.totalSeconds });
         this._persistActive();
         try { sessionStorage.setItem('bs_sim_live', '1'); } catch (e) { }
         this._enterExamScreen();
         history.pushState({ step: 'sim-exam' }, '', '');
-        this._playBell();
-        this._track('exam_started', { allowed_seconds: s.totalSeconds });
+        try { this._playBell(); } catch (e) { }
     },
 
     _playBell() {
@@ -1472,7 +1476,7 @@ const simApp = {
         this.state.lastMax = max;
 
         document.getElementById('done-progress').textContent = this._progressLine();
-        this._track('exam_completed', { time_spent_seconds: spent, allowed_seconds: s.totalSeconds, time_up: !!timeUp });
+        this._track('exam_completed', { time_spent_seconds: spent, allowed_seconds: s.totalSeconds, time_up: !!timeUp, resumed: !!s.resumedAttempt });
         if (hasSol) {
             /* finishing goes straight to the official solution, with the score box and next steps beside it */
             this.showSolution();   /* loads behind the overlay so it is ready when the student continues */
@@ -1697,7 +1701,7 @@ const simApp = {
     resume() {
         const a = simStore.active();
         if (!a) return;
-        this._track('sim_resumed');
+        this._track('sim_resumed', { attempt_id: a.id });
         this._restoreContext(a);
         const s = this.state;
         s.totalSeconds = a.totalSeconds;
@@ -1705,7 +1709,7 @@ const simApp = {
         s.pausedRemaining = a.pausedRemaining || 0;
         s.endAt = a.paused ? Date.now() + a.pausedRemaining * 1000 : a.endAt;
         s.remainingSeconds = Math.max(0, this._activeRemaining(a));
-        s.attemptId = a.id; s.startedAt = a.startedAt;
+        s.attemptId = a.id; s.startedAt = a.startedAt; s.resumedAttempt = true;
         s.isActive = true; s.warned = { 900: s.remainingSeconds <= 900, 300: s.remainingSeconds <= 300 };
         document.getElementById('meta-spec').innerText = s.specialty.label;
         document.getElementById('meta-sub').innerText = s.subject.name;
