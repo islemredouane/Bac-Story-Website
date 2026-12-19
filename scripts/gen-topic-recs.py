@@ -31,6 +31,18 @@ SUBJ = {  # topic slug: (arabic, resources dir, excellence file, archive file, c
  'mecanique':('الهندسة الميكانيكية','mechanical-engineering','meca','mecanique','mechanical'),
  'procedes':('هندسة الطرائق','road-engineering','process','routes','methods'),
 }
+SIMS = {'ge':'management','lp':'literature','matheleme':'math','sci':'science'}
+SIMX = {'math':'math','arabe':'arabic','francais':'french','anglais':'english','islamique':'islamic-sciences','histoire-geo':'history-geography',
+        'philosophie':'philosophy','loi':'law','compta':'accounting','economie':'economics','physique':'physics','sciences-nat':'natural-sciences',
+        'allemand':'german','espagnol':'spanish','italien':'italian'}
+SIMTECH = {'elec':'electrical-engineering','genie-civil':'civil-engineering','mecanique':'mechanical-engineering','procedes':'process-engineering'}
+def sim_url(st, x):
+    """simulation page for a subject, or the speciality picker when the subject exists in several specialities"""
+    if x in SIMTECH: return f'/simulation/{SIMTECH[x]}/technology', False
+    if x in ('allemand','espagnol','italien'): return f'/simulation/{SIMX[x]}/{SIMX[x]}', False
+    if x not in SIMX: return None, False
+    if st in SIMS: return f'/simulation/{SIMS[st]}/{SIMX[x]}', False
+    return ('/simulation/languages' if st == 'le' else '/simulation/technical'), True
 CHANNEL = {'ge':'management','le':'languages','lp':'literature','matheleme':'math','sci':'science','tech':'tech'}
 YEARS = ['2026','2025','2024']
 def topic_url(y, st, kind, x):
@@ -54,6 +66,11 @@ def cards_for(st, x, ar, kind, year):
         if exists(u): c['arch'] = [(u, dict(icon='fa-folder-open', title=f'تجميعية بكالوريات {ar}', desc='مواضيع الدورات السابقة قبل 2024 في ملف واحد', cta='افتح التجميعية'))]
     u = f'/resources/{rs}/{rx}'
     if exists(u): c['res'] = [(u, dict(icon='fa-book-open', title=f'ملخصات وتمارين {ar}', desc='راجع دروس المادة وطبّق عليها قبل الموضوع التالي', cta='تصفّح المراجعة'))]
+    su, picker = sim_url(st, x)
+    if su and exists(su):
+        c['sim'] = [(su, dict(icon='fa-stopwatch', title=f'محاكاة بكالوريا {ar}' if picker else f'محاكاة {ar} بالمؤقت',
+            desc='اختر تخصصك ثم ابدأ الاختبار بمؤقت' if picker else 'اختبر نفسك في ظروف الامتحان الحقيقي مع التصحيح بعده',
+            cta='ابدأ المحاكاة'))]
     if ex and exists(f'/topics/excellence-topics/{rs}/{ex}'):
         c['exc'] = [(f'/topics/excellence-topics/{rs}/{ex}', dict(icon='fa-medal', title=f'مواضيع التميز في {ar}', desc='مواضيع مقترحة للتدرب بمستوى أعلى', cta='افتح المواضيع'))]
     if cx:
@@ -90,8 +107,10 @@ def emit(gk, path, sk, pages, catalog):
 def add(pages, catalog, slug, chosen, badge, ar, minimum=2):
     if len(chosen) < minimum: return
     keys = []
+    import zlib
     for u, card in chosen:
-        catalog[u] = dict(card, url=u); keys.append(u)
+        k = u if catalog.get(u, card)['title'] == card['title'] else f"{u}#{zlib.crc32(card['title'].encode()):08x}"
+        catalog[k] = dict(card, url=u); keys.append(k)
     pages[slug] = dict(badge=badge, heading=f'تابع تحضيرك في {ar} — {{shuba}}', recommend=keys)
 
 # 1) official bac pages: 2026, 2025, 2024 topics/solutions + archives
@@ -109,9 +128,9 @@ for year in ['2026', '2025', '2024', 'archives']:
                 if not x or x not in SUBJ: continue
                 ar = SUBJ[x][0]
                 c = cards_for(st, x, ar, kind or 'topics', year)
-                if year == 'archives': order, badge = ['year', 'res', 'exc', 'chan'], 'تدرّب أكثر'
-                elif kind == 'topics': order, badge = ['year', 'arch', 'res', 'exc', 'chan'], 'جرّب موضوعًا آخر'
-                else: order, badge = ['res', 'year', 'arch', 'exc', 'chan'], 'راجع نقاط ضعفك'
+                if year == 'archives': order, badge = ['year', 'sim', 'res', 'exc', 'chan'], 'تدرّب أكثر'
+                elif kind == 'topics': order, badge = ['year', 'sim', 'arch', 'res', 'exc', 'chan'], 'جرّب موضوعًا آخر'
+                else: order, badge = ['res', 'year', 'sim', 'arch', 'exc', 'chan'], 'راجع نقاط ضعفك'
                 add(pages, catalog, f[:-5], pick(c, order), badge, ar)
             path = ('/bac-2026' if year == '2026' else f'/topics/{base}') + f'/{st}' + (f'/{kind}' if kind else '') + '/{slug}'
             emit(f'topics-{year}-{kind or "all"}-{st}', path, sk, pages, catalog)
@@ -128,7 +147,7 @@ for est, st in EXC_ST.items():
             if not x or x not in SUBJ: continue
             ar = SUBJ[x][0]; c = cards_for(st, x, ar, 'topics', 'exc'); c.pop('exc', None)
             for it in c.get('year', []): it[1]['desc'] = 'موضوع رسمي من دورة سابقة بنفس الشعبة'
-            add(pages, catalog, ex, pick(c, ['res', 'year', 'arch', 'chan']), 'ابدأ بالمراجعة', ar)
+            add(pages, catalog, ex, pick(c, ['res', 'sim', 'year', 'arch', 'chan']), 'ابدأ بالمراجعة', ar)
     # arabic sub-pages: siblings first
     ad = os.path.join(root, 'arabic')
     if os.path.isdir(ad):
@@ -140,7 +159,7 @@ for est, st in EXC_ST.items():
             if not os.path.exists(os.path.join(ad, slug + '.html')): continue
             others = [sib[(i + k) % len(sib)] for k in (1, 2)]
             chosen = [(o[0], dict(icon=o[2].replace('fas ', '').replace('fa-solid ', '').strip(), title=o[3].strip(), desc='مواضيع التميز في اللغة العربية', cta='افتح المواضيع')) for o in others if o[0] != u]
-            chosen += pick(c, ['res', 'year', 'arch', 'chan'], 4 - len(chosen))
+            chosen += pick(c, ['res', 'sim', 'year', 'arch', 'chan'], 4 - len(chosen))
             add(pages, catalog, 'arabic/' + slug, chosen[:4], 'تابع في العربية', ar)
     emit(f'exc-{est}', f'/topics/excellence-topics/{est}/{{slug}}', sk, pages, catalog)
 
@@ -162,11 +181,12 @@ for cdir, st in CH_REV.items():
                 for oy in years:
                     if oy != yr and os.path.exists(os.path.join(cbase, oy, f)):
                         chosen.append((f'/topics/channel-exams/{cdir}/{oy}/{f[:-5]}', dict(icon='fa-graduation-cap', title=f'بكالوريا تجريبية {oy} في {ar}', desc='امتحان تجريبي من دورة أخرى لقناتنا', cta='افتح الامتحان')))
-            chosen += pick(c, ['res', 'year', 'exc', 'arch'], 4 - len(chosen))
+            chosen += pick(c, ['res', 'sim', 'year', 'exc', 'arch'], 4 - len(chosen))
             add(pages, catalog, (yr + '/' if yr else '') + f[:-5], chosen[:4], 'بعد الامتحان التجريبي', ar)
     emit(f'chan-{cdir}', f'/topics/channel-exams/{cdir}/{{slug}}', sk, pages, catalog)
 
 # 4) achbal el-oma
+SIMHUB = {'matheleme': '/simulation/math', 'sci': '/simulation/science', 'tech': '/simulation/technical'}
 ACH = {'matheleme': 'matheleme', 'sci': 'sci', 'tech': 'tech'}
 for f in sorted(os.listdir(os.path.join(ROOT, 'topics', 'achbal-eloma'))):
     if not f.endswith('.html'): continue
@@ -177,13 +197,15 @@ for f in sorted(os.listdir(os.path.join(ROOT, 'topics', 'achbal-eloma'))):
     if kind in ('math', 'physique', 'sci'):
         x = {'math': 'math', 'physique': 'physique', 'sci': 'sciences-nat'}[kind]; ar = SUBJ[x][0]
         c = cards_for(st, x, ar, 'topics', 'ach')
-        add(pages, catalog, name, pick(c, ['res', 'year', 'exc', 'chan']), 'ابدأ بالمراجعة', ar)
+        add(pages, catalog, name, pick(c, ['res', 'sim', 'year', 'exc', 'chan']), 'ابدأ بالمراجعة', ar)
     else:   # all subjects, one session
         hubs = [(f'/resources/{sk if sk != "math" else "math"}', 'fa-book-open', 'مراجعة جميع المواد', 'ملخصات وتمارين لكل مواد الشعبة', 'تصفّح المراجعة'),
                 (f'/topics/bac-2025/{st}', 'fa-file-contract', 'مواضيع وحلول البكالوريا', 'مواضيع رسمية مع التصحيح النموذجي لنفس الشعبة', 'افتح المواضيع'),
+                (SIMHUB.get(st, ''), 'fa-stopwatch', 'محاكاة البكالوريا', 'اختبر نفسك بمؤقت في ظروف الامتحان الحقيقي', 'ابدأ المحاكاة'),
                 (f'/topics/excellence-topics/{sk}', 'fa-medal', 'مواضيع التميز', 'مواضيع مقترحة للتدرب بمستوى أعلى', 'افتح المواضيع'),
                 (f'/topics/channel-exams/{CHANNEL[st]}', 'fa-graduation-cap', 'بكالوريات تجريبية', 'امتحانات تجريبية حصرية من قناتنا', 'افتح الامتحانات')]
-        chosen = [(u, dict(icon=i, title=t, desc=d, cta=cta)) for u, i, t, d, cta in hubs if exists(u)]
+        hubs = [h for h in hubs if h[0]] ; hubs.sort(key=lambda h: h[1] == 'fa-medal')
+        chosen = [(u, dict(icon=i, title=t, desc=d, cta=cta)) for u, i, t, d, cta in hubs if exists(u)][:4]
         add(pages, catalog, name, chosen, 'ابدأ بالمراجعة', 'جميع المواد')
     emit(gk, f'/topics/achbal-eloma/{{slug}}', sk, pages, catalog)
 
