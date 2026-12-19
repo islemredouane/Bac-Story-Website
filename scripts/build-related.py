@@ -19,7 +19,7 @@ START, END = '<!-- related:start -->', '<!-- related:end -->'
 
 def block(g, st, slug):
     page = g['pages'][slug]
-    head = g['heading'].format(shuba=CFG['shuba'].get(st, ''))
+    head = page.get('heading', g['heading']).format(shuba=CFG['shuba'].get(st, ''))
     cards = []
     for i, r in enumerate(page['recommend']):
         c = g['catalog'][r]
