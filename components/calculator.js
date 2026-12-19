@@ -103,28 +103,6 @@ function getFieldName(field) {
     return '';
 }
 
-function selectField(field) {
-    document.getElementById('fieldSelection').style.display = 'none';
-    const nameRow = document.getElementById('calcNameRow');
-    if (nameRow) nameRow.style.display = 'grid';
-    if (field === 'math') {
-        document.getElementById('mathSubjects').style.display = 'block';
-    } else if (field === 'science') {
-        document.getElementById('scienceSubjects').style.display = 'block';
-    } else if (field === 'tech') {
-        document.getElementById('techSubjects').style.display = 'block';
-    } else if (field === 'management') {
-        document.getElementById('managementSubjects').style.display = 'block';
-    } else if (field === 'literature') {
-        document.getElementById('literatureSubjects').style.display = 'block';
-    } else if (field === 'languages') {
-        document.getElementById('languagesSubjects').style.display = 'block';
-    }
-    document.querySelector('.calculator-header h2').textContent = `حساب معدل البكالوريا - ${getFieldName(field)}`;
-    document.querySelector('.calculator-header p').textContent = 'أدخل علاماتك';
-    localStorage.setItem('calculatorState', field + 'Subjects');
-}
-
 function calculateAverage(field) {
     let totalScore = 0;
     let totalCoefficient = 0;
@@ -203,8 +181,8 @@ function calculateAverage(field) {
 
     showReveal();
 
-    // Analytics key event (via Google Tag Manager). Stream only, no personal data.
-    try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_result', calculator: 'bac_average', bac_stream: field }); } catch (e) {}
+    // Analytics key event (via Google Tag Manager). Stream only, no personal data. Sent once per page view: the button also has an inline onclick, so this runs twice per click.
+    if (!window._bsCalcTracked) { window._bsCalcTracked = true; try { (window.dataLayer = window.dataLayer || []).push({ event: 'calculator_result', calculator: 'bac_average', bac_stream: field }); } catch (e) {} }
 
     localStorage.setItem('calculatorState', field + 'Subjects');
 }
