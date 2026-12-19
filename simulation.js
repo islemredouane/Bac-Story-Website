@@ -705,11 +705,18 @@ const simApp = {
             subject: this.state.subject ? this.state.subject.name : '',
             /* machine-readable stream key (math, science, tech_elec, management ...), term of a term test ('term_1'..'term_3', 'none' otherwise) and where the paper comes from */
             stream: this.state.specKey || '',
+            bac_stream: this._bacStream() || undefined,
             term: this._termKey(),
             exam_source: (this.state.selectedExam && this.state.selectedExam.source) || '',
             /* ties start, finish, score and solution events of one sitting together, so they can be counted per attempt */
             attempt_id: /^(exam_|solution_viewed|sim_pause|sim_view)/.test(name) ? (this.state.attemptId || undefined) : undefined
         }, extra || {}));
+    },
+    _bacStream(key) {
+        key = key || this.state.specKey || '';
+        if (/^tech_/.test(key)) return 'tech';
+        if (/^lang_/.test(key)) return 'languages';
+        return key;
     },
     _termKey() {
         if (this.state.mode !== 'term') return 'none';
@@ -761,6 +768,7 @@ const simApp = {
     _setSpecialty(key) {
         this.state.specKey = key;
         this.state.specialty = examData[key];
+        try { (window.dataLayer = window.dataLayer || []).push({ event: 'bac_stream_detected', bac_stream: this._bacStream(key) }); } catch (e) {}
         this.state.subject = null;
         const stEl = document.getElementById('subject-title');
         if (stEl) stEl.innerText = 'مواد شعبة ' + this.state.specialty.label;

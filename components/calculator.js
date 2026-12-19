@@ -104,6 +104,7 @@ function getFieldName(field) {
 }
 
 function selectField(field) {
+    try { (window.dataLayer = window.dataLayer || []).push({ event: 'bac_stream_detected', bac_stream: field }); } catch (e) {}
     document.getElementById('fieldSelection').style.display = 'none';
     const nameRow = document.getElementById('calcNameRow');
     if (nameRow) nameRow.style.display = 'grid';
