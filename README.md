@@ -427,7 +427,7 @@ Keep them when changing the shared parts:
 <a href="mailto:contact@bac-story.com"><img src=".github/assets/contact/email.webp" alt="Email contact@bac-story.com" width="32%"></a>
 <br>
 <a href="https://www.instagram.com/bacstory.co?xtok=OWF2OTN6bHVqdnl5&utm_source=qr"><img src=".github/assets/contact/instagram.webp" alt="Instagram @bacstory.co" width="32%"></a>
-<a href="https://www.tiktok.com/@bacstory.platform"><img src=".github/assets/contact/tiktok.webp" alt="TikTok @bacstory.platform" width="32%"></a>
+<a href="https://www.tiktok.com/@bacstory.com"><img src=".github/assets/contact/tiktok.webp" alt="TikTok @bacstory.com" width="32%"></a>
 <a href="https://www.facebook.com/share/1EMz54rJGz/"><img src=".github/assets/contact/facebook.webp" alt="Facebook page" width="32%"></a>
 
 </div>
