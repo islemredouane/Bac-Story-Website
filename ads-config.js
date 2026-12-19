@@ -70,7 +70,7 @@ window.BAC_ADS = {
       subject:      'جميع المواد والشعب',
       specialty:    null,
       stat:         { value: '{days}', label: '{days_unit} للبكالوريا' },
-      pitch:        'تلاميذ البكالوريا يبحثون يومياً عن الملخصات والدورات. استهدفهم عبر المنصة وقناة التلغرام (+25 ألف متابع).',
+      pitch:        'تلاميذ البكالوريا يبحثون يومياً عن الملخصات والدورات. استهدفهم عبر المنصة وقناة التلغرام (+27 ألف متابع).',
       ctaText:      'أعلن معنا',
       ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-bac2027',
       ctaTarget:    '_self'
@@ -104,7 +104,7 @@ window.BAC_ADS = {
       subject:      'جميع المستويات والشعب',
       specialty:    null,
       stat:         { value: '+35 ألف', label: 'زائر أسبوعياً' },
-      pitch:        'اعرض تطبيقك أو منصتك أو محتواك الرقمي أمام طلاب يستعدون للبكالوريا، على الموقع وقناة التلغرام (+25 ألف متابع).',
+      pitch:        'اعرض تطبيقك أو منصتك أو محتواك الرقمي أمام طلاب يستعدون للبكالوريا، على الموقع وقناة التلغرام (+27 ألف متابع).',
       ctaText:      'تعرف على الباقات',
       ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-platform',
       ctaTarget:    '_self'
