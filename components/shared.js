@@ -2147,3 +2147,19 @@ if (document.readyState === 'loading') {
         }
     } catch (err) {}
 })();
+
+/* Microsoft Clarity (heatmaps and recordings): loaded once the page is idle so it never competes with first interaction. */
+(function clarityLoader() {
+    if (window.clarity || /[?&]noclarity=1/.test(location.search)) return;
+    function load() {
+        try {
+            (function (c, l, a, r, i, t, y) {
+                c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+                t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+                y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+            })(window, document, 'clarity', 'script', 'zvhm4x4lli');
+        } catch (e) { }
+    }
+    function whenIdle() { ('requestIdleCallback' in window) ? requestIdleCallback(load, { timeout: 4000 }) : setTimeout(load, 2500); }
+    if (document.readyState === 'complete') whenIdle(); else window.addEventListener('load', whenIdle);
+})();
