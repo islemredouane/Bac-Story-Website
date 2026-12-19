@@ -703,9 +703,21 @@ const simApp = {
             mode: this.state.mode,
             specialty: this.state.specialty ? this.state.specialty.label : '',
             subject: this.state.subject ? this.state.subject.name : '',
+            /* machine-readable stream key (math, science, tech_elec, management ...), term of a term test ('term_1'..'term_3', 'none' otherwise) and where the paper comes from */
+            stream: this.state.specKey || '',
+            term: this._termKey(),
+            exam_source: (this.state.selectedExam && this.state.selectedExam.source) || '',
             /* ties start, finish, score and solution events of one sitting together, so they can be counted per attempt */
             attempt_id: /^(exam_|solution_viewed|sim_pause|sim_view)/.test(name) ? (this.state.attemptId || undefined) : undefined
         }, extra || {}));
+    },
+    _termKey() {
+        if (this.state.mode !== 'term') return 'none';
+        const e = this.state.selectedExam || {};
+        const t = (e.label || '') + ' ' + (e.sourceLabel || '');
+        if (/الفصل الثالث/.test(t)) return 'term_3';
+        if (/الفصل الثاني/.test(t)) return 'term_2';
+        return 'term_1';
     },
     fmtSec(sec) {
         sec = Math.max(0, Math.round(sec));
@@ -1162,9 +1174,9 @@ const simApp = {
     _loadExam(entry) {
         const subj = this.state.subject;
         const mode = this.state.mode;
+        this.state.selectedExam = entry;
         this._track('sim_exam_loaded', { detail: this._pickMethod || 'list' });
         this._pickMethod = '';
-        this.state.selectedExam = entry;
         const def = entry.duration || subj.duration;
         this.state.defaultMin = def;
         this.state.durationMin = def;
