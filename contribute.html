@@ -70,34 +70,34 @@
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "لماذا أساهم بمصادري في BAC STORY؟",
+                "name": "ما الذي يمكنني مشاركته؟",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "كل مورد تشاركه يُعرض عليه اسمك دائماً. طلاب لم تعرفهم يوماً سيقولون 'استفدت من ملخص فلان' — والمنصة بُنيت على مجهود ناس أعطوا قبلك، والجيل القادم يستحق نفس الفرصة."
+                    "text": "ملخصات ودروس وسلاسل تمارين واختبارات ومواضيع وملفات تنظيمية وكتب خارجية. ارفع الملف مباشرة (PDF أو ZIP أو صورة أو فيديو، حتى 1 جيجابايت) أو الصق رابطه."
                 }
             },
             {
                 "@type": "Question",
-                "name": "هل يُنشر اسمي على المواد التي أرفعها؟",
+                "name": "هل أحتاج إلى حساب أو تسجيل دخول؟",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "نعم. كل مورد تشاركه يُعرض عليه اسمك دائماً على منصة BAC STORY. طلاب لم تعرفهم سيستفيدون من عملك ويرون اسمك مقروناً به."
+                    "text": "لا. أكمل النموذج وأرسله، ولا يلزم أي تسجيل دخول."
                 }
             },
             {
                 "@type": "Question",
-                "name": "لماذا ملخصات الطلاب أفضل من الكتب المدرسية للبكالوريا؟",
+                "name": "هل يُنشر اسمي على مساهمتي؟",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "لأنك مررت بنفس الضغط، ونفس الأسئلة، ونفس الخوف قبل البكالوريا. ملخصاتك تُجيب على ما يسأله الطالب الآن بأسلوب واقعي — لا كتاب مدرسي يفعل ذلك."
+                    "text": "نعم، يظهر اسمك على مصادرك دائماً في BAC STORY."
                 }
             },
             {
                 "@type": "Question",
-                "name": "كيف تتم عملية رفع المصادر على BAC STORY؟",
+                "name": "كم تستغرق المراجعة وهل النشر مجاني؟",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "أكمل النموذج وارفع ملفك مباشرة أو أدخل رابط Google Drive — لا تسجيل دخول مطلوب. فريق BAC STORY يراجع المحتوى، يُجهّزه وينشره باسمك مجاناً."
+                    "text": "يراجع فريق BAC STORY مساهمتك خلال 24–48 ساعة، ثم تُنشر باسمك وتصل إلى تلاميذ البكالوريا مجاناً."
                 }
             }
         ]
@@ -266,20 +266,17 @@
         .adp-scard-icon { width: 46px; height: 46px; font-size: 1.1rem; }
     }
 
-    /* Closing CTA */
-    .cnt-urgency.adp-urgency {
-        background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
-        margin: 0 0 2.5rem; border-radius: 22px;
-        padding: 2.8rem 1.5rem;
-    }
-    @media (max-width: 600px) { .cnt-urgency.adp-urgency { border-radius: 16px; padding: 2.2rem 1.2rem; } }
-    .cnt-urgency .adp-urgency h2 { font-size: clamp(1.25rem, 3.5vw, 1.7rem); margin-bottom: 0.5rem; }
-    .cnt-urgency .adp-urgency-inner > p { font-size: 0.92rem; margin-bottom: 1.6rem; line-height: 1.6; }
-    .cnt-urgency .adp-urgency-btn { color: #1a3a8f; }
-    .cnt-urgency .adp-urgency-btn:hover { color: #1a3a8f; }
-    .cnt-urgency-trust { display: flex; align-items: center; justify-content: center; gap: 1.4rem; margin-top: 1.2rem; flex-wrap: wrap; }
-    .cnt-urgency-trust-item { display: flex; align-items: center; gap: 5px; font-size: 0.78rem; color: rgba(255,255,255,0.65); font-weight: 600; }
-    .cnt-urgency-trust-item i { color: rgba(255,255,255,0.45); font-size: 0.7rem; }
+    /* FAQ */
+    .cnt-faq { display: flex; flex-direction: column; gap: 0.75rem; max-width: 760px; margin: 0 auto 3rem; }
+    .cnt-faq details { background: #fff; border: 1.5px solid rgba(44,92,195,0.1); border-radius: 16px; padding: 1rem 1.25rem; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+    .cnt-faq details:hover { border-color: rgba(44,92,195,0.3); box-shadow: 0 8px 24px rgba(44,92,195,0.08); }
+    .cnt-faq summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-weight: 800; font-size: 0.98rem; color: #0f172a; outline: none; }
+    .cnt-faq summary::-webkit-details-marker { display: none; }
+    .cnt-faq summary:focus-visible { outline: 2px solid #2c5cc5; outline-offset: 4px; border-radius: 8px; }
+    .cnt-faq summary i { color: #2c5cc5; flex: none; transition: transform 0.25s ease; }
+    .cnt-faq details[open] summary i { transform: rotate(45deg); }
+    .cnt-faq p { margin: 0.75rem 0 0; font-size: 0.92rem; line-height: 1.85; color: #475569; }
+    @media (prefers-reduced-motion: reduce) { .cnt-faq summary i, .cnt-faq details { transition: none; } }
 
     /* ═══════════════════════════════════════
        FORM SECTION
@@ -821,25 +818,26 @@
                 <button class="cnt-success-again" id="cnt-success-again-btn" type="button"><i class="fas fa-plus"></i> شارك مصادر أخرى</button>
             </div>
 
-            <!-- ══════════════════════════════════════════
-                 CLOSING CTA — adp-urgency (blue brand variant), card-ified
-            ══════════════════════════════════════════ -->
-            <section class="adp-urgency cnt-urgency cnt-r">
-                <div class="adp-urgency-inner">
-                    <h2>شارك <span style="color:#ff6b35;">ماساعدك</span> في البكالوريا</h2>
-                    <p>مصادرك تصل لآلاف الطلاب مجاناً بعد مراجعتنا.</p>
-                    <a href="#cnt-form" class="adp-urgency-btn adp-urgency-btn--tg"
-                       onclick="event.preventDefault(); document.getElementById('cnt-form').scrollIntoView({behavior:'smooth', block:'center'});"
-                       style="background:#fff;">
-                        <i class="fas fa-upload"></i>
-                        <span>شارك الآن — مجاناً</span>
-                    </a>
-                    <div class="cnt-urgency-trust">
-                        <div class="cnt-urgency-trust-item"><i class="fas fa-check"></i> اسمك على مصادرك دائماً</div>
-                        <div class="cnt-urgency-trust-item"><i class="fas fa-check"></i> مراجعة قبل النشر</div>
-                    </div>
-                </div>
-            </section>
+            <!-- ══ FAQ ══ -->
+            <div class="cnt-sec-head cnt-r"><h2><i class="fas fa-circle-question" aria-hidden="true"></i> أسئلة شائعة</h2></div>
+            <div class="cnt-faq cnt-r">
+                <details>
+                    <summary>ما الذي يمكنني مشاركته؟ <i class="fas fa-plus" aria-hidden="true"></i></summary>
+                    <p>ملخصات ودروس وسلاسل تمارين واختبارات ومواضيع وملفات تنظيمية وكتب خارجية. ارفع الملف مباشرة (PDF أو ZIP أو صورة أو فيديو، حتى 1 جيجابايت) أو الصق رابطه.</p>
+                </details>
+                <details>
+                    <summary>هل أحتاج إلى حساب أو تسجيل دخول؟ <i class="fas fa-plus" aria-hidden="true"></i></summary>
+                    <p>لا. أكمل النموذج وأرسله، ولا يلزم أي تسجيل دخول.</p>
+                </details>
+                <details>
+                    <summary>هل يُنشر اسمي على مساهمتي؟ <i class="fas fa-plus" aria-hidden="true"></i></summary>
+                    <p>نعم، يظهر اسمك على مصادرك دائماً في BAC STORY.</p>
+                </details>
+                <details>
+                    <summary>كم تستغرق المراجعة وهل النشر مجاني؟ <i class="fas fa-plus" aria-hidden="true"></i></summary>
+                    <p>يراجع فريق BAC STORY مساهمتك خلال 24–48 ساعة، ثم تُنشر باسمك وتصل إلى تلاميذ البكالوريا مجاناً.</p>
+                </details>
+            </div>
 
         </div><!-- /container -->
 
