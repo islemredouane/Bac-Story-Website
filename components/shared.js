@@ -139,7 +139,7 @@ function injectGlobalCTA() {
 
     ph.innerHTML = `
 <section class="global-cta" id="global-cta">
-    <!-- CTA Cards (rotating, 3 time-sensitive cards; simulation, plans and top-rankers experiences are covered by the recommendation cards above) -->
+    <!-- CTA Cards (rotating, 4 cards, colours alternate orange/blue by position; simulation, plans and top-rankers experiences are covered by the recommendation cards above) -->
     <div class="gcta-cards" id="gcta-cards">
         <!-- 1. Registration guide (owner confirmed 2026-12-20: registrations have not started and no official date is out; page also links the fees calculator) -->
         <a href="/news/bac-2027-registration" class="gcta-card gcta-card--registration">
@@ -168,17 +168,28 @@ function injectGlobalCTA() {
             </div>
             <div class="gcta-btn">افتح الباقات <i class="fas fa-arrow-left"></i></div>
         </a>
+        <!-- 4. Simulator: timed practice on official tests and trial bac topics, with model corrections -->
+        <a href="/simulation" class="gcta-card gcta-card--simulation">
+            <div class="gcta-icon-circle"><i class="fas fa-stopwatch"></i></div>
+            <div class="gcta-text">
+                <strong>محاكاة الاختبارات بمؤقت دقيق</strong>
+                <span>حل مواضيع الاختبارات والبكالوريا التجريبية في ظروف حقيقية ثم قارن إجابتك بالتصحيح النموذجي</span>
+            </div>
+            <div class="gcta-btn">ابدأ المحاكاة <i class="fas fa-arrow-left"></i></div>
+        </a>
     </div>
-    <!-- Rotation navigation dots (count = 3 active cards) -->
+    <!-- Rotation navigation dots (count = 4 active cards) -->
     <div class="gcta-dots" id="gcta-dots">
         <span class="gcta-dot gcta-dot--active"></span>
+        <span class="gcta-dot"></span>
         <span class="gcta-dot"></span>
         <span class="gcta-dot"></span>
     </div>
 </section>`;
 
     // A page must not promote itself: drop the card (and one dot) of the page we are on.
-    [[/^\/plans\/monthly\/december\/?$/, '.gcta-card--december']].forEach(function (r) {
+    [[/^\/plans\/monthly\/december\/?$/, '.gcta-card--december'],
+     [/^\/simulation(\/|$)/, '.gcta-card--simulation']].forEach(function (r) {
         if (!r[0].test(location.pathname.replace(/\.html$/, ''))) return;
         const own = ph.querySelector(r[1]);
         const lastDot = ph.querySelector('#gcta-dots .gcta-dot:last-child');
