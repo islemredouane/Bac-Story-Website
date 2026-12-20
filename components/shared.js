@@ -2091,6 +2091,66 @@ if (document.readyState === 'loading') {
         } catch (err) {}
     }, true);
 
+    // rec_section_view and rec_card_click: the "recommended next" cards (.rec-section, written by scripts/build-related.py).
+    //   rec_section_view  once per page, when at least half of the cards block is on screen (the denominator for click-through rate)
+    //   rec_card_click    a click on one of the cards: where it was (rec_page_type), where it leads (rec_target, rec_target_type),
+    //                     its place in the block (rec_position 1-4; 1 is the featured card)
+    try {
+        var recPage = (function () {
+            var p = location.pathname;
+            if (/^\/resources\/books\//.test(p)) return 'book';
+            if (/^\/resources\//.test(p)) return 'resource';
+            if (/^\/university\/speciality\//.test(p)) return 'speciality';
+            if (/^\/(topics|bac-2026)\//.test(p)) return 'bac_topic';
+            if (/^\/tools\//.test(p)) return 'tool';
+            if (/^\/news/.test(p)) return 'news';
+            if (/^\/plans\//.test(p)) return 'plan';
+            if (/^\/oqba/.test(p)) return 'oqba';
+            return 'other';
+        })();
+        var recTarget = function (h) {
+            if (/^\/resources\/books/.test(h)) return 'books';
+            if (/^\/resources/.test(h)) return 'resources';
+            if (/^\/plans/.test(h)) return 'plans';
+            if (/^\/topics\/excellence-topics/.test(h)) return 'excellence';
+            if (/^\/bac-2026\/[^\/]+\/solutions\//.test(h)) return 'solution';
+            if (/^\/(topics|bac-2026)/.test(h)) return 'bac_topic';
+            if (/^\/simulation/.test(h)) return 'simulation';
+            if (/^\/tools/.test(h)) return 'tool';
+            if (/^\/university/.test(h)) return 'university';
+            if (/^\/experiences/.test(h)) return 'experiences';
+            return 'other';
+        };
+        var recBlock = document.querySelector('.rec-section');
+        if (recBlock && 'IntersectionObserver' in window) {
+            var recSeen = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) {
+                    if (!en.isIntersecting) return;
+                    recSeen.disconnect();
+                    push({ event: 'rec_section_view', rec_page_type: recPage, page_path: location.pathname, bac_stream: stream || '(none)' });
+                });
+            }, { threshold: 0.5 });
+            recSeen.observe(recBlock);
+        }
+        document.addEventListener('click', function (e) {
+            try {
+                var a = e.target && e.target.closest ? e.target.closest('a.rec-card') : null;
+                if (!a) return;
+                var cards = Array.prototype.slice.call(a.parentNode.querySelectorAll('a.rec-card'));
+                var to = (a.getAttribute('href') || '').split('?')[0].split('#')[0].slice(0, 150);
+                push({
+                    event: 'rec_card_click',
+                    rec_position: cards.indexOf(a) + 1,
+                    rec_target: to,
+                    rec_target_type: recTarget(to),
+                    rec_page_type: recPage,
+                    page_path: location.pathname,
+                    bac_stream: stream || '(none)'
+                });
+            } catch (err) {}
+        }, true);
+    } catch (e) {}
+
     // pdf_view and pdf_read: the study files open inside a Google Drive viewer (an iframe). As soon as a
     // student scrolls or taps inside it, the page loses focus and GA4 stops counting engagement time, so a
     // page read for 20 minutes shows as ~30 s. These two events measure the real use:
