@@ -52370,13 +52370,6 @@
           "cta": "تصفّح التخصصات",
           "url": "/university/specialities"
         },
-        "guide": {
-          "icon": "fa-book-open",
-          "title": "الدليل الوزاري للتخصصات",
-          "desc": "كل التخصصات الجامعية وشروط الالتحاق بها",
-          "cta": "افتح الدليل",
-          "url": "/university/ministry-guide"
-        },
         "cd": {
           "icon": "fa-hourglass-half",
           "title": "العد التنازلي لبكالوريا 2027",
@@ -52482,13 +52475,6 @@
           "cta": "تصفّح التخصصات",
           "url": "/university/specialities"
         },
-        "guide": {
-          "icon": "fa-book-open",
-          "title": "الدليل الوزاري للتخصصات",
-          "desc": "كل التخصصات الجامعية وشروط الالتحاق بها",
-          "cta": "افتح الدليل",
-          "url": "/university/ministry-guide"
-        },
         "cd": {
           "icon": "fa-hourglass-half",
           "title": "العد التنازلي لبكالوريا 2027",
@@ -52591,7 +52577,7 @@
           "recommend": [
             "t-tech",
             "wc",
-            "guide",
+            "avg",
             "topics"
           ]
         },
@@ -52618,7 +52604,7 @@
           "recommend": [
             "t-management",
             "wc",
-            "guide",
+            "avg",
             "plans"
           ]
         }
@@ -52662,13 +52648,6 @@
           "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
           "cta": "تصفّح التخصصات",
           "url": "/university/specialities"
-        },
-        "guide": {
-          "icon": "fa-book-open",
-          "title": "الدليل الوزاري للتخصصات",
-          "desc": "كل التخصصات الجامعية وشروط الالتحاق بها",
-          "cta": "افتح الدليل",
-          "url": "/university/ministry-guide"
         },
         "cd": {
           "icon": "fa-hourglass-half",
@@ -52730,7 +52709,7 @@
           "recommend": [
             "bac",
             "trim",
-            "guide",
+            "avg",
             "topics"
           ]
         },
@@ -52757,7 +52736,7 @@
           "recommend": [
             "bac",
             "trim",
-            "guide",
+            "avg",
             "cd"
           ]
         }
