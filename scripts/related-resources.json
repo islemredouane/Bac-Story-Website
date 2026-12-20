@@ -4819,6 +4819,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة العلوم الفيزيائية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/science/physics"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع العلوم الفيزيائية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/physique"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح العلوم الفيزيائية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/sci/solutions/physique"
         }
       },
       "pages": {
@@ -4826,9 +4854,13 @@
           "badge": "التالي",
           "recommend": [
             "acides/protocols",
-            "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "acides/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "acides/protocols",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/ideas": {
@@ -4836,8 +4868,12 @@
           "recommend": [
             "acides/exercises",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "acides/exercises",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/personal-resume": {
@@ -4845,8 +4881,12 @@
           "recommend": [
             "acides/ideas",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "acides/ideas",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/protocols": {
@@ -4854,8 +4894,12 @@
           "recommend": [
             "salasil-al-mizan/acides",
             "tajmi3iyat/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/acides",
+            "tajmi3iyat/acides"
           ]
         },
         "acides/resume": {
@@ -4863,8 +4907,12 @@
           "recommend": [
             "acides/personal-resume",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "acides/personal-resume",
+            "salasil-al-mizan/acides"
           ]
         },
         "afkar": {
@@ -4872,8 +4920,12 @@
           "recommend": [
             "motaba3a/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "preparation"
           ]
         },
         "as-ila-sha-i-a/acides": {
@@ -4881,8 +4933,12 @@
           "recommend": [
             "as-ila-sha-i-a/nawawi",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/nawawi",
+            "salasil-al-mizan/acides"
           ]
         },
         "as-ila-sha-i-a/astara": {
@@ -4890,8 +4946,12 @@
           "recommend": [
             "as-ila-sha-i-a/qawanin",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/qawanin",
+            "salasil-al-mizan/astara"
           ]
         },
         "as-ila-sha-i-a/electricity": {
@@ -4899,8 +4959,12 @@
           "recommend": [
             "as-ila-sha-i-a/acides",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/acides",
+            "salasil-al-mizan/electricity"
           ]
         },
         "as-ila-sha-i-a/mechanics": {
@@ -4908,8 +4972,12 @@
           "recommend": [
             "as-ila-sha-i-a/electricity",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/electricity",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "as-ila-sha-i-a/motaba3a": {
@@ -4917,8 +4985,12 @@
           "recommend": [
             "as-ila-sha-i-a/mechanics",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/mechanics",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "as-ila-sha-i-a/nawawi": {
@@ -4926,8 +4998,12 @@
           "recommend": [
             "as-ila-sha-i-a/astara",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/astara",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "as-ila-sha-i-a/qawanin": {
@@ -4935,8 +5011,12 @@
           "recommend": [
             "as-ila-sha-i-a/tashirat-an-najah",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/tashirat-an-najah",
+            "preparation"
           ]
         },
         "as-ila-sha-i-a/tashirat-an-najah": {
@@ -4944,17 +5024,25 @@
           "recommend": [
             "preparation",
             "program",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "program"
           ]
         },
         "astara/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/astara",
-            "as-ila-sha-i-a/astara",
-            "plans",
-            "bac-topics"
+            "astara/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/astara",
+            "as-ila-sha-i-a/astara"
           ]
         },
         "astara/ideas": {
@@ -4962,8 +5050,12 @@
           "recommend": [
             "astara/exercises",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "astara/exercises",
+            "salasil-al-mizan/astara"
           ]
         },
         "astara/personal-resume": {
@@ -4971,8 +5063,12 @@
           "recommend": [
             "astara/ideas",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "astara/ideas",
+            "salasil-al-mizan/astara"
           ]
         },
         "astara/resume": {
@@ -4980,17 +5076,25 @@
           "recommend": [
             "astara/personal-resume",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "astara/personal-resume",
+            "salasil-al-mizan/astara"
           ]
         },
         "electricity/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/electricity",
-            "tajmi3iyat/electricity",
-            "plans",
-            "bac-topics"
+            "electricity/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/electricity",
+            "tajmi3iyat/electricity"
           ]
         },
         "electricity/ideas": {
@@ -4998,8 +5102,12 @@
           "recommend": [
             "electricity/exercises",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "electricity/exercises",
+            "salasil-al-mizan/electricity"
           ]
         },
         "electricity/personal-resume": {
@@ -5007,8 +5115,12 @@
           "recommend": [
             "electricity/ideas",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "electricity/ideas",
+            "salasil-al-mizan/electricity"
           ]
         },
         "electricity/resume": {
@@ -5016,17 +5128,25 @@
           "recommend": [
             "electricity/personal-resume",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "electricity/personal-resume",
+            "salasil-al-mizan/electricity"
           ]
         },
         "mechanics/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/mechanics",
-            "tajmi3iyat/mechanics",
-            "plans",
-            "bac-topics"
+            "mechanics/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mechanics",
+            "tajmi3iyat/mechanics"
           ]
         },
         "mechanics/ideas": {
@@ -5034,8 +5154,12 @@
           "recommend": [
             "mechanics/exercises",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "mechanics/exercises",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "mechanics/personal-resume": {
@@ -5043,8 +5167,12 @@
           "recommend": [
             "mechanics/ideas",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mechanics/ideas",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "mechanics/resume": {
@@ -5052,8 +5180,12 @@
           "recommend": [
             "mechanics/personal-resume",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mechanics/personal-resume",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "moktasabat/exercises": {
@@ -5061,8 +5193,12 @@
           "recommend": [
             "motaba3a/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/personal-resume": {
@@ -5070,8 +5206,12 @@
           "recommend": [
             "moktasabat/exercises",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -5079,17 +5219,25 @@
           "recommend": [
             "moktasabat/personal-resume",
             "moktasabat/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/personal-resume",
+            "moktasabat/exercises"
           ]
         },
         "motaba3a/exercises": {
           "badge": "التالي",
           "recommend": [
             "motaba3a/protocols",
-            "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "motaba3a/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "motaba3a/protocols",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/ideas": {
@@ -5097,8 +5245,12 @@
           "recommend": [
             "motaba3a/exercises",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "motaba3a/exercises",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/personal-resume": {
@@ -5106,8 +5258,12 @@
           "recommend": [
             "motaba3a/ideas",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/ideas",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/protocols": {
@@ -5115,8 +5271,12 @@
           "recommend": [
             "salasil-al-mizan/motaba3a",
             "tajmi3iyat/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/motaba3a",
+            "tajmi3iyat/motaba3a"
           ]
         },
         "motaba3a/resume": {
@@ -5124,17 +5284,25 @@
           "recommend": [
             "motaba3a/personal-resume",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/personal-resume",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "nawawi/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/nawawi",
-            "tajmi3iyat/nawawi",
-            "plans",
-            "bac-topics"
+            "nawawi/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/nawawi",
+            "tajmi3iyat/nawawi"
           ]
         },
         "nawawi/ideas": {
@@ -5142,8 +5310,12 @@
           "recommend": [
             "nawawi/exercises",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "nawawi/exercises",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "nawawi/personal-resume": {
@@ -5151,8 +5323,12 @@
           "recommend": [
             "nawawi/ideas",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "nawawi/ideas",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "nawawi/resume": {
@@ -5160,8 +5336,12 @@
           "recommend": [
             "nawawi/personal-resume",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "nawawi/personal-resume",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "preparation/part-1": {
@@ -5169,8 +5349,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/part-3",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/part-3"
           ]
         },
         "preparation/part-2": {
@@ -5178,8 +5362,12 @@
           "recommend": [
             "preparation/part-3",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-3",
+            "preparation/part-1"
           ]
         },
         "preparation/part-3": {
@@ -5187,8 +5375,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "program": {
@@ -5196,8 +5388,12 @@
           "recommend": [
             "moktasabat/resume",
             "motaba3a/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "motaba3a/resume"
           ]
         },
         "salasil-al-mizan/acides": {
@@ -5205,8 +5401,12 @@
           "recommend": [
             "salasil-al-mizan/nawawi",
             "tajmi3iyat/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/nawawi",
+            "tajmi3iyat/acides"
           ]
         },
         "salasil-al-mizan/astara": {
@@ -5214,8 +5414,12 @@
           "recommend": [
             "preparation",
             "as-ila-sha-i-a/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "as-ila-sha-i-a/astara"
           ]
         },
         "salasil-al-mizan/electricity": {
@@ -5223,8 +5427,12 @@
           "recommend": [
             "salasil-al-mizan/acides",
             "tajmi3iyat/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/acides",
+            "tajmi3iyat/electricity"
           ]
         },
         "salasil-al-mizan/mechanics": {
@@ -5232,8 +5440,12 @@
           "recommend": [
             "salasil-al-mizan/electricity",
             "tajmi3iyat/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/electricity",
+            "tajmi3iyat/mechanics"
           ]
         },
         "salasil-al-mizan/motaba3a": {
@@ -5241,8 +5453,12 @@
           "recommend": [
             "salasil-al-mizan/mechanics",
             "tajmi3iyat/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mechanics",
+            "tajmi3iyat/motaba3a"
           ]
         },
         "salasil-al-mizan/nawawi": {
@@ -5250,8 +5466,12 @@
           "recommend": [
             "salasil-al-mizan/astara",
             "tajmi3iyat/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/astara",
+            "tajmi3iyat/nawawi"
           ]
         },
         "tahwilat": {
@@ -5259,8 +5479,12 @@
           "recommend": [
             "motaba3a/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "preparation"
           ]
         },
         "tajmi3iyat/acides": {
@@ -5268,8 +5492,12 @@
           "recommend": [
             "tajmi3iyat/nawawi",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/nawawi",
+            "salasil-al-mizan/acides"
           ]
         },
         "tajmi3iyat/electricity": {
@@ -5277,8 +5505,12 @@
           "recommend": [
             "tajmi3iyat/acides",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/acides",
+            "salasil-al-mizan/electricity"
           ]
         },
         "tajmi3iyat/mechanics": {
@@ -5286,8 +5518,12 @@
           "recommend": [
             "tajmi3iyat/electricity",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/electricity",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "tajmi3iyat/motaba3a": {
@@ -5295,8 +5531,12 @@
           "recommend": [
             "tajmi3iyat/mechanics",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/mechanics",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "tajmi3iyat/nawawi": {
@@ -5304,8 +5544,12 @@
           "recommend": [
             "preparation",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "salasil-al-mizan/nawawi"
           ]
         }
       }
@@ -5678,6 +5922,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة العلوم الفيزيائية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/math/physics"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع العلوم الفيزيائية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/matheleme/topics/physique"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح العلوم الفيزيائية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/matheleme/solutions/physique"
         }
       },
       "pages": {
@@ -5686,8 +5958,12 @@
           "recommend": [
             "salasil-al-mizan/a3mida",
             "a3mida/personal-resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/a3mida",
+            "a3mida/personal-resume"
           ]
         },
         "a3mida/personal-resume": {
@@ -5695,17 +5971,25 @@
           "recommend": [
             "a3mida/exercises",
             "salasil-al-mizan/a3mida",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "a3mida/exercises",
+            "salasil-al-mizan/a3mida"
           ]
         },
         "acides/exercises": {
           "badge": "التالي",
           "recommend": [
             "acides/protocols",
-            "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "acides/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "acides/protocols",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/ideas": {
@@ -5713,8 +5997,12 @@
           "recommend": [
             "acides/exercises",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "acides/exercises",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/personal-resume": {
@@ -5722,8 +6010,12 @@
           "recommend": [
             "acides/ideas",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "acides/ideas",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/protocols": {
@@ -5731,8 +6023,12 @@
           "recommend": [
             "salasil-al-mizan/acides",
             "tajmi3iyat/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/acides",
+            "tajmi3iyat/acides"
           ]
         },
         "acides/resume": {
@@ -5740,8 +6036,12 @@
           "recommend": [
             "acides/personal-resume",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "acides/personal-resume",
+            "salasil-al-mizan/acides"
           ]
         },
         "afkar": {
@@ -5749,8 +6049,12 @@
           "recommend": [
             "motaba3a/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "preparation"
           ]
         },
         "as-ila-sha-i-a/acides": {
@@ -5758,8 +6062,12 @@
           "recommend": [
             "as-ila-sha-i-a/nawawi",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/nawawi",
+            "salasil-al-mizan/acides"
           ]
         },
         "as-ila-sha-i-a/astara": {
@@ -5767,8 +6075,12 @@
           "recommend": [
             "as-ila-sha-i-a/qawanin",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/qawanin",
+            "salasil-al-mizan/astara"
           ]
         },
         "as-ila-sha-i-a/electricity": {
@@ -5776,8 +6088,12 @@
           "recommend": [
             "as-ila-sha-i-a/acides",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/acides",
+            "salasil-al-mizan/electricity"
           ]
         },
         "as-ila-sha-i-a/mechanics": {
@@ -5785,8 +6101,12 @@
           "recommend": [
             "as-ila-sha-i-a/electricity",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/electricity",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "as-ila-sha-i-a/motaba3a": {
@@ -5794,8 +6114,12 @@
           "recommend": [
             "as-ila-sha-i-a/mechanics",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/mechanics",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "as-ila-sha-i-a/nawawi": {
@@ -5803,8 +6127,12 @@
           "recommend": [
             "as-ila-sha-i-a/astara",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/astara",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "as-ila-sha-i-a/qawanin": {
@@ -5812,8 +6140,12 @@
           "recommend": [
             "as-ila-sha-i-a/tashirat-an-najah",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/tashirat-an-najah",
+            "preparation"
           ]
         },
         "as-ila-sha-i-a/tashirat-an-najah": {
@@ -5821,17 +6153,25 @@
           "recommend": [
             "preparation",
             "program",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "program"
           ]
         },
         "astara/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/astara",
-            "as-ila-sha-i-a/astara",
-            "plans",
-            "bac-topics"
+            "astara/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/astara",
+            "as-ila-sha-i-a/astara"
           ]
         },
         "astara/ideas": {
@@ -5839,8 +6179,12 @@
           "recommend": [
             "astara/exercises",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "astara/exercises",
+            "salasil-al-mizan/astara"
           ]
         },
         "astara/personal-resume": {
@@ -5848,8 +6192,12 @@
           "recommend": [
             "astara/ideas",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "astara/ideas",
+            "salasil-al-mizan/astara"
           ]
         },
         "astara/resume": {
@@ -5857,17 +6205,25 @@
           "recommend": [
             "astara/personal-resume",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "astara/personal-resume",
+            "salasil-al-mizan/astara"
           ]
         },
         "electricity/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/electricity",
-            "tajmi3iyat/electricity",
-            "plans",
-            "bac-topics"
+            "electricity/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/electricity",
+            "tajmi3iyat/electricity"
           ]
         },
         "electricity/ideas": {
@@ -5875,8 +6231,12 @@
           "recommend": [
             "electricity/exercises",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "electricity/exercises",
+            "salasil-al-mizan/electricity"
           ]
         },
         "electricity/personal-resume": {
@@ -5884,8 +6244,12 @@
           "recommend": [
             "electricity/ideas",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "electricity/ideas",
+            "salasil-al-mizan/electricity"
           ]
         },
         "electricity/resume": {
@@ -5893,17 +6257,25 @@
           "recommend": [
             "electricity/personal-resume",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "electricity/personal-resume",
+            "salasil-al-mizan/electricity"
           ]
         },
         "mechanics/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/mechanics",
-            "tajmi3iyat/mechanics",
-            "plans",
-            "bac-topics"
+            "mechanics/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mechanics",
+            "tajmi3iyat/mechanics"
           ]
         },
         "mechanics/ideas": {
@@ -5911,8 +6283,12 @@
           "recommend": [
             "mechanics/exercises",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "mechanics/exercises",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "mechanics/personal-resume": {
@@ -5920,8 +6296,12 @@
           "recommend": [
             "mechanics/ideas",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mechanics/ideas",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "mechanics/resume": {
@@ -5929,8 +6309,12 @@
           "recommend": [
             "mechanics/personal-resume",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mechanics/personal-resume",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "moktasabat/exercises": {
@@ -5938,8 +6322,12 @@
           "recommend": [
             "motaba3a/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/personal-resume": {
@@ -5947,8 +6335,12 @@
           "recommend": [
             "moktasabat/exercises",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -5956,17 +6348,25 @@
           "recommend": [
             "moktasabat/personal-resume",
             "moktasabat/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/personal-resume",
+            "moktasabat/exercises"
           ]
         },
         "motaba3a/exercises": {
           "badge": "التالي",
           "recommend": [
             "motaba3a/protocols",
-            "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "motaba3a/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "motaba3a/protocols",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/ideas": {
@@ -5974,8 +6374,12 @@
           "recommend": [
             "motaba3a/exercises",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "motaba3a/exercises",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/personal-resume": {
@@ -5983,8 +6387,12 @@
           "recommend": [
             "motaba3a/ideas",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/ideas",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/protocols": {
@@ -5992,8 +6400,12 @@
           "recommend": [
             "salasil-al-mizan/motaba3a",
             "tajmi3iyat/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/motaba3a",
+            "tajmi3iyat/motaba3a"
           ]
         },
         "motaba3a/resume": {
@@ -6001,17 +6413,25 @@
           "recommend": [
             "motaba3a/personal-resume",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/personal-resume",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "nawawi/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/nawawi",
-            "tajmi3iyat/nawawi",
-            "plans",
-            "bac-topics"
+            "nawawi/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/nawawi",
+            "tajmi3iyat/nawawi"
           ]
         },
         "nawawi/ideas": {
@@ -6019,8 +6439,12 @@
           "recommend": [
             "nawawi/exercises",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "nawawi/exercises",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "nawawi/personal-resume": {
@@ -6028,8 +6452,12 @@
           "recommend": [
             "nawawi/ideas",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "nawawi/ideas",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "nawawi/resume": {
@@ -6037,8 +6465,12 @@
           "recommend": [
             "nawawi/personal-resume",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "nawawi/personal-resume",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "preparation/part-1": {
@@ -6046,8 +6478,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/part-3",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/part-3"
           ]
         },
         "preparation/part-2": {
@@ -6055,8 +6491,12 @@
           "recommend": [
             "preparation/part-3",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-3",
+            "preparation/part-1"
           ]
         },
         "preparation/part-3": {
@@ -6064,8 +6504,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "program": {
@@ -6073,8 +6517,12 @@
           "recommend": [
             "moktasabat/resume",
             "motaba3a/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "motaba3a/resume"
           ]
         },
         "salasil-al-mizan/a3mida": {
@@ -6082,8 +6530,12 @@
           "recommend": [
             "salasil-al-mizan/astara",
             "a3mida/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/astara",
+            "a3mida/exercises"
           ]
         },
         "salasil-al-mizan/acides": {
@@ -6091,8 +6543,12 @@
           "recommend": [
             "salasil-al-mizan/nawawi",
             "tajmi3iyat/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/nawawi",
+            "tajmi3iyat/acides"
           ]
         },
         "salasil-al-mizan/astara": {
@@ -6100,8 +6556,12 @@
           "recommend": [
             "preparation",
             "as-ila-sha-i-a/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "as-ila-sha-i-a/astara"
           ]
         },
         "salasil-al-mizan/electricity": {
@@ -6109,8 +6569,12 @@
           "recommend": [
             "salasil-al-mizan/acides",
             "tajmi3iyat/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/acides",
+            "tajmi3iyat/electricity"
           ]
         },
         "salasil-al-mizan/mechanics": {
@@ -6118,8 +6582,12 @@
           "recommend": [
             "salasil-al-mizan/electricity",
             "tajmi3iyat/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/electricity",
+            "tajmi3iyat/mechanics"
           ]
         },
         "salasil-al-mizan/motaba3a": {
@@ -6127,8 +6595,12 @@
           "recommend": [
             "salasil-al-mizan/mechanics",
             "tajmi3iyat/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mechanics",
+            "tajmi3iyat/motaba3a"
           ]
         },
         "salasil-al-mizan/nawawi": {
@@ -6136,8 +6608,12 @@
           "recommend": [
             "salasil-al-mizan/a3mida",
             "tajmi3iyat/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/a3mida",
+            "tajmi3iyat/nawawi"
           ]
         },
         "tahwilat": {
@@ -6145,8 +6621,12 @@
           "recommend": [
             "motaba3a/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "preparation"
           ]
         },
         "tajmi3iyat/acides": {
@@ -6154,8 +6634,12 @@
           "recommend": [
             "tajmi3iyat/nawawi",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/nawawi",
+            "salasil-al-mizan/acides"
           ]
         },
         "tajmi3iyat/electricity": {
@@ -6163,8 +6647,12 @@
           "recommend": [
             "tajmi3iyat/acides",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/acides",
+            "salasil-al-mizan/electricity"
           ]
         },
         "tajmi3iyat/mechanics": {
@@ -6172,8 +6660,12 @@
           "recommend": [
             "tajmi3iyat/electricity",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/electricity",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "tajmi3iyat/motaba3a": {
@@ -6181,8 +6673,12 @@
           "recommend": [
             "tajmi3iyat/mechanics",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/mechanics",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "tajmi3iyat/nawawi": {
@@ -6190,8 +6686,12 @@
           "recommend": [
             "preparation",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "salasil-al-mizan/nawawi"
           ]
         }
       }
@@ -6564,6 +7064,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا العلوم الفيزيائية",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/technical"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع العلوم الفيزيائية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/physique"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح العلوم الفيزيائية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/physique"
         }
       },
       "pages": {
@@ -6572,8 +7100,12 @@
           "recommend": [
             "salasil-al-mizan/a3mida",
             "a3mida/personal-resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/a3mida",
+            "a3mida/personal-resume"
           ]
         },
         "a3mida/personal-resume": {
@@ -6581,17 +7113,25 @@
           "recommend": [
             "a3mida/exercises",
             "salasil-al-mizan/a3mida",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "a3mida/exercises",
+            "salasil-al-mizan/a3mida"
           ]
         },
         "acides/exercises": {
           "badge": "التالي",
           "recommend": [
             "acides/protocols",
-            "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "acides/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "acides/protocols",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/ideas": {
@@ -6599,8 +7139,12 @@
           "recommend": [
             "acides/exercises",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "acides/exercises",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/personal-resume": {
@@ -6608,8 +7152,12 @@
           "recommend": [
             "acides/ideas",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "acides/ideas",
+            "salasil-al-mizan/acides"
           ]
         },
         "acides/protocols": {
@@ -6617,8 +7165,12 @@
           "recommend": [
             "salasil-al-mizan/acides",
             "tajmi3iyat/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/acides",
+            "tajmi3iyat/acides"
           ]
         },
         "acides/resume": {
@@ -6626,8 +7178,12 @@
           "recommend": [
             "acides/personal-resume",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "acides/personal-resume",
+            "salasil-al-mizan/acides"
           ]
         },
         "afkar": {
@@ -6635,8 +7191,12 @@
           "recommend": [
             "motaba3a/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "preparation"
           ]
         },
         "as-ila-sha-i-a/acides": {
@@ -6644,8 +7204,12 @@
           "recommend": [
             "as-ila-sha-i-a/nawawi",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/nawawi",
+            "salasil-al-mizan/acides"
           ]
         },
         "as-ila-sha-i-a/astara": {
@@ -6653,8 +7217,12 @@
           "recommend": [
             "as-ila-sha-i-a/qawanin",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/qawanin",
+            "salasil-al-mizan/astara"
           ]
         },
         "as-ila-sha-i-a/electricity": {
@@ -6662,8 +7230,12 @@
           "recommend": [
             "as-ila-sha-i-a/acides",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/acides",
+            "salasil-al-mizan/electricity"
           ]
         },
         "as-ila-sha-i-a/mechanics": {
@@ -6671,8 +7243,12 @@
           "recommend": [
             "as-ila-sha-i-a/electricity",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/electricity",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "as-ila-sha-i-a/motaba3a": {
@@ -6680,8 +7256,12 @@
           "recommend": [
             "as-ila-sha-i-a/mechanics",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/mechanics",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "as-ila-sha-i-a/nawawi": {
@@ -6689,8 +7269,12 @@
           "recommend": [
             "as-ila-sha-i-a/astara",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/astara",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "as-ila-sha-i-a/qawanin": {
@@ -6698,8 +7282,12 @@
           "recommend": [
             "as-ila-sha-i-a/tashirat-an-najah",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "as-ila-sha-i-a/tashirat-an-najah",
+            "preparation"
           ]
         },
         "as-ila-sha-i-a/tashirat-an-najah": {
@@ -6707,17 +7295,25 @@
           "recommend": [
             "preparation",
             "program",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "program"
           ]
         },
         "astara/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/astara",
-            "as-ila-sha-i-a/astara",
-            "plans",
-            "bac-topics"
+            "astara/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/astara",
+            "as-ila-sha-i-a/astara"
           ]
         },
         "astara/ideas": {
@@ -6725,8 +7321,12 @@
           "recommend": [
             "astara/exercises",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "astara/exercises",
+            "salasil-al-mizan/astara"
           ]
         },
         "astara/personal-resume": {
@@ -6734,8 +7334,12 @@
           "recommend": [
             "astara/ideas",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "astara/ideas",
+            "salasil-al-mizan/astara"
           ]
         },
         "astara/resume": {
@@ -6743,17 +7347,25 @@
           "recommend": [
             "astara/personal-resume",
             "salasil-al-mizan/astara",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "astara/personal-resume",
+            "salasil-al-mizan/astara"
           ]
         },
         "electricity/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/electricity",
-            "tajmi3iyat/electricity",
-            "plans",
-            "bac-topics"
+            "electricity/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/electricity",
+            "tajmi3iyat/electricity"
           ]
         },
         "electricity/ideas": {
@@ -6761,8 +7373,12 @@
           "recommend": [
             "electricity/exercises",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "electricity/exercises",
+            "salasil-al-mizan/electricity"
           ]
         },
         "electricity/personal-resume": {
@@ -6770,8 +7386,12 @@
           "recommend": [
             "electricity/ideas",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "electricity/ideas",
+            "salasil-al-mizan/electricity"
           ]
         },
         "electricity/resume": {
@@ -6779,17 +7399,25 @@
           "recommend": [
             "electricity/personal-resume",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "electricity/personal-resume",
+            "salasil-al-mizan/electricity"
           ]
         },
         "mechanics/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/mechanics",
-            "tajmi3iyat/mechanics",
-            "plans",
-            "bac-topics"
+            "mechanics/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mechanics",
+            "tajmi3iyat/mechanics"
           ]
         },
         "mechanics/ideas": {
@@ -6797,8 +7425,12 @@
           "recommend": [
             "mechanics/exercises",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "mechanics/exercises",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "mechanics/personal-resume": {
@@ -6806,8 +7438,12 @@
           "recommend": [
             "mechanics/ideas",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mechanics/ideas",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "mechanics/resume": {
@@ -6815,8 +7451,12 @@
           "recommend": [
             "mechanics/personal-resume",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mechanics/personal-resume",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "moktasabat/exercises": {
@@ -6824,8 +7464,12 @@
           "recommend": [
             "motaba3a/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/personal-resume": {
@@ -6833,8 +7477,12 @@
           "recommend": [
             "moktasabat/exercises",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -6842,17 +7490,25 @@
           "recommend": [
             "moktasabat/personal-resume",
             "moktasabat/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/personal-resume",
+            "moktasabat/exercises"
           ]
         },
         "motaba3a/exercises": {
           "badge": "التالي",
           "recommend": [
             "motaba3a/protocols",
-            "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "motaba3a/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "motaba3a/protocols",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/ideas": {
@@ -6860,8 +7516,12 @@
           "recommend": [
             "motaba3a/exercises",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "motaba3a/exercises",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/personal-resume": {
@@ -6869,8 +7529,12 @@
           "recommend": [
             "motaba3a/ideas",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/ideas",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "motaba3a/protocols": {
@@ -6878,8 +7542,12 @@
           "recommend": [
             "salasil-al-mizan/motaba3a",
             "tajmi3iyat/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/motaba3a",
+            "tajmi3iyat/motaba3a"
           ]
         },
         "motaba3a/resume": {
@@ -6887,17 +7555,25 @@
           "recommend": [
             "motaba3a/personal-resume",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/personal-resume",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "nawawi/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/nawawi",
-            "tajmi3iyat/nawawi",
-            "plans",
-            "bac-topics"
+            "nawawi/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/nawawi",
+            "tajmi3iyat/nawawi"
           ]
         },
         "nawawi/ideas": {
@@ -6905,8 +7581,12 @@
           "recommend": [
             "nawawi/exercises",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "nawawi/exercises",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "nawawi/personal-resume": {
@@ -6914,8 +7594,12 @@
           "recommend": [
             "nawawi/ideas",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "nawawi/ideas",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "nawawi/resume": {
@@ -6923,8 +7607,12 @@
           "recommend": [
             "nawawi/personal-resume",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "nawawi/personal-resume",
+            "salasil-al-mizan/nawawi"
           ]
         },
         "preparation/part-1": {
@@ -6932,8 +7620,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/part-3",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/part-3"
           ]
         },
         "preparation/part-2": {
@@ -6941,8 +7633,12 @@
           "recommend": [
             "preparation/part-3",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-3",
+            "preparation/part-1"
           ]
         },
         "preparation/part-3": {
@@ -6950,8 +7646,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "program": {
@@ -6959,8 +7659,12 @@
           "recommend": [
             "moktasabat/resume",
             "motaba3a/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "motaba3a/resume"
           ]
         },
         "salasil-al-mizan/a3mida": {
@@ -6968,8 +7672,12 @@
           "recommend": [
             "salasil-al-mizan/astara",
             "a3mida/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/astara",
+            "a3mida/exercises"
           ]
         },
         "salasil-al-mizan/acides": {
@@ -6977,8 +7685,12 @@
           "recommend": [
             "salasil-al-mizan/nawawi",
             "tajmi3iyat/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/nawawi",
+            "tajmi3iyat/acides"
           ]
         },
         "salasil-al-mizan/astara": {
@@ -6986,8 +7698,12 @@
           "recommend": [
             "preparation",
             "as-ila-sha-i-a/astara",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "as-ila-sha-i-a/astara"
           ]
         },
         "salasil-al-mizan/electricity": {
@@ -6995,8 +7711,12 @@
           "recommend": [
             "salasil-al-mizan/acides",
             "tajmi3iyat/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/acides",
+            "tajmi3iyat/electricity"
           ]
         },
         "salasil-al-mizan/mechanics": {
@@ -7004,8 +7724,12 @@
           "recommend": [
             "salasil-al-mizan/electricity",
             "tajmi3iyat/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/electricity",
+            "tajmi3iyat/mechanics"
           ]
         },
         "salasil-al-mizan/motaba3a": {
@@ -7013,8 +7737,12 @@
           "recommend": [
             "salasil-al-mizan/mechanics",
             "tajmi3iyat/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mechanics",
+            "tajmi3iyat/motaba3a"
           ]
         },
         "salasil-al-mizan/nawawi": {
@@ -7022,8 +7750,12 @@
           "recommend": [
             "salasil-al-mizan/a3mida",
             "tajmi3iyat/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/a3mida",
+            "tajmi3iyat/nawawi"
           ]
         },
         "tahwilat": {
@@ -7031,8 +7763,12 @@
           "recommend": [
             "motaba3a/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "motaba3a/resume",
+            "preparation"
           ]
         },
         "tajmi3iyat/acides": {
@@ -7040,8 +7776,12 @@
           "recommend": [
             "tajmi3iyat/nawawi",
             "salasil-al-mizan/acides",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/nawawi",
+            "salasil-al-mizan/acides"
           ]
         },
         "tajmi3iyat/electricity": {
@@ -7049,8 +7789,12 @@
           "recommend": [
             "tajmi3iyat/acides",
             "salasil-al-mizan/electricity",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/acides",
+            "salasil-al-mizan/electricity"
           ]
         },
         "tajmi3iyat/mechanics": {
@@ -7058,8 +7802,12 @@
           "recommend": [
             "tajmi3iyat/electricity",
             "salasil-al-mizan/mechanics",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/electricity",
+            "salasil-al-mizan/mechanics"
           ]
         },
         "tajmi3iyat/motaba3a": {
@@ -7067,8 +7815,12 @@
           "recommend": [
             "tajmi3iyat/mechanics",
             "salasil-al-mizan/motaba3a",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "tajmi3iyat/mechanics",
+            "salasil-al-mizan/motaba3a"
           ]
         },
         "tajmi3iyat/nawawi": {
@@ -7076,8 +7828,12 @@
           "recommend": [
             "preparation",
             "salasil-al-mizan/nawawi",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "salasil-al-mizan/nawawi"
           ]
         }
       }
@@ -7348,6 +8104,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة العلوم الطبيعية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/science/natural-sciences"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع العلوم الطبيعية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/sciences-nat"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح العلوم الطبيعية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/sci/solutions/sciences-nat"
         }
       },
       "pages": {
@@ -7355,9 +8139,13 @@
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/bonya-protein",
-            "bonya-protein/resume",
-            "plans",
-            "bac-topics"
+            "bonya-protein/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/bonya-protein",
+            "bonya-protein/resume"
           ]
         },
         "bonya-protein/ideas": {
@@ -7365,8 +8153,12 @@
           "recommend": [
             "bonya-protein/exercises",
             "salasil-al-mizan/bonya-protein",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "bonya-protein/exercises",
+            "salasil-al-mizan/bonya-protein"
           ]
         },
         "bonya-protein/personal-resume": {
@@ -7374,8 +8166,12 @@
           "recommend": [
             "bonya-protein/ideas",
             "salasil-al-mizan/bonya-protein",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "bonya-protein/ideas",
+            "salasil-al-mizan/bonya-protein"
           ]
         },
         "bonya-protein/resume": {
@@ -7383,8 +8179,12 @@
           "recommend": [
             "bonya-protein/personal-resume",
             "salasil-al-mizan/bonya-protein",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "bonya-protein/personal-resume",
+            "salasil-al-mizan/bonya-protein"
           ]
         },
         "diagrams": {
@@ -7392,8 +8192,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "preparation"
           ]
         },
         "experiments": {
@@ -7401,8 +8205,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "preparation"
           ]
         },
         "inzimat/exercises": {
@@ -7410,8 +8218,12 @@
           "recommend": [
             "salasil-al-mizan/inzimat",
             "inzimat/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/inzimat",
+            "inzimat/resume"
           ]
         },
         "inzimat/personal-resume": {
@@ -7419,8 +8231,12 @@
           "recommend": [
             "inzimat/exercises",
             "salasil-al-mizan/inzimat",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "inzimat/exercises",
+            "salasil-al-mizan/inzimat"
           ]
         },
         "inzimat/resume": {
@@ -7428,8 +8244,12 @@
           "recommend": [
             "inzimat/personal-resume",
             "salasil-al-mizan/inzimat",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "inzimat/personal-resume",
+            "salasil-al-mizan/inzimat"
           ]
         },
         "itisal-3asabi/exercises": {
@@ -7437,8 +8257,12 @@
           "recommend": [
             "salasil-al-mizan/itisal-3asabi",
             "itisal-3asabi/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/itisal-3asabi",
+            "itisal-3asabi/resume"
           ]
         },
         "itisal-3asabi/personal-resume": {
@@ -7446,8 +8270,12 @@
           "recommend": [
             "itisal-3asabi/exercises",
             "salasil-al-mizan/itisal-3asabi",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "itisal-3asabi/exercises",
+            "salasil-al-mizan/itisal-3asabi"
           ]
         },
         "itisal-3asabi/resume": {
@@ -7455,8 +8283,12 @@
           "recommend": [
             "itisal-3asabi/personal-resume",
             "salasil-al-mizan/itisal-3asabi",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "itisal-3asabi/personal-resume",
+            "salasil-al-mizan/itisal-3asabi"
           ]
         },
         "mana3a/exercises": {
@@ -7464,8 +8296,12 @@
           "recommend": [
             "salasil-al-mizan/mana3a",
             "mana3a/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mana3a",
+            "mana3a/resume"
           ]
         },
         "mana3a/personal-resume": {
@@ -7473,8 +8309,12 @@
           "recommend": [
             "mana3a/exercises",
             "salasil-al-mizan/mana3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mana3a/exercises",
+            "salasil-al-mizan/mana3a"
           ]
         },
         "mana3a/resume": {
@@ -7482,8 +8322,12 @@
           "recommend": [
             "mana3a/personal-resume",
             "salasil-al-mizan/mana3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mana3a/personal-resume",
+            "salasil-al-mizan/mana3a"
           ]
         },
         "methodology": {
@@ -7491,8 +8335,12 @@
           "recommend": [
             "moktasabat/resume",
             "tarkib-protein/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "tarkib-protein/resume"
           ]
         },
         "mindmaps": {
@@ -7500,8 +8348,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "preparation"
           ]
         },
         "moktasabat/diagnostic": {
@@ -7509,8 +8361,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -7518,8 +8374,12 @@
           "recommend": [
             "moktasabat/diagnostic",
             "tarkib-protein/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/diagnostic",
+            "tarkib-protein/resume"
           ]
         },
         "preparation/part-1": {
@@ -7527,8 +8387,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/part-3",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/part-3"
           ]
         },
         "preparation/part-2": {
@@ -7536,8 +8400,12 @@
           "recommend": [
             "preparation/part-3",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-3",
+            "preparation/part-1"
           ]
         },
         "preparation/part-3": {
@@ -7545,8 +8413,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "program": {
@@ -7554,8 +8426,12 @@
           "recommend": [
             "moktasabat/resume",
             "moktasabat/diagnostic",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "moktasabat/diagnostic"
           ]
         },
         "salasil-al-mizan/bonya-protein": {
@@ -7563,8 +8439,12 @@
           "recommend": [
             "salasil-al-mizan/inzimat",
             "bonya-protein/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/inzimat",
+            "bonya-protein/exercises"
           ]
         },
         "salasil-al-mizan/inzimat": {
@@ -7572,8 +8452,12 @@
           "recommend": [
             "salasil-al-mizan/mana3a",
             "inzimat/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mana3a",
+            "inzimat/exercises"
           ]
         },
         "salasil-al-mizan/itisal-3asabi": {
@@ -7581,8 +8465,12 @@
           "recommend": [
             "salasil-al-mizan/tarkib-daw-i",
             "itisal-3asabi/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/tarkib-daw-i",
+            "itisal-3asabi/exercises"
           ]
         },
         "salasil-al-mizan/mana3a": {
@@ -7590,8 +8478,12 @@
           "recommend": [
             "salasil-al-mizan/itisal-3asabi",
             "mana3a/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/itisal-3asabi",
+            "mana3a/exercises"
           ]
         },
         "salasil-al-mizan/tarkib-daw-i": {
@@ -7599,8 +8491,12 @@
           "recommend": [
             "preparation",
             "tarkib-daw-i/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "tarkib-daw-i/exercises"
           ]
         },
         "salasil-al-mizan/tarkib-protein": {
@@ -7608,8 +8504,12 @@
           "recommend": [
             "salasil-al-mizan/bonya-protein",
             "tarkib-protein/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/bonya-protein",
+            "tarkib-protein/exercises"
           ]
         },
         "tanafos/exercises": {
@@ -7617,8 +8517,12 @@
           "recommend": [
             "tanafos/texts",
             "tanafos/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "tanafos/texts",
+            "tanafos/resume"
           ]
         },
         "tanafos/resume": {
@@ -7626,8 +8530,12 @@
           "recommend": [
             "tanafos/exercises",
             "tanafos/texts",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tanafos/exercises",
+            "tanafos/texts"
           ]
         },
         "tanafos/texts": {
@@ -7635,8 +8543,12 @@
           "recommend": [
             "preparation",
             "tanafos/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "preparation",
+            "tanafos/exercises"
           ]
         },
         "tarkib-daw-i/exercises": {
@@ -7644,8 +8556,12 @@
           "recommend": [
             "salasil-al-mizan/tarkib-daw-i",
             "tarkib-daw-i/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/tarkib-daw-i",
+            "tarkib-daw-i/resume"
           ]
         },
         "tarkib-daw-i/personal-resume": {
@@ -7653,8 +8569,12 @@
           "recommend": [
             "tarkib-daw-i/exercises",
             "salasil-al-mizan/tarkib-daw-i",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-daw-i/exercises",
+            "salasil-al-mizan/tarkib-daw-i"
           ]
         },
         "tarkib-daw-i/resume": {
@@ -7662,17 +8582,25 @@
           "recommend": [
             "tarkib-daw-i/personal-resume",
             "salasil-al-mizan/tarkib-daw-i",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-daw-i/personal-resume",
+            "salasil-al-mizan/tarkib-daw-i"
           ]
         },
         "tarkib-protein/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/tarkib-protein",
-            "tarkib-protein/resume",
-            "plans",
-            "bac-topics"
+            "tarkib-protein/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/tarkib-protein",
+            "tarkib-protein/resume"
           ]
         },
         "tarkib-protein/ideas": {
@@ -7680,8 +8608,12 @@
           "recommend": [
             "tarkib-protein/exercises",
             "salasil-al-mizan/tarkib-protein",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "tarkib-protein/exercises",
+            "salasil-al-mizan/tarkib-protein"
           ]
         },
         "tarkib-protein/personal-resume": {
@@ -7689,8 +8621,12 @@
           "recommend": [
             "tarkib-protein/ideas",
             "salasil-al-mizan/tarkib-protein",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/ideas",
+            "salasil-al-mizan/tarkib-protein"
           ]
         },
         "tarkib-protein/resume": {
@@ -7698,8 +8634,12 @@
           "recommend": [
             "tarkib-protein/personal-resume",
             "salasil-al-mizan/tarkib-protein",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/personal-resume",
+            "salasil-al-mizan/tarkib-protein"
           ]
         },
         "texts": {
@@ -7707,8 +8647,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "preparation"
           ]
         }
       }
@@ -7889,6 +8833,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة العلوم الطبيعية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/math/natural-sciences"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع العلوم الطبيعية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/matheleme/topics/sciences-nat"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح العلوم الطبيعية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/matheleme/solutions/sciences-nat"
         }
       },
       "pages": {
@@ -7896,9 +8868,13 @@
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/bonya-protein",
-            "bonya-protein/resume",
-            "plans",
-            "bac-topics"
+            "bonya-protein/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/bonya-protein",
+            "bonya-protein/resume"
           ]
         },
         "bonya-protein/ideas": {
@@ -7906,8 +8882,12 @@
           "recommend": [
             "bonya-protein/exercises",
             "salasil-al-mizan/bonya-protein",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "bonya-protein/exercises",
+            "salasil-al-mizan/bonya-protein"
           ]
         },
         "bonya-protein/personal-resume": {
@@ -7915,8 +8895,12 @@
           "recommend": [
             "bonya-protein/ideas",
             "salasil-al-mizan/bonya-protein",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "bonya-protein/ideas",
+            "salasil-al-mizan/bonya-protein"
           ]
         },
         "bonya-protein/resume": {
@@ -7924,8 +8908,12 @@
           "recommend": [
             "bonya-protein/personal-resume",
             "salasil-al-mizan/bonya-protein",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "bonya-protein/personal-resume",
+            "salasil-al-mizan/bonya-protein"
           ]
         },
         "diagrams": {
@@ -7933,8 +8921,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "preparation"
           ]
         },
         "experiments": {
@@ -7942,8 +8934,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "preparation"
           ]
         },
         "mana3a/exercises": {
@@ -7951,8 +8947,12 @@
           "recommend": [
             "salasil-al-mizan/mana3a",
             "mana3a/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mana3a",
+            "mana3a/resume"
           ]
         },
         "mana3a/personal-resume": {
@@ -7960,8 +8960,12 @@
           "recommend": [
             "mana3a/exercises",
             "salasil-al-mizan/mana3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mana3a/exercises",
+            "salasil-al-mizan/mana3a"
           ]
         },
         "mana3a/resume": {
@@ -7969,8 +8973,12 @@
           "recommend": [
             "mana3a/personal-resume",
             "salasil-al-mizan/mana3a",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "mana3a/personal-resume",
+            "salasil-al-mizan/mana3a"
           ]
         },
         "methodology": {
@@ -7978,8 +8986,12 @@
           "recommend": [
             "moktasabat/resume",
             "tarkib-protein/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "tarkib-protein/resume"
           ]
         },
         "mindmaps": {
@@ -7987,8 +8999,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "preparation"
           ]
         },
         "moktasabat/diagnostic": {
@@ -7996,8 +9012,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -8005,8 +9025,12 @@
           "recommend": [
             "moktasabat/diagnostic",
             "tarkib-protein/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/diagnostic",
+            "tarkib-protein/resume"
           ]
         },
         "preparation/part-1": {
@@ -8014,8 +9038,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/part-3",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/part-3"
           ]
         },
         "preparation/part-2": {
@@ -8023,8 +9051,12 @@
           "recommend": [
             "preparation/part-3",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-3",
+            "preparation/part-1"
           ]
         },
         "preparation/part-3": {
@@ -8032,8 +9064,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "program": {
@@ -8041,8 +9077,12 @@
           "recommend": [
             "moktasabat/resume",
             "moktasabat/diagnostic",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "moktasabat/diagnostic"
           ]
         },
         "salasil-al-mizan/bonya-protein": {
@@ -8050,8 +9090,12 @@
           "recommend": [
             "salasil-al-mizan/mana3a",
             "bonya-protein/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/mana3a",
+            "bonya-protein/exercises"
           ]
         },
         "salasil-al-mizan/mana3a": {
@@ -8059,8 +9103,12 @@
           "recommend": [
             "preparation",
             "mana3a/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "mana3a/exercises"
           ]
         },
         "salasil-al-mizan/tarkib-protein": {
@@ -8068,17 +9116,25 @@
           "recommend": [
             "salasil-al-mizan/bonya-protein",
             "tarkib-protein/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/bonya-protein",
+            "tarkib-protein/exercises"
           ]
         },
         "tarkib-protein/exercises": {
           "badge": "التالي",
           "recommend": [
             "salasil-al-mizan/tarkib-protein",
-            "tarkib-protein/resume",
-            "plans",
-            "bac-topics"
+            "tarkib-protein/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "salasil-al-mizan/tarkib-protein",
+            "tarkib-protein/resume"
           ]
         },
         "tarkib-protein/ideas": {
@@ -8086,8 +9142,12 @@
           "recommend": [
             "tarkib-protein/exercises",
             "salasil-al-mizan/tarkib-protein",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "tarkib-protein/exercises",
+            "salasil-al-mizan/tarkib-protein"
           ]
         },
         "tarkib-protein/personal-resume": {
@@ -8095,8 +9155,12 @@
           "recommend": [
             "tarkib-protein/ideas",
             "salasil-al-mizan/tarkib-protein",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/ideas",
+            "salasil-al-mizan/tarkib-protein"
           ]
         },
         "tarkib-protein/resume": {
@@ -8104,8 +9168,12 @@
           "recommend": [
             "tarkib-protein/personal-resume",
             "salasil-al-mizan/tarkib-protein",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/personal-resume",
+            "salasil-al-mizan/tarkib-protein"
           ]
         },
         "texts": {
@@ -8113,8 +9181,12 @@
           "recommend": [
             "tarkib-protein/resume",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "tarkib-protein/resume",
+            "preparation"
           ]
         }
       }
@@ -8289,6 +9361,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الهندسة المدنية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/genie-civil"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة الهندسة المدنية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/civil-engineering/technology"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الهندسة المدنية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/genie-civil"
         }
       },
       "pages": {
@@ -8297,8 +9397,12 @@
           "recommend": [
             "moktasabat",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat",
+            "exercises/area-calculations"
           ]
         },
         "moktasabat": {
@@ -8306,8 +9410,12 @@
           "recommend": [
             "resumes/comprehensive-top-student",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "resumes/comprehensive-top-student",
+            "exercises/area-calculations"
           ]
         },
         "resumes/comprehensive-top-student": {
@@ -8315,8 +9423,12 @@
           "recommend": [
             "resumes/kahla-mouad",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "resumes/kahla-mouad",
+            "exercises/area-calculations"
           ]
         },
         "resumes/kahla-mouad": {
@@ -8324,8 +9436,12 @@
           "recommend": [
             "resumes/laws",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "resumes/laws",
+            "exercises/area-calculations"
           ]
         },
         "resumes/laws": {
@@ -8333,8 +9449,12 @@
           "recommend": [
             "resumes/other",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "resumes/other",
+            "exercises/area-calculations"
           ]
         },
         "resumes/other": {
@@ -8342,8 +9462,12 @@
           "recommend": [
             "resumes/top-student",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "resumes/top-student",
+            "exercises/area-calculations"
           ]
         },
         "resumes/top-student": {
@@ -8351,8 +9475,12 @@
           "recommend": [
             "exercises/area-calculations",
             "resumes/comprehensive-top-student",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "exercises/area-calculations",
+            "resumes/comprehensive-top-student"
           ]
         },
         "exercises/area-calculations": {
@@ -8360,8 +9488,12 @@
           "recommend": [
             "exercises/enhena-applications",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/enhena-applications",
+            "unit-conversion"
           ]
         },
         "exercises/enhena-applications": {
@@ -8369,8 +9501,12 @@
           "recommend": [
             "exercises/enhena-kahla",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/enhena-kahla",
+            "unit-conversion"
           ]
         },
         "exercises/enhena-kahla": {
@@ -8378,8 +9514,12 @@
           "recommend": [
             "exercises/mothalathiya-applications",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/mothalathiya-applications",
+            "unit-conversion"
           ]
         },
         "exercises/mothalathiya-applications": {
@@ -8387,8 +9527,12 @@
           "recommend": [
             "exercises/mothalathiya-kahla",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/mothalathiya-kahla",
+            "unit-conversion"
           ]
         },
         "exercises/mothalathiya-kahla": {
@@ -8396,8 +9540,12 @@
           "recommend": [
             "exercises/other",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/other",
+            "unit-conversion"
           ]
         },
         "exercises/other": {
@@ -8405,8 +9553,12 @@
           "recommend": [
             "exercises/roads-cross",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/roads-cross",
+            "unit-conversion"
           ]
         },
         "exercises/roads-cross": {
@@ -8414,8 +9566,12 @@
           "recommend": [
             "exercises/roads-kahla",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/roads-kahla",
+            "unit-conversion"
           ]
         },
         "exercises/roads-kahla": {
@@ -8423,8 +9579,12 @@
           "recommend": [
             "exercises/roads-longitudinal",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/roads-longitudinal",
+            "unit-conversion"
           ]
         },
         "exercises/roads-longitudinal": {
@@ -8432,8 +9592,12 @@
           "recommend": [
             "exercises/rodod-af3al",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/rodod-af3al",
+            "unit-conversion"
           ]
         },
         "exercises/rodod-af3al": {
@@ -8441,8 +9605,12 @@
           "recommend": [
             "exercises/tahrid-applications",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/tahrid-applications",
+            "unit-conversion"
           ]
         },
         "exercises/tahrid-applications": {
@@ -8450,8 +9618,12 @@
           "recommend": [
             "exercises/tahridat-kahla",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/tahridat-kahla",
+            "unit-conversion"
           ]
         },
         "exercises/tahridat-kahla": {
@@ -8459,8 +9631,12 @@
           "recommend": [
             "exercises/topographie-kahla",
             "unit-conversion",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "exercises/topographie-kahla",
+            "unit-conversion"
           ]
         },
         "exercises/topographie-kahla": {
@@ -8468,8 +9644,12 @@
           "recommend": [
             "unit-conversion",
             "preparation/term-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "unit-conversion",
+            "preparation/term-1"
           ]
         },
         "unit-conversion": {
@@ -8477,8 +9657,12 @@
           "recommend": [
             "preparation/term-1",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "preparation/term-1",
+            "exercises/area-calculations"
           ]
         },
         "preparation/term-1": {
@@ -8486,8 +9670,12 @@
           "recommend": [
             "preparation/term-2",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/term-2",
+            "exercises/area-calculations"
           ]
         },
         "preparation/term-2": {
@@ -8495,8 +9683,12 @@
           "recommend": [
             "preparation/experimental",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/experimental",
+            "exercises/area-calculations"
           ]
         },
         "preparation/experimental": {
@@ -8504,8 +9696,12 @@
           "recommend": [
             "preparation/term-1",
             "exercises/area-calculations",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/term-1",
+            "exercises/area-calculations"
           ]
         }
       }
@@ -8596,6 +9792,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الهندسة الكهربائية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/elec"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة الهندسة الكهربائية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/electrical-engineering/technology"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الهندسة الكهربائية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/elec"
         }
       },
       "pages": {
@@ -8604,8 +9828,12 @@
           "recommend": [
             "resumes",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "resumes",
+            "exercises"
           ]
         },
         "resumes": {
@@ -8613,8 +9841,12 @@
           "recommend": [
             "exercises",
             "program",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "exercises",
+            "program"
           ]
         },
         "exercises": {
@@ -8622,8 +9854,12 @@
           "recommend": [
             "activities",
             "preparation/term-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "activities",
+            "preparation/term-1"
           ]
         },
         "activities": {
@@ -8631,8 +9867,12 @@
           "recommend": [
             "annales",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "annales",
+            "exercises"
           ]
         },
         "annales": {
@@ -8640,8 +9880,12 @@
           "recommend": [
             "foroud/term-1",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "foroud/term-1",
+            "exercises"
           ]
         },
         "foroud/term-1": {
@@ -8649,8 +9893,12 @@
           "recommend": [
             "foroud/term-2",
             "preparation/term-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "foroud/term-2",
+            "preparation/term-1"
           ]
         },
         "foroud/term-2": {
@@ -8658,8 +9906,12 @@
           "recommend": [
             "preparation/term-1",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/term-1",
+            "exercises"
           ]
         },
         "preparation/term-1": {
@@ -8667,8 +9919,12 @@
           "recommend": [
             "preparation/term-2",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/term-2",
+            "exercises"
           ]
         },
         "preparation/term-2": {
@@ -8676,8 +9932,12 @@
           "recommend": [
             "preparation/experimental",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/experimental",
+            "exercises"
           ]
         },
         "preparation/experimental": {
@@ -8685,8 +9945,12 @@
           "recommend": [
             "preparation/term-1",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/term-1",
+            "exercises"
           ]
         }
       }
@@ -8777,6 +10041,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الهندسة الميكانيكية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/mecanique"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة الهندسة الميكانيكية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/mechanical-engineering/technology"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الهندسة الميكانيكية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/mecanique"
         }
       },
       "pages": {
@@ -8785,8 +10077,12 @@
           "recommend": [
             "resumes",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "resumes",
+            "exercises"
           ]
         },
         "resumes": {
@@ -8794,8 +10090,12 @@
           "recommend": [
             "top-students",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "top-students",
+            "exercises"
           ]
         },
         "top-students": {
@@ -8803,8 +10103,12 @@
           "recommend": [
             "common-questions",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "common-questions",
+            "exercises"
           ]
         },
         "common-questions": {
@@ -8812,8 +10116,12 @@
           "recommend": [
             "exercises",
             "resumes",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "exercises",
+            "resumes"
           ]
         },
         "exercises": {
@@ -8821,8 +10129,12 @@
           "recommend": [
             "theoretical-questions",
             "exams/term-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "theoretical-questions",
+            "exams/term-1"
           ]
         },
         "theoretical-questions": {
@@ -8830,8 +10142,12 @@
           "recommend": [
             "technical-drawing",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "technical-drawing",
+            "exercises"
           ]
         },
         "technical-drawing": {
@@ -8839,8 +10155,12 @@
           "recommend": [
             "foroud/term-1",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "foroud/term-1",
+            "exercises"
           ]
         },
         "foroud/term-1": {
@@ -8848,8 +10168,12 @@
           "recommend": [
             "exams/term-1",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "exams/term-1",
+            "exercises"
           ]
         },
         "exams/term-1": {
@@ -8857,8 +10181,12 @@
           "recommend": [
             "exams/term-2",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "exams/term-2",
+            "preparation"
           ]
         },
         "exams/term-2": {
@@ -8866,8 +10194,12 @@
           "recommend": [
             "preparation",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "exercises"
           ]
         },
         "preparation": {
@@ -8875,8 +10207,12 @@
           "recommend": [
             "exams/term-1",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "exams/term-1",
+            "exercises"
           ]
         }
       }
@@ -8961,6 +10297,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع هندسة الطرائق بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/procedes"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة هندسة الطرائق بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/process-engineering/technology"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح هندسة الطرائق بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/procedes"
         }
       },
       "pages": {
@@ -8969,8 +10333,12 @@
           "recommend": [
             "resumes",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "resumes",
+            "exercises"
           ]
         },
         "resumes": {
@@ -8978,8 +10346,12 @@
           "recommend": [
             "exercises",
             "program",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "exercises",
+            "program"
           ]
         },
         "exercises": {
@@ -8987,8 +10359,12 @@
           "recommend": [
             "foroud/term-1",
             "preparation/term-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "foroud/term-1",
+            "preparation/term-1"
           ]
         },
         "foroud/term-1": {
@@ -8996,8 +10372,12 @@
           "recommend": [
             "foroud/term-2",
             "preparation/term-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "foroud/term-2",
+            "preparation/term-1"
           ]
         },
         "foroud/term-2": {
@@ -9005,8 +10385,12 @@
           "recommend": [
             "foroud/term-3",
             "preparation/term-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "foroud/term-3",
+            "preparation/term-1"
           ]
         },
         "foroud/term-3": {
@@ -9014,8 +10398,12 @@
           "recommend": [
             "preparation/term-1",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/term-1",
+            "exercises"
           ]
         },
         "preparation/term-1": {
@@ -9023,8 +10411,12 @@
           "recommend": [
             "preparation/term-2",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/term-2",
+            "exercises"
           ]
         },
         "preparation/term-2": {
@@ -9032,8 +10424,12 @@
           "recommend": [
             "preparation/experimental",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/experimental",
+            "exercises"
           ]
         },
         "preparation/experimental": {
@@ -9041,8 +10437,12 @@
           "recommend": [
             "preparation/term-1",
             "exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/term-1",
+            "exercises"
           ]
         }
       }

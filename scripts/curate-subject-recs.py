@@ -15,7 +15,16 @@ def exists(u): return os.path.exists(os.path.join(ROOT, u.strip('/') + '.html'))
 
 TOPIC_ST = {'ge': 'ge', 'le': 'le', 'lp': 'lp', 'math': 'matheleme', 'sci': 'sci', 'tech': 'tech'}   # resources stream -> bac topic dir
 SIM_ST = {'ge': 'management', 'lp': 'literature', 'math': 'math', 'sci': 'science'}
+ENG = dict(learn=r'^(program|moktasabat|resumes|unit-conversion|top-students)', exam=r'^(preparation|foroud|exams|annales|common-questions)')
 SUBJECTS = {
+ 'physics': dict(prefix='physics-', ar='العلوم الفيزيائية', topic='physique', sim='physics', exc='physics',
+              learn=r'(^|/)(resume|personal-resume|program|moktasabat|tahwilat)', exam=r'^(preparation|tajmi3iyat|afkar)'),
+ 'science': dict(prefix='science-', ar='العلوم الطبيعية', topic='sciences-nat', sim='natural-sciences', exc='biology',
+              learn=r'(^|/)(resume|personal-resume|program|moktasabat|mindmaps|texts|diagrams)', exam=r'^(preparation|methodology)'),
+ 'eng-civil': dict(prefix='eng-civil', ar='الهندسة المدنية', topic='genie-civil', sim='technology', sim_url='/simulation/civil-engineering/technology', exc='civil', **ENG),
+ 'eng-electrical': dict(prefix='eng-electrical', ar='الهندسة الكهربائية', topic='elec', sim='technology', sim_url='/simulation/electrical-engineering/technology', exc='elec', **ENG),
+ 'eng-mechanical': dict(prefix='eng-mechanical', ar='الهندسة الميكانيكية', topic='mecanique', sim='technology', sim_url='/simulation/mechanical-engineering/technology', exc='meca', **ENG),
+ 'eng-road': dict(prefix='eng-road', ar='هندسة الطرائق', topic='procedes', sim='technology', sim_url='/simulation/process-engineering/technology', exc='process', **ENG),
  'math': dict(prefix='math-', ar='الرياضيات', topic='math', sim='math', exc='math',
               learn=r'(^|/)(resume|program|moktasabat)', exam=r'^(preparation|foroud|excellence)'),
 }
@@ -29,10 +38,11 @@ def curate(name):
         rs = g['streams'][0]; ts = TOPIC_ST[rs]; ar = S['ar']
         cat = g['catalog']
         # candidate tail cards (only those whose target exists)
-        sim = f'/simulation/{SIM_ST[rs]}/{S["sim"]}' if rs in SIM_ST else '/simulation/technical'
+        direct = rs in SIM_ST or 'sim_url' in S
+        sim = S.get('sim_url') or (f'/simulation/{SIM_ST[rs]}/{S["sim"]}' if rs in SIM_ST else '/simulation/technical')
         cand = {
-          'sim': (sim, card('fa-stopwatch', f'محاكاة {ar} بالمؤقت' if rs in SIM_ST else f'محاكاة بكالوريا {ar}',
-                  'طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي' if rs in SIM_ST else 'اختر تخصصك ثم ابدأ الاختبار بمؤقت', 'ابدأ المحاكاة', sim)),
+          'sim': (sim, card('fa-stopwatch', f'محاكاة {ar} بالمؤقت' if direct else f'محاكاة بكالوريا {ar}',
+                  'طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي' if direct else 'اختر تخصصك ثم ابدأ الاختبار بمؤقت', 'ابدأ المحاكاة', sim)),
           'topic': (f'/bac-2026/{ts}/topics/{S["topic"]}', card('fa-file-signature', f'موضوع {ar} بكالوريا 2026', 'اختبر نفسك على موضوع رسمي حقيقي', 'افتح الموضوع', f'/bac-2026/{ts}/topics/{S["topic"]}')),
           'sol': (f'/bac-2026/{ts}/solutions/{S["topic"]}', card('fa-check-double', f'تصحيح {ar} بكالوريا 2026', 'قارن حلّك بالتصحيح النموذجي', 'افتح التصحيح', f'/bac-2026/{ts}/solutions/{S["topic"]}')),
           'exc': (f'/topics/excellence-topics/{rs}/{S["exc"]}', card('fa-medal', f'مواضيع التميز في {ar}', 'مواضيع أصعب لمن يطمح إلى علامة كاملة', 'افتح المواضيع', f'/topics/excellence-topics/{rs}/{S["exc"]}')),
