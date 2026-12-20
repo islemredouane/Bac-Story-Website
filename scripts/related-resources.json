@@ -779,6 +779,34 @@
           "title": "مجلة الأستاذ مرنيز — المتتاليات",
           "desc": "مجلة الأستاذ مرنيز",
           "cta": "افتح المجلة"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة الرياضيات بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/management/math"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الرياضيات بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/ge/topics/math"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الرياضيات بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/ge/solutions/math"
         }
       },
       "pages": {
@@ -786,9 +814,13 @@
           "badge": "التالي",
           "recommend": [
             "sequences/resume",
-            "dawal/resume",
-            "plans",
-            "bac-topics"
+            "dawal/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "sequences/resume",
+            "dawal/resume"
           ]
         },
         "dawal/ideas": {
@@ -796,8 +828,12 @@
           "recommend": [
             "dawal/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "dawal/exercises",
+            "dawal/resume"
           ]
         },
         "dawal/resume": {
@@ -805,8 +841,12 @@
           "recommend": [
             "dawal/ideas",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/ideas",
+            "dawal/exercises"
           ]
         },
         "elkhalil/dawal/exponential": {
@@ -814,8 +854,12 @@
           "recommend": [
             "elkhalil/dawal/logarithmic",
             "merniz/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/dawal/logarithmic",
+            "merniz/dawal/exponential"
           ]
         },
         "elkhalil/dawal/graphical-analysis": {
@@ -823,8 +867,12 @@
           "recommend": [
             "elkhalil/sequences",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/sequences",
+            "dawal/exercises"
           ]
         },
         "elkhalil/dawal/logarithmic": {
@@ -832,8 +880,12 @@
           "recommend": [
             "elkhalil/dawal/graphical-analysis",
             "merniz/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/dawal/graphical-analysis",
+            "merniz/dawal/exponential"
           ]
         },
         "elkhalil/ihsaa": {
@@ -841,8 +893,12 @@
           "recommend": [
             "preparation",
             "merniz/ihsaa",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "merniz/ihsaa"
           ]
         },
         "elkhalil/probability": {
@@ -850,8 +906,12 @@
           "recommend": [
             "elkhalil/ihsaa",
             "merniz/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/ihsaa",
+            "merniz/probability"
           ]
         },
         "elkhalil/sequences": {
@@ -859,8 +919,12 @@
           "recommend": [
             "elkhalil/probability",
             "merniz/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/probability",
+            "merniz/sequences"
           ]
         },
         "excellence": {
@@ -868,8 +932,12 @@
           "recommend": [
             "preparation",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "dawal/resume"
           ]
         },
         "foroud/part-1": {
@@ -877,8 +945,12 @@
           "recommend": [
             "foroud/part-2",
             "foroud/part-3",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "foroud/part-2",
+            "foroud/part-3"
           ]
         },
         "foroud/part-2": {
@@ -886,8 +958,12 @@
           "recommend": [
             "foroud/part-3",
             "foroud/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "foroud/part-3",
+            "foroud/part-1"
           ]
         },
         "foroud/part-3": {
@@ -895,17 +971,25 @@
           "recommend": [
             "preparation",
             "foroud/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "foroud/part-1"
           ]
         },
         "ihsaa/exercises": {
           "badge": "التالي",
           "recommend": [
             "preparation",
-            "ihsaa/resume",
-            "plans",
-            "bac-topics"
+            "ihsaa/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "ihsaa/resume"
           ]
         },
         "ihsaa/ideas": {
@@ -913,8 +997,12 @@
           "recommend": [
             "ihsaa/exercises",
             "ihsaa/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "ihsaa/exercises",
+            "ihsaa/resume"
           ]
         },
         "ihsaa/resume": {
@@ -922,8 +1010,12 @@
           "recommend": [
             "ihsaa/ideas",
             "ihsaa/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "ihsaa/ideas",
+            "ihsaa/exercises"
           ]
         },
         "merniz/dawal/exponential": {
@@ -931,8 +1023,12 @@
           "recommend": [
             "merniz/dawal/logarithmic",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/logarithmic",
+            "elkhalil/dawal/exponential"
           ]
         },
         "merniz/dawal/logarithmic": {
@@ -940,8 +1036,12 @@
           "recommend": [
             "merniz/dawal/primitive",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/primitive",
+            "elkhalil/dawal/exponential"
           ]
         },
         "merniz/dawal/numerical": {
@@ -949,8 +1049,12 @@
           "recommend": [
             "merniz/dawal/exponential",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/exponential",
+            "dawal/exercises"
           ]
         },
         "merniz/dawal/primitive": {
@@ -958,8 +1062,12 @@
           "recommend": [
             "merniz/sequences",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/sequences",
+            "dawal/exercises"
           ]
         },
         "merniz/ihsaa": {
@@ -967,8 +1075,12 @@
           "recommend": [
             "preparation",
             "elkhalil/ihsaa",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "elkhalil/ihsaa"
           ]
         },
         "merniz/probability": {
@@ -976,8 +1088,12 @@
           "recommend": [
             "merniz/ihsaa",
             "elkhalil/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/ihsaa",
+            "elkhalil/probability"
           ]
         },
         "merniz/sequences": {
@@ -985,8 +1101,12 @@
           "recommend": [
             "merniz/probability",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/probability",
+            "elkhalil/sequences"
           ]
         },
         "moktasabat/exercises": {
@@ -994,8 +1114,12 @@
           "recommend": [
             "dawal/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -1003,8 +1127,12 @@
           "recommend": [
             "moktasabat/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "dawal/resume"
           ]
         },
         "preparation/bac-blanc": {
@@ -1012,8 +1140,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "preparation/part-1": {
@@ -1021,8 +1153,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/bac-blanc",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/bac-blanc"
           ]
         },
         "preparation/part-2": {
@@ -1030,17 +1166,25 @@
           "recommend": [
             "preparation/bac-blanc",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/bac-blanc",
+            "preparation/part-1"
           ]
         },
         "proba/exercises": {
           "badge": "التالي",
           "recommend": [
             "ihsaa/resume",
-            "proba/resume",
-            "plans",
-            "bac-topics"
+            "proba/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "ihsaa/resume",
+            "proba/resume"
           ]
         },
         "proba/ideas": {
@@ -1048,8 +1192,12 @@
           "recommend": [
             "proba/exercises",
             "proba/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/exercises",
+            "proba/resume"
           ]
         },
         "proba/resume": {
@@ -1057,8 +1205,12 @@
           "recommend": [
             "proba/ideas",
             "proba/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "proba/ideas",
+            "proba/exercises"
           ]
         },
         "program": {
@@ -1066,17 +1218,25 @@
           "recommend": [
             "moktasabat/resume",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "dawal/resume"
           ]
         },
         "sequences/exercises": {
           "badge": "التالي",
           "recommend": [
             "proba/resume",
-            "sequences/resume",
-            "plans",
-            "bac-topics"
+            "sequences/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/resume",
+            "sequences/resume"
           ]
         },
         "sequences/ideas": {
@@ -1084,8 +1244,12 @@
           "recommend": [
             "sequences/exercises",
             "sequences/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "sequences/exercises",
+            "sequences/resume"
           ]
         },
         "sequences/resume": {
@@ -1093,8 +1257,12 @@
           "recommend": [
             "sequences/ideas",
             "sequences/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "sequences/ideas",
+            "sequences/exercises"
           ]
         }
       }
@@ -1215,6 +1383,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا الرياضيات",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/technical"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الرياضيات بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/le/topics/math"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الرياضيات بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/le/solutions/math"
         }
       },
       "pages": {
@@ -1223,8 +1419,12 @@
           "recommend": [
             "proba/resume",
             "algebra/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/resume",
+            "algebra/resume"
           ]
         },
         "algebra/resume": {
@@ -1232,8 +1432,12 @@
           "recommend": [
             "algebra/exercises",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "algebra/exercises",
+            "preparation"
           ]
         },
         "dawal/exercises": {
@@ -1241,8 +1445,12 @@
           "recommend": [
             "sequences/resume",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "sequences/resume",
+            "dawal/resume"
           ]
         },
         "dawal/resume": {
@@ -1250,8 +1458,12 @@
           "recommend": [
             "dawal/exercises",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/exercises",
+            "preparation"
           ]
         },
         "foroud/part-1": {
@@ -1259,8 +1471,12 @@
           "recommend": [
             "foroud/part-2",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "foroud/part-2",
+            "preparation"
           ]
         },
         "foroud/part-2": {
@@ -1268,8 +1484,12 @@
           "recommend": [
             "preparation",
             "foroud/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "foroud/part-1"
           ]
         },
         "moktasabat/exercises": {
@@ -1277,8 +1497,12 @@
           "recommend": [
             "dawal/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -1286,8 +1510,12 @@
           "recommend": [
             "moktasabat/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "dawal/resume"
           ]
         },
         "preparation/bac-blanc": {
@@ -1295,8 +1523,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "preparation/part-1": {
@@ -1304,8 +1536,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/bac-blanc",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/bac-blanc"
           ]
         },
         "preparation/part-2": {
@@ -1313,8 +1549,12 @@
           "recommend": [
             "preparation/bac-blanc",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/bac-blanc",
+            "preparation/part-1"
           ]
         },
         "proba/resume": {
@@ -1322,8 +1562,12 @@
           "recommend": [
             "preparation",
             "program",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "preparation",
+            "program"
           ]
         },
         "program": {
@@ -1331,8 +1575,12 @@
           "recommend": [
             "moktasabat/resume",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "dawal/resume"
           ]
         },
         "sequences/exercises": {
@@ -1340,8 +1588,12 @@
           "recommend": [
             "algebra/resume",
             "sequences/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "algebra/resume",
+            "sequences/resume"
           ]
         },
         "sequences/resume": {
@@ -1349,8 +1601,12 @@
           "recommend": [
             "sequences/exercises",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "sequences/exercises",
+            "preparation"
           ]
         }
       }
@@ -1471,6 +1727,34 @@
           "desc": "مواضيع السنوات السابقة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة الرياضيات بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/literature/math"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الرياضيات بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/lp/topics/math"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الرياضيات بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/lp/solutions/math"
         }
       },
       "pages": {
@@ -1479,8 +1763,12 @@
           "recommend": [
             "proba/resume",
             "algebra/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/resume",
+            "algebra/resume"
           ]
         },
         "algebra/resume": {
@@ -1488,8 +1776,12 @@
           "recommend": [
             "algebra/exercises",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "algebra/exercises",
+            "preparation"
           ]
         },
         "dawal/exercises": {
@@ -1497,8 +1789,12 @@
           "recommend": [
             "sequences/resume",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "sequences/resume",
+            "dawal/resume"
           ]
         },
         "dawal/resume": {
@@ -1506,8 +1802,12 @@
           "recommend": [
             "dawal/exercises",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/exercises",
+            "preparation"
           ]
         },
         "foroud/part-1": {
@@ -1515,8 +1815,12 @@
           "recommend": [
             "foroud/part-2",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "foroud/part-2",
+            "preparation"
           ]
         },
         "foroud/part-2": {
@@ -1524,8 +1828,12 @@
           "recommend": [
             "preparation",
             "foroud/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "foroud/part-1"
           ]
         },
         "moktasabat/exercises": {
@@ -1533,8 +1841,12 @@
           "recommend": [
             "dawal/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -1542,8 +1854,12 @@
           "recommend": [
             "moktasabat/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "dawal/resume"
           ]
         },
         "preparation/bac-blanc": {
@@ -1551,8 +1867,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "preparation/part-1": {
@@ -1560,8 +1880,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/bac-blanc",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/bac-blanc"
           ]
         },
         "preparation/part-2": {
@@ -1569,8 +1893,12 @@
           "recommend": [
             "preparation/bac-blanc",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/bac-blanc",
+            "preparation/part-1"
           ]
         },
         "proba/resume": {
@@ -1578,8 +1906,12 @@
           "recommend": [
             "preparation",
             "program",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "preparation",
+            "program"
           ]
         },
         "program": {
@@ -1587,8 +1919,12 @@
           "recommend": [
             "moktasabat/resume",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "dawal/resume"
           ]
         },
         "sequences/exercises": {
@@ -1596,8 +1932,12 @@
           "recommend": [
             "algebra/resume",
             "sequences/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "algebra/resume",
+            "sequences/resume"
           ]
         },
         "sequences/resume": {
@@ -1605,8 +1945,12 @@
           "recommend": [
             "sequences/exercises",
             "preparation",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "sequences/exercises",
+            "preparation"
           ]
         }
       }
@@ -1895,6 +2239,34 @@
           "title": "مجلة الأستاذة وهيبة — المتتاليات",
           "desc": "مجلة الأستاذة وهيبة",
           "cta": "افتح المجلة"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة الرياضيات بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/math/math"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الرياضيات بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/matheleme/topics/math"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الرياضيات بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/matheleme/solutions/math"
         }
       },
       "pages": {
@@ -1902,9 +2274,13 @@
           "badge": "التالي",
           "recommend": [
             "proba/resume",
-            "algebra/resume",
-            "plans",
-            "bac-topics"
+            "algebra/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/resume",
+            "algebra/resume"
           ]
         },
         "algebra/ideas": {
@@ -1912,8 +2288,12 @@
           "recommend": [
             "algebra/exercises",
             "algebra/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "algebra/exercises",
+            "algebra/resume"
           ]
         },
         "algebra/resume": {
@@ -1921,17 +2301,25 @@
           "recommend": [
             "algebra/ideas",
             "algebra/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "algebra/ideas",
+            "algebra/exercises"
           ]
         },
         "complex/exercises": {
           "badge": "التالي",
           "recommend": [
             "preparation",
-            "complex/resume",
-            "plans",
-            "bac-topics"
+            "complex/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "complex/resume"
           ]
         },
         "complex/ideas": {
@@ -1939,8 +2327,12 @@
           "recommend": [
             "complex/exercises",
             "complex/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "complex/exercises",
+            "complex/resume"
           ]
         },
         "complex/resume": {
@@ -1948,17 +2340,25 @@
           "recommend": [
             "complex/ideas",
             "complex/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "complex/ideas",
+            "complex/exercises"
           ]
         },
         "dawal/exercises": {
           "badge": "التالي",
           "recommend": [
             "sequences/resume",
-            "dawal/resume",
-            "plans",
-            "bac-topics"
+            "dawal/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "sequences/resume",
+            "dawal/resume"
           ]
         },
         "dawal/ideas": {
@@ -1966,8 +2366,12 @@
           "recommend": [
             "dawal/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "dawal/exercises",
+            "dawal/resume"
           ]
         },
         "dawal/resume": {
@@ -1975,8 +2379,12 @@
           "recommend": [
             "dawal/ideas",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/ideas",
+            "dawal/exercises"
           ]
         },
         "elkhalil/complex-numbers": {
@@ -1984,8 +2392,12 @@
           "recommend": [
             "preparation",
             "merniz/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "merniz/complex-numbers"
           ]
         },
         "elkhalil/dawal/exponential": {
@@ -1993,8 +2405,12 @@
           "recommend": [
             "elkhalil/dawal/logarithmic",
             "merniz/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/dawal/logarithmic",
+            "merniz/dawal/exponential"
           ]
         },
         "elkhalil/dawal/graphical-analysis": {
@@ -2002,8 +2418,12 @@
           "recommend": [
             "elkhalil/sequences",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/sequences",
+            "dawal/exercises"
           ]
         },
         "elkhalil/dawal/logarithmic": {
@@ -2011,8 +2431,12 @@
           "recommend": [
             "elkhalil/dawal/graphical-analysis",
             "merniz/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/dawal/graphical-analysis",
+            "merniz/dawal/exponential"
           ]
         },
         "elkhalil/numbers-calculus": {
@@ -2020,8 +2444,12 @@
           "recommend": [
             "elkhalil/probability",
             "merniz/numbers-calculus",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/probability",
+            "merniz/numbers-calculus"
           ]
         },
         "elkhalil/probability": {
@@ -2029,8 +2457,12 @@
           "recommend": [
             "elkhalil/complex-numbers",
             "merniz/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/complex-numbers",
+            "merniz/probability"
           ]
         },
         "elkhalil/sequences": {
@@ -2038,8 +2470,12 @@
           "recommend": [
             "elkhalil/numbers-calculus",
             "merniz/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/numbers-calculus",
+            "merniz/sequences"
           ]
         },
         "merniz/complex-numbers": {
@@ -2047,8 +2483,12 @@
           "recommend": [
             "preparation",
             "elkhalil/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "elkhalil/complex-numbers"
           ]
         },
         "merniz/dawal/exponential": {
@@ -2056,8 +2496,12 @@
           "recommend": [
             "merniz/dawal/logarithmic",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/logarithmic",
+            "elkhalil/dawal/exponential"
           ]
         },
         "merniz/dawal/logarithmic": {
@@ -2065,8 +2509,12 @@
           "recommend": [
             "merniz/dawal/primitive",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/primitive",
+            "elkhalil/dawal/exponential"
           ]
         },
         "merniz/dawal/numerical": {
@@ -2074,8 +2522,12 @@
           "recommend": [
             "merniz/dawal/exponential",
             "wahiba/dawal/numerical",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/exponential",
+            "wahiba/dawal/numerical"
           ]
         },
         "merniz/dawal/primitive": {
@@ -2083,8 +2535,12 @@
           "recommend": [
             "merniz/sequences",
             "wahiba/dawal/primitive",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/sequences",
+            "wahiba/dawal/primitive"
           ]
         },
         "merniz/numbers-calculus": {
@@ -2092,8 +2548,12 @@
           "recommend": [
             "merniz/probability",
             "elkhalil/numbers-calculus",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/probability",
+            "elkhalil/numbers-calculus"
           ]
         },
         "merniz/probability": {
@@ -2101,8 +2561,12 @@
           "recommend": [
             "merniz/complex-numbers",
             "elkhalil/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/complex-numbers",
+            "elkhalil/probability"
           ]
         },
         "merniz/sequences": {
@@ -2110,8 +2574,12 @@
           "recommend": [
             "merniz/numbers-calculus",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/numbers-calculus",
+            "elkhalil/sequences"
           ]
         },
         "moktasabat/exercises": {
@@ -2119,8 +2587,12 @@
           "recommend": [
             "dawal/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -2128,8 +2600,12 @@
           "recommend": [
             "moktasabat/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "dawal/resume"
           ]
         },
         "preparation/bac-blanc": {
@@ -2137,8 +2613,12 @@
           "recommend": [
             "preparation/foreign-bac",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/foreign-bac",
+            "preparation/part-1"
           ]
         },
         "preparation/foreign-bac": {
@@ -2146,8 +2626,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "preparation/part-1": {
@@ -2155,8 +2639,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/bac-blanc",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/bac-blanc"
           ]
         },
         "preparation/part-2": {
@@ -2164,17 +2652,25 @@
           "recommend": [
             "preparation/bac-blanc",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/bac-blanc",
+            "preparation/part-1"
           ]
         },
         "proba/exercises": {
           "badge": "التالي",
           "recommend": [
             "complex/resume",
-            "proba/resume",
-            "plans",
-            "bac-topics"
+            "proba/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "complex/resume",
+            "proba/resume"
           ]
         },
         "proba/ideas": {
@@ -2182,8 +2678,12 @@
           "recommend": [
             "proba/exercises",
             "proba/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/exercises",
+            "proba/resume"
           ]
         },
         "proba/resume": {
@@ -2191,8 +2691,12 @@
           "recommend": [
             "proba/ideas",
             "proba/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "proba/ideas",
+            "proba/exercises"
           ]
         },
         "program": {
@@ -2200,8 +2704,12 @@
           "recommend": [
             "moktasabat/resume",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "dawal/resume"
           ]
         },
         "sequences/exercises": {
@@ -2209,8 +2717,12 @@
           "recommend": [
             "algebra/resume",
             "sequences/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "algebra/resume",
+            "sequences/resume"
           ]
         },
         "sequences/resume": {
@@ -2218,8 +2730,12 @@
           "recommend": [
             "sequences/exercises",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "sequences/exercises",
+            "elkhalil/sequences"
           ]
         },
         "wahiba/complex-numbers": {
@@ -2227,8 +2743,12 @@
           "recommend": [
             "preparation",
             "elkhalil/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "elkhalil/complex-numbers"
           ]
         },
         "wahiba/dawal/exp-log": {
@@ -2236,8 +2756,12 @@
           "recommend": [
             "wahiba/dawal/primitive",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/dawal/primitive",
+            "elkhalil/dawal/exponential"
           ]
         },
         "wahiba/dawal/numerical": {
@@ -2245,8 +2769,12 @@
           "recommend": [
             "wahiba/dawal/exp-log",
             "merniz/dawal/numerical",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/dawal/exp-log",
+            "merniz/dawal/numerical"
           ]
         },
         "wahiba/dawal/primitive": {
@@ -2254,8 +2782,12 @@
           "recommend": [
             "wahiba/sequences",
             "merniz/dawal/primitive",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/sequences",
+            "merniz/dawal/primitive"
           ]
         },
         "wahiba/numbers-calculus": {
@@ -2263,8 +2795,12 @@
           "recommend": [
             "wahiba/probability",
             "elkhalil/numbers-calculus",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/probability",
+            "elkhalil/numbers-calculus"
           ]
         },
         "wahiba/probability": {
@@ -2272,8 +2808,12 @@
           "recommend": [
             "wahiba/complex-numbers",
             "elkhalil/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/complex-numbers",
+            "elkhalil/probability"
           ]
         },
         "wahiba/sequences": {
@@ -2281,8 +2821,12 @@
           "recommend": [
             "wahiba/numbers-calculus",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/numbers-calculus",
+            "elkhalil/sequences"
           ]
         }
       }
@@ -2535,6 +3079,34 @@
           "title": "مجلة الأستاذة وهيبة — المتتاليات",
           "desc": "مجلة الأستاذة وهيبة",
           "cta": "افتح المجلة"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة الرياضيات بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/science/math"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الرياضيات بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/math"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الرياضيات بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/sci/solutions/math"
         }
       },
       "pages": {
@@ -2542,9 +3114,13 @@
           "badge": "التالي",
           "recommend": [
             "preparation",
-            "complex/resume",
-            "plans",
-            "bac-topics"
+            "complex/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "complex/resume"
           ]
         },
         "complex/ideas": {
@@ -2552,8 +3128,12 @@
           "recommend": [
             "complex/exercises",
             "complex/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "complex/exercises",
+            "complex/resume"
           ]
         },
         "complex/resume": {
@@ -2561,17 +3141,25 @@
           "recommend": [
             "complex/ideas",
             "complex/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "complex/ideas",
+            "complex/exercises"
           ]
         },
         "dawal/exercises": {
           "badge": "التالي",
           "recommend": [
             "sequences/resume",
-            "dawal/resume",
-            "plans",
-            "bac-topics"
+            "dawal/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "sequences/resume",
+            "dawal/resume"
           ]
         },
         "dawal/ideas": {
@@ -2579,8 +3167,12 @@
           "recommend": [
             "dawal/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "dawal/exercises",
+            "dawal/resume"
           ]
         },
         "dawal/resume": {
@@ -2588,8 +3180,12 @@
           "recommend": [
             "dawal/ideas",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/ideas",
+            "dawal/exercises"
           ]
         },
         "elkhalil/complex-numbers": {
@@ -2597,8 +3193,12 @@
           "recommend": [
             "preparation",
             "merniz/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "merniz/complex-numbers"
           ]
         },
         "elkhalil/dawal/exponential": {
@@ -2606,8 +3206,12 @@
           "recommend": [
             "elkhalil/dawal/logarithmic",
             "merniz/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/dawal/logarithmic",
+            "merniz/dawal/exponential"
           ]
         },
         "elkhalil/dawal/graphical-analysis": {
@@ -2615,8 +3219,12 @@
           "recommend": [
             "elkhalil/sequences",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/sequences",
+            "dawal/exercises"
           ]
         },
         "elkhalil/dawal/logarithmic": {
@@ -2624,8 +3232,12 @@
           "recommend": [
             "elkhalil/dawal/graphical-analysis",
             "merniz/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/dawal/graphical-analysis",
+            "merniz/dawal/exponential"
           ]
         },
         "elkhalil/probability": {
@@ -2633,8 +3245,12 @@
           "recommend": [
             "elkhalil/complex-numbers",
             "merniz/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/complex-numbers",
+            "merniz/probability"
           ]
         },
         "elkhalil/sequences": {
@@ -2642,8 +3258,12 @@
           "recommend": [
             "elkhalil/probability",
             "merniz/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/probability",
+            "merniz/sequences"
           ]
         },
         "merniz/complex-numbers": {
@@ -2651,8 +3271,12 @@
           "recommend": [
             "preparation",
             "elkhalil/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "elkhalil/complex-numbers"
           ]
         },
         "merniz/dawal/exponential": {
@@ -2660,8 +3284,12 @@
           "recommend": [
             "merniz/dawal/logarithmic",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/logarithmic",
+            "elkhalil/dawal/exponential"
           ]
         },
         "merniz/dawal/logarithmic": {
@@ -2669,8 +3297,12 @@
           "recommend": [
             "merniz/dawal/primitive",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/primitive",
+            "elkhalil/dawal/exponential"
           ]
         },
         "merniz/dawal/numerical": {
@@ -2678,8 +3310,12 @@
           "recommend": [
             "merniz/dawal/exponential",
             "wahiba/dawal/numerical",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/exponential",
+            "wahiba/dawal/numerical"
           ]
         },
         "merniz/dawal/primitive": {
@@ -2687,8 +3323,12 @@
           "recommend": [
             "merniz/sequences",
             "wahiba/dawal/primitive",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/sequences",
+            "wahiba/dawal/primitive"
           ]
         },
         "merniz/probability": {
@@ -2696,8 +3336,12 @@
           "recommend": [
             "merniz/complex-numbers",
             "elkhalil/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/complex-numbers",
+            "elkhalil/probability"
           ]
         },
         "merniz/sequences": {
@@ -2705,8 +3349,12 @@
           "recommend": [
             "merniz/probability",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/probability",
+            "elkhalil/sequences"
           ]
         },
         "moktasabat/exercises": {
@@ -2714,8 +3362,12 @@
           "recommend": [
             "dawal/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -2723,8 +3375,12 @@
           "recommend": [
             "moktasabat/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "dawal/resume"
           ]
         },
         "preparation/bac-blanc": {
@@ -2732,8 +3388,12 @@
           "recommend": [
             "preparation/foreign-bac",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/foreign-bac",
+            "preparation/part-1"
           ]
         },
         "preparation/foreign-bac": {
@@ -2741,8 +3401,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "preparation/part-1": {
@@ -2750,8 +3414,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/bac-blanc",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/bac-blanc"
           ]
         },
         "preparation/part-2": {
@@ -2759,17 +3427,25 @@
           "recommend": [
             "preparation/bac-blanc",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/bac-blanc",
+            "preparation/part-1"
           ]
         },
         "proba/exercises": {
           "badge": "التالي",
           "recommend": [
             "complex/resume",
-            "proba/resume",
-            "plans",
-            "bac-topics"
+            "proba/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "complex/resume",
+            "proba/resume"
           ]
         },
         "proba/ideas": {
@@ -2777,8 +3453,12 @@
           "recommend": [
             "proba/exercises",
             "proba/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/exercises",
+            "proba/resume"
           ]
         },
         "proba/resume": {
@@ -2786,8 +3466,12 @@
           "recommend": [
             "proba/ideas",
             "proba/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "proba/ideas",
+            "proba/exercises"
           ]
         },
         "program": {
@@ -2795,8 +3479,12 @@
           "recommend": [
             "moktasabat/resume",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "dawal/resume"
           ]
         },
         "sequences/exercises": {
@@ -2804,8 +3492,12 @@
           "recommend": [
             "proba/resume",
             "sequences/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/resume",
+            "sequences/resume"
           ]
         },
         "sequences/resume": {
@@ -2813,8 +3505,12 @@
           "recommend": [
             "sequences/exercises",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "sequences/exercises",
+            "elkhalil/sequences"
           ]
         },
         "wahiba/complex-numbers": {
@@ -2822,8 +3518,12 @@
           "recommend": [
             "preparation",
             "elkhalil/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "elkhalil/complex-numbers"
           ]
         },
         "wahiba/dawal/exp-log": {
@@ -2831,8 +3531,12 @@
           "recommend": [
             "wahiba/dawal/primitive",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/dawal/primitive",
+            "elkhalil/dawal/exponential"
           ]
         },
         "wahiba/dawal/numerical": {
@@ -2840,8 +3544,12 @@
           "recommend": [
             "wahiba/dawal/exp-log",
             "merniz/dawal/numerical",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/dawal/exp-log",
+            "merniz/dawal/numerical"
           ]
         },
         "wahiba/dawal/primitive": {
@@ -2849,8 +3557,12 @@
           "recommend": [
             "wahiba/sequences",
             "merniz/dawal/primitive",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/sequences",
+            "merniz/dawal/primitive"
           ]
         },
         "wahiba/probability": {
@@ -2858,8 +3570,12 @@
           "recommend": [
             "wahiba/complex-numbers",
             "elkhalil/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/complex-numbers",
+            "elkhalil/probability"
           ]
         },
         "wahiba/sequences": {
@@ -2867,8 +3583,12 @@
           "recommend": [
             "wahiba/probability",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/probability",
+            "elkhalil/sequences"
           ]
         }
       }
@@ -3157,6 +3877,34 @@
           "title": "مجلة الأستاذة وهيبة — المتتاليات",
           "desc": "مجلة الأستاذة وهيبة",
           "cta": "افتح المجلة"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا الرياضيات",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/technical"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع الرياضيات بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/math"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح الرياضيات بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/math"
         }
       },
       "pages": {
@@ -3164,9 +3912,13 @@
           "badge": "التالي",
           "recommend": [
             "proba/resume",
-            "algebra/resume",
-            "plans",
-            "bac-topics"
+            "algebra/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/resume",
+            "algebra/resume"
           ]
         },
         "algebra/ideas": {
@@ -3174,8 +3926,12 @@
           "recommend": [
             "algebra/exercises",
             "algebra/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "algebra/exercises",
+            "algebra/resume"
           ]
         },
         "algebra/resume": {
@@ -3183,17 +3939,25 @@
           "recommend": [
             "algebra/ideas",
             "algebra/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "algebra/ideas",
+            "algebra/exercises"
           ]
         },
         "complex/exercises": {
           "badge": "التالي",
           "recommend": [
             "preparation",
-            "complex/resume",
-            "plans",
-            "bac-topics"
+            "complex/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "complex/resume"
           ]
         },
         "complex/ideas": {
@@ -3201,8 +3965,12 @@
           "recommend": [
             "complex/exercises",
             "complex/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "complex/exercises",
+            "complex/resume"
           ]
         },
         "complex/resume": {
@@ -3210,17 +3978,25 @@
           "recommend": [
             "complex/ideas",
             "complex/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "complex/ideas",
+            "complex/exercises"
           ]
         },
         "dawal/exercises": {
           "badge": "التالي",
           "recommend": [
             "sequences/resume",
-            "dawal/resume",
-            "plans",
-            "bac-topics"
+            "dawal/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "sequences/resume",
+            "dawal/resume"
           ]
         },
         "dawal/ideas": {
@@ -3228,8 +4004,12 @@
           "recommend": [
             "dawal/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "dawal/exercises",
+            "dawal/resume"
           ]
         },
         "dawal/resume": {
@@ -3237,8 +4017,12 @@
           "recommend": [
             "dawal/ideas",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/ideas",
+            "dawal/exercises"
           ]
         },
         "elkhalil/complex-numbers": {
@@ -3246,8 +4030,12 @@
           "recommend": [
             "preparation",
             "merniz/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "merniz/complex-numbers"
           ]
         },
         "elkhalil/dawal/exponential": {
@@ -3255,8 +4043,12 @@
           "recommend": [
             "elkhalil/dawal/logarithmic",
             "merniz/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/dawal/logarithmic",
+            "merniz/dawal/exponential"
           ]
         },
         "elkhalil/dawal/graphical-analysis": {
@@ -3264,8 +4056,12 @@
           "recommend": [
             "elkhalil/sequences",
             "dawal/exercises",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/sequences",
+            "dawal/exercises"
           ]
         },
         "elkhalil/dawal/logarithmic": {
@@ -3273,8 +4069,12 @@
           "recommend": [
             "elkhalil/dawal/graphical-analysis",
             "merniz/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/dawal/graphical-analysis",
+            "merniz/dawal/exponential"
           ]
         },
         "elkhalil/numbers-calculus": {
@@ -3282,8 +4082,12 @@
           "recommend": [
             "elkhalil/probability",
             "merniz/numbers-calculus",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/probability",
+            "merniz/numbers-calculus"
           ]
         },
         "elkhalil/probability": {
@@ -3291,8 +4095,12 @@
           "recommend": [
             "elkhalil/complex-numbers",
             "merniz/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/complex-numbers",
+            "merniz/probability"
           ]
         },
         "elkhalil/sequences": {
@@ -3300,8 +4108,12 @@
           "recommend": [
             "elkhalil/numbers-calculus",
             "merniz/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "elkhalil/numbers-calculus",
+            "merniz/sequences"
           ]
         },
         "merniz/complex-numbers": {
@@ -3309,8 +4121,12 @@
           "recommend": [
             "preparation",
             "elkhalil/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "elkhalil/complex-numbers"
           ]
         },
         "merniz/dawal/exponential": {
@@ -3318,8 +4134,12 @@
           "recommend": [
             "merniz/dawal/logarithmic",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/logarithmic",
+            "elkhalil/dawal/exponential"
           ]
         },
         "merniz/dawal/logarithmic": {
@@ -3327,8 +4147,12 @@
           "recommend": [
             "merniz/dawal/primitive",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/primitive",
+            "elkhalil/dawal/exponential"
           ]
         },
         "merniz/dawal/numerical": {
@@ -3336,8 +4160,12 @@
           "recommend": [
             "merniz/dawal/exponential",
             "wahiba/dawal/numerical",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/dawal/exponential",
+            "wahiba/dawal/numerical"
           ]
         },
         "merniz/dawal/primitive": {
@@ -3345,8 +4173,12 @@
           "recommend": [
             "merniz/sequences",
             "wahiba/dawal/primitive",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/sequences",
+            "wahiba/dawal/primitive"
           ]
         },
         "merniz/numbers-calculus": {
@@ -3354,8 +4186,12 @@
           "recommend": [
             "merniz/probability",
             "elkhalil/numbers-calculus",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/probability",
+            "elkhalil/numbers-calculus"
           ]
         },
         "merniz/probability": {
@@ -3363,8 +4199,12 @@
           "recommend": [
             "merniz/complex-numbers",
             "elkhalil/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/complex-numbers",
+            "elkhalil/probability"
           ]
         },
         "merniz/sequences": {
@@ -3372,8 +4212,12 @@
           "recommend": [
             "merniz/numbers-calculus",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "merniz/numbers-calculus",
+            "elkhalil/sequences"
           ]
         },
         "moktasabat/exercises": {
@@ -3381,8 +4225,12 @@
           "recommend": [
             "dawal/resume",
             "moktasabat/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "dawal/resume",
+            "moktasabat/resume"
           ]
         },
         "moktasabat/resume": {
@@ -3390,8 +4238,12 @@
           "recommend": [
             "moktasabat/exercises",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/exercises",
+            "dawal/resume"
           ]
         },
         "preparation/bac-blanc": {
@@ -3399,8 +4251,12 @@
           "recommend": [
             "preparation/foreign-bac",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/foreign-bac",
+            "preparation/part-1"
           ]
         },
         "preparation/foreign-bac": {
@@ -3408,8 +4264,12 @@
           "recommend": [
             "preparation",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation",
+            "preparation/part-1"
           ]
         },
         "preparation/part-1": {
@@ -3417,8 +4277,12 @@
           "recommend": [
             "preparation/part-2",
             "preparation/bac-blanc",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/part-2",
+            "preparation/bac-blanc"
           ]
         },
         "preparation/part-2": {
@@ -3426,17 +4290,25 @@
           "recommend": [
             "preparation/bac-blanc",
             "preparation/part-1",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-sol"
+          ],
+          "base": [
+            "preparation/bac-blanc",
+            "preparation/part-1"
           ]
         },
         "proba/exercises": {
           "badge": "التالي",
           "recommend": [
             "complex/resume",
-            "proba/resume",
-            "plans",
-            "bac-topics"
+            "proba/ideas",
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "complex/resume",
+            "proba/resume"
           ]
         },
         "proba/ideas": {
@@ -3444,8 +4316,12 @@
           "recommend": [
             "proba/exercises",
             "proba/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "proba/exercises",
+            "proba/resume"
           ]
         },
         "proba/resume": {
@@ -3453,8 +4329,12 @@
           "recommend": [
             "proba/ideas",
             "proba/exercises",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "proba/ideas",
+            "proba/exercises"
           ]
         },
         "program": {
@@ -3462,8 +4342,12 @@
           "recommend": [
             "moktasabat/resume",
             "dawal/resume",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "moktasabat/resume",
+            "dawal/resume"
           ]
         },
         "sequences/exercises": {
@@ -3471,8 +4355,12 @@
           "recommend": [
             "algebra/resume",
             "sequences/resume",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "algebra/resume",
+            "sequences/resume"
           ]
         },
         "sequences/resume": {
@@ -3480,8 +4368,12 @@
           "recommend": [
             "sequences/exercises",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-topic",
+            "x-plans"
+          ],
+          "base": [
+            "sequences/exercises",
+            "elkhalil/sequences"
           ]
         },
         "wahiba/complex-numbers": {
@@ -3489,8 +4381,12 @@
           "recommend": [
             "preparation",
             "elkhalil/complex-numbers",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "preparation",
+            "elkhalil/complex-numbers"
           ]
         },
         "wahiba/dawal/exp-log": {
@@ -3498,8 +4394,12 @@
           "recommend": [
             "wahiba/dawal/primitive",
             "elkhalil/dawal/exponential",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/dawal/primitive",
+            "elkhalil/dawal/exponential"
           ]
         },
         "wahiba/dawal/numerical": {
@@ -3507,8 +4407,12 @@
           "recommend": [
             "wahiba/dawal/exp-log",
             "merniz/dawal/numerical",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/dawal/exp-log",
+            "merniz/dawal/numerical"
           ]
         },
         "wahiba/dawal/primitive": {
@@ -3516,8 +4420,12 @@
           "recommend": [
             "wahiba/sequences",
             "merniz/dawal/primitive",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/sequences",
+            "merniz/dawal/primitive"
           ]
         },
         "wahiba/numbers-calculus": {
@@ -3525,8 +4433,12 @@
           "recommend": [
             "wahiba/probability",
             "elkhalil/numbers-calculus",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/probability",
+            "elkhalil/numbers-calculus"
           ]
         },
         "wahiba/probability": {
@@ -3534,8 +4446,12 @@
           "recommend": [
             "wahiba/complex-numbers",
             "elkhalil/probability",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/complex-numbers",
+            "elkhalil/probability"
           ]
         },
         "wahiba/sequences": {
@@ -3543,8 +4459,12 @@
           "recommend": [
             "wahiba/numbers-calculus",
             "elkhalil/sequences",
-            "plans",
-            "bac-topics"
+            "x-sim",
+            "x-topic"
+          ],
+          "base": [
+            "wahiba/numbers-calculus",
+            "elkhalil/sequences"
           ]
         }
       }
