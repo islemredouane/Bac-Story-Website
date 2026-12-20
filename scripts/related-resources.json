@@ -166,6 +166,24 @@
             "subject-plan",
             "bac-topics"
           ]
+        },
+        "compte-rendu": {
+          "badge": "التالي",
+          "recommend": [
+            "history-compte-rendu",
+            "argumentative-compte-rendu",
+            "subject-plan",
+            "bac-topics"
+          ]
+        },
+        "moktasabat": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "history-text-summary",
+            "subject-plan",
+            "bac-topics"
+          ]
         }
       }
     },
