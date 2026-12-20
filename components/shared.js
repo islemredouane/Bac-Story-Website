@@ -181,7 +181,7 @@ function injectGlobalCTA() {
         <a href="/contribute" class="gcta-card gcta-card--contribute">
             <div class="gcta-icon-circle"><i class="fas fa-hand-holding-heart"></i></div>
             <div class="gcta-text">
-                <strong>شارك مصادرك مع طلاب البكالوريا</strong>
+                <strong>شارك مصادرك مع تلاميذ البكالوريا</strong>
                 <span>عندك ملخصات أو دروس أو اختبارات؟ ارفع ملفك أو رابطك وتُنشر باسمك بعد المراجعة</span>
             </div>
             <div class="gcta-btn">شارك الآن <i class="fas fa-arrow-left"></i></div>
