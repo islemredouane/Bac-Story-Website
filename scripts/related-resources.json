@@ -52972,6 +52972,51 @@
           ]
         }
       }
+    },
+    "news": {
+      "path": "/news/{slug}",
+      "heading": "لا تنتظر التسجيل، ابدأ مراجعتك الآن",
+      "catalog": {
+        "res": {
+          "icon": "fa-book-reader",
+          "title": "اختر شعبتك وابدأ المراجعة",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك، مجاناً وبدون تسجيل",
+          "cta": "ابدأ المراجعة",
+          "url": "/resources"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر تقودك إلى بكالوريا 2027",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا مع التصحيح",
+          "desc": "تدرّب على مواضيع حقيقية من السنوات الماضية",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة البكالوريا",
+          "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        }
+      },
+      "pages": {
+        "bac-2027-registration": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "topics",
+            "sim"
+          ]
+        }
+      }
     }
   },
   "shuba": {
