@@ -52333,7 +52333,7 @@
     },
     "tools-hub": {
       "path": "/tools/{slug}",
-      "heading": "أدوات ومصادر تهمّك بعد الحساب",
+      "heading": "ابدأ مراجعتك بعد الحساب",
       "catalog": {
         "trim": {
           "icon": "fa-clipboard-list",
@@ -52363,13 +52363,6 @@
           "cta": "اعرض المعدلات",
           "url": "/university/averages-of-acceptance"
         },
-        "specs": {
-          "icon": "fa-graduation-cap",
-          "title": "التخصصات الجامعية",
-          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
-          "cta": "تصفّح التخصصات",
-          "url": "/university/specialities"
-        },
         "cd": {
           "icon": "fa-hourglass-half",
           "title": "العد التنازلي لبكالوريا 2027",
@@ -52391,19 +52384,103 @@
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
         },
-        "sheet": {
-          "icon": "fa-file-alt",
-          "title": "ورقة الإجابة في البكالوريا",
-          "desc": "تعلّم كيف تنظّم ورقة الإجابة يوم الامتحان",
-          "cta": "افتح الورقة",
-          "url": "/tools/exam-sheet"
-        },
         "sim": {
           "icon": "fa-stopwatch",
           "title": "محاكاة البكالوريا",
           "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
           "cta": "ابدأ المحاكاة",
           "url": "/simulation"
+        },
+        "allres": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس كل الشعب",
+          "desc": "ملخصات وتمارين محلولة لكل مواد البكالوريا مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources"
+        },
+        "res-math": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة رياضيات",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/math"
+        },
+        "tp-math": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة رياضيات",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/matheleme"
+        },
+        "res-sci": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة علوم تجريبية",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/sci"
+        },
+        "tp-sci": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة علوم تجريبية",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/sci"
+        },
+        "res-tech": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة تقني رياضي",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/tech"
+        },
+        "tp-tech": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة تقني رياضي",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/tech"
+        },
+        "res-le": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة لغات أجنبية",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/le"
+        },
+        "tp-le": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة لغات أجنبية",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/le"
+        },
+        "res-lp": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة آداب وفلسفة",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/lp"
+        },
+        "tp-lp": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة آداب وفلسفة",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/lp"
+        },
+        "res-ge": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة تسيير واقتصاد",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/ge"
+        },
+        "tp-ge": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة تسيير واقتصاد",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/ge"
         }
       },
       "pages": {
@@ -52411,34 +52488,34 @@
           "badge": "التالي",
           "recommend": [
             "trim",
-            "wc",
-            "avg",
-            "cd"
+            "allres",
+            "topics",
+            "sim"
           ]
         },
         "weighted-calc": {
           "badge": "التالي",
           "recommend": [
             "bac",
-            "trim",
+            "allres",
             "avg",
-            "specs"
+            "topics"
           ]
         },
         "free-candidate-fees": {
           "badge": "التالي",
           "recommend": [
             "bac",
-            "cd",
-            "plans",
-            "topics"
+            "allres",
+            "topics",
+            "cd"
           ]
         }
       }
     },
     "tools-calc-streams": {
       "path": "/tools/calculator/{slug}",
-      "heading": "أدوات ومصادر تهمّك بعد الحساب",
+      "heading": "ابدأ مراجعتك بعد الحساب",
       "catalog": {
         "trim": {
           "icon": "fa-clipboard-list",
@@ -52468,13 +52545,6 @@
           "cta": "اعرض المعدلات",
           "url": "/university/averages-of-acceptance"
         },
-        "specs": {
-          "icon": "fa-graduation-cap",
-          "title": "التخصصات الجامعية",
-          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
-          "cta": "تصفّح التخصصات",
-          "url": "/university/specialities"
-        },
         "cd": {
           "icon": "fa-hourglass-half",
           "title": "العد التنازلي لبكالوريا 2027",
@@ -52496,13 +52566,6 @@
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
         },
-        "sheet": {
-          "icon": "fa-file-alt",
-          "title": "ورقة الإجابة في البكالوريا",
-          "desc": "تعلّم كيف تنظّم ورقة الإجابة يوم الامتحان",
-          "cta": "افتح الورقة",
-          "url": "/tools/exam-sheet"
-        },
         "sim": {
           "icon": "fa-stopwatch",
           "title": "محاكاة البكالوريا",
@@ -52510,44 +52573,135 @@
           "cta": "ابدأ المحاكاة",
           "url": "/simulation"
         },
+        "allres": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس كل الشعب",
+          "desc": "ملخصات وتمارين محلولة لكل مواد البكالوريا مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources"
+        },
+        "res-math": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة رياضيات",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/math"
+        },
+        "tp-math": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة رياضيات",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/matheleme"
+        },
+        "res-sci": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة علوم تجريبية",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/sci"
+        },
+        "tp-sci": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة علوم تجريبية",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/sci"
+        },
+        "res-tech": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة تقني رياضي",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/tech"
+        },
+        "tp-tech": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة تقني رياضي",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/tech"
+        },
+        "res-le": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة لغات أجنبية",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/le"
+        },
+        "tp-le": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة لغات أجنبية",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/le"
+        },
+        "res-lp": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة آداب وفلسفة",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/lp"
+        },
+        "tp-lp": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة آداب وفلسفة",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/lp"
+        },
+        "res-ge": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة تسيير واقتصاد",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/ge"
+        },
+        "tp-ge": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة تسيير واقتصاد",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/ge"
+        },
         "t-math": {
           "icon": "fa-clipboard-list",
-          "title": "حاسبة معدل الفصل الأول - رياضيات",
+          "title": "حاسبة معدل الفصل الأول - شعبة رياضيات",
           "desc": "احسب معدلك في الفصل الأول لشعبتك",
           "cta": "احسب معدلك",
           "url": "/tools/trimester-calculator/math"
         },
         "t-science": {
           "icon": "fa-clipboard-list",
-          "title": "حاسبة معدل الفصل الأول - علوم تجريبية",
+          "title": "حاسبة معدل الفصل الأول - شعبة علوم تجريبية",
           "desc": "احسب معدلك في الفصل الأول لشعبتك",
           "cta": "احسب معدلك",
           "url": "/tools/trimester-calculator/science"
         },
         "t-tech": {
           "icon": "fa-clipboard-list",
-          "title": "حاسبة معدل الفصل الأول - تقني رياضي",
+          "title": "حاسبة معدل الفصل الأول - شعبة تقني رياضي",
           "desc": "احسب معدلك في الفصل الأول لشعبتك",
           "cta": "احسب معدلك",
           "url": "/tools/trimester-calculator/tech"
         },
         "t-languages": {
           "icon": "fa-clipboard-list",
-          "title": "حاسبة معدل الفصل الأول - لغات أجنبية",
+          "title": "حاسبة معدل الفصل الأول - شعبة لغات أجنبية",
           "desc": "احسب معدلك في الفصل الأول لشعبتك",
           "cta": "احسب معدلك",
           "url": "/tools/trimester-calculator/languages"
         },
         "t-literature": {
           "icon": "fa-clipboard-list",
-          "title": "حاسبة معدل الفصل الأول - آداب وفلسفة",
+          "title": "حاسبة معدل الفصل الأول - شعبة آداب وفلسفة",
           "desc": "احسب معدلك في الفصل الأول لشعبتك",
           "cta": "احسب معدلك",
           "url": "/tools/trimester-calculator/literature"
         },
         "t-management": {
           "icon": "fa-clipboard-list",
-          "title": "حاسبة معدل الفصل الأول - تسيير واقتصاد",
+          "title": "حاسبة معدل الفصل الأول - شعبة تسيير واقتصاد",
           "desc": "احسب معدلك في الفصل الأول لشعبتك",
           "cta": "احسب معدلك",
           "url": "/tools/trimester-calculator/management"
@@ -52558,53 +52712,53 @@
           "badge": "التالي",
           "recommend": [
             "t-math",
-            "wc",
-            "avg",
-            "cd"
+            "res-math",
+            "tp-math",
+            "plans"
           ]
         },
         "science": {
           "badge": "التالي",
           "recommend": [
             "t-science",
-            "wc",
-            "specs",
-            "plans"
+            "res-sci",
+            "tp-sci",
+            "sim"
           ]
         },
         "tech": {
           "badge": "التالي",
           "recommend": [
             "t-tech",
-            "wc",
-            "avg",
-            "topics"
+            "res-tech",
+            "tp-tech",
+            "wc"
           ]
         },
         "languages": {
           "badge": "التالي",
           "recommend": [
             "t-languages",
-            "wc",
-            "avg",
-            "sheet"
+            "res-le",
+            "tp-le",
+            "cd"
           ]
         },
         "literature": {
           "badge": "التالي",
           "recommend": [
             "t-literature",
-            "wc",
-            "specs",
-            "cd"
+            "res-lp",
+            "tp-lp",
+            "avg"
           ]
         },
         "management": {
           "badge": "التالي",
           "recommend": [
             "t-management",
-            "wc",
-            "avg",
+            "res-ge",
+            "tp-ge",
             "plans"
           ]
         }
@@ -52612,7 +52766,7 @@
     },
     "tools-weighted": {
       "path": "/tools/weighted-calc/{slug}",
-      "heading": "أدوات ومصادر تهمّك بعد الحساب",
+      "heading": "ابدأ مراجعتك وخطّط لمستقبلك",
       "catalog": {
         "trim": {
           "icon": "fa-clipboard-list",
@@ -52642,13 +52796,6 @@
           "cta": "اعرض المعدلات",
           "url": "/university/averages-of-acceptance"
         },
-        "specs": {
-          "icon": "fa-graduation-cap",
-          "title": "التخصصات الجامعية",
-          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
-          "cta": "تصفّح التخصصات",
-          "url": "/university/specialities"
-        },
         "cd": {
           "icon": "fa-hourglass-half",
           "title": "العد التنازلي لبكالوريا 2027",
@@ -52670,19 +52817,103 @@
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
         },
-        "sheet": {
-          "icon": "fa-file-alt",
-          "title": "ورقة الإجابة في البكالوريا",
-          "desc": "تعلّم كيف تنظّم ورقة الإجابة يوم الامتحان",
-          "cta": "افتح الورقة",
-          "url": "/tools/exam-sheet"
-        },
         "sim": {
           "icon": "fa-stopwatch",
           "title": "محاكاة البكالوريا",
           "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
           "cta": "ابدأ المحاكاة",
           "url": "/simulation"
+        },
+        "allres": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس كل الشعب",
+          "desc": "ملخصات وتمارين محلولة لكل مواد البكالوريا مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources"
+        },
+        "res-math": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة رياضيات",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/math"
+        },
+        "tp-math": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة رياضيات",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/matheleme"
+        },
+        "res-sci": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة علوم تجريبية",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/sci"
+        },
+        "tp-sci": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة علوم تجريبية",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/sci"
+        },
+        "res-tech": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة تقني رياضي",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/tech"
+        },
+        "tp-tech": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة تقني رياضي",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/tech"
+        },
+        "res-le": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة لغات أجنبية",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/le"
+        },
+        "tp-le": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة لغات أجنبية",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/le"
+        },
+        "res-lp": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة آداب وفلسفة",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/lp"
+        },
+        "tp-lp": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة آداب وفلسفة",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/lp"
+        },
+        "res-ge": {
+          "icon": "fa-book-reader",
+          "title": "ملخصات ودروس شعبة تسيير واقتصاد",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك مجاناً",
+          "cta": "افتح المصادر",
+          "url": "/resources/ge"
+        },
+        "tp-ge": {
+          "icon": "fa-file-signature",
+          "title": "مواضيع بكالوريا 2026 - شعبة تسيير واقتصاد",
+          "desc": "تدرّب على مواضيع حقيقية مع تصحيحها",
+          "cta": "افتح المواضيع",
+          "url": "/bac-2026/ge"
         }
       },
       "pages": {
@@ -52690,44 +52921,44 @@
           "badge": "التالي",
           "recommend": [
             "bac",
-            "trim",
-            "avg",
-            "cd"
+            "res-sci",
+            "tp-sci",
+            "avg"
           ]
         },
         "lang": {
           "badge": "التالي",
           "recommend": [
             "bac",
-            "trim",
-            "specs",
-            "plans"
+            "res-le",
+            "avg",
+            "sim"
           ]
         },
         "math-physics": {
           "badge": "التالي",
           "recommend": [
             "bac",
-            "trim",
-            "avg",
-            "topics"
+            "res-math",
+            "tp-math",
+            "plans"
           ]
         },
         "math-tech": {
           "badge": "التالي",
           "recommend": [
             "bac",
-            "trim",
+            "res-tech",
             "avg",
-            "sheet"
+            "sim"
           ]
         },
         "math": {
           "badge": "التالي",
           "recommend": [
             "bac",
-            "trim",
-            "specs",
+            "res-math",
+            "tp-math",
             "sim"
           ]
         },
@@ -52735,9 +52966,9 @@
           "badge": "التالي",
           "recommend": [
             "bac",
-            "trim",
+            "res-le",
             "avg",
-            "cd"
+            "sim"
           ]
         }
       }
