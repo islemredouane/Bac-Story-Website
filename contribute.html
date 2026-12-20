@@ -481,24 +481,13 @@
     .modern-section-header.cnt-r h2 { max-width: 100%; text-align: center; }
     .modern-section-header.cnt-r h2::after { margin-inline: auto; }
 
-    /* ── Success card (below the form) — same family as the recommendation / 404 cards ── */
+    /* ── Success card: the site's .rec-card component (style.css), only placed here ── */
     @keyframes cntSuccessPop { 0% { opacity:0; transform: translateY(14px); } 100% { opacity:1; transform: translateY(0); } }
-    #form-success-msg {
-        max-width: 520px; margin: 1.5rem auto 2.5rem; padding: 1.8rem 1.5rem 1.6rem;
-        display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center;
-        border-radius: 20px; background: linear-gradient(180deg, #ffffff, #f7f9fe); border: 1px solid #e6ebf5;
-        box-shadow: 0 8px 24px rgba(44,92,195,0.08);
-        animation: cntSuccessPop 0.4s cubic-bezier(0.34,1.2,0.64,1) both;
-    }
-    .cnt-success-icon-wrap { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: rgba(44,92,195,0.10); margin-bottom: 0.35rem; }
-    #form-success-msg .cnt-success-icon-wrap i { font-size: 1.3rem; color: #2c5cc5; }
-    #form-success-msg h4 { font-size: 1.2rem; font-weight: 800; margin: 0; color: #2c5cc5; line-height: 1.35; }
-    #form-success-msg p { font-size: 0.92rem; font-weight: 500; margin: 0; color: #6b7280; max-width: 40ch; line-height: 1.75; }
-    .cnt-success-again { margin-top: 0.8rem; background: linear-gradient(135deg, #1a3a8f 0%, #2660d8 60%, #4a82f5 100%); border: 0; color: #fff; font-family: 'Tajawal', sans-serif; font-size: 0.92rem; font-weight: 800; padding: 0.7rem 1.6rem; border-radius: 99px; cursor: pointer; box-shadow: 0 8px 20px rgba(38,96,216,0.26); transition: transform 0.22s ease, box-shadow 0.22s ease; }
-    .cnt-success-again:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(38,96,216,0.34); }
-    .cnt-success-again:focus-visible { outline: 3px solid rgba(44,92,197,0.35); outline-offset: 3px; }
-    .cnt-success-again i { margin-inline-start: 0.4rem; font-size: 0.78rem; }
-    @media (prefers-reduced-motion: reduce) { #form-success-msg { animation: none !important; } .cnt-success-again { transition: none; } }
+    #form-success-msg { max-width: 460px; margin: 1.5rem auto 2.5rem; animation: cntSuccessPop 0.4s cubic-bezier(0.34,1.2,0.64,1) both; }
+    #form-success-msg:hover { transform: none; }
+    #form-success-msg .rec-card__go { background: none; border: 0; padding: 0; cursor: pointer; font-family: inherit; }
+    #form-success-msg .rec-card__go:focus-visible { outline: 3px solid rgba(44,92,197,0.35); outline-offset: 4px; border-radius: 6px; }
+    @media (prefers-reduced-motion: reduce) { #form-success-msg { animation: none !important; } }
 
     /* Link hint */
     .cnt-link-hint { font-size: 0.8rem; color: #94a3b8; font-weight: 600; margin: 0.5rem 0 0; text-align: center; line-height: 1.5; }
@@ -831,11 +820,11 @@
             </div>
 
             <!-- Success card (outside form, shown after submission) -->
-            <div id="form-success-msg" style="display:none;" role="status" aria-live="polite">
-                <div class="cnt-success-icon-wrap"><i class="fas fa-check"></i></div>
-                <h4>تم استلام مساهمتك بنجاح!</h4>
-                <p>شكراً لك — مصادرك ستصل لآلاف الطلاب. سيراجعها فريقنا خلال 24–48 ساعة وتُنشر باسمك قريباً.</p>
-                <button class="cnt-success-again" id="cnt-success-again-btn" type="button"><i class="fas fa-plus"></i> شارك مصادر أخرى</button>
+            <div id="form-success-msg" class="rec-card" style="display:none;" role="status" aria-live="polite">
+                <div class="rec-card__icon"><i class="fas fa-check"></i></div>
+                <h4 class="rec-card__title">تم استلام مساهمتك بنجاح!</h4>
+                <p class="rec-card__desc">شكراً لك — مصادرك ستصل لآلاف الطلاب. سيراجعها فريقنا خلال <span style="white-space:nowrap">24–48 ساعة</span> وتُنشر باسمك قريباً.</p>
+                <button class="rec-card__go" id="cnt-success-again-btn" type="button">شارك مصادر أخرى <i class="fas fa-arrow-left"></i></button>
             </div>
 
             <!-- ══════════════════════════════════════════
