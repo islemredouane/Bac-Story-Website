@@ -53354,6 +53354,2396 @@
           ]
         }
       }
+    },
+    "speciality": {
+      "path": "/university/speciality/{slug}",
+      "heading": "لتصل إلى هذا التخصص، ابدأ الاستعداد من اليوم",
+      "catalog": {
+        "res": {
+          "icon": "fa-book-reader",
+          "title": "ابدأ مراجعتك الآن",
+          "desc": "المعدل هو بوابة هذا التخصص: ملخصات وتمارين محلولة لمواد شعبتك مجاناً",
+          "cta": "افتح الملخصات",
+          "url": "/resources"
+        },
+        "calc": {
+          "icon": "fa-calculator",
+          "title": "احسب معدلك الحالي",
+          "desc": "اعرف أين أنت اليوم من المعدل المطلوب للقبول",
+          "cta": "احسب معدلك",
+          "url": "/tools/calculator"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطة تقودك إلى معدلك المستهدف",
+          "desc": "خطط التميز الشهرية: ما تراجعه كل شهر حتى بكالوريا 2027",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "تدرّب على مواضيع حقيقية",
+          "desc": "مواضيع البكالوريا مع التصحيح لتعرف مستواك الفعلي",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "اختبر نفسك بمحاكاة البكالوريا",
+          "desc": "اختبار بمؤقت في ظروف الامتحان الحقيقية",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        },
+        "cd": {
+          "icon": "fa-hourglass-half",
+          "title": "كم تبقى على بكالوريا 2027؟",
+          "desc": "تابع العد التنازلي ووزّع وقتك على المراجعة",
+          "cta": "افتح العداد",
+          "url": "/tools/countdown"
+        }
+      },
+      "pages": {
+        "3d-design": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "addict": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "adjoint-medical": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "aeronautique": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "aeroport": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "agro": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "agroalimentaire": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "agronomie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "allemand": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "anesthésie-réanimation": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "anglais": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "appareilleur-orthopédiste": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "arabe": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "arch-soc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "archeologie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "archi-civil": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "architecture-uni": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "arts": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "assistant-social": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "auto": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "biologie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "biomedical": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "business-computing": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "charia": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "cherchall": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "childhood": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "chinois": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "cinema-media": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "cinema": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "circular-economy": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "city-jobs": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "comm-ir": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "comm-tourism": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "commerce": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "commissariat-corps": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "commu": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "criminologie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "cs-eco": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "csr": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "dent-hyg": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "dental-prosthetist": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "dieteticien": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "digital-agro": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "digital-biz": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "digital-eng": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "digital-prod": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "dip-law": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "droit-info": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "droit": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "e-biz": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "e-commerce": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "eco-ir": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "eco-media": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "eco": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ehec": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "electro": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ena": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "eng-pol": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "enmas": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "enpei": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-anglais-primaire": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-arabic-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-arabic-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-art-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-art-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-civil-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-economy-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-electrical-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-english-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-english-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-francais-primaire": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-french-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-french-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-german-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-history-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-history-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-info-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-info-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-islamic-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-islamic-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-italian-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-math-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-math-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-mechanics-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-music-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-music-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-philosophy-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-physics-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-physics-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-process-eng-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-science-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-science-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-spanish-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-sport-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-sport-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens-sport-primaire": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ens-tamazight-lycee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ens-tamazight-moyen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ens-tamazight-primaire": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ens": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ensa": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ensas": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ensb": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ensc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "enscrbc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "enscs": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ensf": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ensh": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ensia": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ensjsi": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ensm": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ensmar": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "ensrpc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "enssea": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "enssmal": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "enssn": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "enst": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ensta-st": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ensta": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "enste": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "enstp": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ensttic": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "env-sci": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "epau": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "esa": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "esaa": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "esb": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "escf": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "esdat": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ese": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "esesm": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "esgee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "esgen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "esi-alger": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "esi-kolea": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "esi-sba": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "esm-justice": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "esm": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "esp": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "espagnol": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "essa": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "essaia": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "essbo": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "essg": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "essp": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "esss": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "estin": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "fintech": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "forensique": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "francais": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "gc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "gen-couns": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "gendarmerie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "genomic-data": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "geographie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "geologie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "gestion": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "gi": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "gm": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "gmec": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "gp": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "gt": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "gtu": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "health-comm": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "health-info": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "health-soc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "history-data": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "hnsre": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "hse": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "hydro": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "hydrocarbures": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "idri": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "iedf": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "igee": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "inataa": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ind-entr": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "info-auto": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "info-gest": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "informatique": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "isp": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "it-int": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "italien": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "kiné": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "labo": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "lang-fin": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "langues": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "law-fin": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "law-ir": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "law-pol": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "loisir": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "marine": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "marketing-comm": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "math-app": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "math-eco": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "math": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "med-ai": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "med-bio": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "med-eco": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "med-gen": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "med-info": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "med-informatics": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "med-psy": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "medcine-dentaire": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "medcine": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "media-pol": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "mgmt-eng": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "mi-seg": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "mi-social": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "military-health": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "military-media": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "molecular-engineering": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "music-perf": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "nhsm": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "optique": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "ordnance-corps": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "paramedical": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "penal": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "petrochimie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "pharma-prep": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "pharmacie-industrielle": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "pharmacie": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "philo": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "polytech": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "prec-med": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "proteins-seeds": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "psychomotricien": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "public-health-hygiene": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "public-innov": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "pédicure-podologue": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "quantum": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "radio": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "renouvelables": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "republican-guard": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "russe": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "sage-femme": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "scenario": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "sciences-hum": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "sciences-po": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "segc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "signal-corps": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "sm": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "smart-cities": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "soc-leisure": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "sociales": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "space-tech": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "sports-media": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "sports-psych": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "ss": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "st": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "staps": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "tamazight": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "tech-media": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "telecom": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "theater": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "trading": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "traduction": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        },
+        "turc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "calc",
+            "plans",
+            "topics"
+          ]
+        },
+        "ufc": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "plans",
+            "res",
+            "sim",
+            "calc"
+          ]
+        },
+        "urbanisme": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "calc",
+            "res",
+            "topics",
+            "plans"
+          ]
+        },
+        "vetrinaire": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "cd",
+            "sim"
+          ]
+        }
+      }
     }
   },
   "shuba": {
