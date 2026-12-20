@@ -505,9 +505,9 @@
     #form-success-msg .cnt-success-icon-wrap i { font-size: 1.4rem; color: #1a3a8f; }
     #form-success-msg h4 { font-size: clamp(1.15rem, 2.8vw, 1.4rem); font-weight: 900; margin: 0; color: #1e293b; line-height: 1.35; text-wrap: balance; }
     #form-success-msg p { font-size: 0.95rem; font-weight: 500; margin: 0; color: #5b6475; max-width: 42ch; line-height: 1.85; }
-    .cnt-success-again { margin-top: 0.9rem; background: linear-gradient(135deg, #ff6b35, #e8420e); border: 0; color: #fff; font-family: 'Tajawal', sans-serif; font-size: 0.95rem; font-weight: 800; padding: 0.78rem 1.7rem; border-radius: 999px; cursor: pointer; box-shadow: 0 8px 20px rgba(255,107,53,0.35); transition: transform 0.22s ease, box-shadow 0.22s ease; }
-    .cnt-success-again:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(255,107,53,0.45); }
-    .cnt-success-again:focus-visible { outline: 3px solid rgba(255,107,53,0.4); outline-offset: 3px; }
+    .cnt-success-again { margin-top: 0.9rem; background: linear-gradient(135deg, #1a3a8f 0%, #2660d8 60%, #4a82f5 100%); border: 0; color: #fff; font-family: 'Tajawal', sans-serif; font-size: 0.95rem; font-weight: 800; padding: 0.78rem 1.7rem; border-radius: 999px; cursor: pointer; box-shadow: 0 8px 20px rgba(38,96,216,0.3); transition: transform 0.22s ease, box-shadow 0.22s ease; }
+    .cnt-success-again:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(38,96,216,0.4); }
+    .cnt-success-again:focus-visible { outline: 3px solid rgba(44,92,197,0.35); outline-offset: 3px; }
     .cnt-success-again i { margin-inline-start: 0.4rem; font-size: 0.78rem; }
     @media (max-width: 480px) { #form-success-msg { padding: 1.9rem 1.1rem 1.7rem; border-radius: 20px; } }
     @media (prefers-reduced-motion: reduce) { #form-success-msg { animation: none !important; } .cnt-success-again { transition: none; } }
@@ -1035,11 +1035,23 @@
             modePill.style.width = btn.offsetWidth + 'px';
         }
 
-        // Init pill position without animation
-        if (modePill) {
+        // Keep the pill on the active button without animation whenever sizes change
+        // (fonts and icons load after this script runs, which changes the button widths)
+        function syncPill() {
+            if (!modePill) return;
+            const active = modeLinkBtn.classList.contains('active') ? modeLinkBtn : modeFileBtn;
             modePill.style.transition = 'none';
-            movePill(modeFileBtn);
-            requestAnimationFrame(function () { modePill.style.transition = ''; });
+            movePill(active);
+            void modePill.offsetWidth;
+            modePill.style.transition = '';
+        }
+        syncPill();
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncPill);
+        window.addEventListener('load', syncPill);
+        window.addEventListener('resize', syncPill);
+        if (window.ResizeObserver) {
+            const ro = new ResizeObserver(syncPill);
+            ro.observe(modeFileBtn); ro.observe(modeLinkBtn);
         }
 
         modeFileBtn.addEventListener('click', function () {
