@@ -53062,6 +53062,302 @@
           ]
         }
       }
+    },
+    "root-curriculum": {
+      "path": "/bac-2027-curriculum-changes",
+      "heading": "لا تنتظر، ابدأ مراجعتك الآن",
+      "cls": "rec-section--center",
+      "catalog": {
+        "res": {
+          "icon": "fa-book-reader",
+          "title": "اختر شعبتك وابدأ المراجعة",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك، مجاناً وبدون تسجيل",
+          "cta": "ابدأ المراجعة",
+          "url": "/resources"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر تقودك إلى بكالوريا 2027",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا مع التصحيح",
+          "desc": "تدرّب على مواضيع حقيقية من السنوات الماضية",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة البكالوريا",
+          "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        },
+        "exp": {
+          "icon": "fa-medal",
+          "title": "تجارب أوائل البكالوريا",
+          "desc": "كيف درس المتفوقون؟ طرقهم ونصائحهم بالتفصيل",
+          "cta": "اقرأ التجارب",
+          "url": "/experiences"
+        },
+        "wc": {
+          "icon": "fa-balance-scale",
+          "title": "حاسبة المعدل الموزون",
+          "desc": "احسب معدلك الموزون لتعرف حظوظك في كل تخصص",
+          "cta": "احسب المعدل الموزون",
+          "url": "/tools/weighted-calc"
+        },
+        "avg": {
+          "icon": "fa-chart-line",
+          "title": "معدلات القبول لسنة 2026",
+          "desc": "قارن معدلك بمعدلات القبول في التخصصات",
+          "cta": "اعرض المعدلات",
+          "url": "/university/averages-of-acceptance"
+        },
+        "specs": {
+          "icon": "fa-graduation-cap",
+          "title": "التخصصات الجامعية",
+          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
+          "cta": "تصفّح التخصصات",
+          "url": "/university/specialities"
+        }
+      },
+      "pages": {
+        "x": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "topics",
+            "sim"
+          ]
+        }
+      }
+    },
+    "root-graduation": {
+      "path": "/bac-2026-graduation",
+      "heading": "ابدأ رحلتك نحو التفوق",
+      "cls": "rec-section--center",
+      "catalog": {
+        "res": {
+          "icon": "fa-book-reader",
+          "title": "اختر شعبتك وابدأ المراجعة",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك، مجاناً وبدون تسجيل",
+          "cta": "ابدأ المراجعة",
+          "url": "/resources"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر تقودك إلى بكالوريا 2027",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا مع التصحيح",
+          "desc": "تدرّب على مواضيع حقيقية من السنوات الماضية",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة البكالوريا",
+          "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        },
+        "exp": {
+          "icon": "fa-medal",
+          "title": "تجارب أوائل البكالوريا",
+          "desc": "كيف درس المتفوقون؟ طرقهم ونصائحهم بالتفصيل",
+          "cta": "اقرأ التجارب",
+          "url": "/experiences"
+        },
+        "wc": {
+          "icon": "fa-balance-scale",
+          "title": "حاسبة المعدل الموزون",
+          "desc": "احسب معدلك الموزون لتعرف حظوظك في كل تخصص",
+          "cta": "احسب المعدل الموزون",
+          "url": "/tools/weighted-calc"
+        },
+        "avg": {
+          "icon": "fa-chart-line",
+          "title": "معدلات القبول لسنة 2026",
+          "desc": "قارن معدلك بمعدلات القبول في التخصصات",
+          "cta": "اعرض المعدلات",
+          "url": "/university/averages-of-acceptance"
+        },
+        "specs": {
+          "icon": "fa-graduation-cap",
+          "title": "التخصصات الجامعية",
+          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
+          "cta": "تصفّح التخصصات",
+          "url": "/university/specialities"
+        }
+      },
+      "pages": {
+        "x": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "exp",
+            "res",
+            "plans",
+            "topics"
+          ]
+        }
+      }
+    },
+    "root-experiences": {
+      "path": "/experiences",
+      "heading": "طبّق ما تعلّمته من المتفوقين",
+      "cls": "rec-section--center",
+      "catalog": {
+        "res": {
+          "icon": "fa-book-reader",
+          "title": "اختر شعبتك وابدأ المراجعة",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك، مجاناً وبدون تسجيل",
+          "cta": "ابدأ المراجعة",
+          "url": "/resources"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر تقودك إلى بكالوريا 2027",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا مع التصحيح",
+          "desc": "تدرّب على مواضيع حقيقية من السنوات الماضية",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة البكالوريا",
+          "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        },
+        "exp": {
+          "icon": "fa-medal",
+          "title": "تجارب أوائل البكالوريا",
+          "desc": "كيف درس المتفوقون؟ طرقهم ونصائحهم بالتفصيل",
+          "cta": "اقرأ التجارب",
+          "url": "/experiences"
+        },
+        "wc": {
+          "icon": "fa-balance-scale",
+          "title": "حاسبة المعدل الموزون",
+          "desc": "احسب معدلك الموزون لتعرف حظوظك في كل تخصص",
+          "cta": "احسب المعدل الموزون",
+          "url": "/tools/weighted-calc"
+        },
+        "avg": {
+          "icon": "fa-chart-line",
+          "title": "معدلات القبول لسنة 2026",
+          "desc": "قارن معدلك بمعدلات القبول في التخصصات",
+          "cta": "اعرض المعدلات",
+          "url": "/university/averages-of-acceptance"
+        },
+        "specs": {
+          "icon": "fa-graduation-cap",
+          "title": "التخصصات الجامعية",
+          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
+          "cta": "تصفّح التخصصات",
+          "url": "/university/specialities"
+        }
+      },
+      "pages": {
+        "x": {
+          "badge": "ابدأ من هنا",
+          "recommend": [
+            "res",
+            "plans",
+            "topics",
+            "sim"
+          ]
+        }
+      }
+    },
+    "root-orientation": {
+      "path": "/orientation",
+      "heading": "بعد اختيار تخصصك، ابدأ الاستعداد",
+      "cls": "rec-section--center",
+      "catalog": {
+        "res": {
+          "icon": "fa-book-reader",
+          "title": "اختر شعبتك وابدأ المراجعة",
+          "desc": "ملخصات وتمارين محلولة لكل مواد شعبتك، مجاناً وبدون تسجيل",
+          "cta": "ابدأ المراجعة",
+          "url": "/resources"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر تقودك إلى بكالوريا 2027",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا مع التصحيح",
+          "desc": "تدرّب على مواضيع حقيقية من السنوات الماضية",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة البكالوريا",
+          "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        },
+        "exp": {
+          "icon": "fa-medal",
+          "title": "تجارب أوائل البكالوريا",
+          "desc": "كيف درس المتفوقون؟ طرقهم ونصائحهم بالتفصيل",
+          "cta": "اقرأ التجارب",
+          "url": "/experiences"
+        },
+        "wc": {
+          "icon": "fa-balance-scale",
+          "title": "حاسبة المعدل الموزون",
+          "desc": "احسب معدلك الموزون لتعرف حظوظك في كل تخصص",
+          "cta": "احسب المعدل الموزون",
+          "url": "/tools/weighted-calc"
+        },
+        "avg": {
+          "icon": "fa-chart-line",
+          "title": "معدلات القبول لسنة 2026",
+          "desc": "قارن معدلك بمعدلات القبول في التخصصات",
+          "cta": "اعرض المعدلات",
+          "url": "/university/averages-of-acceptance"
+        },
+        "specs": {
+          "icon": "fa-graduation-cap",
+          "title": "التخصصات الجامعية",
+          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
+          "cta": "تصفّح التخصصات",
+          "url": "/university/specialities"
+        }
+      },
+      "pages": {
+        "x": {
+          "badge": "التالي",
+          "recommend": [
+            "specs",
+            "avg",
+            "wc",
+            "res"
+          ]
+        }
+      }
     }
   },
   "shuba": {
