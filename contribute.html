@@ -935,6 +935,45 @@
         const CHUNK_SIZE = 5 * 1024 * 1024; // 5 MB chunks (Google Drive API requires a multiple of 256 KB)
         const MAX_RETRIES = 5;
 
+        // One place for every call to /api/upload. The server answers errors with a real HTTP
+        // status and a {success:false, code} body; this turns any failure into an Error with .code
+        // (so a Google or Cloudflare HTML error page can never be read as a success).
+        async function api(payload) {
+            let res, data = null;
+            try {
+                res = await fetch(GAS_WEB_APP_URL, { method: 'POST', body: JSON.stringify(payload) });
+            } catch (e) {
+                const err = new Error('network'); err.code = 'network'; throw err;
+            }
+            try { data = await res.json(); } catch (e) { /* not JSON */ }
+            if (!res.ok || !data || data.success === false) {
+                const err = new Error((data && data.error) || ('http_' + res.status));
+                err.code = (data && data.code) || ('http_' + res.status);
+                throw err;
+            }
+            return data;
+        }
+
+        // Message shown to the visitor for each failure kind.
+        function friendlyError(err, isLink) {
+            const c = err && err.code;
+            if (c === 'network') return 'لا يوجد اتصال بالإنترنت أو انقطع الاتصال. تحقق من الشبكة وحاول مجدداً.';
+            if (c === 'bad_email') return 'البريد الإلكتروني غير صالح. يرجى التحقق منه.';
+            if (c === 'bad_link') return 'الرابط غير صالح. يجب أن يبدأ بـ https:// .';
+            if (c === 'bad_fields') return 'يرجى التحقق من الاسم والمادة.';
+            if (c === 'bad_size') return 'حجم الملف غير مقبول (الحد الأقصى 1 جيجابايت).';
+            if (c === 'upload_retry_exhausted') return 'انقطع رفع الملف عدة مرات. جرّب شبكة أخرى أو أرسل رابط الملف بدل الرفع.';
+            if (c === 'not_configured' || c === 'backend_bad_response' || c === 'backend_unreachable' || (c && c.indexOf('http_5') === 0)) {
+                return 'خدمة استقبال المساهمات متوقفة مؤقتاً من جهتنا، وليس بسببك. يرجى المحاولة لاحقاً أو مراسلتنا عبر صفحة اتصل بنا.';
+            }
+            return isLink ? 'تعذّر إرسال المساهمة. تحقق من البيانات والرابط وحاول مجدداً.'
+                          : 'تعذّر رفع الملف. تحقق من اتصالك وحاول مجدداً، أو أرسل رابط الملف بدل رفعه.';
+        }
+
+        // Warn before closing the tab while a file is still going up.
+        let uploadingNow = false;
+        window.addEventListener('beforeunload', (e) => { if (uploadingNow) { e.preventDefault(); e.returnValue = ''; } });
+
         const form = document.getElementById('resource-upload-form');
         const fileInput = document.getElementById('cnt-file-input');
         const uploadZone = document.getElementById('cnt-upload-zone');
@@ -1161,18 +1200,14 @@
                 progressPercent.textContent = '';
 
                 try {
-                    const res = await fetch(GAS_WEB_APP_URL, {
-                        method: 'POST',
-                        body: JSON.stringify({ action: 'submitWithLink', ...commonMeta, fileLink: link })
-                    });
-                    const result = await res.json();
-                    if (!result.success) throw new Error(result.error || 'فشل الإرسال.');
+                    await api({ action: 'submitWithLink', ...commonMeta, fileLink: link });
 
                     progressBar.style.width = '100%';
                     resetFormUI();
                     showSuccess();
                 } catch (err) {
-                    showError('تعذّر إرسال المساهمة. يرجى التحقق من الرابط والمحاولة مجدداً.');
+                    console.error(err);
+                    showError(friendlyError(err, true));
                     setBtnLoading(false);
                     progressContainer.style.display = 'none';
                 }
@@ -1202,36 +1237,30 @@
                     mimeType: selectedFile.type || 'application/octet-stream'
                 };
 
-                const response = await fetch(GAS_WEB_APP_URL, {
-                    method: 'POST',
-                    body: JSON.stringify(metadata)
-                });
-
-                const result = await response.json();
-                if (!result.success) throw new Error(result.error || 'فشلت عملية تهيئة الرفع.');
+                const result = await api(metadata);
+                if (!result.sessionUrl) { const e = new Error('no_session'); e.code = 'backend_bad_response'; throw e; }
 
                 const sessionUrl = result.sessionUrl;
                 const rowIndex = result.rowIndex;
 
+                uploadingNow = true;
+                window.lastUploadedFileId = null;
                 await uploadFileInChunks(selectedFile, sessionUrl);
+                uploadingNow = false;
 
                 progressStatus.textContent = 'جاري إنهاء التسجيل وحفظ البيانات...';
                 const finalFileId = window.lastUploadedFileId;
 
-                const completionResponse = await fetch(GAS_WEB_APP_URL, {
-                    method: 'POST',
-                    body: JSON.stringify({ action: 'completeUpload', rowIndex: rowIndex, fileId: finalFileId })
-                });
-
-                const completionResult = await completionResponse.json();
-                if (!completionResult.success) throw new Error(completionResult.error || 'فشل تسجيل اكتمال الملف.');
+                if (!finalFileId) { const e = new Error('no_file_id'); e.code = 'upload_incomplete'; throw e; }
+                await api({ action: 'completeUpload', rowIndex: rowIndex, fileId: finalFileId });
 
                 resetFormUI();
                 showSuccess();
 
             } catch (err) {
                 console.error(err);
-                showError('تعذّر رفع الملف. يرجى التحقق من اتصالك بالإنترنت والمحاولة مجدداً.');
+                uploadingNow = false;
+                showError(friendlyError(err, false));
                 setBtnLoading(false);
                 progressContainer.style.display = 'none';
             }
@@ -1263,24 +1292,32 @@
                     });
 
                     if (response.status === 308) {
-                        // Chunk uploaded successfully
-                        startByte = endByte;
+                        // Chunk saved. Drive says in "Range" how much it really holds, so trust that
+                        // (it can be less than what was sent); no Range header means nothing saved yet.
+                        const range = response.headers.get('Range');
+                        const saved = range ? parseInt(range.split('-').pop(), 10) + 1 : 0;
+                        startByte = Number.isFinite(saved) ? saved : endByte;
                         retryAttempt = 0; // reset retry counter
                     } else if (response.status === 200 || response.status === 201) {
                         // All chunks completed!
                         const driveMetadata = await response.json();
+                        if (!driveMetadata || !driveMetadata.id) throw new Error('upload_server_error');
                         window.lastUploadedFileId = driveMetadata.id;
                         progressBar.style.width = '100%';
                         progressPercent.textContent = '100%';
                         progressStatus.textContent = 'تم رفع الملف بالكامل بنجاح!';
                         break;
+                    } else if (response.status >= 400 && response.status < 500 && response.status !== 408 && response.status !== 429) {
+                        // The session is invalid or expired: retrying the same request cannot help.
+                        const fatal = new Error('upload_rejected'); fatal.code = 'upload_rejected'; fatal.fatal = true; throw fatal;
                     } else {
                         throw new Error('upload_server_error');
                     }
                 } catch (err) {
+                    if (err && err.fatal) throw err;
                     retryAttempt++;
                     if (retryAttempt > MAX_RETRIES) {
-                        throw new Error('upload_retry_exhausted');
+                        const e = new Error('upload_retry_exhausted'); e.code = 'upload_retry_exhausted'; throw e;
                     }
 
                     // Exponential Backoff: wait 2s, 4s, 8s, 16s, 32s
