@@ -52178,6 +52178,158 @@
           ]
         }
       }
+    },
+    "guides-university": {
+      "path": "/university/{slug}",
+      "heading": "تابع تخطيطك للمستقبل الجامعي",
+      "catalog": {
+        "ministry": {
+          "icon": "fa-book-open",
+          "title": "الدليل الوزاري للتخصصات",
+          "desc": "كل التخصصات الجامعية المتاحة وشروط الالتحاق بها",
+          "cta": "افتح الدليل",
+          "url": "/university/ministry-guide"
+        },
+        "military": {
+          "icon": "fa-shield-alt",
+          "title": "دليل التجنيد العسكري",
+          "desc": "شروط التسجيل في المدارس العسكرية ومراحله",
+          "cta": "افتح الدليل",
+          "url": "/university/military-guide"
+        },
+        "specs": {
+          "icon": "fa-graduation-cap",
+          "title": "التخصصات الجامعية",
+          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
+          "cta": "تصفّح التخصصات",
+          "url": "/university/specialities"
+        },
+        "avg": {
+          "icon": "fa-chart-line",
+          "title": "معدلات القبول لسنة 2026",
+          "desc": "قارن معدلك بمعدلات القبول في التخصصات",
+          "cta": "اعرض المعدلات",
+          "url": "/university/averages-of-acceptance"
+        },
+        "calc": {
+          "icon": "fa-calculator",
+          "title": "حاسبة معدل البكالوريا",
+          "desc": "احسب معدلك المتوقع حسب شعبتك ومعاملاتها",
+          "cta": "احسب معدلك",
+          "url": "/tools/calculator"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تدرّب على مواضيع حقيقية حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        }
+      },
+      "pages": {
+        "military-guide": {
+          "badge": "التالي",
+          "recommend": [
+            "ministry",
+            "specs",
+            "avg",
+            "calc"
+          ]
+        },
+        "ministry-guide": {
+          "badge": "التالي",
+          "recommend": [
+            "specs",
+            "avg",
+            "military",
+            "calc"
+          ]
+        }
+      }
+    },
+    "guides-exam-sheet": {
+      "path": "/tools/exam-sheet/{slug}",
+      "heading": "جهّز نفسك ليوم الامتحان",
+      "catalog": {
+        "green": {
+          "icon": "fa-file-alt",
+          "title": "ورقة الإجابة - النسخة الخضراء",
+          "desc": "نموذج ورقة الإجابة الخضراء وكيفية ملئها",
+          "cta": "افتح الورقة",
+          "url": "/tools/exam-sheet/exam-sheet-green-version"
+        },
+        "org": {
+          "icon": "fa-clipboard-list",
+          "title": "كيفية تنظيم ورقة الإجابة",
+          "desc": "نظّم إجابتك داخل الورقة لتفادي ضياع النقاط",
+          "cta": "افتح الشرح",
+          "url": "/tools/exam-sheet/exam-sheet-organization"
+        },
+        "tri": {
+          "icon": "fa-file-signature",
+          "title": "ورقة الإجابة في الامتحانات الفصلية",
+          "desc": "نموذج ورقة الإجابة الخاصة بالامتحانات الفصلية",
+          "cta": "افتح الورقة",
+          "url": "/tools/exam-sheet/trimestrial-exam-sheet"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تدرّب على مواضيع حقيقية حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "calc": {
+          "icon": "fa-calculator",
+          "title": "حاسبة معدل البكالوريا",
+          "desc": "احسب معدلك المتوقع حسب شعبتك ومعاملاتها",
+          "cta": "احسب معدلك",
+          "url": "/tools/calculator"
+        }
+      },
+      "pages": {
+        "exam-sheet-green-version": {
+          "badge": "التالي",
+          "recommend": [
+            "org",
+            "tri",
+            "topics",
+            "plans"
+          ]
+        },
+        "exam-sheet-organization": {
+          "badge": "التالي",
+          "recommend": [
+            "green",
+            "tri",
+            "topics",
+            "calc"
+          ]
+        },
+        "trimestrial-exam-sheet": {
+          "badge": "التالي",
+          "recommend": [
+            "org",
+            "green",
+            "plans",
+            "topics"
+          ]
+        }
+      }
     }
   },
   "shuba": {
