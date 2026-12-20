@@ -11804,14 +11804,18 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
     .mega-col--grid .mega-title { grid-column: 1 / -1; }
     .dropdown-content a.dropdown-all { margin: 0.3rem 0 0; padding: 0.75rem 0.6rem; border-top: 1px solid rgba(44, 92, 197, 0.1); border-radius: 0 0 8px 8px; }
     .nav-utility {
-        display: flex; gap: 0.6rem; width: 100%; margin-top: 0.6rem; padding-top: 0.9rem;
+        display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; width: 100%; margin-top: 0.6rem; padding-top: 0.9rem;
         border-top: 1px solid rgba(255, 255, 255, 0.16); position: relative; z-index: 1;
     }
     .nav-utility a {
         flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px;
         padding: 0.6rem; border-radius: 12px; background: rgba(255, 255, 255, 0.1); font-size: 0.92rem; font-weight: 700;
     }
+    .nav-utility a i { width: 18px; flex: 0 0 18px; text-align: center; line-height: 1; }
+    .nav-utility a span { line-height: 1; }
     .nav-utility a:hover, .nav-utility a:active { background: rgba(255, 255, 255, 0.18); }
+    .nav-utility a.nav-utility-quiet { background: transparent; border: 1px solid rgba(255, 255, 255, 0.18); font-weight: 600; }
+    .nav-utility a.nav-utility-quiet:hover, .nav-utility a.nav-utility-quiet:active { background: rgba(255, 255, 255, 0.1); }
     .nav-utility ~ .mobile-menu-footer { border-top: 0; }
 }
 
