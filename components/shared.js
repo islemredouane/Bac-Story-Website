@@ -2099,6 +2099,8 @@ if (document.readyState === 'loading') {
             if (/^\/tools/.test(h)) return 'tool';
             if (/^\/university/.test(h)) return 'university';
             if (/^\/experiences/.test(h)) return 'experiences';
+            if (/^\/news/.test(h)) return 'news';
+            if (/^\/oqba/.test(h)) return 'oqba';
             return 'other';
         };
         var recBlock = document.querySelector('.rec-section');
@@ -2120,6 +2122,42 @@ if (document.readyState === 'loading') {
                 var to = (a.getAttribute('href') || '').split('?')[0].split('#')[0].slice(0, 150);
                 push({
                     event: 'rec_card_click',
+                    rec_position: cards.indexOf(a) + 1,
+                    rec_target: to,
+                    rec_target_type: recTarget(to),
+                    rec_page_type: recPage,
+                    page_path: location.pathname,
+                    bac_stream: stream || '(none)'
+                });
+            } catch (err) {}
+        }, true);
+
+        // cta_section_view and cta_card_click: the rotating CTA banner at the bottom of the page (#global-cta, injectGlobalCTA).
+        //   Same parameters as the recommendation cards, so the two blocks can be compared page by page.
+        //   cta_section_view  once per page, when at least half of the banner is on screen
+        //   cta_card_click    a click on a banner card (rec_position = its place in the banner, 1-4)
+        var ctaTries = 0;
+        (function ctaWatch() {
+            var ctaBlock = document.getElementById('global-cta');
+            if (!ctaBlock) { if (++ctaTries < 20) setTimeout(ctaWatch, 500); return; }
+            if (!('IntersectionObserver' in window)) return;
+            var ctaSeen = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) {
+                    if (!en.isIntersecting) return;
+                    ctaSeen.disconnect();
+                    push({ event: 'cta_section_view', rec_page_type: recPage, page_path: location.pathname, bac_stream: stream || '(none)' });
+                });
+            }, { threshold: 0.5 });
+            ctaSeen.observe(ctaBlock);
+        })();
+        document.addEventListener('click', function (e) {
+            try {
+                var a = e.target && e.target.closest ? e.target.closest('a.gcta-card') : null;
+                if (!a) return;
+                var cards = Array.prototype.slice.call(a.parentNode.querySelectorAll('a.gcta-card'));
+                var to = (a.getAttribute('href') || '').split('?')[0].split('#')[0].slice(0, 150);
+                push({
+                    event: 'cta_card_click',
                     rec_position: cards.indexOf(a) + 1,
                     rec_target: to,
                     rec_target_type: recTarget(to),
