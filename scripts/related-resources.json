@@ -52330,6 +52330,438 @@
           ]
         }
       }
+    },
+    "tools-hub": {
+      "path": "/tools/{slug}",
+      "heading": "أدوات ومصادر تهمّك بعد الحساب",
+      "catalog": {
+        "trim": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول",
+          "desc": "احسب معدلك في الفصل الأول حسب شعبتك ومعاملاتها",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator"
+        },
+        "bac": {
+          "icon": "fa-calculator",
+          "title": "حاسبة معدل البكالوريا",
+          "desc": "احسب معدلك المتوقع بالمعاملات الرسمية لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/calculator"
+        },
+        "wc": {
+          "icon": "fa-balance-scale",
+          "title": "حاسبة المعدل الموزون",
+          "desc": "احسب معدلك الموزون للتوجيه الجامعي",
+          "cta": "احسب المعدل الموزون",
+          "url": "/tools/weighted-calc"
+        },
+        "avg": {
+          "icon": "fa-chart-line",
+          "title": "معدلات القبول لسنة 2026",
+          "desc": "قارن معدلك بمعدلات القبول في التخصصات",
+          "cta": "اعرض المعدلات",
+          "url": "/university/averages-of-acceptance"
+        },
+        "specs": {
+          "icon": "fa-graduation-cap",
+          "title": "التخصصات الجامعية",
+          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
+          "cta": "تصفّح التخصصات",
+          "url": "/university/specialities"
+        },
+        "guide": {
+          "icon": "fa-book-open",
+          "title": "الدليل الوزاري للتخصصات",
+          "desc": "كل التخصصات الجامعية وشروط الالتحاق بها",
+          "cta": "افتح الدليل",
+          "url": "/university/ministry-guide"
+        },
+        "cd": {
+          "icon": "fa-hourglass-half",
+          "title": "العد التنازلي لبكالوريا 2027",
+          "desc": "كم تبقى من الوقت؟ تابع العداد ونظّم مراجعتك",
+          "cta": "افتح العداد",
+          "url": "/tools/countdown"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تدرّب على مواضيع حقيقية حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sheet": {
+          "icon": "fa-file-alt",
+          "title": "ورقة الإجابة في البكالوريا",
+          "desc": "تعلّم كيف تنظّم ورقة الإجابة يوم الامتحان",
+          "cta": "افتح الورقة",
+          "url": "/tools/exam-sheet"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة البكالوريا",
+          "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        }
+      },
+      "pages": {
+        "calculator": {
+          "badge": "التالي",
+          "recommend": [
+            "trim",
+            "wc",
+            "avg",
+            "cd"
+          ]
+        },
+        "weighted-calc": {
+          "badge": "التالي",
+          "recommend": [
+            "bac",
+            "trim",
+            "avg",
+            "specs"
+          ]
+        },
+        "free-candidate-fees": {
+          "badge": "التالي",
+          "recommend": [
+            "bac",
+            "cd",
+            "plans",
+            "topics"
+          ]
+        }
+      }
+    },
+    "tools-calc-streams": {
+      "path": "/tools/calculator/{slug}",
+      "heading": "أدوات ومصادر تهمّك بعد الحساب",
+      "catalog": {
+        "trim": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول",
+          "desc": "احسب معدلك في الفصل الأول حسب شعبتك ومعاملاتها",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator"
+        },
+        "bac": {
+          "icon": "fa-calculator",
+          "title": "حاسبة معدل البكالوريا",
+          "desc": "احسب معدلك المتوقع بالمعاملات الرسمية لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/calculator"
+        },
+        "wc": {
+          "icon": "fa-balance-scale",
+          "title": "حاسبة المعدل الموزون",
+          "desc": "احسب معدلك الموزون للتوجيه الجامعي",
+          "cta": "احسب المعدل الموزون",
+          "url": "/tools/weighted-calc"
+        },
+        "avg": {
+          "icon": "fa-chart-line",
+          "title": "معدلات القبول لسنة 2026",
+          "desc": "قارن معدلك بمعدلات القبول في التخصصات",
+          "cta": "اعرض المعدلات",
+          "url": "/university/averages-of-acceptance"
+        },
+        "specs": {
+          "icon": "fa-graduation-cap",
+          "title": "التخصصات الجامعية",
+          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
+          "cta": "تصفّح التخصصات",
+          "url": "/university/specialities"
+        },
+        "guide": {
+          "icon": "fa-book-open",
+          "title": "الدليل الوزاري للتخصصات",
+          "desc": "كل التخصصات الجامعية وشروط الالتحاق بها",
+          "cta": "افتح الدليل",
+          "url": "/university/ministry-guide"
+        },
+        "cd": {
+          "icon": "fa-hourglass-half",
+          "title": "العد التنازلي لبكالوريا 2027",
+          "desc": "كم تبقى من الوقت؟ تابع العداد ونظّم مراجعتك",
+          "cta": "افتح العداد",
+          "url": "/tools/countdown"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تدرّب على مواضيع حقيقية حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sheet": {
+          "icon": "fa-file-alt",
+          "title": "ورقة الإجابة في البكالوريا",
+          "desc": "تعلّم كيف تنظّم ورقة الإجابة يوم الامتحان",
+          "cta": "افتح الورقة",
+          "url": "/tools/exam-sheet"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة البكالوريا",
+          "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        },
+        "t-math": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول - رياضيات",
+          "desc": "احسب معدلك في الفصل الأول لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator/math"
+        },
+        "t-science": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول - علوم تجريبية",
+          "desc": "احسب معدلك في الفصل الأول لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator/science"
+        },
+        "t-tech": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول - تقني رياضي",
+          "desc": "احسب معدلك في الفصل الأول لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator/tech"
+        },
+        "t-languages": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول - لغات أجنبية",
+          "desc": "احسب معدلك في الفصل الأول لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator/languages"
+        },
+        "t-literature": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول - آداب وفلسفة",
+          "desc": "احسب معدلك في الفصل الأول لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator/literature"
+        },
+        "t-management": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول - تسيير واقتصاد",
+          "desc": "احسب معدلك في الفصل الأول لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator/management"
+        }
+      },
+      "pages": {
+        "math": {
+          "badge": "التالي",
+          "recommend": [
+            "t-math",
+            "wc",
+            "avg",
+            "cd"
+          ]
+        },
+        "science": {
+          "badge": "التالي",
+          "recommend": [
+            "t-science",
+            "wc",
+            "specs",
+            "plans"
+          ]
+        },
+        "tech": {
+          "badge": "التالي",
+          "recommend": [
+            "t-tech",
+            "wc",
+            "guide",
+            "topics"
+          ]
+        },
+        "languages": {
+          "badge": "التالي",
+          "recommend": [
+            "t-languages",
+            "wc",
+            "avg",
+            "sheet"
+          ]
+        },
+        "literature": {
+          "badge": "التالي",
+          "recommend": [
+            "t-literature",
+            "wc",
+            "specs",
+            "cd"
+          ]
+        },
+        "management": {
+          "badge": "التالي",
+          "recommend": [
+            "t-management",
+            "wc",
+            "guide",
+            "plans"
+          ]
+        }
+      }
+    },
+    "tools-weighted": {
+      "path": "/tools/weighted-calc/{slug}",
+      "heading": "أدوات ومصادر تهمّك بعد الحساب",
+      "catalog": {
+        "trim": {
+          "icon": "fa-clipboard-list",
+          "title": "حاسبة معدل الفصل الأول",
+          "desc": "احسب معدلك في الفصل الأول حسب شعبتك ومعاملاتها",
+          "cta": "احسب معدلك",
+          "url": "/tools/trimester-calculator"
+        },
+        "bac": {
+          "icon": "fa-calculator",
+          "title": "حاسبة معدل البكالوريا",
+          "desc": "احسب معدلك المتوقع بالمعاملات الرسمية لشعبتك",
+          "cta": "احسب معدلك",
+          "url": "/tools/calculator"
+        },
+        "wc": {
+          "icon": "fa-balance-scale",
+          "title": "حاسبة المعدل الموزون",
+          "desc": "احسب معدلك الموزون للتوجيه الجامعي",
+          "cta": "احسب المعدل الموزون",
+          "url": "/tools/weighted-calc"
+        },
+        "avg": {
+          "icon": "fa-chart-line",
+          "title": "معدلات القبول لسنة 2026",
+          "desc": "قارن معدلك بمعدلات القبول في التخصصات",
+          "cta": "اعرض المعدلات",
+          "url": "/university/averages-of-acceptance"
+        },
+        "specs": {
+          "icon": "fa-graduation-cap",
+          "title": "التخصصات الجامعية",
+          "desc": "تصفّح التخصصات حسب الشعبة واعرف ما يناسبك",
+          "cta": "تصفّح التخصصات",
+          "url": "/university/specialities"
+        },
+        "guide": {
+          "icon": "fa-book-open",
+          "title": "الدليل الوزاري للتخصصات",
+          "desc": "كل التخصصات الجامعية وشروط الالتحاق بها",
+          "cta": "افتح الدليل",
+          "url": "/university/ministry-guide"
+        },
+        "cd": {
+          "icon": "fa-hourglass-half",
+          "title": "العد التنازلي لبكالوريا 2027",
+          "desc": "كم تبقى من الوقت؟ تابع العداد ونظّم مراجعتك",
+          "cta": "افتح العداد",
+          "url": "/tools/countdown"
+        },
+        "plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة منظمة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "topics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تدرّب على مواضيع حقيقية حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
+        },
+        "sheet": {
+          "icon": "fa-file-alt",
+          "title": "ورقة الإجابة في البكالوريا",
+          "desc": "تعلّم كيف تنظّم ورقة الإجابة يوم الامتحان",
+          "cta": "افتح الورقة",
+          "url": "/tools/exam-sheet"
+        },
+        "sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة البكالوريا",
+          "desc": "اختبر نفسك في ظروف الامتحان بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation"
+        }
+      },
+      "pages": {
+        "bio": {
+          "badge": "التالي",
+          "recommend": [
+            "bac",
+            "trim",
+            "avg",
+            "cd"
+          ]
+        },
+        "lang": {
+          "badge": "التالي",
+          "recommend": [
+            "bac",
+            "trim",
+            "specs",
+            "plans"
+          ]
+        },
+        "math-physics": {
+          "badge": "التالي",
+          "recommend": [
+            "bac",
+            "trim",
+            "guide",
+            "topics"
+          ]
+        },
+        "math-tech": {
+          "badge": "التالي",
+          "recommend": [
+            "bac",
+            "trim",
+            "avg",
+            "sheet"
+          ]
+        },
+        "math": {
+          "badge": "التالي",
+          "recommend": [
+            "bac",
+            "trim",
+            "specs",
+            "sim"
+          ]
+        },
+        "translation": {
+          "badge": "التالي",
+          "recommend": [
+            "bac",
+            "trim",
+            "guide",
+            "cd"
+          ]
+        }
+      }
     }
   },
   "shuba": {
