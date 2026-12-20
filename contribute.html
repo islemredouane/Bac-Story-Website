@@ -310,45 +310,36 @@
     }
     .cnt-form-heading i { color: #2c5cc5; }
 
-    .cnt-custom-form { display: flex; flex-direction: column; gap: 1.3rem; text-align: right; padding: 0; }
-    .cnt-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
-    @media (max-width: 600px) { .cnt-form-row { grid-template-columns: 1fr; gap: 0.9rem; } .cnt-custom-form { gap: 0.9rem; } }
-    .cnt-form-group { display: flex; flex-direction: column; gap: 0.45rem; }
+    /* Rhythm on a 4px grid: 8 label to field, 24 between fields, 20 between columns */
+    .cnt-custom-form { display: flex; flex-direction: column; gap: 1.5rem; text-align: right; padding: 0; }
+    #cnt-form-fields { display: flex; flex-direction: column; gap: 1.5rem; }
+    .cnt-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; }
+    @media (max-width: 600px) { .cnt-form-row { grid-template-columns: 1fr; } }
+    .cnt-form-group { display: flex; flex-direction: column; gap: 0.5rem; }
 
     /* Labels — matches feedback.html style */
-    .cnt-field-label { font-size: 0.88rem; font-weight: 700; color: #2c5cc5; display: flex; align-items: center; gap: 8px; margin-bottom: 0.55rem; }
+    .cnt-field-label { font-size: 0.88rem; font-weight: 700; color: #2c5cc5; display: flex; align-items: center; gap: 8px; margin: 0; }
     .cnt-field-label .required { color: #ef4444; margin-right: 2px; font-weight: 700; }
     .cnt-field-icon {
-        width: 26px; height: 26px; min-width: 26px; border-radius: 8px;
-        background: linear-gradient(135deg, #1a3a8f 0%, #3d6ee0 100%);
+        width: 28px; height: 28px; min-width: 28px; border-radius: 8px;
+        background: #2c5cc5;
         color: #fff; display: flex; align-items: center; justify-content: center;
-        font-size: 0.72rem; box-shadow: 0 3px 8px rgba(26,58,143,0.25);
+        font-size: 0.75rem;
     }
 
-    /* Input glow wrapper — matches feedback.html focus effect */
-    .cnt-input-glow {
-        position: relative; border-radius: 14px; padding: 2px;
-        transition: box-shadow 0.3s ease;
-    }
-    .cnt-input-glow::before {
-        content: ''; position: absolute; inset: -2px; border-radius: 16px;
-        background: #2c5cc5; opacity: 0;
-        transition: opacity 0.3s ease; z-index: 0; pointer-events: none;
-    }
-    .cnt-input-glow:focus-within::before { opacity: 0.55; }
-    .cnt-input-glow:focus-within { box-shadow: 0 8px 22px rgba(44,92,195,0.16); }
+    /* Field wrapper: no extra padding or glow, focus is a brand-blue border and a soft ring on the field itself */
+    .cnt-input-glow { position: relative; border-radius: 10px; }
 
     /* Text inputs */
     .cnt-text-input {
         display: block; width: 100%; box-sizing: border-box; margin: 0;
-        padding: 0.8rem 1rem; position: relative; z-index: 1;
+        padding: 0.75rem 1rem; position: relative; z-index: 1;
         border: 1.5px solid #e2e8f0; border-radius: 10px;
         font-family: 'Tajawal', sans-serif; font-size: 0.95rem;
         background: #f8fafc; color: #111827; outline: none;
-        transition: background 0.25s ease, border-color 0.2s ease, transform 0.2s ease;
+        transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .cnt-input-glow:focus-within .cnt-text-input { background: #fff; border-color: transparent; }
-    .cnt-text-input:focus { transform: scale(1.006); box-shadow: none; }
+    .cnt-text-input:focus { background: #fff; border-color: #2c5cc5; box-shadow: 0 0 0 3px rgba(44,92,197,0.14); }
     .cnt-text-input::placeholder { color: #94a3b8; }
 
     /* Custom select */
@@ -356,16 +347,15 @@
     .cnt-select-trigger {
         display: flex; align-items: center; justify-content: space-between;
         width: 100%; box-sizing: border-box; margin: 0;
-        padding: 0.8rem 1rem; position: relative; z-index: 1;
+        padding: 0.75rem 1rem; position: relative; z-index: 1;
         border: 1.5px solid #e2e8f0; border-radius: 10px;
         font-family: 'Tajawal', sans-serif; font-size: 0.95rem;
         background: #f8fafc; color: #94a3b8; cursor: pointer; outline: none; text-align: right;
-        transition: background 0.25s ease, border-color 0.2s ease;
+        transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .cnt-select-trigger.has-value { color: #111827; }
-    .cnt-input-glow:focus-within .cnt-select-trigger,
-    .cnt-input-glow .cnt-select-wrap.open .cnt-select-trigger { background: #fff; border-color: transparent; box-shadow: none; }
-    .cnt-select-wrap.open .cnt-select-trigger { background: #fff; border-color: transparent; }
+    .cnt-select-trigger:focus-visible,
+    .cnt-select-wrap.open .cnt-select-trigger { background: #fff; border-color: #2c5cc5; box-shadow: 0 0 0 3px rgba(44,92,197,0.14); }
     .cnt-select-chevron { font-size: 0.68rem; color: #9ca3af; transition: transform 0.22s ease; flex-shrink: 0; margin-right: 0.5rem; }
     .cnt-select-wrap.open .cnt-select-chevron { transform: rotate(180deg); }
     .cnt-select-panel {
@@ -424,7 +414,7 @@
     /* Upload zone */
     .cnt-upload-zone {
         border: 2px dashed rgba(44,92,197,0.28); background: rgba(44,92,197,0.02);
-        border-radius: 14px; padding: 2.2rem 1.5rem; text-align: center; cursor: pointer;
+        border-radius: 14px; padding: 2rem 1.5rem; text-align: center; cursor: pointer;
         display: flex; flex-direction: column; align-items: center; gap: 0.75rem;
         transition: border-color 0.2s ease, background 0.2s ease;
     }
@@ -442,9 +432,9 @@
     .selected-file-info .remove-file-btn:hover { transform: scale(1.15); }
 
     /* Progress */
-    .upload-progress-container { background: linear-gradient(135deg, #eef2ff 0%, #e8f0fe 100%); border: 1.5px solid #c7d6f7; border-radius: 14px; padding: 1.1rem 1.25rem; display: flex; flex-direction: column; gap: 0.65rem; }
+    .upload-progress-container { background: #f1f5fd; border: 1.5px solid #c7d6f7; border-radius: 14px; padding: 1rem 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; }
     .progress-bar-wrapper { background: rgba(44,92,197,0.15); border-radius: 99px; height: 7px; width: 100%; overflow: hidden; }
-    .progress-bar-fill { background: linear-gradient(90deg, #1a3a8f, #2c5cc5, #4f7de8); height: 100%; width: 0%; border-radius: 99px; transition: width 0.3s ease; }
+    .progress-bar-fill { background: #2c5cc5; height: 100%; width: 0%; border-radius: 99px; transition: width 0.3s ease; }
     .progress-status-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; color: #1a3a8f; font-weight: 700; }
     .progress-status-row #upload-percentage { background: rgba(44,92,197,0.12); padding: 2px 8px; border-radius: 99px; font-size: 0.78rem; }
 
@@ -478,9 +468,6 @@
     /* ── Section titles: same style as the news page headings (.nw-head) ── */
     .cnt-sec-head { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 1rem 0 2rem; }
     .cnt-sec-head h2 { margin: 0; display: flex; align-items: center; justify-content: center; gap: 0.45em; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 900; text-wrap: balance; background: linear-gradient(120deg, #1a3a8f 0%, #2c5cc5 50%, #3d6ee0 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #2c5cc5; }
-
-    .cnt-rec { margin: 3rem 0 2.5rem; }
-    .cnt-rec .cnt-sec-head { margin-top: 0; }
 
     /* ── Success card: the site's blue featured .rec-card (style.css), centred ── */
     @keyframes cntSuccessPop { 0% { opacity:0; transform: translateY(14px); } 100% { opacity:1; transform: translateY(0); } }
@@ -833,17 +820,6 @@
                 <p class="rec-card__desc">شكراً لك — مصادرك ستصل لآلاف الطلاب. سيراجعها فريقنا خلال <span style="white-space:nowrap">24–48 ساعة</span> وتُنشر باسمك قريباً.</p>
                 <button class="cnt-success-again" id="cnt-success-again-btn" type="button"><i class="fas fa-plus"></i> شارك مصادر أخرى</button>
             </div>
-
-            <!-- ══ RECOMMENDATION CARDS (4: resources, plans, bac topics, simulation) ══ -->
-            <section class="rec-section cnt-rec cnt-r" aria-labelledby="rec-title">
-                <div class="cnt-sec-head"><h2 id="rec-title"><i class="fas fa-compass" aria-hidden="true"></i> تحتاج مصادر لمراجعتك؟</h2></div>
-                <div class="rec-cards">
-<a class="rec-card rec-card--featured" href="/resources" data-rec-from="contribute" data-rec-to="res"><span class="rec-card__badge">ابدأ من هنا</span><span class="rec-card__icon"><i class="fas fa-book-reader"></i></span><span class="rec-card__title">اختر شعبتك وابدأ المراجعة</span><span class="rec-card__desc">ملخصات وتمارين محلولة لكل مواد شعبتك، مجاناً وبدون تسجيل</span><span class="rec-card__go">ابدأ المراجعة <i class="fas fa-arrow-left"></i></span></a>
-<a class="rec-card" href="/plans/monthly" data-rec-from="contribute" data-rec-to="plans"><span class="rec-card__icon"><i class="fas fa-medal"></i></span><span class="rec-card__title">خطط التميز الشهرية</span><span class="rec-card__desc">خطة مراجعة منظمة لكل شهر تقودك إلى بكالوريا 2027</span><span class="rec-card__go">تصفّح الخطط <i class="fas fa-arrow-left"></i></span></a>
-<a class="rec-card" href="/topics/bac-topics" data-rec-from="contribute" data-rec-to="topics"><span class="rec-card__icon"><i class="fas fa-folder-open"></i></span><span class="rec-card__title">مواضيع البكالوريا مع التصحيح</span><span class="rec-card__desc">تدرّب على مواضيع حقيقية من السنوات الماضية</span><span class="rec-card__go">تصفّح المواضيع <i class="fas fa-arrow-left"></i></span></a>
-<a class="rec-card" href="/simulation" data-rec-from="contribute" data-rec-to="sim"><span class="rec-card__icon"><i class="fas fa-stopwatch"></i></span><span class="rec-card__title">محاكاة البكالوريا</span><span class="rec-card__desc">اختبر نفسك في ظروف الامتحان بمؤقت</span><span class="rec-card__go">ابدأ المحاكاة <i class="fas fa-arrow-left"></i></span></a>
-                </div>
-            </section>
 
             <!-- ══════════════════════════════════════════
                  CLOSING CTA — adp-urgency (blue brand variant), card-ified
