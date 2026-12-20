@@ -48,18 +48,23 @@ def curate(name):
           'exc': (f'/topics/excellence-topics/{rs}/{S["exc"]}', card('fa-medal', f'مواضيع التميز في {ar}', 'مواضيع أصعب لمن يطمح إلى علامة كاملة', 'افتح المواضيع', f'/topics/excellence-topics/{rs}/{S["exc"]}')),
           'plans': ('/plans/monthly', cat.get('plans') or card('fa-medal', 'خطط التميز الشهرية', 'خطة مراجعة لكل شهر', 'تصفّح الخطط', '/plans/monthly')),
         }
+        cand['bactopics'] = ('/topics/bac-topics', card('fa-folder-open', 'مواضيع البكالوريا', 'تصفّح مواضيع البكالوريا حسب السنة والشعبة', 'تصفّح المواضيع', '/topics/bac-topics'))
         cand = {k: v for k, v in cand.items() if exists(v[0])}
-        for slug, p in g['pages'].items():
+        for idx, (slug, p) in enumerate(g['pages'].items()):
             base = list(p.setdefault('base', p['recommend'][:2]))      # the two authored flow cards
             if slug.endswith('/exercises'):                              # after the exercises: the unit's methods (ideas) beat a re-read of the summary
                 ideas = slug.rsplit('/', 1)[0] + '/ideas'
                 if ideas in cat and ideas in g['pages'] and ideas not in base: base[1] = ideas
-            if re.search(S['exam'], slug): order = ['sim', 'sol', 'exc', 'topic']
-            elif re.search(S['learn'], slug): order = ['topic', 'plans', 'sim', 'sol']
-            else: order = ['sim', 'topic', 'plans', 'exc']
+            # relevance-ordered pool per stage; the start rotates per page so cards spread over simulation,
+            # bac topic, solution, excellence, plans and the topics hub instead of repeating one pair
+            if re.search(S['exam'], slug): order = ['sim', 'sol', 'topic', 'exc', 'bactopics']
+            elif re.search(S['learn'], slug): order = ['topic', 'plans', 'sim', 'sol', 'exc', 'bactopics']
+            else: order = ['sim', 'topic', 'exc', 'sol', 'plans', 'bactopics']
+            order = [k for k in order if k in cand]
             tail = []
-            for k in order:
-                if k in cand and len(tail) < 2: tail.append(k)
+            for j in range(len(order)):
+                k = order[(idx + j) % len(order)]
+                if len(tail) < 2 and cand[k][0] not in [cand[t][0] for t in tail]: tail.append(k)
             keys = []
             for k in tail:
                 key = 'x-' + k

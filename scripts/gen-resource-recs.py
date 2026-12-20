@@ -104,14 +104,18 @@ def build(key, spec, rs):
             alt = same[i + 2] if i + 2 < len(same) else (same[i - 2] if i >= 2 else None)
             if alt and alt != nxt: picks.append(put(alt, 'fa-file-alt', info[alt][2], 'صفحة أخرى في نفس القسم', 'افتح الصفحة'))
         rel = u[len(prefix):]
-        if re.search(EXAM, rel): o, badge = ['sim', 'sol', 'exc', 'topic'], 'بعد المراجعة'
-        elif re.search(LEARN, rel): o, badge = ['subjplan', 'topic', 'plans', 'sim'], 'التالي'
-        else: o, badge = ['sim', 'topic', 'sol', 'exc', 'plans'], 'التالي'
-        for k in o + ['exc', 'plans', 'topic', 'bactopics']:
-            if k in tail and len([p for p in picks]) < 4:
-                if len(picks) >= 4: break
-                if tail[k][0] in [catalog[p]['url'] for p in picks if p in catalog]: continue
-                key = 'x-' + k; catalog[key] = dict(tail[k][1], url=tail[k][0]); picks.append(key)
+        # pools are ordered by relevance to the stage; the starting point rotates per page so the
+        # tail cards are spread across simulation, bac topic, solution, excellence, plans, topics hub
+        if re.search(EXAM, rel): pool, badge = ['sim', 'sol', 'topic', 'exc', 'bactopics'], 'بعد المراجعة'
+        elif re.search(LEARN, rel): pool, badge = ['subjplan', 'topic', 'sim', 'plans', 'exc', 'bactopics'], 'التالي'
+        else: pool, badge = ['sim', 'topic', 'exc', 'sol', 'plans', 'bactopics'], 'التالي'
+        pool = [k for k in pool if k in tail]
+        r = leaves.index(u)
+        for j in range(len(pool)):
+            if len(picks) >= 4: break
+            k = pool[(r + j) % len(pool)]
+            if tail[k][0] in [catalog[x]['url'] for x in picks if x in catalog]: continue
+            key = 'x-' + k; catalog[key] = dict(tail[k][1], url=tail[k][0]); picks.append(key)
         picks = picks[:4]
         if len(picks) >= 3: outpages[rel] = dict(badge=badge, recommend=picks)
     if not outpages: return None
