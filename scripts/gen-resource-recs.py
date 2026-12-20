@@ -79,6 +79,7 @@ def build(key, spec, rs):
       'sol': (f'/bac-2026/{ts}/solutions/{topic}', dict(icon='fa-check-double', title=f'تصحيح {ar} بكالوريا 2026', desc='قارن حلّك بالتصحيح النموذجي', cta='افتح التصحيح')),
       'exc': (f'/topics/excellence-topics/{rs}/{exc}', dict(icon='fa-medal', title=f'مواضيع التميز في {ar}', desc='مواضيع أصعب لمن يطمح إلى علامة كاملة', cta='افتح المواضيع')) if exc else None,
       'subjplan': (f'/plans/subject-plans/{plan}', dict(icon='fa-list-check', title=f'خطة مراجعة {ar}', desc='ترتيب المراجعة أسبوعًا بأسبوع', cta='افتح الخطة')) if plan else None,
+      'bactopics': ('/topics/bac-topics', dict(icon='fa-folder-open', title='مواضيع البكالوريا', desc='تصفّح مواضيع البكالوريا حسب السنة والشعبة', cta='تصفّح المواضيع')),
       'plans': ('/plans/monthly', dict(icon='fa-medal', title='خطط التميز الشهرية', desc='خطة مراجعة لكل شهر', cta='تصفّح الخطط')),
     }
     tail = {k: v for k, v in tail.items() if v and exists(v[0])}
@@ -106,7 +107,7 @@ def build(key, spec, rs):
         if re.search(EXAM, rel): o, badge = ['sim', 'sol', 'exc', 'topic'], 'بعد المراجعة'
         elif re.search(LEARN, rel): o, badge = ['subjplan', 'topic', 'plans', 'sim'], 'التالي'
         else: o, badge = ['sim', 'topic', 'sol', 'exc', 'plans'], 'التالي'
-        for k in o + ['exc', 'plans', 'topic']:
+        for k in o + ['exc', 'plans', 'topic', 'bactopics']:
             if k in tail and len([p for p in picks]) < 4:
                 if len(picks) >= 4: break
                 if tail[k][0] in [catalog[p]['url'] for p in picks if p in catalog]: continue

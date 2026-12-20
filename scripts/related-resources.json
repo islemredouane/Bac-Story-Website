@@ -43403,6 +43403,13 @@
           "desc": "ارجع إلى الصفحة السابقة في القسم",
           "cta": "افتح الصفحة",
           "url": "/resources/ge/Tamaziɣt/agzul-n-temsirin"
+        },
+        "x-bactopics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
         }
       },
       "pages": {
@@ -43420,7 +43427,8 @@
           "recommend": [
             "agzul-n-temsirin",
             "x-topic",
-            "x-plans"
+            "x-plans",
+            "x-bactopics"
           ]
         }
       }
@@ -43466,6 +43474,13 @@
           "desc": "ارجع إلى الصفحة السابقة في القسم",
           "cta": "افتح الصفحة",
           "url": "/resources/le/Tamaziɣt/agzul-n-temsirin"
+        },
+        "x-bactopics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
         }
       },
       "pages": {
@@ -43483,7 +43498,8 @@
           "recommend": [
             "agzul-n-temsirin",
             "x-topic",
-            "x-plans"
+            "x-plans",
+            "x-bactopics"
           ]
         }
       }
@@ -43529,6 +43545,13 @@
           "desc": "ارجع إلى الصفحة السابقة في القسم",
           "cta": "افتح الصفحة",
           "url": "/resources/lp/Tamaziɣt/agzul-n-temsirin"
+        },
+        "x-bactopics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
         }
       },
       "pages": {
@@ -43546,7 +43569,8 @@
           "recommend": [
             "agzul-n-temsirin",
             "x-topic",
-            "x-plans"
+            "x-plans",
+            "x-bactopics"
           ]
         }
       }
@@ -43592,6 +43616,13 @@
           "desc": "ارجع إلى الصفحة السابقة في القسم",
           "cta": "افتح الصفحة",
           "url": "/resources/math/Tamaziɣt/agzul-n-temsirin"
+        },
+        "x-bactopics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
         }
       },
       "pages": {
@@ -43609,7 +43640,8 @@
           "recommend": [
             "agzul-n-temsirin",
             "x-topic",
-            "x-plans"
+            "x-plans",
+            "x-bactopics"
           ]
         }
       }
@@ -43655,6 +43687,13 @@
           "desc": "ارجع إلى الصفحة السابقة في القسم",
           "cta": "افتح الصفحة",
           "url": "/resources/sci/Tamaziɣt/agzul-n-temsirin"
+        },
+        "x-bactopics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
         }
       },
       "pages": {
@@ -43672,7 +43711,8 @@
           "recommend": [
             "agzul-n-temsirin",
             "x-topic",
-            "x-plans"
+            "x-plans",
+            "x-bactopics"
           ]
         }
       }
@@ -43718,6 +43758,13 @@
           "desc": "ارجع إلى الصفحة السابقة في القسم",
           "cta": "افتح الصفحة",
           "url": "/resources/tech/Tamaziɣt/agzul-n-temsirin"
+        },
+        "x-bactopics": {
+          "icon": "fa-folder-open",
+          "title": "مواضيع البكالوريا",
+          "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
+          "cta": "تصفّح المواضيع",
+          "url": "/topics/bac-topics"
         }
       },
       "pages": {
@@ -43735,7 +43782,8 @@
           "recommend": [
             "agzul-n-temsirin",
             "x-topic",
-            "x-plans"
+            "x-plans",
+            "x-bactopics"
           ]
         }
       }
