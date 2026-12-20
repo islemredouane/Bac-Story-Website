@@ -139,7 +139,7 @@ function injectGlobalCTA() {
 
     ph.innerHTML = `
 <section class="global-cta" id="global-cta">
-    <!-- CTA Cards (rotating, 4 time-sensitive cards; simulation, plans and top-rankers experiences are covered by the recommendation cards above) -->
+    <!-- CTA Cards (rotating, 3 time-sensitive cards; simulation, plans and top-rankers experiences are covered by the recommendation cards above) -->
     <div class="gcta-cards" id="gcta-cards">
         <!-- 1. Registration guide (owner confirmed 2026-12-20: registrations have not started and no official date is out; page also links the fees calculator) -->
         <a href="/news/bac-2027-registration" class="gcta-card gcta-card--registration">
@@ -159,16 +159,7 @@ function injectGlobalCTA() {
             </div>
             <div class="gcta-btn">حمّل الخطة <i class="fas fa-arrow-left"></i></div>
         </a>
-        <!-- 3. Remediation notebook: right after the first-term tests -->
-        <a href="/plans/monthly/remediation-notebook" class="gcta-card gcta-card--notebook">
-            <div class="gcta-icon-circle"><i class="fas fa-pen-to-square"></i></div>
-            <div class="gcta-text">
-                <strong>دفتر معالجة النقائص</strong>
-                <span>دفتر PDF قابل للطباعة لتسجيل نقاط ضعفك بعد اختبارات الفصل الأول ومعالجتها</span>
-            </div>
-            <div class="gcta-btn">حمّل الدفتر <i class="fas fa-arrow-left"></i></div>
-        </a>
-        <!-- 4. Oqba packs: first-term official tests with solutions are what the page really has -->
+        <!-- 3. Oqba packs: first-term official tests with solutions are what the page really has -->
         <a href="/oqba/2027" class="gcta-card gcta-card--oqba">
             <div class="gcta-icon-circle"><i class="fas fa-briefcase"></i></div>
             <div class="gcta-text">
@@ -178,18 +169,16 @@ function injectGlobalCTA() {
             <div class="gcta-btn">افتح الباقات <i class="fas fa-arrow-left"></i></div>
         </a>
     </div>
-    <!-- Rotation navigation dots (count = 4 active cards) -->
+    <!-- Rotation navigation dots (count = 3 active cards) -->
     <div class="gcta-dots" id="gcta-dots">
         <span class="gcta-dot gcta-dot--active"></span>
-        <span class="gcta-dot"></span>
         <span class="gcta-dot"></span>
         <span class="gcta-dot"></span>
     </div>
 </section>`;
 
     // A page must not promote itself: drop the card (and one dot) of the page we are on.
-    [[/^\/plans\/monthly\/december\/?$/, '.gcta-card--december'],
-     [/^\/plans\/monthly\/remediation-notebook\/?$/, '.gcta-card--notebook']].forEach(function (r) {
+    [[/^\/plans\/monthly\/december\/?$/, '.gcta-card--december']].forEach(function (r) {
         if (!r[0].test(location.pathname.replace(/\.html$/, ''))) return;
         const own = ph.querySelector(r[1]);
         const lastDot = ph.querySelector('#gcta-dots .gcta-dot:last-child');
