@@ -475,10 +475,9 @@
     .cnt-toast-close { background:none; border:none; cursor:pointer; color: rgba(185,28,28,0.4); font-size:0.85rem; padding:4px; flex-shrink:0; transition: color 0.15s; line-height:1; }
     .cnt-toast-close:hover { color: #dc2626; }
 
-    /* ── Section titles: centred, same style as the advertise page headings ── */
-    .cnt-sec-head { text-align: center; margin: 1rem 0 2rem; }
-    .cnt-sec-head h2 { font-family: 'Tajawal', sans-serif; font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; color: #0f172a; margin: 0; line-height: 1.35; text-wrap: balance; }
-    .cnt-sec-head h2 span { color: #2c5cc5; }
+    /* ── Section titles: same style as the news page headings (.nw-head) ── */
+    .cnt-sec-head { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 1rem 0 2rem; }
+    .cnt-sec-head h2 { margin: 0; display: flex; align-items: center; justify-content: center; gap: 0.45em; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 900; text-wrap: balance; background: linear-gradient(120deg, #1a3a8f 0%, #2c5cc5 50%, #3d6ee0 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #2c5cc5; }
 
     /* ── Success card: the site's blue featured .rec-card (style.css), centred ── */
     @keyframes cntSuccessPop { 0% { opacity:0; transform: translateY(14px); } 100% { opacity:1; transform: translateY(0); } }
@@ -609,7 +608,7 @@
             <!-- ══════════════════════════════════════════
                  WHY CONTRIBUTE — sticky stack (adp-scard, from advertise.html)
             ══════════════════════════════════════════ -->
-            <div class="cnt-sec-head cnt-r"><h2>لماذا <span>تساهم؟</span></h2></div>
+            <div class="cnt-sec-head cnt-r"><h2><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> لماذا تساهم؟</h2></div>
             <div class="adp-why-stack cnt-why-stack">
 
                 <div class="adp-scard" data-num="01" style="--sc-color:#2c5cc5;--sc-bg:rgba(44,92,197,.08);--sc-shadow:rgba(44,92,197,.35)">
@@ -649,7 +648,7 @@
             <!-- ══════════════════════════════════════════
                  WHAT TO SHARE — .details / .detail-card grid (sitewide component)
             ══════════════════════════════════════════ -->
-            <div class="cnt-sec-head cnt-r"><h2>ما الذي <span>تشاركه؟</span></h2></div>
+            <div class="cnt-sec-head cnt-r"><h2><i class="fas fa-folder-open" aria-hidden="true"></i> ما الذي تشاركه؟</h2></div>
             <div class="details cnt-what-grid cnt-r">
                 <div class="detail-card">
                     <h3><i class="fas fa-file-alt"></i> دروس و ملخصات</h3>
@@ -680,7 +679,7 @@
             <!-- ══════════════════════════════════════════
                  FORM — contact-form-modern + premium accent (fb-premium-form family)
             ══════════════════════════════════════════ -->
-            <div class="cnt-sec-head cnt-r" id="cnt-form"><h2>نموذج <span>المساهمة</span></h2></div>
+            <div class="cnt-sec-head cnt-r" id="cnt-form"><h2><i class="fas fa-pen-to-square" aria-hidden="true"></i> نموذج المساهمة</h2></div>
             <div class="contact-form-modern cnt-premium-form cnt-r">
                 <div class="cnt-form-heading"><i class="fas fa-feather-pointed"></i> شاركنا مصادرك — يستغرق أقل من دقيقة</div>
 
