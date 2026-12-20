@@ -961,6 +961,7 @@
             if (c === 'bad_email') return 'البريد الإلكتروني غير صالح. يرجى التحقق منه.';
             if (c === 'bad_link') return 'الرابط غير صالح. يجب أن يبدأ بـ https:// .';
             if (c === 'bad_fields') return 'يرجى التحقق من الاسم والمادة.';
+            if (c === 'rate_limit') return 'تم إرسال عدد كبير من المساهمات في وقت قصير. حاول بعد ساعة.';
             if (c === 'bad_size') return 'حجم الملف غير مقبول (الحد الأقصى 1 جيجابايت).';
             if (c === 'upload_retry_exhausted') return 'انقطع رفع الملف عدة مرات. جرّب شبكة أخرى أو أرسل رابط الملف بدل الرفع.';
             if (c === 'not_configured' || c === 'backend_bad_response' || c === 'backend_unreachable' || (c && c.indexOf('http_5') === 0)) {
