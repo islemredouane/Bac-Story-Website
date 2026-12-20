@@ -481,51 +481,24 @@
     .modern-section-header.cnt-r h2 { max-width: 100%; text-align: center; }
     .modern-section-header.cnt-r h2::after { margin-inline: auto; }
 
-    /* ── Success card (below the form) ── */
+    /* ── Success card (below the form) — same family as the recommendation / 404 cards ── */
     @keyframes cntSuccessPop { 0% { opacity:0; transform: translateY(14px); } 100% { opacity:1; transform: translateY(0); } }
-    @keyframes cntCheckPop { 0% { opacity:0; transform: scale(.55); } 70% { transform: scale(1.08); } 100% { opacity:1; transform: scale(1); } }
     #form-success-msg {
-        background: linear-gradient(180deg, #ffffff, #f7f9fe);
-        border: 1px solid #e6ebf5;
-        border-radius: 24px; padding: 2.8rem 2rem 2.4rem; text-align: center;
-        display: flex; flex-direction: column; align-items: center; gap: 0.85rem;
-        box-shadow: 0 8px 24px rgba(44,92,195,0.08), 0 24px 56px rgba(44,92,195,0.07);
-        position: relative; overflow: hidden; margin-top: 1.5rem; margin-bottom: 2.5rem;
+        max-width: 520px; margin: 1.5rem auto 2.5rem; padding: 1.8rem 1.5rem 1.6rem;
+        display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center;
+        border-radius: 20px; background: linear-gradient(180deg, #ffffff, #f7f9fe); border: 1px solid #e6ebf5;
+        box-shadow: 0 8px 24px rgba(44,92,195,0.08);
         animation: cntSuccessPop 0.4s cubic-bezier(0.34,1.2,0.64,1) both;
     }
-    #form-success-msg::before {
-        content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
-        background: linear-gradient(90deg, #1a3a8f, #2660d8 60%, #4a82f5);
-    }
-    .cnt-success-icon-wrap { width: 76px; height: 76px; border-radius: 50%; background: linear-gradient(135deg, #1a3a8f 0%, #2660d8 60%, #4a82f5 100%); display: flex; align-items: center; justify-content: center; margin-bottom: 0.35rem; box-shadow: 0 0 0 8px rgba(44,92,195,0.09), 0 12px 28px rgba(38,96,216,0.32); animation: cntCheckPop 0.5s 0.15s cubic-bezier(0.34,1.4,0.64,1) both; }
-    #form-success-msg .cnt-success-icon-wrap i { font-size: 2rem; color: #fff; }
-    #form-success-msg h4 { font-size: 1.45rem; font-weight: 900; margin: 0; color: #0f172a; line-height: 1.3; }
-    #form-success-msg p { font-size: 1rem; margin: 0; color: #5b6475; max-width: 42ch; line-height: 1.85; }
-    .cnt-receipt { width: 100%; max-width: 520px; margin: 0.6rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; text-align: start; }
-    .cnt-receipt > div { background: #fff; border: 1px solid #e6ebf5; border-radius: 14px; padding: 0.65rem 0.9rem; min-width: 0; box-shadow: 0 2px 8px rgba(44,92,195,0.05); }
-    .cnt-receipt > div:last-child { grid-column: 1 / -1; }
-    .cnt-receipt dt { font-size: 0.74rem; font-weight: 700; color: #7a8497; margin: 0 0 0.15rem; }
-    .cnt-receipt dd { margin: 0; font-size: 0.95rem; font-weight: 800; color: #1e2a44; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .cnt-next { list-style: none; padding: 0; margin: 0.9rem 0 0; width: 100%; max-width: 520px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }
-    .cnt-next li { display: flex; flex-direction: column; align-items: center; gap: 0.45rem; text-align: center; padding: 0.85rem 0.5rem; border-radius: 16px; background: rgba(44,92,195,0.05); }
-    .cnt-next-n { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 0.85rem; font-weight: 900; color: #fff; background: #2c5cc5; }
-    .cnt-next-t { display: flex; flex-direction: column; gap: 0.15rem; }
-    .cnt-next-t b { font-size: 0.92rem; font-weight: 800; color: #1e2a44; }
-    .cnt-next-t small { font-size: 0.76rem; font-weight: 600; color: #6b7487; line-height: 1.5; }
-    .cnt-success-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; justify-content: center; margin-top: 0.9rem; }
-    .cnt-success-link { display: inline-flex; align-items: center; gap: 0.45rem; font-family: 'Tajawal', sans-serif; font-size: 0.95rem; font-weight: 800; color: #2c5cc5; background: #fff; border: 1.5px solid rgba(44,92,197,0.28); padding: 0.75rem 1.5rem; border-radius: 99px; text-decoration: none; transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease; }
-    .cnt-success-link:hover { transform: translateY(-2px); border-color: #2c5cc5; box-shadow: 0 8px 20px rgba(44,92,195,0.14); }
-    .cnt-success-link:focus-visible, .cnt-success-tg:focus-visible { outline: 3px solid rgba(44,92,197,0.35); outline-offset: 3px; }
-    .cnt-success-tg { display: inline-flex; align-items: center; gap: 0.45rem; margin-top: 0.4rem; font-size: 0.88rem; font-weight: 700; color: #5b6475; text-decoration: none; }
-    .cnt-success-tg i { color: #2c5cc5; font-size: 1rem; }
-    .cnt-success-tg:hover { color: #2c5cc5; }
-    .cnt-success-again { margin-top: 0; background: linear-gradient(135deg, #1a3a8f 0%, #2660d8 60%, #4a82f5 100%); border: 0; color: #fff; font-family: 'Tajawal', sans-serif; font-size: 0.95rem; font-weight: 800; padding: 0.75rem 1.7rem; border-radius: 99px; cursor: pointer; box-shadow: 0 8px 20px rgba(38,96,216,0.28); transition: transform 0.22s ease, box-shadow 0.22s ease; }
-    .cnt-success-again:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(38,96,216,0.36); }
+    .cnt-success-icon-wrap { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: rgba(44,92,195,0.10); margin-bottom: 0.35rem; }
+    #form-success-msg .cnt-success-icon-wrap i { font-size: 1.3rem; color: #2c5cc5; }
+    #form-success-msg h4 { font-size: 1.2rem; font-weight: 800; margin: 0; color: #2c5cc5; line-height: 1.35; }
+    #form-success-msg p { font-size: 0.92rem; font-weight: 500; margin: 0; color: #6b7280; max-width: 40ch; line-height: 1.75; }
+    .cnt-success-again { margin-top: 0.8rem; background: linear-gradient(135deg, #1a3a8f 0%, #2660d8 60%, #4a82f5 100%); border: 0; color: #fff; font-family: 'Tajawal', sans-serif; font-size: 0.92rem; font-weight: 800; padding: 0.7rem 1.6rem; border-radius: 99px; cursor: pointer; box-shadow: 0 8px 20px rgba(38,96,216,0.26); transition: transform 0.22s ease, box-shadow 0.22s ease; }
+    .cnt-success-again:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(38,96,216,0.34); }
     .cnt-success-again:focus-visible { outline: 3px solid rgba(44,92,197,0.35); outline-offset: 3px; }
-    .cnt-success-again i { margin-inline-start: 0.4rem; font-size: 0.8rem; }
-    @media (max-width: 520px) { .cnt-receipt { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cnt-receipt > div:nth-child(3) { grid-column: 1 / -1; } .cnt-next { grid-template-columns: 1fr; } .cnt-next li { flex-direction: row; text-align: start; gap: 0.75rem; padding: 0.7rem 0.9rem; } .cnt-next-t { align-items: flex-start; } .cnt-success-actions { flex-direction: column; align-items: stretch; width: 100%; } .cnt-success-again, .cnt-success-link { justify-content: center; width: 100%; } }
-    @media (max-width: 480px) { #form-success-msg { padding: 2.2rem 1.25rem 2rem; border-radius: 20px; } #form-success-msg h4 { font-size: 1.25rem; } #form-success-msg p { font-size: 0.93rem; } }
-    @media (prefers-reduced-motion: reduce) { #form-success-msg, .cnt-success-icon-wrap { animation: none !important; } .cnt-success-again { transition: none; } }
+    .cnt-success-again i { margin-inline-start: 0.4rem; font-size: 0.78rem; }
+    @media (prefers-reduced-motion: reduce) { #form-success-msg { animation: none !important; } .cnt-success-again { transition: none; } }
 
     /* Link hint */
     .cnt-link-hint { font-size: 0.8rem; color: #94a3b8; font-weight: 600; margin: 0.5rem 0 0; text-align: center; line-height: 1.5; }
@@ -861,26 +834,8 @@
             <div id="form-success-msg" style="display:none;" role="status" aria-live="polite">
                 <div class="cnt-success-icon-wrap"><i class="fas fa-check"></i></div>
                 <h4>تم استلام مساهمتك بنجاح!</h4>
-                <p id="cnt-success-thanks">شكراً لك — مصادرك ستصل لآلاف الطلاب.</p>
-
-                <dl class="cnt-receipt" id="cnt-receipt" aria-label="ملخص ما أرسلته">
-                    <div><dt>المادة</dt><dd id="cnt-rc-subject"></dd></div>
-                    <div><dt>الشعبة</dt><dd id="cnt-rc-stream"></dd></div>
-                    <div><dt>النوع</dt><dd id="cnt-rc-type"></dd></div>
-                    <div><dt id="cnt-rc-src-label">الملف</dt><dd id="cnt-rc-src" dir="auto"></dd></div>
-                </dl>
-
-                <ol class="cnt-next" aria-label="ماذا بعد؟">
-                    <li><span class="cnt-next-n">1</span><span class="cnt-next-t"><b>يراجعها فريقنا</b><small>مدة المراجعة: 24–48 ساعة</small></span></li>
-                    <li><span class="cnt-next-n">2</span><span class="cnt-next-t"><b>تُنشر باسمك</b><small>على الموقع بعد الموافقة</small></span></li>
-                    <li><span class="cnt-next-n">3</span><span class="cnt-next-t"><b>تصل للطلاب</b><small>ويستفيدون منها في مراجعتهم</small></span></li>
-                </ol>
-
-                <div class="cnt-success-actions">
-                    <button class="cnt-success-again" id="cnt-success-again-btn" type="button"><i class="fas fa-plus"></i> شارك مصادر أخرى</button>
-                    <a class="cnt-success-link" href="/resources.html"><i class="fas fa-book-open"></i> تصفح المصادر</a>
-                </div>
-                <a class="cnt-success-tg" href="https://t.me/islembacdz" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i> تابع جديدنا على تيليغرام</a>
+                <p>شكراً لك — مصادرك ستصل لآلاف الطلاب. سيراجعها فريقنا خلال 24–48 ساعة وتُنشر باسمك قريباً.</p>
+                <button class="cnt-success-again" id="cnt-success-again-btn" type="button"><i class="fas fa-plus"></i> شارك مصادر أخرى</button>
             </div>
 
             <!-- ══════════════════════════════════════════
@@ -1190,25 +1145,10 @@
             }
         }
 
-        function fillReceipt() {
-            try {
-                const r = window.__cntReceipt; if (!r) return;
-                const set = (id, t) => { document.getElementById(id).textContent = (t || '').trim(); };
-                const first = (r.name || '').trim().split(/\s+/)[0];
-                set('cnt-success-thanks', (first ? 'شكراً لك يا ' + first : 'شكراً لك') + ' — مصادرك ستصل لآلاف الطلاب.');
-                set('cnt-rc-subject', r.subject);
-                set('cnt-rc-stream', r.stream);
-                set('cnt-rc-type', r.filetype);
-                set('cnt-rc-src-label', r.isLink ? 'الرابط' : 'الملف');
-                set('cnt-rc-src', r.src);
-            } catch (e) {}
-        }
-
         function showSuccess() {
             try { (window.dataLayer = window.dataLayer || []).push({ event: 'contribution_sent' }); } catch (e) {}
             progressContainer.style.display = 'none';
             setBtnLoading(false);
-            fillReceipt();
             successMsg.style.display = 'flex';
             successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
@@ -1234,11 +1174,6 @@
                 subject:  document.getElementById('cnt-subject').value,
                 stream:   document.getElementById('cnt-stream').value,
                 filetype: document.getElementById('cnt-filetype').value,
-            };
-            window.__cntReceipt = {
-                name: commonMeta.name, subject: commonMeta.subject, stream: commonMeta.stream, filetype: commonMeta.filetype,
-                isLink: uploadMode === 'link',
-                src: uploadMode === 'link' ? document.getElementById('cnt-link-input').value : (selectedFile ? selectedFile.name : '')
             };
 
             function resetFormUI() {
