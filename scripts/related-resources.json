@@ -10020,6 +10020,12 @@
           "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "top-students": {
+          "icon": "fa-star",
+          "title": "ملخصات متفوق",
+          "desc": "ملخصات الوحدات من إعداد المتفوق عقبة",
+          "cta": "افتح الملخصات"
         }
       },
       "pages": {
@@ -10039,14 +10045,14 @@
         "resumes": {
           "badge": "التالي",
           "recommend": [
+            "top-students",
             "exercises",
-            "program",
             "x-plans",
             "x-sim"
           ],
           "base": [
-            "exercises",
-            "program"
+            "top-students",
+            "exercises"
           ]
         },
         "exercises": {
@@ -10151,6 +10157,19 @@
           "base": [
             "preparation/term-1",
             "exercises"
+          ]
+        },
+        "top-students": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises",
+            "resumes",
+            "x-plans",
+            "x-sim"
+          ],
+          "base": [
+            "exercises",
+            "resumes"
           ]
         }
       }
