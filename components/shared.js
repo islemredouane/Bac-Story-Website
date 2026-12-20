@@ -139,45 +139,27 @@ function injectGlobalCTA() {
 
     ph.innerHTML = `
 <section class="global-cta" id="global-cta">
-    <!-- CTA Cards (rotating on all screens, curated high-efficiency set) -->
+    <!-- CTA Cards (rotating, 4 time-sensitive cards; simulation, plans and top-rankers experiences are covered by the recommendation cards above) -->
     <div class="gcta-cards" id="gcta-cards">
-        <!-- 1. تسجيلات البكالوريا (Bac 2027 Registration Guide) -->
+        <!-- 1. Registration guide (owner confirmed 2026-12-20: registrations have not started and no official date is out; page also links the fees calculator) -->
         <a href="/news/bac-2027-registration" class="gcta-card gcta-card--registration">
             <div class="gcta-icon-circle"><i class="fas fa-file-pen"></i></div>
             <div class="gcta-text">
                 <strong>تسجيلات بكالوريا 2027: الشروط والملف</strong>
-                <span>الدليل الشامل للتسجيل: موعد الانطلاق، شروط وترشح الأحرار، والملف المطلوب</span>
+                <span>لم يُعلن الموعد الرسمي بعد: اعرف الشروط وترشح الأحرار والملف المطلوب وحقوق التسجيل مسبقاً</span>
             </div>
             <div class="gcta-btn">دليل التسجيل <i class="fas fa-arrow-left"></i></div>
         </a>
-        <!-- 2. باقات عقبة بن نافع 2027 (Oqba packs: first-term exams are close, so the second slot right after registration) -->
-        <a href="/oqba/2027" class="gcta-card gcta-card--oqba">
-            <div class="gcta-icon-circle"><i class="fas fa-briefcase"></i></div>
+        <!-- 2. Winter-break plan: first-term tests (6-10 Dec) are over, break runs 17 Dec - 3 Jan -->
+        <a href="/plans/monthly/december" class="gcta-card gcta-card--december">
+            <div class="gcta-icon-circle"><i class="fas fa-calendar-check"></i></div>
             <div class="gcta-text">
-                <strong>باقات عقبة بن نافع 2027</strong>
-                <span>التحضير الممتاز لاختبار الفصل الأول في الرياضيات والفيزياء والعلوم والإنجليزية</span>
+                <strong>خطة الاستدراك لشهر ديسمبر 2026</strong>
+                <span>ما تراجعه من الفصل الأول وكيف تعالج نقائصك وتستغل العطلة، لجميع المواد والشعب</span>
             </div>
-            <div class="gcta-btn">افتح الباقات <i class="fas fa-arrow-left"></i></div>
+            <div class="gcta-btn">حمّل الخطة <i class="fas fa-arrow-left"></i></div>
         </a>
-        <!-- 3. محاكاة اختبار الفصل الأول (Simulator: newest feature, first-term tests are now) -->
-        <a href="/simulation" class="gcta-card gcta-card--simulation">
-            <div class="gcta-icon-circle"><i class="fas fa-stopwatch"></i></div>
-            <div class="gcta-text">
-                <strong>محاكاة اختبار الفصل الأول</strong>
-                <span>حل اختبارات الفصل الأول بمؤقت دقيق ثم قارن إجابتك بالتصحيح النموذجي</span>
-            </div>
-            <div class="gcta-btn">ابدأ المحاكاة <i class="fas fa-arrow-left"></i></div>
-        </a>
-        <!-- 4. حاسبة الحقوق (Free Candidate Fees Calculator) -->
-        <a href="/tools/free-candidate-fees" class="gcta-card gcta-card--fees">
-            <div class="gcta-icon-circle"><i class="fas fa-calculator"></i></div>
-            <div class="gcta-text">
-                <strong>حاسبة حقوق تسجيل الأحرار 2027</strong>
-                <span>كم ستدفع بالبطاقة الذهبية؟ احسب حقوقك بدقة حسب رقم محاولتك ووضعيتك</span>
-            </div>
-            <div class="gcta-btn">احسب حقوقك <i class="fas fa-arrow-left"></i></div>
-        </a>
-        <!-- 5. دفتر معالجة النقائص (Remediation notebook: timely right after the first-term tests) -->
+        <!-- 3. Remediation notebook: right after the first-term tests -->
         <a href="/plans/monthly/remediation-notebook" class="gcta-card gcta-card--notebook">
             <div class="gcta-icon-circle"><i class="fas fa-pen-to-square"></i></div>
             <div class="gcta-text">
@@ -186,21 +168,19 @@ function injectGlobalCTA() {
             </div>
             <div class="gcta-btn">حمّل الدفتر <i class="fas fa-arrow-left"></i></div>
         </a>
-        <!-- 6. تجارب المتفوقين (Top Rankers Experiences) -->
-        <a href="/experiences" class="gcta-card gcta-card--experiences">
-            <div class="gcta-icon-circle"><i class="fas fa-medal"></i></div>
+        <!-- 4. Oqba packs: first-term official tests with solutions are what the page really has -->
+        <a href="/oqba/2027" class="gcta-card gcta-card--oqba">
+            <div class="gcta-icon-circle"><i class="fas fa-briefcase"></i></div>
             <div class="gcta-text">
-                <strong>تجارب أوائل البكالوريا</strong>
-                <span>خلاصة مسيرة ونظام دراسة أوائل الجزائر بمعدلات تفوق 18 و19</span>
+                <strong>باقات عقبة بن نافع 2027</strong>
+                <span>اختبارات الفصل الأول الرسمية مع الحل، لتصحح بها أخطاءك وتراجع نقاط ضعفك</span>
             </div>
-            <div class="gcta-btn">تصفح التجارب <i class="fas fa-arrow-left"></i></div>
+            <div class="gcta-btn">افتح الباقات <i class="fas fa-arrow-left"></i></div>
         </a>
     </div>
-    <!-- Rotation navigation dots (count = 6 active cards) -->
+    <!-- Rotation navigation dots (count = 4 active cards) -->
     <div class="gcta-dots" id="gcta-dots">
         <span class="gcta-dot gcta-dot--active"></span>
-        <span class="gcta-dot"></span>
-        <span class="gcta-dot"></span>
         <span class="gcta-dot"></span>
         <span class="gcta-dot"></span>
         <span class="gcta-dot"></span>
@@ -208,7 +188,7 @@ function injectGlobalCTA() {
 </section>`;
 
     // A page must not promote itself: drop the card (and one dot) of the page we are on.
-    [[/^\/simulation(\/|$)/, '.gcta-card--simulation'],
+    [[/^\/plans\/monthly\/december\/?$/, '.gcta-card--december'],
      [/^\/plans\/monthly\/remediation-notebook\/?$/, '.gcta-card--notebook']].forEach(function (r) {
         if (!r[0].test(location.pathname.replace(/\.html$/, ''))) return;
         const own = ph.querySelector(r[1]);

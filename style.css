@@ -603,262 +603,32 @@ button i, a i, .btn i {
     box-shadow: 0 18px 44px rgba(26, 58, 143, 0.18) !important;
 }
 
-.gcta-card::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(ellipse at 80% 0%, rgba(255, 255, 255, 0.12) 0%, transparent 65%);
-    pointer-events: none;
-}
-
-/* ── 1. Registration (Warm Coral / Amber - Official & Urgent) ── */
-.gcta-card--registration {
-    background: linear-gradient(135deg, #c2410c 0%, #ea580c 45%, #f97316 100%);
-    box-shadow: 0 8px 28px rgba(234, 88, 12, 0.28);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-}
-.gcta-card--registration:hover {
-    box-shadow: 0 18px 44px rgba(234, 88, 12, 0.42) !important;
-}
-.gcta-card--registration .gcta-icon-circle {
-    background: #ffffff;
-    box-shadow: 0 4px 14px rgba(234, 88, 12, 0.2);
-    color: #ea580c;
-}
-.gcta-card--registration .gcta-icon-circle i {
-    color: #ea580c;
-}
-.gcta-card--registration .gcta-text strong {
-    color: #ffffff;
-}
-.gcta-card--registration .gcta-text span {
-    color: rgba(255, 255, 255, 0.90);
-}
-.gcta-card--registration .gcta-btn {
-    background: linear-gradient(135deg, #ffffff 0%, #fff7ed 100%);
-    color: #ea580c;
-    font-weight: 800;
-    border: 1px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 10px 24px rgba(234, 88, 12, 0.18), 0 2px 6px rgba(15, 23, 42, 0.05);
-}
-.gcta-card--registration:hover .gcta-btn {
-    background: #ffffff;
-    color: #c2410c;
-    transform: translateY(-2px) scale(1.03);
-    box-shadow: 0 12px 28px rgba(234, 88, 12, 0.28);
-}
-.gcta-card--registration:hover .gcta-btn i.fa-arrow-left {
-    transform: translateX(-4px);
-}
-
-/* ── 2. Fees Calculator (Fintech Emerald - Calculator & Edahabia) ── */
-.gcta-card--fees {
-    background: linear-gradient(135deg, #065f46 0%, #059669 45%, #10b981 100%);
-    box-shadow: 0 8px 28px rgba(5, 150, 105, 0.28);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-}
-.gcta-card--fees:hover {
-    box-shadow: 0 18px 44px rgba(5, 150, 105, 0.42) !important;
-}
-.gcta-card--fees .gcta-icon-circle {
-    background: #ffffff;
-    box-shadow: 0 4px 14px rgba(5, 150, 105, 0.2);
-    color: #059669;
-}
-.gcta-card--fees .gcta-icon-circle i {
-    color: #059669;
-}
-.gcta-card--fees .gcta-text strong {
-    color: #ffffff;
-}
-.gcta-card--fees .gcta-text span {
-    color: rgba(255, 255, 255, 0.90);
-}
-.gcta-card--fees .gcta-btn {
-    background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
-    color: #059669;
-    font-weight: 800;
-    border: 1px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 10px 24px rgba(5, 150, 105, 0.18), 0 2px 6px rgba(15, 23, 42, 0.05);
-}
-.gcta-card--fees:hover .gcta-btn {
-    background: #ffffff;
-    color: #047857;
-    transform: translateY(-2px) scale(1.03);
-    box-shadow: 0 12px 28px rgba(5, 150, 105, 0.3);
-}
-.gcta-card--fees:hover .gcta-btn i.fa-arrow-left {
-    transform: translateX(-4px);
-}
-
-/* ── Remediation notebook card (Brand Sapphire Blue) ── */
-.gcta-card--notebook {
+/* ── Brand card: one plain brand-blue gradient for every CTA card (cards differ by icon and copy only) ── */
+.gcta-card {
     background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
     box-shadow: 0 8px 28px rgba(44, 92, 197, 0.28);
     border: 1px solid rgba(255, 255, 255, 0.22);
 }
-.gcta-card--notebook:hover {
+.gcta-card:hover {
     box-shadow: 0 18px 44px rgba(44, 92, 197, 0.4) !important;
 }
-.gcta-card--notebook .gcta-icon-circle {
-    background: #ffffff;
-    box-shadow: 0 4px 14px rgba(26, 58, 143, 0.2);
+.gcta-icon-circle i {
     color: #2c5cc5;
 }
-.gcta-card--notebook .gcta-icon-circle i {
-    color: #2c5cc5;
-}
-.gcta-card--notebook .gcta-text strong {
-    color: #ffffff;
-}
-.gcta-card--notebook .gcta-text span {
+.gcta-card .gcta-text span {
     color: rgba(255, 255, 255, 0.88);
 }
-.gcta-card--notebook .gcta-btn {
-    background: linear-gradient(135deg, #ffffff 0%, #f4f7ff 100%);
+.gcta-card .gcta-btn {
     color: #2c5cc5;
-    font-weight: 800;
-    border: 1px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 10px 24px rgba(26, 58, 143, 0.2), 0 2px 6px rgba(15, 23, 42, 0.05);
 }
-.gcta-card--notebook:hover .gcta-btn {
+.gcta-card:hover .gcta-btn {
     background: #ffffff;
     color: #1a3a8f;
-    transform: translateY(-2px) scale(1.03);
-    box-shadow: 0 12px 28px rgba(26, 58, 143, 0.3);
 }
-.gcta-card--notebook:hover .gcta-btn i.fa-arrow-left {
+.gcta-card:hover .gcta-btn i.fa-arrow-left {
     transform: translateX(-4px);
 }
 
-/* ── 4. Top Rankers Experiences (Royal Indigo - Prestige & Motivation) ── */
-.gcta-card--experiences {
-    background: linear-gradient(135deg, #1e1b4b 0%, #3730a3 50%, #4f46e5 100%);
-    box-shadow: 0 8px 28px rgba(79, 70, 229, 0.28);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-}
-.gcta-card--experiences:hover {
-    box-shadow: 0 18px 44px rgba(79, 70, 229, 0.42) !important;
-}
-.gcta-card--experiences .gcta-icon-circle {
-    background: #ffffff;
-    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.2);
-    color: #4f46e5;
-}
-.gcta-card--experiences .gcta-icon-circle i {
-    color: #4f46e5;
-}
-.gcta-card--experiences .gcta-text strong {
-    color: #ffffff;
-}
-.gcta-card--experiences .gcta-text span {
-    color: rgba(255, 255, 255, 0.90);
-}
-.gcta-card--experiences .gcta-btn {
-    background: linear-gradient(135deg, #ffffff 0%, #f5f3ff 100%);
-    color: #4338ca;
-    font-weight: 800;
-    border: 1px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 10px 24px rgba(79, 70, 229, 0.2), 0 2px 6px rgba(15, 23, 42, 0.05);
-}
-.gcta-card--experiences:hover .gcta-btn {
-    background: #ffffff;
-    color: #312e81;
-    transform: translateY(-2px) scale(1.03);
-    box-shadow: 0 12px 28px rgba(79, 70, 229, 0.32);
-}
-.gcta-card--experiences:hover .gcta-btn i.fa-arrow-left {
-    transform: translateX(-4px);
-}
-
-/* ── 5. Contribute Resources (Ocean Sky / Teal - Community & Sharing) ── */
-/* ── Simulator card (Deep Brand Navy: BAC STORY identity, distinct from the sapphire notebook card) ── */
-.gcta-card--simulation {
-    background: linear-gradient(135deg, #0f2060 0%, #1a3a8f 50%, #2c5cc5 100%);
-    box-shadow: 0 8px 28px rgba(26, 58, 143, 0.3);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-}
-.gcta-card--simulation:hover {
-    box-shadow: 0 18px 44px rgba(26, 58, 143, 0.45) !important;
-}
-.gcta-card--simulation .gcta-icon-circle {
-    background: #ffffff;
-    box-shadow: 0 4px 14px rgba(15, 32, 96, 0.25);
-    color: #ff6b35;
-}
-.gcta-card--simulation .gcta-icon-circle i {
-    color: #ff6b35;
-}
-.gcta-card--simulation .gcta-text strong {
-    color: #ffffff;
-}
-.gcta-card--simulation .gcta-text span {
-    color: rgba(255, 255, 255, 0.88);
-}
-.gcta-card--simulation .gcta-btn {
-    background: linear-gradient(135deg, #ff6b35 0%, #ea580c 100%);
-    color: #ffffff;
-    font-weight: 800;
-    border: 1px solid rgba(255, 255, 255, 0.35);
-    box-shadow: 0 10px 24px rgba(234, 88, 12, 0.35), 0 2px 6px rgba(15, 23, 42, 0.08);
-}
-/* Higher specificity than the generic ".gcta-card:hover .gcta-btn" (white background), which comes later in the file */
-.gcta-card.gcta-card--simulation:hover .gcta-btn {
-    background: linear-gradient(135deg, #ff7a47 0%, #f06a1a 100%);
-    color: #ffffff;
-    border-color: rgba(255, 255, 255, 0.5);
-    transform: translateY(-2px) scale(1.03);
-    box-shadow: 0 12px 28px rgba(234, 88, 12, 0.45);
-}
-.gcta-card--simulation:hover .gcta-btn i.fa-arrow-left {
-    transform: translateX(-4px);
-}
-
-/* ── Oqba Ben Nafaa 2027 packs (single teal tone, white button - same simple pattern as the other cards) ── */
-.gcta-card--oqba {
-    background: linear-gradient(135deg, #0b5f58 0%, #0f766e 100%);
-    box-shadow: 0 8px 28px rgba(15, 118, 110, 0.28);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-}
-.gcta-card--oqba:hover {
-    box-shadow: 0 18px 44px rgba(15, 118, 110, 0.42) !important;
-}
-.gcta-card--oqba .gcta-icon-circle {
-    background: #ffffff;
-    box-shadow: 0 4px 14px rgba(15, 118, 110, 0.2);
-    color: #0f766e;
-}
-.gcta-card--oqba .gcta-icon-circle i {
-    color: #0f766e;
-}
-.gcta-card--oqba .gcta-text strong {
-    color: #ffffff;
-}
-.gcta-card--oqba .gcta-text span {
-    color: rgba(255, 255, 255, 0.9);
-}
-.gcta-card--oqba .gcta-btn {
-    background: #ffffff;
-    color: #0f766e;
-    font-weight: 800;
-    border: 1px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 10px 24px rgba(15, 118, 110, 0.18), 0 2px 6px rgba(15, 23, 42, 0.05);
-}
-.gcta-card.gcta-card--oqba:hover .gcta-btn {
-    background: #ffffff;
-    color: #0b5f58;
-    transform: translateY(-2px) scale(1.03);
-    box-shadow: 0 12px 28px rgba(15, 118, 110, 0.3);
-}
-.gcta-card--oqba:hover .gcta-btn i.fa-arrow-left {
-    transform: translateX(-4px);
-}
-
-/* ── Legacy Card Styles (Preserved for compatibility) ── */
-.gcta-card--oqba {
-    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 45%, #4f46e5 100%);
-    box-shadow: 0 8px 28px rgba(79, 70, 229, 0.15);
-}
 .gcta-icon-circle {
     width: 52px;
     height: 52px;
@@ -869,8 +639,8 @@ button i, a i, .btn i {
     align-items: center;
     justify-content: center;
     font-size: 1.3rem;
-    color: #1a3a8f;
-    box-shadow: 0 4px 14px rgba(26, 58, 143, 0.11);
+    color: #2c5cc5;
+    box-shadow: 0 4px 14px rgba(26, 58, 143, 0.2);
     flex-shrink: 0;
 }
 
