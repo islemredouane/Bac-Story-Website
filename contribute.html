@@ -503,8 +503,9 @@
     #submit-btn { position: relative; overflow: hidden; border-radius: 999px !important; max-width: 340px; width: 100%; margin: 0.5rem auto 0; display: block; transition: opacity 0.2s, transform 0.2s; }
     #submit-btn::after { content: ''; position: absolute; inset: 0; background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.25) 48%, transparent 100%); animation: cntBtnShine 3s ease-in-out infinite; pointer-events: none; }
     #submit-btn.cnt-btn-loading { opacity: 0.82; cursor: wait; pointer-events: none; }
+    #submit-btn .cnt-btn-spinner { display: none; }
     #submit-btn.cnt-btn-loading .cnt-btn-spinner { display: inline-block; animation: cntSpin 0.75s linear infinite; }
-    .cnt-btn-spinner { display: none; }
+    #submit-btn.cnt-btn-loading .cnt-btn-icon { display: none; }
 
     /* Privacy */
     .cnt-form-privacy { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 8px; margin-top: 1.2rem; font-size: 0.8rem; color: #94a3b8; font-weight: 600; text-align: center; }
