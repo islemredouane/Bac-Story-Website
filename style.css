@@ -12287,10 +12287,6 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
 
 /* Recommended-next cards under PDF viewers (HTML written by scripts/build-related.py) */
 .rec-section { max-width: 1000px; margin: 1rem auto 2rem; text-align: right; }
-.rec-section--center { max-width: 1100px; }
-.rec-section--center .modern-section-header { flex-direction: column; align-items: center; text-align: center; gap: .6rem; margin: 0 0 1.8rem; }
-.rec-section--center .modern-section-header::after { display: none; }
-.rec-section--center .modern-section-header h2 { max-width: 100%; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 900; text-wrap: balance; background: linear-gradient(120deg, #1a3a8f 0%, #2c5cc5 50%, #3d6ee0 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
 .rec-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
 .rec-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; padding: 1.4rem 1.25rem 1.2rem; border-radius: 20px; background: linear-gradient(180deg, #ffffff, #f7f9fe); border: 1px solid #e6ebf5; box-shadow: 0 8px 24px rgba(44,92,195,.08); text-decoration: none !important; color: inherit; transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
 .rec-card:hover { transform: translateY(-4px); border-color: rgba(44,92,195,.35); box-shadow: 0 14px 32px rgba(44,92,195,.16); }

@@ -53066,7 +53066,6 @@
     "root-curriculum": {
       "path": "/bac-2027-curriculum-changes",
       "heading": "لا تنتظر، ابدأ مراجعتك الآن",
-      "cls": "rec-section--center",
       "catalog": {
         "res": {
           "icon": "fa-book-reader",
@@ -53140,7 +53139,6 @@
     "root-graduation": {
       "path": "/bac-2026-graduation",
       "heading": "ابدأ رحلتك نحو التفوق",
-      "cls": "rec-section--center",
       "catalog": {
         "res": {
           "icon": "fa-book-reader",
@@ -53214,7 +53212,6 @@
     "root-experiences": {
       "path": "/experiences",
       "heading": "طبّق ما تعلّمته من المتفوقين",
-      "cls": "rec-section--center",
       "catalog": {
         "res": {
           "icon": "fa-book-reader",
@@ -53288,7 +53285,6 @@
     "root-orientation": {
       "path": "/orientation",
       "heading": "بعد اختيار تخصصك، ابدأ الاستعداد",
-      "cls": "rec-section--center",
       "catalog": {
         "res": {
           "icon": "fa-book-reader",

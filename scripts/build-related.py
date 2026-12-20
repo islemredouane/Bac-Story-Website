@@ -32,7 +32,7 @@ def block(g, st, slug):
             + f'<span class="rec-card__title">{text(c["title"])}</span>'
             + f'<span class="rec-card__desc">{text(c["desc"])}</span>'
             + f'<span class="rec-card__go">{escape(c["cta"])} <i class="fas fa-arrow-left"></i></span></a>')
-    return (f'{START}\n<section class="rec-section{(" " + g["cls"]) if g.get("cls") else ""}" aria-labelledby="rec-title">\n'
+    return (f'{START}\n<section class="rec-section" aria-labelledby="rec-title">\n'
             f'<div class="modern-section-header"><h2 id="rec-title">{text(head)}</h2></div>\n'
             f'<div class="rec-cards">\n' + '\n'.join(cards) + f'\n</div>\n</section>\n{END}')
 
