@@ -479,6 +479,9 @@
     .cnt-sec-head { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 1rem 0 2rem; }
     .cnt-sec-head h2 { margin: 0; display: flex; align-items: center; justify-content: center; gap: 0.45em; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 900; text-wrap: balance; background: linear-gradient(120deg, #1a3a8f 0%, #2c5cc5 50%, #3d6ee0 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #2c5cc5; }
 
+    .cnt-rec { margin: 3rem 0 2.5rem; }
+    .cnt-rec .cnt-sec-head { margin-top: 0; }
+
     /* ── Success card: the site's blue featured .rec-card (style.css), centred ── */
     @keyframes cntSuccessPop { 0% { opacity:0; transform: translateY(14px); } 100% { opacity:1; transform: translateY(0); } }
     #form-success-msg { max-width: 520px; margin: 1.5rem auto 2.5rem; padding: 1.9rem 1.5rem 1.7rem; align-items: center; text-align: center; gap: 0.5rem; animation: cntSuccessPop 0.4s cubic-bezier(0.34,1.2,0.64,1) both; }
@@ -831,6 +834,17 @@
                 <button class="cnt-success-again" id="cnt-success-again-btn" type="button"><i class="fas fa-plus"></i> شارك مصادر أخرى</button>
             </div>
 
+            <!-- ══ RECOMMENDATION CARDS (4: resources, plans, bac topics, simulation) ══ -->
+            <section class="rec-section cnt-rec cnt-r" aria-labelledby="rec-title">
+                <div class="cnt-sec-head"><h2 id="rec-title"><i class="fas fa-compass" aria-hidden="true"></i> تحتاج مصادر لمراجعتك؟</h2></div>
+                <div class="rec-cards">
+<a class="rec-card rec-card--featured" href="/resources" data-rec-from="contribute" data-rec-to="res"><span class="rec-card__badge">ابدأ من هنا</span><span class="rec-card__icon"><i class="fas fa-book-reader"></i></span><span class="rec-card__title">اختر شعبتك وابدأ المراجعة</span><span class="rec-card__desc">ملخصات وتمارين محلولة لكل مواد شعبتك، مجاناً وبدون تسجيل</span><span class="rec-card__go">ابدأ المراجعة <i class="fas fa-arrow-left"></i></span></a>
+<a class="rec-card" href="/plans/monthly" data-rec-from="contribute" data-rec-to="plans"><span class="rec-card__icon"><i class="fas fa-medal"></i></span><span class="rec-card__title">خطط التميز الشهرية</span><span class="rec-card__desc">خطة مراجعة منظمة لكل شهر تقودك إلى بكالوريا 2027</span><span class="rec-card__go">تصفّح الخطط <i class="fas fa-arrow-left"></i></span></a>
+<a class="rec-card" href="/topics/bac-topics" data-rec-from="contribute" data-rec-to="topics"><span class="rec-card__icon"><i class="fas fa-folder-open"></i></span><span class="rec-card__title">مواضيع البكالوريا مع التصحيح</span><span class="rec-card__desc">تدرّب على مواضيع حقيقية من السنوات الماضية</span><span class="rec-card__go">تصفّح المواضيع <i class="fas fa-arrow-left"></i></span></a>
+<a class="rec-card" href="/simulation" data-rec-from="contribute" data-rec-to="sim"><span class="rec-card__icon"><i class="fas fa-stopwatch"></i></span><span class="rec-card__title">محاكاة البكالوريا</span><span class="rec-card__desc">اختبر نفسك في ظروف الامتحان بمؤقت</span><span class="rec-card__go">ابدأ المحاكاة <i class="fas fa-arrow-left"></i></span></a>
+                </div>
+            </section>
+
             <!-- ══════════════════════════════════════════
                  CLOSING CTA — adp-urgency (blue brand variant), card-ified
             ══════════════════════════════════════════ -->
@@ -858,7 +872,7 @@
     <div id="global-cta-placeholder"></div>
     <div id="footer-placeholder"></div>
     <script defer src="/ads-config.js?v=4cd4d07361"></script>
-    <script defer src="/components/shared.js?v=bca1f952ea"></script>
+    <script defer src="/components/shared.js?v=80b22866e8"></script>
     <script defer src="/script.js?v=f50b86ea9c"></script>
     <script>
     (function () {
