@@ -331,16 +331,38 @@
 
 /* Platform walkthrough (annotated screenshots) */
 .nw-need { display: flex; align-items: center; gap: 0.9rem; max-width: 640px; margin: 0 auto 1.4rem; padding: 0.9rem 1.1rem; background: #eef3fc; border: 1px solid rgba(26,58,143,0.14); border-radius: 14px; }
-.nw-need-icon { flex: 0 0 40px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: #1a3a8f; color: #fff; font-size: 1rem; }
+.nw-need-icon { flex: 0 0 40px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: #2c5cc5; color: #fff; font-size: 1rem; }
 .nw-need b { display: block; font-size: 0.95rem; font-weight: 900; color: #0f172a; margin-bottom: 2px; }
 .nw-need span { font-size: 0.85rem; line-height: 1.7; color: #475569; }
 .nw-guide { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .nw-shot { display: flex; flex-direction: column; gap: 0.9rem; padding: 1rem; min-width: 0; }
 .nw-shot-head { display: flex; align-items: flex-start; gap: 0.75rem; }
-.nw-shot-head .nw-shot-n { flex: 0 0 32px; line-height: 1; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: #1a3a8f; color: #fff; font-weight: 900; font-size: 0.95rem; }
+.nw-shot-head .nw-shot-n { flex: 0 0 32px; line-height: 1; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: #2c5cc5; color: #fff; font-weight: 900; font-size: 0.95rem; }
 .nw-shot-head b { display: block; font-size: 0.98rem; font-weight: 900; color: #0f172a; line-height: 1.5; margin-bottom: 2px; }
 .nw-shot-head div span { display: block; font-size: 0.85rem; line-height: 1.75; color: #64748b; }
 .nw-shot a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.1); }
 .nw-shot img { display: block; width: 100%; height: auto; }
 @media (max-width: 760px) { .nw-guide { grid-template-columns: 1fr; } }
 .nw-guide-note { margin: 1rem 0 0; text-align: center; font-size: 0.85rem; line-height: 1.7; color: #64748b; }
+
+/* Screenshot viewer */
+.nw-shot a { cursor: zoom-in; }
+html.nw-lb-open { overflow: hidden; }
+.nw-lb { position: fixed; inset: 0; z-index: 100001; display: flex; flex-direction: column; background: rgba(10,22,54,0.92); padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); }
+.nw-lb[hidden] { display: none; }
+.nw-lb-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 64px 16px 8px; overflow: auto; }
+.nw-lb-img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 12px; background: #fff; cursor: zoom-in; box-shadow: 0 20px 60px rgba(0,0,0,0.45); }
+.nw-lb.is-zoomed .nw-lb-stage { align-items: flex-start; justify-content: flex-start; }
+.nw-lb.is-zoomed .nw-lb-img { max-width: none; max-height: none; width: 220%; cursor: zoom-out; flex: 0 0 auto; }
+.nw-lb-btn { position: absolute; z-index: 2; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: rgba(255,255,255,0.14); color: #fff; font-size: 1.05rem; cursor: pointer; transition: background-color .18s ease; }
+.nw-lb-btn:hover { background: rgba(255,255,255,0.26); }
+.nw-lb-btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.nw-lb-x { top: calc(12px + env(safe-area-inset-top, 0px)); inset-inline-start: 12px; }
+.nw-lb-nav { top: 50%; transform: translateY(-50%); }
+.nw-lb-prev { right: 12px; }
+.nw-lb-next { left: 12px; }
+.nw-lb-bar { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 14px; padding: 10px 16px 16px; color: #fff; text-align: center; }
+.nw-lb-cap { font-size: 0.98rem; font-weight: 800; }
+.nw-lb-count { direction: ltr; unicode-bidi: isolate; font-size: 0.85rem; color: rgba(255,255,255,0.75); font-variant-numeric: tabular-nums; }
+.nw-lb-hint { font-size: 0.8rem; color: rgba(255,255,255,0.6); }
+@media (max-width: 760px) { .nw-lb-nav { top: auto; bottom: 64px; transform: none; } .nw-lb-stage { padding-top: 64px; } .nw-lb-hint { display: none; } }

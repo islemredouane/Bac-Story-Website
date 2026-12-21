@@ -64,7 +64,7 @@
 <link rel="preload" href="/components/footer?v=a580a5152f" as="fetch" crossorigin/>
 <link rel="preload" href="/components/search?v=ce552ee685" as="fetch" crossorigin/>
 <link href="/style.css?v=261d70f3cc" rel="stylesheet"/>
-<link href="/news/news.css?v=fb5d1e45b3" rel="stylesheet"/>
+<link href="/news/news.css?v=6ed860a433" rel="stylesheet"/>
 <link as="style" href="/fonts/fa/fa.css?v=1b58faf6ae" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
 <noscript><link href="/fonts/fa/fa.css?v=1b58faf6ae" rel="stylesheet"/>
 </noscript>
@@ -175,7 +175,7 @@
 </section>
 <!-- Platform walkthrough -->
 <section class="nw-section" id="platform-guide">
-    <div class="nw-head"><h2><i class="fas fa-images" aria-hidden="true"></i> دليل مصوّر للتسجيل على المنصة</h2><p>لقطات من منصة «الجزائر الرقمية» مع تحديد مكان الضغط في كل خطوة، واضغط على أي لقطة لتكبيرها</p></div>
+    <div class="nw-head"><h2><i class="fas fa-images" aria-hidden="true"></i> دليل مصوّر للتسجيل</h2><p>لقطات من منصة «الجزائر الرقمية» مع تحديد مكان الضغط في كل خطوة، واضغط على أي لقطة لتكبيرها</p></div>
     <div class="nw-need">
         <span class="nw-need-icon" aria-hidden="true"><i class="fas fa-id-card"></i></span>
         <div><b>جهّز رقم التعريف المدرسي</b><span>ستُدخله في استمارة التسجيل بعد إنشاء الحساب، وتجده في شهادتك المدرسية.</span></div>
@@ -299,6 +299,57 @@
 </main>
 <div id="global-cta-placeholder"></div>
 <div id="footer-placeholder"></div>
+<script>(function(){
+    var links=[].slice.call(document.querySelectorAll('.nw-shot a')); if(!links.length) return;
+    var ov,img,cap,count,closeBtn,idx=0,opener=null;
+    function build(){
+        ov=document.createElement('div'); ov.className='nw-lb'; ov.hidden=true;
+        ov.setAttribute('role','dialog'); ov.setAttribute('aria-modal','true'); ov.setAttribute('aria-label','عرض اللقطة');
+        ov.innerHTML='<button type="button" class="nw-lb-btn nw-lb-x" aria-label="إغلاق"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'
+            +'<button type="button" class="nw-lb-btn nw-lb-nav nw-lb-prev" aria-label="الخطوة السابقة"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>'
+            +'<button type="button" class="nw-lb-btn nw-lb-nav nw-lb-next" aria-label="الخطوة التالية"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>'
+            +'<div class="nw-lb-stage"><img alt="" class="nw-lb-img"></div>'
+            +'<div class="nw-lb-bar"><b class="nw-lb-cap"></b><span class="nw-lb-count"></span><span class="nw-lb-hint">اضغط على الصورة للتكبير</span></div>';
+        document.body.appendChild(ov);
+        img=ov.querySelector('.nw-lb-img'); cap=ov.querySelector('.nw-lb-cap'); count=ov.querySelector('.nw-lb-count'); closeBtn=ov.querySelector('.nw-lb-x');
+        ov.addEventListener('click',function(e){ if(e.target===ov||e.target.classList.contains('nw-lb-stage')) close(); });
+        closeBtn.addEventListener('click',close);
+        ov.querySelector('.nw-lb-prev').addEventListener('click',function(){ go(-1); });
+        ov.querySelector('.nw-lb-next').addEventListener('click',function(){ go(1); });
+        img.addEventListener('click',function(){ ov.classList.toggle('is-zoomed'); ov.querySelector('.nw-lb-stage').scrollTop=0; });
+    }
+    function show(i){
+        idx=(i+links.length)%links.length;
+        var a=links[idx], im=a.querySelector('img');
+        ov.classList.remove('is-zoomed');
+        img.src=a.getAttribute('href'); img.alt=im?im.alt:'';
+        cap.textContent=a.closest('.nw-shot').querySelector('.nw-shot-head b').textContent;
+        count.textContent=(idx+1)+' / '+links.length;
+        var n=new Image(); n.src=links[(idx+1)%links.length].getAttribute('href');
+    }
+    function go(d){ show(idx+d); }
+    function open(i,from){
+        if(!ov) build();
+        opener=from; show(i); ov.hidden=false; document.documentElement.classList.add('nw-lb-open'); closeBtn.focus();
+    }
+    function close(){
+        if(!ov||ov.hidden) return;
+        ov.hidden=true; document.documentElement.classList.remove('nw-lb-open');
+        if(opener&&opener.focus) opener.focus();
+    }
+    links.forEach(function(a,i){ a.addEventListener('click',function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||e.button) return; e.preventDefault(); open(i,a); }); });
+    document.addEventListener('keydown',function(e){
+        if(!ov||ov.hidden) return;
+        if(e.key==='Escape') close();
+        else if(e.key==='ArrowLeft') go(1);
+        else if(e.key==='ArrowRight') go(-1);
+        else if(e.key==='Tab'){
+            var f=[].slice.call(ov.querySelectorAll('button')), k=f.indexOf(document.activeElement);
+            if(e.shiftKey&&k<=0){ e.preventDefault(); f[f.length-1].focus(); }
+            else if(!e.shiftKey&&k===f.length-1){ e.preventDefault(); f[0].focus(); }
+        }
+    });
+})();</script>
 <script>(function(){try{
 var DAY=864e5;
 var START=Date.UTC(2027,0,3,23),END=Date.UTC(2027,1,2,23);// 4 Jan and 2 Feb 2027 end of day, Algeria time (UTC+1)
