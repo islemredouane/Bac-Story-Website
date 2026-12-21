@@ -328,3 +328,18 @@
 @media (max-width: 520px) { .nw-fact b { font-size: 1rem; } }
 
 /* registration sources v2 */
+
+/* Platform walkthrough (annotated screenshots) */
+.nw-need { display: flex; align-items: center; gap: 0.9rem; max-width: 640px; margin: 0 auto 1.4rem; padding: 0.9rem 1.1rem; background: #eef3fc; border: 1px solid rgba(26,58,143,0.14); border-radius: 14px; }
+.nw-need-icon { flex: 0 0 40px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px; background: #1a3a8f; color: #fff; font-size: 1rem; }
+.nw-need b { display: block; font-size: 0.95rem; font-weight: 900; color: #0f172a; margin-bottom: 2px; }
+.nw-need span { font-size: 0.85rem; line-height: 1.7; color: #475569; }
+.nw-guide { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.nw-shot { display: flex; flex-direction: column; gap: 0.9rem; padding: 1rem; min-width: 0; }
+.nw-shot-head { display: flex; align-items: flex-start; gap: 0.75rem; }
+.nw-shot-head .nw-shot-n { flex: 0 0 32px; line-height: 1; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: #1a3a8f; color: #fff; font-weight: 900; font-size: 0.95rem; }
+.nw-shot-head b { display: block; font-size: 0.98rem; font-weight: 900; color: #0f172a; line-height: 1.5; margin-bottom: 2px; }
+.nw-shot-head div span { display: block; font-size: 0.85rem; line-height: 1.75; color: #64748b; }
+.nw-shot a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.1); }
+.nw-shot img { display: block; width: 100%; height: auto; }
+@media (max-width: 760px) { .nw-guide { grid-template-columns: 1fr; } }
