@@ -370,4 +370,7 @@ html.nw-lb-open { overflow: hidden; }
 .nw-lb-hint { font-size: 0.8rem; color: rgba(255,255,255,0.6); }
 @media (max-width: 760px) { .nw-lb-nav { top: auto; bottom: 64px; transform: none; } .nw-lb-stage { padding-top: 64px; } .nw-lb-hint { display: none; } }
 
-.nw-need-note { margin: 24px auto 0; }
+.nw-need-note { margin: 24px auto 0; align-items: flex-start; }
+.nw-need ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
+.nw-need li { position: relative; padding-inline-start: 16px; font-size: 0.85rem; line-height: 1.7; color: #475569; }
+.nw-need li::before { content: ""; position: absolute; inset-inline-start: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: #2c5cc5; }
