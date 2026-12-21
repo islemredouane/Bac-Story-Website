@@ -343,3 +343,4 @@
 .nw-shot a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.1); }
 .nw-shot img { display: block; width: 100%; height: auto; }
 @media (max-width: 760px) { .nw-guide { grid-template-columns: 1fr; } }
+.nw-guide-note { margin: 1rem 0 0; text-align: center; font-size: 0.85rem; line-height: 1.7; color: #64748b; }
