@@ -371,6 +371,12 @@ html.nw-lb-open { overflow: hidden; }
 @media (max-width: 760px) { .nw-lb-nav { top: auto; bottom: 64px; transform: none; } .nw-lb-stage { padding-top: 64px; } .nw-lb-hint { display: none; } }
 
 .nw-need-note { margin: 24px auto 0; align-items: flex-start; }
-.nw-need ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
-.nw-need li { position: relative; padding-inline-start: 16px; font-size: 0.85rem; line-height: 1.7; color: #475569; }
-.nw-need li::before { content: ""; position: absolute; inset-inline-start: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: #2c5cc5; }
+.nw-need-body { min-width: 0; flex: 1; }
+.nw-need-body b { margin-bottom: 4px; }
+.nw-need-body p { margin: 0; font-size: 0.85rem; line-height: 1.7; color: #475569; }
+.nw-need-body .nw-where-label { margin-top: 16px; font-size: 0.8rem; font-weight: 700; color: #64748b; }
+.nw-where { list-style: none; margin: 8px 0 0; padding: 0; background: #fff; border: 1px solid rgba(15,23,42,0.08); border-radius: 12px; }
+.nw-where li { display: flex; align-items: center; gap: 12px; padding: 12px 16px; font-size: 0.88rem; line-height: 1.6; color: #0f172a; }
+.nw-where li + li { border-top: 1px solid rgba(15,23,42,0.08); }
+.nw-where li i { line-height: 1; flex: 0 0 20px; width: 20px; text-align: center; font-size: 0.95rem; color: #2c5cc5; }
+.nw-where li span { display: block; min-width: 0; font-size: inherit; color: inherit; }
