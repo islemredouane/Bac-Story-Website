@@ -273,3 +273,54 @@
     margin: 0; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 900; text-wrap: balance; text-align: center;
     background: linear-gradient(120deg, #1a3a8f 0%, #2c5cc5 50%, #3d6ee0 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #2c5cc5;
 }
+
+/* Proof links under the hero meta: quiet pills, same family as the status chips */
+.nw-proof { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.nw-proof a { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.08); color: #fff; font-size: 0.85rem; font-weight: 600; line-height: 1; text-decoration: none; transition: background-color 0.18s ease, border-color 0.18s ease; }
+.nw-proof a i { font-size: 0.85rem; width: 16px; text-align: center; }
+.nw-proof a:hover, .nw-proof a:focus-visible { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.6); color: #fff; }
+
+/* Inline link to the registration platform */
+.nw-link { color: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; text-decoration-color: currentColor; }
+.nw-link:hover, .nw-link:focus-visible { text-decoration-thickness: 2.5px; }
+
+/* Official source cards (same look as the sources on the decision 36 page) */
+.nw-srcs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.nw-src { position: relative; display: flex; align-items: flex-start; gap: 16px; padding: 20px; border-radius: 20px; background: #fff; border: 1.5px solid rgba(26,58,143,0.14); box-shadow: 0 6px 24px rgba(26,58,143,0.07); text-decoration: none; overflow: hidden; transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; }
+.nw-src:hover { transform: translateY(-4px); border-color: rgba(26,58,143,0.3); box-shadow: 0 16px 36px rgba(26,58,143,0.14); }
+.nw-src--fb { border-color: rgba(24,119,242,0.14); box-shadow: 0 6px 24px rgba(24,119,242,0.07); }
+.nw-src--fb:hover { border-color: rgba(24,119,242,0.3); box-shadow: 0 16px 36px rgba(24,119,242,0.14); }
+.nw-src-icon { flex: none; width: 48px; height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.15rem; color: #fff; background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 100%); box-shadow: 0 6px 18px rgba(26,58,143,0.28); }
+.nw-src--fb .nw-src-icon { background: #1877f2; box-shadow: 0 6px 18px rgba(24,119,242,0.28); }
+.nw-src-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.nw-src-type { align-self: flex-start; font-size: .72rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; color: #1a3a8f; background: rgba(26,58,143,0.09); }
+.nw-src--fb .nw-src-type { color: #1877f2; background: rgba(24,119,242,0.09); }
+.nw-src-title { display: block; font-size: 1rem; font-weight: 900; color: #0f172a; }
+.nw-src-desc { margin: 0; font-size: .84rem; line-height: 1.65; font-weight: 600; color: #64748b; }
+.nw-src-domain { display: inline-flex; align-items: center; gap: 5px; font-size: .76rem; font-weight: 700; color: #94a3b8; }
+.nw-src-ext { flex: none; color: #cbd5e1; font-size: .9rem; margin-top: 2px; transition: color .2s ease, transform .2s ease; }
+.nw-src:hover .nw-src-ext { color: #2c5cc5; transform: translate(-2px, -2px); }
+.nw-src-note { margin: 14px 0 0; font-size: .85rem; color: #64748b; font-weight: 600; }
+@media (max-width: 900px) { .nw-srcs { grid-template-columns: 1fr; gap: 14px; } .nw-src { padding: 16px; gap: 14px; } }
+
+/* Official chip on the dark blue hero and feature card: light green so it reads clearly */
+.nw-hero .nw-status--official,
+.nw-feature .nw-status--official { background: rgba(74,222,128,0.18); border-color: rgba(134,239,172,0.5); color: #bbf7d0; }
+.nw-hero .nw-status--official::before,
+.nw-feature .nw-status--official::before { background: #4ade80; }
+
+/* Registration page refinements */
+.nw-proof { margin: 12px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.85rem; font-weight: 600; color: rgba(255,255,255,0.72); }
+.nw-proof a { display: inline; min-height: 0; padding: 0; border: 0; border-radius: 0; background: none; color: #fff; font-size: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(255,255,255,0.5); }
+.nw-proof a:hover, .nw-proof a:focus-visible { background: none; text-decoration-color: #fff; }
+.nw-list a, .nw-split-card a { color: #1a3a8f; }
+.nw-kv { margin: 16px 0 0; display: grid; gap: 0; }
+.nw-kv > div { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 12px 0; border-top: 1px solid rgba(15,23,42,0.08); }
+.nw-kv > div:first-child { border-top: 0; padding-top: 0; }
+.nw-kv dt { margin: 0; font-size: 0.8rem; font-weight: 700; color: #64748b; }
+.nw-kv dd { margin: 0; font-size: 0.95rem; font-weight: 700; line-height: 1.7; color: #0f172a; }
+.nw-kv dd a { color: #1a3a8f; }
+.nw-who-card .nw-kv { padding-top: 4px; }
+@media (max-width: 520px) { .nw-kv > div { grid-template-columns: 72px minmax(0, 1fr); gap: 12px; } }
+
+@media (max-width: 520px) { .nw-fact b { font-size: 1rem; } }
