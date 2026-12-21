@@ -10104,6 +10104,20 @@ a.spec-detail-btn {
     color: #1a3c8d !important;
 }
 
+.card-cta-ghost {
+    justify-content: center;
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+}
+
+.card-cta-ghost:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #ffffff;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
 .card-cta-telegram {
     background: #0088cc;
     color: #ffffff;

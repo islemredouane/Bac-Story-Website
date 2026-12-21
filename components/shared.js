@@ -141,12 +141,12 @@ function injectGlobalCTA() {
 <section class="global-cta" id="global-cta">
     <!-- CTA Cards (rotating, 5 cards, colours alternate orange/blue by position; simulation, plans and top-rankers experiences are covered by the recommendation cards above) -->
     <div class="gcta-cards" id="gcta-cards">
-        <!-- 1. Registration guide (owner confirmed 2026-12-20: registrations have not started and no official date is out; page also links the fees calculator) -->
+        <!-- 1. Registration guide (official Ministry notice 21 Dec 2026: free candidates 4 Jan-2 Feb 2027 on dzds.dz, scholarized 15 Feb-7 Mar 2027) -->
         <a href="/news/bac-2027-registration" class="gcta-card gcta-card--registration">
             <div class="gcta-icon-circle"><i class="fas fa-file-pen"></i></div>
             <div class="gcta-text">
-                <strong>تسجيلات بكالوريا 2027: الشروط والملف</strong>
-                <span>لم يُعلن الموعد الرسمي بعد: اعرف الشروط وترشح الأحرار والملف المطلوب وحقوق التسجيل مسبقاً</span>
+                <strong>تسجيلات بكالوريا 2027: الأحرار من 4 جانفي</strong>
+                <span>أعلنت الوزارة الرزنامة: الأحرار من 4 جانفي إلى 2 فيفري عبر dzds.dz، والمتمدرسون من 15 فيفري إلى 7 مارس</span>
             </div>
             <div class="gcta-btn">دليل التسجيل <i class="fas fa-arrow-left"></i></div>
         </a>
@@ -501,6 +501,9 @@ if (typeof window.showSection === 'undefined') {
 // ─── POPUP MODAL SYSTEM (Experiences / Telegram announcement) ─────────────
 const EXP_POPUP_KEY = 'bs_seen_study_advice_announce_2026_v15';
 const EXP_POPUP_HIDE_MS = 24 * 60 * 60 * 1000; // 24 hours (86400000 ms)
+const REG_POPUP_KEY = 'bs_seen_bac_registration_urgent_2026_12_21';
+// Urgent notice: official BAC 2027 registration calendar (Ministry notice of 21 Dec 2026). Shown until the free-candidate window closes.
+const REG_POPUP_END_MS = Date.UTC(2027, 1, 2, 23);
 
 function mountAnnouncementModal(htmlContent, storageKey) {
     if (document.querySelector('.bac2026-overlay')) return;
@@ -540,7 +543,7 @@ function mountAnnouncementModal(htmlContent, storageKey) {
     const closeBtn = overlay.querySelector('.announcement-modal-close');
     if (closeBtn) closeBtn.addEventListener('click', dismissModal);
 
-    overlay.querySelectorAll('.card-cta-web, .card-cta-telegram').forEach(btn => {
+    overlay.querySelectorAll('.card-cta-web, .card-cta-telegram, .card-cta-ghost').forEach(btn => {
         btn.addEventListener('click', dismissModal);
     });
 
@@ -566,6 +569,41 @@ function showBac2026AnnouncementModal() {
 
     // 2. Blacklisted routes check
     if (location.pathname.replace(/\/$/, '').endsWith('/feedback')) return;
+
+    // Urgent: BAC 2027 registration calendar, once every 24 hours until the free-candidate window closes.
+    // Not shown on the registration page itself, which already says all of this.
+    try {
+        const onRegPage = location.pathname.replace(/\/$/, '').endsWith('/news/bac-2027-registration');
+        if (!onRegPage && Date.now() < REG_POPUP_END_MS) {
+            let showReg = true;
+            const rawReg = localStorage.getItem(REG_POPUP_KEY);
+            if (rawReg) {
+                const lastReg = parseInt(rawReg, 10);
+                if (!isNaN(lastReg) && (Date.now() - lastReg) < EXP_POPUP_HIDE_MS) showReg = false;
+            }
+            if (showReg) {
+                const regHtml = `
+                <div class="welcome-announcement-card modal-version" role="dialog" aria-modal="true" aria-label="عاجل: تسجيلات البكالوريا 2027">
+                    <button class="announcement-modal-close" aria-label="إغلاق">&times;</button>
+                    <div class="welcome-badge-pill" style="background: linear-gradient(135deg, #ef4444, #b91c1c); color: #fff; box-shadow: 0 4px 14px rgba(185,28,28,0.35); border: none;">
+                        <i class="fas fa-bell"></i> عاجل
+                    </div>
+                    <h3>تسجيلات بكالوريا 2027 للأحرار<br>تنطلق يوم 4 جانفي</h3>
+                    <p style="margin-bottom: 1.2rem; line-height: 1.7; color: rgba(255, 255, 255, 0.95);">أعلنت وزارة التربية الوطنية عن مواعيد انطلاق التسجيلات في البكالوريا للنظاميين والأحرار. <b>اكتشف الآن المواعيد وطريقة التسجيل قبل أن تفوتك.</b></p>
+                    <div class="card-cta-group" style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
+                        <a href="/news/bac-2027-registration" class="card-cta-btn card-cta-web">
+                            <i class="fas fa-file-pen" style="color:#1a3c8d;line-height:1;"></i><span>كل التفاصيل والخطوات</span>
+                        </a>
+                        <a href="/tools/free-candidate-fees" class="card-cta-btn card-cta-ghost">
+                            <i class="fas fa-calculator" style="line-height:1;"></i><span>احسب حقوق التسجيل</span>
+                        </a>
+                    </div>
+                </div>`;
+                mountAnnouncementModal(regHtml, REG_POPUP_KEY);
+                return;
+            }
+        }
+    } catch (e) {}
 
     {
         // Experiences / Telegram announcement, once every 24 hours
