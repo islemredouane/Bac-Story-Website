@@ -1145,7 +1145,7 @@ function injectAdStrip() {
         <div class="ad-strip-inner">
             <div class="ad-strip-content">${buildContentHTML(ads[0])}</div>
             <div class="ad-strip-actions">
-                <a href="${ads[0].ctaHref}" target="${ads[0].ctaTarget || '_self'}" class="ad-strip-cta">
+                <a href="${ads[0].ctaHref}" data-ad-id="${ads[0].id || ''}" target="${ads[0].ctaTarget || '_self'}" class="ad-strip-cta">
                     ${ads[0].ctaText}
                 </a>
                 <button class="ad-strip-dismiss" aria-label="إغلاق الإعلان">
@@ -1186,6 +1186,7 @@ function injectAdStrip() {
             contentEl.addEventListener('animationend', () => {
                 contentEl.innerHTML = buildContentHTML(ad);
                 ctaEl.href = ad.ctaHref;
+                ctaEl.setAttribute('data-ad-id', ad.id || '');
                 ctaEl.textContent = ad.ctaText;
                 contentEl.classList.remove('rotating-out');
                 contentEl.classList.add('rotating-in');
@@ -1245,7 +1246,7 @@ function injectAdCards() {
                         </div>
                         ${dealHTML}
                         <div class="adx-actions">
-                            <a class="adx-cta" href="${card.ctaHref}" target="${card.ctaTarget || '_self'}" rel="noopener">
+                            <a class="adx-cta" href="${card.ctaHref}" data-ad-id="${card.id || ''}" target="${card.ctaTarget || '_self'}" rel="noopener">
                                 <i class="${card.ctaIcon || 'fas fa-arrow-left'}"></i> ${card.ctaText}
                             </a>
                             ${card.secondaryHref ? `
@@ -1284,7 +1285,7 @@ function injectAdCards() {
                             <p class="ad-card-pitch">${card.pitch}</p>
                         </div>
                         <div class="ad-card-actions">
-                            <a href="${card.ctaHref}" target="${card.ctaTarget || '_self'}" class="ad-card-cta">
+                            <a href="${card.ctaHref}" data-ad-id="${card.id || ''}" target="${card.ctaTarget || '_self'}" class="ad-card-cta">
                                 ${card.ctaText} <i class="${card.ctaIcon || 'fas fa-arrow-left'}"></i>
                             </a>
                             ${card.secondaryHref ? `
@@ -2017,7 +2018,7 @@ if (document.readyState === 'loading') {
                 push({
                     event: 'advertise_click',
                     ad_location: a.classList.contains('ad-strip-cta') ? 'strip' : (a.classList.contains('ad-card-cta') ? 'card' : 'link'),
-                    ad_target: href.slice(0, 200),
+                    ad_target: href.slice(0, 160) + (a.getAttribute('data-ad-id') ? '#' + a.getAttribute('data-ad-id') : ''),
                     link_text: text,
                     page_path: location.pathname
                 });

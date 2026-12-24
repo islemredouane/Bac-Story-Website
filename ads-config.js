@@ -24,7 +24,7 @@ window.BAC_ADS = {
       headline:     'عندك خدمة موجّهة لتلاميذ البكالوريا؟',
       subline:      'عطلة الشتاء تبدأ يوم الخميس 17 ديسمبر، وأكثر من 50 ألف زائر أسبوعياً يبحثون عن المراجعة. اعرض خدماتك أمامهم الآن',
       ctaText:      'أعلن معنا',
-      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=strip-winter',
+      ctaHref:      '/advertise',
       ctaTarget:    '_self',
       badge:        null
     }
@@ -55,7 +55,7 @@ window.BAC_ADS = {
       stat:         { value: '17\u00a0ديسمبر –\u00a03\u00a0جانفي', label: 'عطلة الشتاء' },
       pitch:        'عطلة الشتاء هي أطول فرصة مراجعة قبل الفصل الثاني. كن أول خيار أمام تلاميذ البكالوريا الباحثين عن أستاذ أو دورة.',
       ctaText:      'احجز إعلانك',
-      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-winter-courses',
+      ctaHref:      '/advertise',
       ctaTarget:    '_self'
     },
     {
@@ -72,7 +72,7 @@ window.BAC_ADS = {
       stat:         { value: '{days}', label: '{days_unit} للبكالوريا' },
       pitch:        'تلاميذ البكالوريا يبحثون يومياً عن الملخصات والدورات. استهدفهم عبر المنصة وقناة التلغرام (+27 ألف متابع).',
       ctaText:      'أعلن معنا',
-      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-bac2027',
+      ctaHref:      '/advertise',
       ctaTarget:    '_self'
     },
     {
@@ -89,7 +89,7 @@ window.BAC_ADS = {
       stat:         { value: '17 يوماً', label: 'عطلة الشتاء' },
       pitch:        'عطلة الشتاء فرصة لتقوية اللغات الأجنبية قبل الفصل الثاني. اعرض برامجك أمام تلاميذ البكالوريا.',
       ctaText:      'تعرف على الباقات',
-      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-languages',
+      ctaHref:      '/advertise',
       ctaTarget:    '_self'
     },
     {
@@ -106,7 +106,7 @@ window.BAC_ADS = {
       stat:         { value: '+50 ألف', label: 'زائر أسبوعياً' },
       pitch:        'اعرض تطبيقك أو منصتك أو محتواك الرقمي أمام طلاب يستعدون للبكالوريا، على الموقع وقناة التلغرام (+27 ألف متابع).',
       ctaText:      'تعرف على الباقات',
-      ctaHref:      '/advertise?utm_source=ad-house&utm_medium=card&utm_campaign=card-platform',
+      ctaHref:      '/advertise',
       ctaTarget:    '_self'
     }
   ],
