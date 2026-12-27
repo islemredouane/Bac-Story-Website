@@ -865,7 +865,7 @@ function setupSearch() {
     // only when a visitor opens or hovers the search button, so ordinary page
     // loads stay light. After editing /search-index.json, run scripts/stamp-versions.py
     // so the ?v= below changes and browsers fetch the new copy.
-    const SEARCH_INDEX_URL = '/search-index.json?v=6866527b91';
+    const SEARCH_INDEX_URL = '/search-index.json?v=3e5263eb4f';
     let navSearchData = null;
     let searchIndexPromise = null;
     const loadSearchIndex = () => {
