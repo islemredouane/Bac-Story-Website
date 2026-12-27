@@ -371,7 +371,7 @@ def build_subject(key, si, data):
          'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website', 'name': 'BAC STORY', 'url': SITE},
          'about': {'@type': 'Thing', 'name': sname}},
         {'@type': 'LearningResource', '@id': url + '#learningresource', 'name': f'محاكاة امتحان {sname} | شعبة {stream_name}',
-         'description': desc, 'url': url, 'inLanguage': 'ar', 'educationalLevel': 'بكالوريا — ثالثة ثانوي',
+         'description': desc, 'url': url, 'inLanguage': 'ar', 'educationalLevel': 'بكالوريا، ثالثة ثانوي',
          'learningResourceType': 'محاكاة امتحان', 'educationalUse': 'التحضير للبكالوريا', 'isAccessibleForFree': True,
          'audience': {'@type': 'EducationalAudience', 'educationalRole': 'student', 'audienceType': 'تلاميذ البكالوريا الجزائريين'},
          'provider': {'@type': 'EducationalOrganization', 'name': 'BAC STORY', 'url': SITE}},

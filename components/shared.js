@@ -865,7 +865,7 @@ function setupSearch() {
     // only when a visitor opens or hovers the search button, so ordinary page
     // loads stay light. After editing /search-index.json, run scripts/stamp-versions.py
     // so the ?v= below changes and browsers fetch the new copy.
-    const SEARCH_INDEX_URL = '/search-index.json?v=62b18ba4a3';
+    const SEARCH_INDEX_URL = '/search-index.json?v=d343a309af';
     let navSearchData = null;
     let searchIndexPromise = null;
     const loadSearchIndex = () => {
@@ -892,9 +892,9 @@ function setupSearch() {
     const warmSearchIndex = () => { loadSearchIndex().catch(() => {}); };
 
     const PLACEHOLDER = '<div class="search-placeholder"><i class="fas fa-keyboard"></i><p>ابدأ الكتابة للبحث في المنصة</p></div>';
-    const NORESULT   = '<div class="search-placeholder"><i class="fas fa-search"></i><p>لا توجد نتائج — جرّب كلمة أخرى</p></div>';
+    const NORESULT   = '<div class="search-placeholder"><i class="fas fa-search"></i><p>لا توجد نتائج، جرّب كلمة أخرى</p></div>';
     const LOADING    = '<div class="search-placeholder"><i class="fas fa-spinner fa-spin"></i><p>جارٍ تحميل البحث…</p></div>';
-    const LOADERROR  = '<div class="search-placeholder"><i class="fas fa-wifi"></i><p>تعذّر تحميل البحث — تحقّق من الاتصال وحاول مجددًا</p></div>';
+    const LOADERROR  = '<div class="search-placeholder"><i class="fas fa-wifi"></i><p>تعذّر تحميل البحث، تحقّق من الاتصال وحاول مجددًا</p></div>';
 
     // ── OPEN / CLOSE ──────────────────────────────────────────────────────────
     const toggleSearch = (show) => {

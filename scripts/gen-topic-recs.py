@@ -101,7 +101,7 @@ EXC_ST = {'ge':'ge','le':'le','lp':'lp','math':'matheleme','sci':'sci','tech':'t
 def emit(gk, path, sk, pages, catalog):
     global total
     if pages:
-        groups[gk] = dict(path=path, heading='تابع تحضيرك — {shuba}', streams=[sk], catalog=catalog, pages=pages)
+        groups[gk] = dict(path=path, heading='تابع تحضيرك - {shuba}', streams=[sk], catalog=catalog, pages=pages)
         total += len(pages)
 
 def add(pages, catalog, slug, chosen, badge, ar, minimum=2):
@@ -111,7 +111,7 @@ def add(pages, catalog, slug, chosen, badge, ar, minimum=2):
     for u, card in chosen:
         k = u if catalog.get(u, card)['title'] == card['title'] else f"{u}#{zlib.crc32(card['title'].encode()):08x}"
         catalog[k] = dict(card, url=u); keys.append(k)
-    pages[slug] = dict(badge=badge, heading=f'تابع تحضيرك في {ar} — {{shuba}}', recommend=keys)
+    pages[slug] = dict(badge=badge, heading=f'تابع تحضيرك في {ar} - {{shuba}}', recommend=keys)
 
 # 1) official bac pages: 2026, 2025, 2024 topics/solutions + archives
 for year in ['2026', '2025', '2024', 'archives']:

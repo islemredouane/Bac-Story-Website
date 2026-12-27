@@ -38,7 +38,7 @@ S = {
 }
 def title(path):
     h = read(path); t = re.search(r'<h2[^>]*>(.*?)</h2>', h, re.S)
-    return re.sub(r'<[^>]+>', '', t.group(1)).split(' — ')[0].strip() if t else ''
+    return re.sub(r'<[^>]+>', '', t.group(1)).replace(' — ', ' - ').split(' - ')[0].strip() if t else ''
 def order(hub, base):
     """books in hub-button order, then any others"""
     out = []
@@ -93,7 +93,7 @@ for st in TOPIC_ST:
                 put('x-' + k, tail[k][0], *tail[k][1][:1], *tail[k][1][1:]); picks.append('x-' + k)
             if len(picks) >= 4: pages[b] = dict(badge='كتاب مقترح' if picks[0].startswith('book-') else 'التالي', recommend=picks[:4])
         if pages:
-            CFG['groups'][f'books-{st}-{subj}'] = dict(path=f'/resources/books/{{stream}}/{subj}/{{slug}}', heading=f'أكمل مراجعتك في {ar} — {{shuba}}', streams=[st], catalog=cat, pages=pages)
+            CFG['groups'][f'books-{st}-{subj}'] = dict(path=f'/resources/books/{{stream}}/{subj}/{{slug}}', heading=f'أكمل مراجعتك في {ar} - {{shuba}}', streams=[st], catalog=cat, pages=pages)
             tot += len(pages)
 json.dump(CFG, open(CFGP, 'w', encoding='utf8'), ensure_ascii=False, indent=2)
 print('pages:', tot)

@@ -39,7 +39,7 @@ def title_of(k):
     if n['subject'] is None: return 'باقات عقبة بن نافع %d' % n['year']
     t = SUBJ[n['subject']][0]
     if n['stream']: t += ' (%s)' % STREAM[n['stream']]
-    return '%s — باقة %d' % (t, n['year'])
+    return '%s - باقة %d' % (t, n['year'])
 
 def desc_of(k):
     n = nodes[k]
@@ -67,9 +67,9 @@ for k, n in sorted(nodes.items()):
         recs.append(key)
     # resources card
     if s in RES_TECH:
-        rk, ru, rt = 'res:tech/' + RES_TECH[s], '/resources/tech/' + RES_TECH[s], 'ملخصات وتمارين %s — شعبة تقني رياضي' % SUBJ[s][0]
+        rk, ru, rt = 'res:tech/' + RES_TECH[s], '/resources/tech/' + RES_TECH[s], 'ملخصات وتمارين %s - شعبة تقني رياضي' % SUBJ[s][0]
     elif s in RES_DIR and st in RES_CODE:
-        rk, ru, rt = 'res:%s/%s' % (RES_CODE[st], RES_DIR[s]), '/resources/%s/%s' % (RES_CODE[st], RES_DIR[s]), 'ملخصات وتمارين %s — %s' % (SUBJ[s][0], STREAM[st])
+        rk, ru, rt = 'res:%s/%s' % (RES_CODE[st], RES_DIR[s]), '/resources/%s/%s' % (RES_CODE[st], RES_DIR[s]), 'ملخصات وتمارين %s - %s' % (SUBJ[s][0], STREAM[st])
     elif s:
         rk, ru, rt = 'res:all:' + s, '/resources', 'ملخصات وتمارين %s' % SUBJ[s][0]
     else:

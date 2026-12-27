@@ -41,7 +41,7 @@ def meta(path):
     """(is_leaf, children[list of hrefs inside own path], title)"""
     h = read(path)
     t = re.search(r'<h2[^>]*>(.*?)</h2>', h, re.S)
-    title = re.sub(r'<[^>]+>', '', t.group(1)).split(' — ')[0].strip() if t else ''
+    title = re.sub(r'<[^>]+>', '', t.group(1)).replace(' — ', ' - ').split(' - ')[0].strip() if t else ''
     leaf = 'class="pdf-viewer"' in h and re.search(r'class="pdf-viewer".*?</section>\n', h, re.S) is not None
     own = '/' + path[:-5]
     kids = [k for k in re.findall(r'<a class="main-btn" href="([^"#?]+)"', h) if k.startswith(own + '/')]
@@ -119,7 +119,7 @@ def build(key, spec, rs):
         picks = picks[:4]
         if len(picks) >= 3: outpages[rel] = dict(badge=badge, recommend=picks)
     if not outpages: return None
-    return dict(path='/resources/{stream}/' + d + '/{slug}', heading=f'أكمل مراجعتك في {ar} — {{shuba}}', streams=[rs], catalog=catalog, pages=outpages)
+    return dict(path='/resources/{stream}/' + d + '/{slug}', heading=f'أكمل مراجعتك في {ar} - {{shuba}}', streams=[rs], catalog=catalog, pages=outpages)
 
 keys = sys.argv[1:] or list(SUBJ)
 CFG['groups'] = {k: v for k, v in CFG['groups'].items() if not any(k.startswith(f'auto-{x}-') for x in keys)}

@@ -328,14 +328,14 @@ function _buildGazetteContent() {
             <div class="bs-gz-orn"><span class="bs-gz-ornline"></span><span class="bs-gz-ornsym">✦</span><span class="bs-gz-ornline"></span></div>
             <div class="bs-gz-title">مجلة BAC STORY لنتائج البكالوريا</div>
             <div class="bs-gz-orn"><span class="bs-gz-ornline"></span><span class="bs-gz-ornsym">✦</span><span class="bs-gz-ornline"></span></div>
-            <div class="bs-gz-issue">سنة ${year}م &nbsp;|&nbsp; عدد خاص — نتائج البكالوريا</div>
+            <div class="bs-gz-issue">سنة ${year}م &nbsp;|&nbsp; عدد خاص - نتائج البكالوريا</div>
         </div>
         <div class="bs-gz-decree">
             <div class="bs-gz-text">
                 <span class="bs-gz-intro">بناءً على نتائج الحاسبة التقديرية لامتحان شهادة البكالوريا ${year}</span>
                 <span class="bs-gz-intro">يُسعدنا الإعلان عن ${passed ? 'نجاح' : 'نتيجة'} الطالب/ة:</span>
                 <span class="bs-gz-name">${fullName}</span>
-                <span class="bs-gz-detail">بمعدل: <strong>${avgDisplay} / 20</strong> &nbsp;—&nbsp; الملاحظة: <strong style="color:${passed ? '#1a3a8f' : '#c0392b'}">${mentionText}</strong></span>
+                <span class="bs-gz-detail">بمعدل: <strong>${avgDisplay} / 20</strong> &nbsp;-&nbsp; الملاحظة: <strong style="color:${passed ? '#1a3a8f' : '#c0392b'}">${mentionText}</strong></span>
                 <span class="bs-gz-spec">وذلك في ${d.specialty}</span>
                 <span class="bs-gz-wish">${wishText}</span>
             </div>

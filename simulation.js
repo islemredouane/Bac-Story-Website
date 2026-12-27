@@ -651,11 +651,11 @@ async function simOpenShareCard(d) {
                 document.body.appendChild(a); a.click(); a.remove();
                 simToast('تم تحميل الصورة', 'info');
             } else if (act === 'copy') {
-                simToast((await copyImage()) ? 'تم نسخ الصورة — الصقها (Ctrl+V) في أي محادثة' : 'تعذّر النسخ، استعمل «حمّل الصورة»', 'info');
+                simToast((await copyImage()) ? 'تم نسخ الصورة، الصقها (Ctrl+V) في أي محادثة' : 'تعذّر النسخ، استعمل «حمّل الصورة»', 'info');
             } else if (act === 'telegram') {
                 const copying = (!canNative && canCopy) ? copyImage() : null;   /* started first, still inside the click */
                 window.open('https://t.me/share/url?url=' + encodeURIComponent(SIM_SITE_URL) + '&text=' + encodeURIComponent(caption), '_blank', 'noopener');
-                if (copying && await copying) simToast('تم نسخ الصورة — الصقها (Ctrl+V) في تيليغرام', 'info');
+                if (copying && await copying) simToast('تم نسخ الصورة، الصقها (Ctrl+V) في تيليغرام', 'info');
             }
             if (d.track) d.track(act);
         } catch (err) { /* user closed the share sheet */ }
@@ -995,7 +995,7 @@ const simApp = {
             ? (isTerm ? 'نُجهّز اختبارات هذه المادة وسنضيفها قريباً.' : 'لا توجد مواضيع لهذه المادة حالياً.')
             : isTerm
             ? 'اختر اختباراً، وتستطيع تعديل مدته قبل أن تبدأ.'
-            : 'اختر الموضوع الذي تريد حله — يظهر التصحيح بعد انتهائك.';
+            : 'اختر الموضوع الذي تريد حله، يظهر التصحيح بعد انتهائك.';
         document.getElementById('exam-toolbar').style.display = (isTerm && hasPapers) ? 'flex' : 'none';
         this._renderExamList();
         this.showStep('sim-exam-list', push, { mode });
@@ -1093,7 +1093,7 @@ const simApp = {
     /* ── custom file (bac / term) ────────────────────────────────────────── */
     showCustomForm() {
         const term = this.state.mode === 'term';
-        document.getElementById('custom-title').textContent = term ? 'ملفي الخاص — اختبار الفصل الأول' : 'موضوعي الخاص';
+        document.getElementById('custom-title').textContent = term ? 'ملفي الخاص - اختبار الفصل الأول' : 'موضوعي الخاص';
         const dur = term ? SIM_TERM_DEFAULT_MIN : (this.state.subject ? this.state.subject.duration : 150);
         document.getElementById('custom-dur-display').textContent = this.formatDuration(dur);
         document.getElementById('custom-dur-note').textContent = term ? 'مدة مقترحة، وتستطيع تعديلها قبل البداية' : 'حسب المادة المختارة';
@@ -1190,7 +1190,7 @@ const simApp = {
         this.state.durationMin = def;
         const adjustable = mode !== 'bac';
 
-        document.getElementById('pre-exam-title').innerText = entry.label === 'تمرين واحد' ? subj.name + ' — تمرين واحد' : (entry.custom ? subj.name + ' — ' + entry.label : subj.name + ' — ' + entry.label);
+        document.getElementById('pre-exam-title').innerText = entry.label === 'تمرين واحد' ? subj.name + ' - تمرين واحد' : (entry.custom ? subj.name + ' - ' + entry.label : subj.name + ' - ' + entry.label);
         document.getElementById('pre-exam-label').innerHTML = mode === 'term' ? '<i class="fas fa-graduation-cap"></i> اختبار الفصل الأول' : mode === 'exercise' ? '<i class="fas fa-ruler-combined"></i> تمرين واحد' : '<i class="fas fa-file-alt"></i> موضوع بكالوريا تجريبي';
         document.getElementById('meta-spec').innerText = this.state.specialty.label;
         document.getElementById('meta-sub').innerText = subj.name;
@@ -1202,7 +1202,7 @@ const simApp = {
 
         document.getElementById('dur-adjust').style.display = adjustable ? 'block' : 'none';
         document.getElementById('pre-exam-note').textContent = adjustable
-            ? (mode === 'exercise' ? 'القاعدة: كل نقطة = 10 دقائق كحد أقصى. عدّل الوقت إن أردت.' : 'المدة مقترحة حسب المادة — عدّلها إن كان اختبارك أقصر أو أطول.')
+            ? (mode === 'exercise' ? 'القاعدة: كل نقطة = 10 دقائق كحد أقصى. عدّل الوقت إن أردت.' : 'المدة مقترحة حسب المادة، عدّلها إن كان اختبارك أقصر أو أطول.')
             : 'المدة رسمية وثابتة، كما في الامتحان الحقيقي.';
         document.getElementById('pre-exam-note').dataset.mode = mode;
         this._renderPrep();
@@ -1323,7 +1323,7 @@ const simApp = {
     _warn(rem) {
         const s = this.state;
         if (rem <= 900 && rem > 0 && s.totalSeconds > 1800 && !s.warned[900]) { s.warned[900] = 1; simToast('تبقّت 15 دقيقة', 'warning'); this._cue('warn', 'تبقّت 15 دقيقة'); }
-        if (rem <= 300 && rem > 0 && s.totalSeconds > 900 && !s.warned[300]) { s.warned[300] = 1; simToast('تبقّت 5 دقائق — راجع إجاباتك', 'danger'); this._cue('danger', 'تبقّت 5 دقائق'); }
+        if (rem <= 300 && rem > 0 && s.totalSeconds > 900 && !s.warned[300]) { s.warned[300] = 1; simToast('تبقّت 5 دقائق، راجع إجاباتك', 'danger'); this._cue('danger', 'تبقّت 5 دقائق'); }
     },
 
     togglePause() {
@@ -1475,7 +1475,7 @@ const simApp = {
         document.getElementById('done-title').textContent = timeUp ? 'انتهى الوقت!' : 'أحسنت!';
         document.getElementById('done-msg').textContent = timeUp
             ? 'استغرقت كامل الوقت المخصص. اطّلع الآن على التصحيح وقيّم نفسك.'
-            : (usedPct <= 70 ? 'أنهيت قبل الوقت بفترة جيدة — تأكد أنك راجعت إجاباتك.' : 'أنهيت ضمن الوقت المسموح. مجهود رائع!');
+            : (usedPct <= 70 ? 'أنهيت قبل الوقت بفترة جيدة، تأكد أنك راجعت إجاباتك.' : 'أنهيت ضمن الوقت المسموح. مجهود رائع!');
         document.getElementById('done-used').textContent = this.fmtSec(spent) || '0 ث';
         document.getElementById('done-allowed').textContent = this.fmtSec(s.totalSeconds);
         const bar = document.getElementById('done-bar');
@@ -1764,7 +1764,7 @@ const simApp = {
             const a = simStore.active();
             if (a && !this.state.isActive && examData[a.specKey] && this._activeRemaining(a) > 0) {
                 const sub = examData[a.specKey].subjects[a.subjectIndex];
-                document.getElementById('resume-text').textContent = (sub ? sub.name : '') + ' — المتبقي ' + this.fmtSec(this._activeRemaining(a));
+                document.getElementById('resume-text').textContent = (sub ? sub.name : '') + ' - المتبقي ' + this.fmtSec(this._activeRemaining(a));
                 box.style.display = 'flex';
             } else box.style.display = 'none';
         }
