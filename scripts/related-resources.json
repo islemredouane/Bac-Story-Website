@@ -47150,12 +47150,12 @@
           "cta": "افتح الكتاب",
           "url": "/resources/books/le/italian/book-1rowzk21"
         },
-        "book-book-1ftpr-hu-backup": {
+        "book-book-1ftpr-hu": {
           "icon": "fa-book",
-          "title": "",
+          "title": "كتاب دحدوح فيروز",
           "desc": "الكتاب التالي لنفس المادة",
           "cta": "افتح الكتاب",
-          "url": "/resources/books/le/italian/book-1ftpr-hu-backup"
+          "url": "/resources/books/le/italian/book-1ftpr-hu"
         }
       },
       "pages": {
@@ -47216,7 +47216,7 @@
         "book-1rowzk21": {
           "badge": "كتاب مقترح",
           "recommend": [
-            "book-book-1ftpr-hu-backup",
+            "book-book-1ftpr-hu",
             "hub",
             "res",
             "x-sim"
