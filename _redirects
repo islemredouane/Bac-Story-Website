@@ -34,6 +34,9 @@
 # Sci stream has no "numbers & calculus" axis: old book link goes to the sci math books hub
 /resources/books/sci/math/numbers-calculus-alif-ya /resources/books/sci/math 301
 
+# Old backup copy of the Italian book page: send it to the real one
+/resources/books/le/italian/book-1ftpr-hu-backup /resources/books/le/italian/book-1ftpr-hu 301
+
 # GE books: redirect nonexistent al-moujtahid to law books hub
 /resources/books/ge/law/al-moujtahid /resources/books/ge/law 301
 
