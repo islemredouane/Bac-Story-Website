@@ -12,9 +12,11 @@ A page is listed only if ALL of these are true:
     (pages that canonicalise to another URL are duplicates and are left out)
 
 URLs follow Cloudflare Pages rules:  page.html -> /page   folder/index.html -> /folder/
-<lastmod> is the date of the last git commit that touched the file.
+<lastmod> moves only when a page's content changes. scripts/sitemap-state.json keeps a
+fingerprint and date for every listed page; the fingerprint ignores ?v= version stamps,
+all whitespace and punctuation (dashes, commas, colons, pipes). Commit that file with sitemap.xml.
 """
-import os, re, subprocess, sys
+import datetime, hashlib, json, os, re, subprocess, sys
 from urllib.parse import quote
 
 BASE = 'https://www.bac-story.com'
@@ -23,6 +25,15 @@ SKIP_FILE = re.compile(r'(^|/)(404\.html|google[0-9a-f]+\.html|[^/]*backup[^/]*)
 CANON = re.compile(r'<link[^>]*rel=["\']canonical["\'][^>]*>', re.I)
 HREF = re.compile(r'href=["\']([^"\']+)["\']', re.I)
 NOINDEX = re.compile(r'<meta[^>]*name=["\']robots["\'][^>]*content=["\'][^"\']*noindex', re.I)
+
+STATE = 'scripts/sitemap-state.json'
+STAMP = re.compile(r'\?v=[0-9A-Za-z]+')
+PUNCT = re.compile(r'[\u2014\u2013\u060c,:|]|(?<=\s)-(?=\s)')
+
+def fingerprint(path):
+    with open(path, encoding='utf-8', errors='ignore') as fh:
+        text = STAMP.sub('', fh.read())
+    return hashlib.sha1(''.join(PUNCT.sub(' ', text).split()).encode('utf-8')).hexdigest()[:16]
 
 def git(*args, stdin=None):
     return subprocess.run(['git', '--no-optional-locks', '-c', 'core.quotepath=false', *args],
@@ -50,14 +61,11 @@ def main():
 
     ignored = set(git('check-ignore', '--stdin', stdin='\n'.join(files)).splitlines())
 
-    # last commit date per file, from one pass over the history
-    lastmod = {}
-    current = None
-    for line in git('log', '--format=@%ad', '--date=short', '--name-only', '--', '*.html').splitlines():
-        if line.startswith('@'):
-            current = line[1:]
-        elif line and line not in lastmod:
-            lastmod[line] = current
+    state = {}
+    if os.path.exists(STATE):
+        with open(STATE, encoding='utf-8') as fh:
+            state = json.load(fh)
+    new_state, today = {}, datetime.date.today().isoformat()
 
     # URLs that _redirects sends elsewhere are not final pages
     redirected = set()
@@ -86,7 +94,10 @@ def main():
                 skipped.append((p, 'canonical -> ' + canonical)); continue
         if url in entries:
             skipped.append((p, 'duplicate URL')); continue
-        entries[url] = lastmod.get(p)
+        mark, old = fingerprint(p), state.get(p)
+        date = old[1] if old and old[0] == mark else today
+        new_state[p] = [mark, date]
+        entries[url] = date
 
     def loc(u):
         return BASE + quote(u[len(BASE):], safe="/-_.~%")
@@ -103,6 +114,10 @@ def main():
     out.append('</urlset>')
     with open('sitemap.xml', 'w', encoding='utf-8', newline='\n') as fh:
         fh.write('\n'.join(out) + '\n')
+
+    with open(STATE, 'w', encoding='utf-8', newline='\n') as fh:
+        json.dump(new_state, fh, ensure_ascii=False, indent=0, sort_keys=True)
+        fh.write('\n')
 
     print('sitemap.xml: %d URLs written, %d pages left out' % (len(urls), len(skipped)))
     if '-v' in sys.argv:

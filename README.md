@@ -236,7 +236,7 @@ All tokens are CSS variables at the top of `style.css` (`--primary-color`, `--se
 
 | Area | How it works |
 |---|---|
-| **Sitemap** | `scripts/generate-sitemap.py` lists only real, indexable pages whose canonical points to themselves; `lastmod` comes from git. |
+| **Sitemap** | `scripts/generate-sitemap.py` lists only real, indexable pages whose canonical points to themselves; `lastmod` moves only when page content changes (tracked in `scripts/sitemap-state.json`; version stamps and punctuation are ignored). |
 | **Canonical URLs** | Identical files published under several streams point to one canonical copy (the one Google already chose), so search engines don't see duplicates. |
 | **Titles** | Subject hubs follow `مادة X للسنة الثالثة ثانوي - شعبة Y | BAC STORY`, and inner pages that exist in several streams carry the stream name, so every tab title is unique. |
 | **Structured data** | JSON-LD on every page: `EducationalOrganization`, `BreadcrumbList`, `FAQPage`, `LearningResource`, `Book`, `CollectionPage`… validated against the schema.org vocabulary. |
