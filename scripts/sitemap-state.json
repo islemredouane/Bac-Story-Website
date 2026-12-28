@@ -2500,16 +2500,40 @@
 "2026-12-27"
 ],
 "resources/ge/english/astronomy.html": [
-"69a6903bde9f5fa5",
-"2026-12-27"
+"2c261bfe08daa4d0",
+"2026-12-28"
+],
+"resources/ge/english/astronomy/paragraphs.html": [
+"b82d451939bddf7c",
+"2026-12-28"
+],
+"resources/ge/english/astronomy/summaries.html": [
+"b44fdff1e724c49d",
+"2026-12-28"
+],
+"resources/ge/english/astronomy/vocabulary.html": [
+"65292ff16dce9a46",
+"2026-12-28"
 ],
 "resources/ge/english/books.html": [
 "5f91932364b18633",
 "2026-12-27"
 ],
 "resources/ge/english/ethics-in-business.html": [
-"d8c63b3be8f64094",
-"2026-12-27"
+"fd857f311f07e1fb",
+"2026-12-28"
+],
+"resources/ge/english/ethics-in-business/paragraphs.html": [
+"8c811aa98bc44a7e",
+"2026-12-28"
+],
+"resources/ge/english/ethics-in-business/summaries.html": [
+"454befa88f07129e",
+"2026-12-28"
+],
+"resources/ge/english/ethics-in-business/vocabulary.html": [
+"74f9f4202b1e824e",
+"2026-12-28"
 ],
 "resources/ge/english/grammar.html": [
 "76d11e4c50ec8aa7",
@@ -2524,8 +2548,20 @@
 "2026-12-27"
 ],
 "resources/ge/english/safety-first.html": [
-"22add1775b96a215",
-"2026-12-27"
+"2265fcffbf34b042",
+"2026-12-28"
+],
+"resources/ge/english/safety-first/paragraphs.html": [
+"a91441d50dd31842",
+"2026-12-28"
+],
+"resources/ge/english/safety-first/summaries.html": [
+"3efba54f822abbf7",
+"2026-12-28"
+],
+"resources/ge/english/safety-first/vocabulary.html": [
+"0b30d3282a3100a5",
+"2026-12-28"
 ],
 "resources/ge/english/term-1-exams.html": [
 "07af553387f70cf5",
@@ -3112,20 +3148,68 @@
 "2026-12-27"
 ],
 "resources/le/english/ancient-civilizations.html": [
-"ddaafcca9e5c1436",
-"2026-12-27"
+"7dc614f25a0cf189",
+"2026-12-28"
+],
+"resources/le/english/ancient-civilizations/paragraphs.html": [
+"f75def3ed8990bc9",
+"2026-12-28"
+],
+"resources/le/english/ancient-civilizations/summaries.html": [
+"9e884aea93617eee",
+"2026-12-28"
+],
+"resources/le/english/ancient-civilizations/vocabulary.html": [
+"3a1da638735219dd",
+"2026-12-28"
 ],
 "resources/le/english/education.html": [
-"8fbe532beb29fdfc",
-"2026-12-27"
+"ab706316db235f6f",
+"2026-12-28"
+],
+"resources/le/english/education/paragraphs.html": [
+"dcfa150bf9854dac",
+"2026-12-28"
+],
+"resources/le/english/education/summaries.html": [
+"0106f088b5ad4cde",
+"2026-12-28"
+],
+"resources/le/english/education/vocabulary.html": [
+"5be81deb15da7fa0",
+"2026-12-28"
 ],
 "resources/le/english/ethics-in-business.html": [
-"6e5b41b54663bb8b",
-"2026-12-27"
+"318706845d7d6aea",
+"2026-12-28"
+],
+"resources/le/english/ethics-in-business/paragraphs.html": [
+"5043f708536b09d2",
+"2026-12-28"
+],
+"resources/le/english/ethics-in-business/summaries.html": [
+"a632fde54558ba42",
+"2026-12-28"
+],
+"resources/le/english/ethics-in-business/vocabulary.html": [
+"b79ef157c077f17a",
+"2026-12-28"
 ],
 "resources/le/english/feelings-and-emotions.html": [
-"c39483d87f2b236c",
-"2026-12-27"
+"7cb861e3c82a7a2e",
+"2026-12-28"
+],
+"resources/le/english/feelings-and-emotions/paragraphs.html": [
+"a52401d21586632c",
+"2026-12-28"
+],
+"resources/le/english/feelings-and-emotions/summaries.html": [
+"08c108162728e936",
+"2026-12-28"
+],
+"resources/le/english/feelings-and-emotions/vocabulary.html": [
+"a0677756c2d18f57",
+"2026-12-28"
 ],
 "resources/le/english/grammar.html": [
 "f3e76aad73fd7167",
@@ -3784,20 +3868,68 @@
 "2026-12-27"
 ],
 "resources/lp/english/ancient-civilizations.html": [
-"84bd20e529cb8734",
-"2026-12-27"
+"63ef08cf77e022a5",
+"2026-12-28"
+],
+"resources/lp/english/ancient-civilizations/paragraphs.html": [
+"aaa04c24618e3e64",
+"2026-12-28"
+],
+"resources/lp/english/ancient-civilizations/summaries.html": [
+"154c29b37bfa524d",
+"2026-12-28"
+],
+"resources/lp/english/ancient-civilizations/vocabulary.html": [
+"40db0c60e1125950",
+"2026-12-28"
 ],
 "resources/lp/english/education.html": [
-"dbf08c024c1e0354",
-"2026-12-27"
+"2cc83a10d68d79f6",
+"2026-12-28"
+],
+"resources/lp/english/education/paragraphs.html": [
+"15efd72848f731f7",
+"2026-12-28"
+],
+"resources/lp/english/education/summaries.html": [
+"3397ff532a0ca7d3",
+"2026-12-28"
+],
+"resources/lp/english/education/vocabulary.html": [
+"371ba9b51ac67a80",
+"2026-12-28"
 ],
 "resources/lp/english/ethics-in-business.html": [
-"a02704d7abd4e38f",
-"2026-12-27"
+"5e093b48b2c0d82d",
+"2026-12-28"
+],
+"resources/lp/english/ethics-in-business/paragraphs.html": [
+"49c57471ad1326f3",
+"2026-12-28"
+],
+"resources/lp/english/ethics-in-business/summaries.html": [
+"feb634a7faa29325",
+"2026-12-28"
+],
+"resources/lp/english/ethics-in-business/vocabulary.html": [
+"ed8ced340430b512",
+"2026-12-28"
 ],
 "resources/lp/english/feelings-and-emotions.html": [
-"af2f4b02ef952007",
-"2026-12-27"
+"3f0c6408a94cec87",
+"2026-12-28"
+],
+"resources/lp/english/feelings-and-emotions/paragraphs.html": [
+"b04434ddaca98519",
+"2026-12-28"
+],
+"resources/lp/english/feelings-and-emotions/summaries.html": [
+"4f2aa37e41f1d952",
+"2026-12-28"
+],
+"resources/lp/english/feelings-and-emotions/vocabulary.html": [
+"6ce81cc701bf69a1",
+"2026-12-28"
 ],
 "resources/lp/english/grammar.html": [
 "dfb797e16447ac65",
@@ -4504,16 +4636,40 @@
 "2026-12-27"
 ],
 "resources/math/english/astronomy.html": [
-"ef3a3ba89b8db078",
-"2026-12-27"
+"bdaadf4203dfb959",
+"2026-12-28"
+],
+"resources/math/english/astronomy/paragraphs.html": [
+"78105c4e90c1efad",
+"2026-12-28"
+],
+"resources/math/english/astronomy/summaries.html": [
+"1fb672919db28a32",
+"2026-12-28"
+],
+"resources/math/english/astronomy/vocabulary.html": [
+"71d3132479c863bc",
+"2026-12-28"
 ],
 "resources/math/english/books.html": [
 "c1f7d6df30378467",
 "2026-12-27"
 ],
 "resources/math/english/ethics-in-business.html": [
-"d06c64a7fc663a2f",
-"2026-12-27"
+"efd97c6fefaf7adb",
+"2026-12-28"
+],
+"resources/math/english/ethics-in-business/paragraphs.html": [
+"f4ca1972070bac50",
+"2026-12-28"
+],
+"resources/math/english/ethics-in-business/summaries.html": [
+"ec7d42b0d5aaecd6",
+"2026-12-28"
+],
+"resources/math/english/ethics-in-business/vocabulary.html": [
+"487d14cc1c0bb0ab",
+"2026-12-28"
 ],
 "resources/math/english/grammar.html": [
 "8f6860b20bf55d4c",
@@ -4528,8 +4684,20 @@
 "2026-12-27"
 ],
 "resources/math/english/safety-first.html": [
-"d91f90e90cc4ba37",
-"2026-12-27"
+"86b1d444a697e146",
+"2026-12-28"
+],
+"resources/math/english/safety-first/paragraphs.html": [
+"b872720e7fe3d386",
+"2026-12-28"
+],
+"resources/math/english/safety-first/summaries.html": [
+"f0aabb774b143392",
+"2026-12-28"
+],
+"resources/math/english/safety-first/vocabulary.html": [
+"64745b0f570baef1",
+"2026-12-28"
 ],
 "resources/math/english/term-1-exams.html": [
 "4045174803d7b55b",
@@ -5432,16 +5600,40 @@
 "2026-12-27"
 ],
 "resources/sci/english/astronomy.html": [
-"e62f2c72dfb39ec1",
-"2026-12-27"
+"1b04c92f72532b15",
+"2026-12-28"
+],
+"resources/sci/english/astronomy/paragraphs.html": [
+"468ab92b6cc31fbc",
+"2026-12-28"
+],
+"resources/sci/english/astronomy/summaries.html": [
+"03ba16ce3bb17282",
+"2026-12-28"
+],
+"resources/sci/english/astronomy/vocabulary.html": [
+"a54a04f604396a32",
+"2026-12-28"
 ],
 "resources/sci/english/books.html": [
 "51f83c9ba7f58e63",
 "2026-12-27"
 ],
 "resources/sci/english/ethics-in-business.html": [
-"fe77617bb8ec20ab",
-"2026-12-27"
+"ac8c768e8534c6e1",
+"2026-12-28"
+],
+"resources/sci/english/ethics-in-business/paragraphs.html": [
+"98b3169658ad48db",
+"2026-12-28"
+],
+"resources/sci/english/ethics-in-business/summaries.html": [
+"672b57f9c68b4a36",
+"2026-12-28"
+],
+"resources/sci/english/ethics-in-business/vocabulary.html": [
+"53acd4116476533f",
+"2026-12-28"
 ],
 "resources/sci/english/grammar.html": [
 "35a8ced4d7ebb06c",
@@ -5456,8 +5648,20 @@
 "2026-12-27"
 ],
 "resources/sci/english/safety-first.html": [
-"57b8546900026ce7",
-"2026-12-27"
+"43d1eaddcf0cb888",
+"2026-12-28"
+],
+"resources/sci/english/safety-first/paragraphs.html": [
+"4d9d1a934d2f8359",
+"2026-12-28"
+],
+"resources/sci/english/safety-first/summaries.html": [
+"11d939120513beae",
+"2026-12-28"
+],
+"resources/sci/english/safety-first/vocabulary.html": [
+"374cd3453f6b8977",
+"2026-12-28"
 ],
 "resources/sci/english/term-1-exams.html": [
 "593ff08ec0799dd1",
@@ -6632,16 +6836,40 @@
 "2026-12-27"
 ],
 "resources/tech/english/astronomy.html": [
-"5076981466473edf",
-"2026-12-27"
+"40f0eed794977591",
+"2026-12-28"
+],
+"resources/tech/english/astronomy/paragraphs.html": [
+"ed1b38f14c769a20",
+"2026-12-28"
+],
+"resources/tech/english/astronomy/summaries.html": [
+"95a47413b00088a1",
+"2026-12-28"
+],
+"resources/tech/english/astronomy/vocabulary.html": [
+"e107f39c970fb1a5",
+"2026-12-28"
 ],
 "resources/tech/english/books.html": [
 "208ebb9c265ad81b",
 "2026-12-27"
 ],
 "resources/tech/english/ethics-in-business.html": [
-"0b8f26540b31c8ca",
-"2026-12-27"
+"a3bdf64cb6844789",
+"2026-12-28"
+],
+"resources/tech/english/ethics-in-business/paragraphs.html": [
+"5d10b7f4dc5b5361",
+"2026-12-28"
+],
+"resources/tech/english/ethics-in-business/summaries.html": [
+"5cfa2fafc7432a45",
+"2026-12-28"
+],
+"resources/tech/english/ethics-in-business/vocabulary.html": [
+"f7338a77968d1646",
+"2026-12-28"
 ],
 "resources/tech/english/grammar.html": [
 "858d564b78b26f2a",
@@ -6656,8 +6884,20 @@
 "2026-12-27"
 ],
 "resources/tech/english/safety-first.html": [
-"77e98757ccd6f28f",
-"2026-12-27"
+"ef15ed466d3ad18b",
+"2026-12-28"
+],
+"resources/tech/english/safety-first/paragraphs.html": [
+"35d7106ab21817f5",
+"2026-12-28"
+],
+"resources/tech/english/safety-first/summaries.html": [
+"f9190a97d2f1e93e",
+"2026-12-28"
+],
+"resources/tech/english/safety-first/vocabulary.html": [
+"7dde132e910404ce",
+"2026-12-28"
 ],
 "resources/tech/english/term-1-exams.html": [
 "3bafe1a6ced7b1c4",
