@@ -1,0 +1,5 @@
+{
+  "_help": "Put each file as [\"label\", \"Drive file id\"], then run: python3 scripts/add-unit-exams.py  A unit with an empty list gets no page and no button.",
+  "sci": {"streams": ["sci", "math", "tech", "ge"], "units": {"ethics-in-business": [], "safety-first": [], "astronomy": []}},
+  "lit": {"streams": ["lp", "le"], "units": {"ancient-civilizations": [], "ethics-in-business": [], "education": [], "feelings-and-emotions": []}}
+}

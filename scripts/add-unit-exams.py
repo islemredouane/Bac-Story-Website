@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""Builds the "تجميعيات البكالوريا" page of each English unit from scripts/unit-exams.json:
+page, fourth button on the unit hub, structured data, recommendation cards, search index, llms.txt.
+Safe to run again after adding or changing files. Afterwards run build-related.py,
+stamp-versions.py, commit, then generate-sitemap.py."""
+import json, os, re
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+SITE = 'https://www.bac-story.com'
+SLUG, BTN = 'bac-exams', 'تجميعيات البكالوريا'
+STREAM = {'sci': 'علوم تجريبية', 'math': 'رياضيات', 'tech': 'تقني رياضي', 'ge': 'تسيير واقتصاد',
+          'lp': 'آداب وفلسفة', 'le': 'لغات أجنبية'}
+UNIT = {'ethics-in-business': 'Ethics in Business', 'safety-first': 'Safety First', 'astronomy': 'Astronomy',
+        'ancient-civilizations': 'Ancient Civilizations', 'education': 'Education',
+        'feelings-and-emotions': 'Feelings and Emotions'}
+
+def read(p):
+    with open(p, encoding='utf-8', newline='') as f:
+        return f.read()
+
+def write(p, s):
+    os.makedirs(os.path.dirname(p) or '.', exist_ok=True)
+    with open(p, 'w', encoding='utf-8', newline='') as f:
+        f.write(s)
+
+def ld(s, change):
+    def f(m):
+        j = json.loads(m.group(1))
+        change(j['@graph'])
+        return '<script type="application/ld+json">\n' + json.dumps(j, ensure_ascii=False, indent=4) + '\n    </script>'
+    return re.sub(r'<script type="application/ld\+json">(.*?)</script>', f, s, count=1, flags=re.S)
+
+def meta(s, attr, value):
+    return re.sub(rf'(<meta {attr} content=")[^"]*"', lambda m: m.group(1) + value + '"', s, count=1)
+
+def main():
+    data = json.loads(read('scripts/unit-exams.json'))
+    index = json.loads(read('search-index.json'))
+    cfg = json.loads(read('scripts/related-resources.json'))
+    llms = read('llms.txt')
+    built = 0
+    for group in ('sci', 'lit'):
+        for unit, files in data[group]['units'].items():
+            if not files:
+                continue
+            for st in data[group]['streams']:
+                uname, sname = UNIT[unit], STREAM[st]
+                url = f'/resources/{st}/english/{unit}'
+                page_url, full = f'{url}/{SLUG}', f'{SITE}{url}/{SLUG}'
+                hubf = url[1:] + '.html'
+                hub = read(hubf)
+                unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1)
+                title = f'{BTN} {uname} | مادة اللغة الإنجليزية - شعبة {sname} الثالثة ثانوي | BAC STORY'
+                name = f'{BTN} {uname} - {unit_label} - شعبة {sname}'
+                desc = (f'{BTN} لوحدة {uname}: مواضيع سنوات سابقة في اللغة الإنجليزية لشعبة {sname}، '
+                        'السنة الثالثة ثانوي، بكالوريا 2027، للقراءة والتحميل PDF مجاناً.')
+                kw = f'{uname}, مواضيع {uname}, {BTN}, اللغة الإنجليزية, {sname}, الثالثة ثانوي, بكالوريا 2027'
+
+                # the page: same layout as the unit's vocabulary page
+                s = read(url[1:] + '/vocabulary.html')
+                nl = '\r\n' if '\r\n' in s else '\n'
+                old = f'{SITE}{url}/vocabulary'
+                s = s.replace(old, full)
+                s = re.sub(r'<title>.*?</title>', lambda m: f'<title>{title}</title>', s, count=1)
+                for a in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
+                    s = meta(s, a, desc)
+                for a in ('property="og:title"', 'name="twitter:title"'):
+                    s = meta(s, a, title)
+                s = meta(s, 'name="keywords"', kw)
+                def page_ld(graph):
+                    for n in graph:
+                        n['name'], n['description'] = name, desc
+                        if 'breadcrumb' in n:
+                            n['breadcrumb']['itemListElement'][-1]['name'] = BTN
+                        if n['@type'] == 'LearningResource':
+                            n['learningResourceType'], n['keywords'] = f'{BTN} {unit_label}', kw
+                s = ld(s, page_ld)
+                s = re.sub(r'(<h1 class="visually-hidden">|<h2>)[^<]*(</h[12]>)',
+                           lambda m: m.group(1) + f'{BTN} {uname} - شعبة {sname}' + m.group(2), s, count=2)
+                tabs = nl.join(
+                    f'                        <button class="pdf-switcher-tab{" active" if i == 0 else ""}" '
+                    f'onclick="switchPdf(this, \'{fid}\')"><i class="fas fa-file-pdf"></i> {label}</button>'
+                    for i, (label, fid) in enumerate(files))
+                s = re.sub(r'(id="pdfTabPill"></span>\r?\n).*?(\r?\n\s*</div>\r?\n\s*</div>\r?\n\s*<div class="pdf-wrapper">)',
+                           lambda m: m.group(1) + tabs + m.group(2), s, count=1, flags=re.S)
+                first = files[0][1]
+                s = re.sub(r'(id="pdfFrame" src="https://drive\.google\.com/file/d/)[^/]+', lambda m: m.group(1) + first, s)
+                s = re.sub(r'(export=download&id=)[\w-]{20,}', lambda m: m.group(1) + first, s)
+                s = re.sub(r'(class="responsive-pdf"[^>]*title=")[^"]*"', lambda m: m.group(1) + f'{BTN} {uname} - {sname}"', s, count=1)
+                s = re.sub(r'<!-- related:start -->.*?<!-- related:end -->',
+                           lambda m: '<!-- related:start -->' + nl + '<!-- related:end -->', s, count=1, flags=re.S)
+                write(f'{url[1:]}/{SLUG}.html', s)
+
+                # the hub: fourth button and structured data
+                if f'href="{page_url}"' not in hub:
+                    hnl = '\r\n' if '\r\n' in hub else '\n'
+                    button = (f'                <a class="main-btn" href="{page_url}">{hnl}'
+                              f'                    <i class="fas fa-layer-group"></i> {BTN}{hnl}                </a>{hnl}')
+                    hub = re.sub(r'(<div class="btn-container">.*?)([ \t]*</div>)',
+                                 lambda m: m.group(1) + button + m.group(2), hub, count=1, flags=re.S)
+                    def hub_ld(graph):
+                        w = next(n for n in graph if n['@type'] == 'WebPage')
+                        w['hasPart'].append({'@type': 'WebPage', '@id': full + '#webpage', 'url': full,
+                                             'name': f'{BTN} - {w["breadcrumb"]["itemListElement"][-1]["name"]}'})
+                    write(hubf, ld(hub, hub_ld))
+
+                # recommendation cards
+                g = cfg['groups'][f'english-units-{unit}-{st}']
+                key = f'{unit}/{SLUG}'
+                g['catalog'][key] = {'icon': 'fa-layer-group', 'title': f'{BTN} {uname}',
+                                     'desc': f'مواضيع سنوات سابقة في وحدة {uname}', 'cta': 'افتح المواضيع'}
+                g['pages'][key] = {'badge': 'التالي', 'recommend': [f'{unit}/summaries', f'{unit}/vocabulary', 'x-exc', 'x-sol']}
+
+                # search index
+                entry = next(e for e in index if e['url'] == url)
+                item = {'title': name, 'desc': desc, 'url': page_url, 'icon': entry['icon'], 'specialty': entry['specialty'],
+                        'keywords': ['تجميعيات', 'مواضيع', uname, 'اللغة', 'الإنجليزية'] + sname.split()}
+                pos = next((i for i, e in enumerate(index) if e['url'] == page_url), None)
+                if pos is None:
+                    index.insert(index.index(entry) + 1, item)
+                else:
+                    index[pos] = item
+
+                # llms.txt lists only some streams
+                if full not in llms:
+                    llms = re.sub(rf'(  - \[[^\n]*\]\({re.escape(SITE + url)}\)\r?\n)',
+                                  lambda m: m.group(1) + f'    - [{BTN} {uname}]({full})\n', llms, count=1)
+                built += 1
+    if built:
+        write('search-index.json', json.dumps(index, ensure_ascii=False, indent=2) + '\n')
+        write('scripts/related-resources.json', json.dumps(cfg, ensure_ascii=False, indent=2) + '\n')
+        write('llms.txt', llms)
+    print(f'{built} exam pages built')
+
+main()
