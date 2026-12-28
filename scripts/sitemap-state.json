@@ -1120,8 +1120,8 @@
 "2026-12-27"
 ],
 "plans/subject-plans.html": [
-"9e8380175a263703",
-"2026-12-27"
+"52c1a482f16efb1a",
+"2026-12-28"
 ],
 "plans/subject-plans/arabic.html": [
 "d769e6e502063298",
@@ -1142,6 +1142,10 @@
 "plans/subject-plans/islamic.html": [
 "e595698a261d9735",
 "2026-12-27"
+],
+"plans/subject-plans/italian.html": [
+"fd9c9b85154d6826",
+"2026-12-28"
 ],
 "plans/subject-plans/references.html": [
 "63b7d7862537868e",
@@ -3492,20 +3496,20 @@
 "2026-12-27"
 ],
 "resources/le/italian.html": [
-"2b243770fb75efd0",
-"2026-12-27"
+"af18b7edab5274f0",
+"2026-12-28"
 ],
 "resources/le/italian/grammar.html": [
-"913dcf109bda21f5",
-"2026-12-27"
+"4d02a9898bd71cb1",
+"2026-12-28"
 ],
 "resources/le/italian/paragraphs.html": [
 "3b7d2272eca18556",
 "2026-12-27"
 ],
 "resources/le/italian/program.html": [
-"635fbb1ae58ef329",
-"2026-12-27"
+"51a07283e372cdd4",
+"2026-12-28"
 ],
 "resources/le/italian/summaries.html": [
 "25f341e76abef7b1",
@@ -3516,8 +3520,8 @@
 "2026-12-27"
 ],
 "resources/le/italian/vocabulary.html": [
-"bc51655b94ac6053",
-"2026-12-27"
+"4726a4e01efa7371",
+"2026-12-28"
 ],
 "resources/le/math.html": [
 "0279bb3719d00704",
