@@ -394,6 +394,12 @@
           "title": "محاكاة اختبار الفصل الأول",
           "desc": "اختبر نفسك في ظروف الاختبار",
           "cta": "ابدأ المحاكاة"
+        },
+        "subject-plans/italian": {
+          "icon": "fa-language",
+          "title": "خطة التميز في الإيطالية",
+          "desc": "خطة مراجعة منظّمة للمادة",
+          "cta": "افتح الخطة"
         }
       },
       "pages": {
@@ -557,6 +563,15 @@
             "subject-plans/history-geography",
             "monthly/december",
             "bac-topics"
+          ]
+        },
+        "subject-plans/italian": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "bac-topics",
+            "simulation",
+            "subject-plans-hub"
           ]
         }
       }
@@ -45158,6 +45173,13 @@
           "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "x-subjplan": {
+          "icon": "fa-list-check",
+          "title": "خطة التميز في اللغة الإيطالية",
+          "desc": "الوحدات والقواعد والوضعية في ملف واحد",
+          "cta": "افتح الخطة",
+          "url": "/plans/subject-plans/italian"
         }
       },
       "pages": {
@@ -45167,7 +45189,7 @@
             "paragraphs",
             "program",
             "x-sim",
-            "x-topic"
+            "x-subjplan"
           ]
         },
         "paragraphs": {
@@ -45184,7 +45206,7 @@
           "recommend": [
             "summaries",
             "topics",
-            "x-plans",
+            "x-subjplan",
             "x-exc"
           ]
         },
@@ -45211,7 +45233,7 @@
           "recommend": [
             "topics",
             "summaries",
-            "x-bactopics",
+            "x-subjplan",
             "x-sim"
           ]
         }
