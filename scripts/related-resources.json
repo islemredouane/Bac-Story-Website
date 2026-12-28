@@ -55754,6 +55754,1966 @@
           ]
         }
       }
+    },
+    "english-units-ethics-in-business-sci": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "sci"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/sci/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/sci/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/science/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/sci/english/paragraph-writing"
+        },
+        "ethics-in-business/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Ethics in Business",
+          "desc": "ملخصات وأفكار الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Ethics in Business",
+          "desc": "مصطلحات ومفردات الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Ethics in Business",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "ethics-in-business/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/vocabulary",
+            "ethics-in-business/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "ethics-in-business/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/paragraphs",
+            "ethics-in-business/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "ethics-in-business/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-ethics-in-business-math": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "math"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/math/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/matheleme/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/math/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/matheleme/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/math/english/paragraph-writing"
+        },
+        "ethics-in-business/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Ethics in Business",
+          "desc": "ملخصات وأفكار الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Ethics in Business",
+          "desc": "مصطلحات ومفردات الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Ethics in Business",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "ethics-in-business/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/vocabulary",
+            "ethics-in-business/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "ethics-in-business/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/paragraphs",
+            "ethics-in-business/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "ethics-in-business/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-ethics-in-business-tech": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "tech"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/tech/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا اللغة الإنجليزية",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/technical"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/tech/english/paragraph-writing"
+        },
+        "ethics-in-business/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Ethics in Business",
+          "desc": "ملخصات وأفكار الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Ethics in Business",
+          "desc": "مصطلحات ومفردات الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Ethics in Business",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "ethics-in-business/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/vocabulary",
+            "ethics-in-business/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "ethics-in-business/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/paragraphs",
+            "ethics-in-business/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "ethics-in-business/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-ethics-in-business-ge": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "ge"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/ge/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/ge/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/management/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/ge/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/ge/english/paragraph-writing"
+        },
+        "ethics-in-business/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Ethics in Business",
+          "desc": "ملخصات وأفكار الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Ethics in Business",
+          "desc": "مصطلحات ومفردات الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Ethics in Business",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "ethics-in-business/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/vocabulary",
+            "ethics-in-business/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "ethics-in-business/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/paragraphs",
+            "ethics-in-business/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "ethics-in-business/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-ethics-in-business-lp": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "lp"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/lp/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/lp/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/literature/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/lp/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "صفحة أخرى في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/lp/english/paragraph-writing"
+        },
+        "ethics-in-business/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Ethics in Business",
+          "desc": "ملخصات وأفكار الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Ethics in Business",
+          "desc": "مصطلحات ومفردات الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Ethics in Business",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "ethics-in-business/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/vocabulary",
+            "ethics-in-business/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "ethics-in-business/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/paragraphs",
+            "ethics-in-business/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "ethics-in-business/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-ethics-in-business-le": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "le"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/le/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/le/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا اللغة الإنجليزية",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/languages"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/le/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "صفحة أخرى في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/le/english/paragraph-writing"
+        },
+        "ethics-in-business/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Ethics in Business",
+          "desc": "ملخصات وأفكار الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Ethics in Business",
+          "desc": "مصطلحات ومفردات الوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Ethics in Business",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "ethics-in-business/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/vocabulary",
+            "ethics-in-business/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "ethics-in-business/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/paragraphs",
+            "ethics-in-business/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "ethics-in-business/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-safety-first-sci": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "sci"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/sci/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/sci/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/science/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/sci/english/paragraph-writing"
+        },
+        "safety-first/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Safety First",
+          "desc": "ملخصات وأفكار الوحدة Safety First",
+          "cta": "افتح الصفحة"
+        },
+        "safety-first/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Safety First",
+          "desc": "مصطلحات ومفردات الوحدة Safety First",
+          "cta": "افتح الصفحة"
+        },
+        "safety-first/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Safety First",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Safety First",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "safety-first/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/vocabulary",
+            "safety-first/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "safety-first/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/paragraphs",
+            "safety-first/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "safety-first/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-safety-first-math": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "math"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/math/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/matheleme/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/math/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/matheleme/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/math/english/paragraph-writing"
+        },
+        "safety-first/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Safety First",
+          "desc": "ملخصات وأفكار الوحدة Safety First",
+          "cta": "افتح الصفحة"
+        },
+        "safety-first/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Safety First",
+          "desc": "مصطلحات ومفردات الوحدة Safety First",
+          "cta": "افتح الصفحة"
+        },
+        "safety-first/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Safety First",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Safety First",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "safety-first/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/vocabulary",
+            "safety-first/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "safety-first/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/paragraphs",
+            "safety-first/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "safety-first/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-safety-first-tech": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "tech"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/tech/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا اللغة الإنجليزية",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/technical"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/tech/english/paragraph-writing"
+        },
+        "safety-first/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Safety First",
+          "desc": "ملخصات وأفكار الوحدة Safety First",
+          "cta": "افتح الصفحة"
+        },
+        "safety-first/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Safety First",
+          "desc": "مصطلحات ومفردات الوحدة Safety First",
+          "cta": "افتح الصفحة"
+        },
+        "safety-first/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Safety First",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Safety First",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "safety-first/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/vocabulary",
+            "safety-first/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "safety-first/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/paragraphs",
+            "safety-first/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "safety-first/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-safety-first-ge": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "ge"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/ge/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/ge/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/management/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/ge/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/ge/english/paragraph-writing"
+        },
+        "safety-first/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Safety First",
+          "desc": "ملخصات وأفكار الوحدة Safety First",
+          "cta": "افتح الصفحة"
+        },
+        "safety-first/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Safety First",
+          "desc": "مصطلحات ومفردات الوحدة Safety First",
+          "cta": "افتح الصفحة"
+        },
+        "safety-first/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Safety First",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Safety First",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "safety-first/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/vocabulary",
+            "safety-first/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "safety-first/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/paragraphs",
+            "safety-first/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "safety-first/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-astronomy-sci": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "sci"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/sci/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/sci/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/science/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/sci/english/paragraph-writing"
+        },
+        "astronomy/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Astronomy",
+          "desc": "ملخصات وأفكار الوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        },
+        "astronomy/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Astronomy",
+          "desc": "مصطلحات ومفردات الوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        },
+        "astronomy/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Astronomy",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "astronomy/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/vocabulary",
+            "astronomy/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "astronomy/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/paragraphs",
+            "astronomy/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "astronomy/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-astronomy-math": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "math"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/math/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/matheleme/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/math/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/matheleme/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/math/english/paragraph-writing"
+        },
+        "astronomy/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Astronomy",
+          "desc": "ملخصات وأفكار الوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        },
+        "astronomy/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Astronomy",
+          "desc": "مصطلحات ومفردات الوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        },
+        "astronomy/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Astronomy",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "astronomy/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/vocabulary",
+            "astronomy/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "astronomy/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/paragraphs",
+            "astronomy/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "astronomy/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-astronomy-tech": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "tech"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/tech/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/tech/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا اللغة الإنجليزية",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/technical"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/tech/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/tech/english/paragraph-writing"
+        },
+        "astronomy/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Astronomy",
+          "desc": "ملخصات وأفكار الوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        },
+        "astronomy/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Astronomy",
+          "desc": "مصطلحات ومفردات الوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        },
+        "astronomy/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Astronomy",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "astronomy/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/vocabulary",
+            "astronomy/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "astronomy/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/paragraphs",
+            "astronomy/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "astronomy/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-astronomy-ge": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "ge"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/ge/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/ge/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/management/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/ge/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/ge/english/paragraph-writing"
+        },
+        "astronomy/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Astronomy",
+          "desc": "ملخصات وأفكار الوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        },
+        "astronomy/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Astronomy",
+          "desc": "مصطلحات ومفردات الوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        },
+        "astronomy/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Astronomy",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Astronomy",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "astronomy/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/vocabulary",
+            "astronomy/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "astronomy/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/paragraphs",
+            "astronomy/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "astronomy/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-ancient-civilizations-lp": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "lp"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/lp/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/lp/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/literature/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/lp/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "صفحة أخرى في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/lp/english/paragraph-writing"
+        },
+        "ancient-civilizations/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Ancient Civilizations",
+          "desc": "ملخصات وأفكار الوحدة Ancient Civilizations",
+          "cta": "افتح الصفحة"
+        },
+        "ancient-civilizations/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Ancient Civilizations",
+          "desc": "مصطلحات ومفردات الوحدة Ancient Civilizations",
+          "cta": "افتح الصفحة"
+        },
+        "ancient-civilizations/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Ancient Civilizations",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Ancient Civilizations",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "ancient-civilizations/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "ancient-civilizations/vocabulary",
+            "ancient-civilizations/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "ancient-civilizations/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "ancient-civilizations/paragraphs",
+            "ancient-civilizations/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "ancient-civilizations/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "ancient-civilizations/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-ancient-civilizations-le": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "le"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/le/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/le/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا اللغة الإنجليزية",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/languages"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/le/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "صفحة أخرى في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/le/english/paragraph-writing"
+        },
+        "ancient-civilizations/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات وأفكار Ancient Civilizations",
+          "desc": "ملخصات وأفكار الوحدة Ancient Civilizations",
+          "cta": "افتح الصفحة"
+        },
+        "ancient-civilizations/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Ancient Civilizations",
+          "desc": "مصطلحات ومفردات الوحدة Ancient Civilizations",
+          "cta": "افتح الصفحة"
+        },
+        "ancient-civilizations/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Ancient Civilizations",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Ancient Civilizations",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "ancient-civilizations/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "ancient-civilizations/vocabulary",
+            "ancient-civilizations/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "ancient-civilizations/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "ancient-civilizations/paragraphs",
+            "ancient-civilizations/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "ancient-civilizations/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "ancient-civilizations/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-education-lp": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "lp"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/lp/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/lp/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/literature/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/lp/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "صفحة أخرى في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/lp/english/paragraph-writing"
+        },
+        "education/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات Education",
+          "desc": "ملخصات الوحدة Education",
+          "cta": "افتح الصفحة"
+        },
+        "education/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Education",
+          "desc": "مصطلحات ومفردات الوحدة Education",
+          "cta": "افتح الصفحة"
+        },
+        "education/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Education",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Education",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "education/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "education/vocabulary",
+            "education/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "education/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "education/paragraphs",
+            "education/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "education/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "education/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-education-le": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "le"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/le/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/le/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا اللغة الإنجليزية",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/languages"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/le/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "صفحة أخرى في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/le/english/paragraph-writing"
+        },
+        "education/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات Education",
+          "desc": "ملخصات الوحدة Education",
+          "cta": "افتح الصفحة"
+        },
+        "education/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Education",
+          "desc": "مصطلحات ومفردات الوحدة Education",
+          "cta": "افتح الصفحة"
+        },
+        "education/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Education",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Education",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "education/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "education/vocabulary",
+            "education/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "education/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "education/paragraphs",
+            "education/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "education/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "education/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-feelings-and-emotions-lp": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "lp"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/lp/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/lp/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الإنجليزية بالمؤقت",
+          "desc": "طبّق ما راجعته في اختبار بمؤقت، والتصحيح بعد أن تنتهي",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/literature/english"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/lp/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "صفحة أخرى في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/lp/english/paragraph-writing"
+        },
+        "feelings-and-emotions/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات Feelings and Emotions",
+          "desc": "ملخصات الوحدة Feelings and Emotions",
+          "cta": "افتح الصفحة"
+        },
+        "feelings-and-emotions/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Feelings and Emotions",
+          "desc": "مصطلحات ومفردات الوحدة Feelings and Emotions",
+          "cta": "افتح الصفحة"
+        },
+        "feelings-and-emotions/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Feelings and Emotions",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Feelings and Emotions",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "feelings-and-emotions/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "feelings-and-emotions/vocabulary",
+            "feelings-and-emotions/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "feelings-and-emotions/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "feelings-and-emotions/paragraphs",
+            "feelings-and-emotions/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "feelings-and-emotions/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "feelings-and-emotions/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
+    },
+    "english-units-feelings-and-emotions-le": {
+      "path": "/resources/{stream}/english/{slug}",
+      "streams": [
+        "le"
+      ],
+      "heading": "أكمل مراجعتك في اللغة الإنجليزية - {shuba}",
+      "catalog": {
+        "x-exc": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الإنجليزية",
+          "desc": "مواضيع أصعب لمن يطمح إلى علامة كاملة",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/le/english"
+        },
+        "x-sol": {
+          "icon": "fa-check-double",
+          "title": "تصحيح اللغة الإنجليزية بكالوريا 2026",
+          "desc": "قارن حلّك بالتصحيح النموذجي",
+          "cta": "افتح التصحيح",
+          "url": "/bac-2026/le/solutions/anglais"
+        },
+        "x-sim": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة بكالوريا اللغة الإنجليزية",
+          "desc": "اختر تخصصك ثم ابدأ الاختبار بمؤقت",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/languages"
+        },
+        "x-topic": {
+          "icon": "fa-file-signature",
+          "title": "موضوع اللغة الإنجليزية بكالوريا 2026",
+          "desc": "اختبر نفسك على موضوع رسمي حقيقي",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/le/topics/anglais"
+        },
+        "x-plans": {
+          "icon": "fa-medal",
+          "title": "خطط التميز الشهرية",
+          "desc": "خطة مراجعة لكل شهر",
+          "cta": "تصفّح الخطط",
+          "url": "/plans/monthly"
+        },
+        "paragraph-writing": {
+          "icon": "fa-file-alt",
+          "title": "طريقة ومنهجية كتابة فقرة في اللغة الإنجليزية",
+          "desc": "صفحة أخرى في نفس القسم",
+          "cta": "افتح الصفحة",
+          "url": "/resources/le/english/paragraph-writing"
+        },
+        "feelings-and-emotions/summaries": {
+          "icon": "fa-file-contract",
+          "title": "ملخصات Feelings and Emotions",
+          "desc": "ملخصات الوحدة Feelings and Emotions",
+          "cta": "افتح الصفحة"
+        },
+        "feelings-and-emotions/vocabulary": {
+          "icon": "fa-spell-check",
+          "title": "مصطلحات Feelings and Emotions",
+          "desc": "مصطلحات ومفردات الوحدة Feelings and Emotions",
+          "cta": "افتح الصفحة"
+        },
+        "feelings-and-emotions/paragraphs": {
+          "icon": "fa-pen-nib",
+          "title": "فقرات Feelings and Emotions",
+          "desc": "الفقرات المقررة والنموذجية للوحدة Feelings and Emotions",
+          "cta": "افتح الصفحة"
+        }
+      },
+      "pages": {
+        "feelings-and-emotions/summaries": {
+          "badge": "التالي",
+          "recommend": [
+            "feelings-and-emotions/vocabulary",
+            "feelings-and-emotions/paragraphs",
+            "x-exc",
+            "x-sol"
+          ]
+        },
+        "feelings-and-emotions/vocabulary": {
+          "badge": "التالي",
+          "recommend": [
+            "feelings-and-emotions/paragraphs",
+            "feelings-and-emotions/summaries",
+            "x-sim",
+            "x-topic"
+          ]
+        },
+        "feelings-and-emotions/paragraphs": {
+          "badge": "التالي",
+          "recommend": [
+            "feelings-and-emotions/summaries",
+            "paragraph-writing",
+            "x-exc",
+            "x-plans"
+          ]
+        }
+      }
     }
   },
   "shuba": {
