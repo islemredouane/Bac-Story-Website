@@ -46,13 +46,11 @@ def count_ar(n):
     return f'{n} مواضيع' if n <= 10 else f'{n} موضوعاً'
 
 def facts(uname, sname, url, topics):
-    """Visible text and FAQ, written only from the topic list of the PDF."""
+    """Years, count and FAQ, written only from the topic list of the PDF."""
     years = sorted({t[0] for t in topics})
     span = f'{years[0]}-{years[-1]}' if len(years) > 1 else str(years[0])
     n = count_ar(len(topics))
     listed = '، '.join(topic_label(t) for t in topics)
-    intro = (f'تجميعية بكالوريات وحدة {uname} في اللغة الإنجليزية لشعبة {sname}: {n} من امتحانات البكالوريا '
-             f'({span}) مع الإجابة النموذجية، في ملف PDF واحد للقراءة والتحميل مجاناً.')
     faq = [
         (f'ما هي المواضيع الموجودة في تجميعية {uname}؟',
          f'يضم الملف {n} من بكالوريا شعبة {sname}: {listed}.'),
@@ -63,14 +61,10 @@ def facts(uname, sname, url, topics):
          'وسجّل الأخطاء المتكررة لتعود إليها.'),
         ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.'),
     ]
-    return span, n, intro, faq
+    return span, n, faq
 
-def facts_html(uname, url, intro, faq, nl):
-    intro = re.sub(r'\((\d{4}(?:-\d{4})?)\)', r'(<bdi dir="ltr">\1</bdi>)', intro)
+def faq_html(uname, faq, nl):
     out = ['<!-- exam-info:start -->', '<div style="max-width:900px;margin:1rem auto 2rem auto;text-align:right;">',
-           f'<p>{intro}</p>',
-           f'<p><a href="{url}/summaries">ملخصات الوحدة</a> · <a href="{url}/vocabulary">المصطلحات</a> · '
-           f'<a href="{url}/paragraphs">الفقرات</a></p>',
            '<div class="modern-section-header" style="margin-bottom:1.5rem;">',
            f'<h2>أسئلة شائعة حول تجميعية {uname}</h2>', '</div>', '<div class="crc-faq">']
     for q, a in faq:
@@ -96,7 +90,7 @@ def main():
                 hubf = url[1:] + '.html'
                 hub = read(hubf)
                 unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1)
-                span, n_topics, intro, faq = facts(uname, sname, url, topics)
+                span, n_topics, faq = facts(uname, sname, url, topics)
                 title = f'تجميعية بكالوريات {uname} مع الحل ({span}) | الإنجليزية - شعبة {sname} | BAC STORY'
                 name = f'{BTN} {uname} - {unit_label} - شعبة {sname}'
                 desc = (f'تجميعية بكالوريات وحدة {uname} مع الحل: {n_topics} ({span}) في اللغة الإنجليزية '
@@ -143,7 +137,7 @@ def main():
                 s = re.sub(r'<!-- related:start -->.*?<!-- related:end -->',
                            lambda m: '<!-- related:start -->' + nl + '<!-- related:end -->', s, count=1, flags=re.S)
                 s = re.sub(r'<!-- exam-info:start -->.*?<!-- exam-info:end -->\r?\n', '', s, flags=re.S)
-                s = s.replace('<!-- related:start -->', facts_html(uname, url, intro, faq, nl) + '<!-- related:start -->', 1)
+                s = s.replace('<!-- related:end -->' + nl, '<!-- related:end -->' + nl + faq_html(uname, faq, nl), 1)
                 write(f'{url[1:]}/{SLUG}.html', s)
 
                 # the hub: fourth button and structured data
