@@ -1,5 +1,20 @@
 {
-  "_help": "Put each file as [\"label\", \"Drive file id\"], then run: python3 scripts/add-unit-exams.py  A unit with an empty list gets no page and no button.",
-  "sci": {"streams": ["sci", "math", "tech", "ge"], "units": {"ethics-in-business": [], "safety-first": [], "astronomy": []}},
-  "lit": {"streams": ["lp", "le"], "units": {"ancient-civilizations": [], "ethics-in-business": [], "education": [], "feelings-and-emotions": []}}
+  "_help": "For each unit put the files as [\"label\", \"Drive file id\"], then run: python3 scripts/add-unit-exams.py . A unit with no files gets no page and no button. topics = [year, subject number] exactly as inside that PDF: update them when a file changes.",
+  "sci": {"streams": ["sci", "math", "tech", "ge"], "units": {
+    "ethics-in-business": {"files": [], "topics": [[2025, 1], [2024, 2], [2022, 2], [2021, 2], [2020, 2], [2019, 1], [2018, 1], [2017, 2], [2016, 2], [2014, 2], [2013, 1], [2012, 1], [2010, 1], [2009, 1]]},
+    "safety-first": {"files": [], "topics": [[2026, 1], [2024, 1], [2023, 1], [2022, 1], [2021, 1], [2020, 1], [2018, 2], [2017, 1], [2015, 2], [2014, 1], [2011, 1], [2010, 2], [2009, 2], [2008, 1], [2008, 2]]},
+    "astronomy": {"files": [], "topics": [[2026, 2], [2025, 2], [2023, 2], [2017, 1, "استثنائية"], [2016, 1], [2015, 1], [2013, 2], [2012, 2], [2011, 2]]}
+  }},
+  "lp": {"streams": ["lp"], "units": {
+    "ancient-civilizations": {"files": [], "topics": [[2025, 1], [2024, 2], [2022, 1], [2021, 1], [2020, 2], [2019, 1], [2018, 1], [2016, 1], [2015, 2], [2014, 1], [2012, 1], [2009, 2], [2008, 1]]},
+    "ethics-in-business": {"files": [], "topics": [[2026, 2], [2023, 1], [2022, 2], [2021, 2], [2017, 2], [2014, 2], [2013, 2], [2011, 2], [2010, 2], [2009, 1]]},
+    "education": {"files": [], "topics": [[2026, 1], [2025, 2], [2024, 1], [2023, 2], [2020, 1], [2019, 2], [2016, 2], [2015, 1], [2013, 1], [2012, 2], [2011, 1], [2010, 1], [2008, 2]]},
+    "feelings-and-emotions": {"files": [], "topics": [[2018, 2], [2017, 1]]}
+  }},
+  "le": {"streams": ["le"], "units": {
+    "ancient-civilizations": {"files": [], "topics": [[2026, 1], [2025, 1], [2024, 1], [2022, 1], [2021, 1], [2020, 1], [2018, 1], [2017, 1], [2016, 2], [2015, 2], [2014, 2], [2011, 1], [2010, 1], [2008, 2]]},
+    "ethics-in-business": {"files": [], "topics": [[2026, 2], [2024, 2], [2023, 1], [2022, 2], [2021, 2], [2020, 2], [2019, 1], [2016, 1], [2013, 1], [2012, 1], [2009, 1]]},
+    "education": {"files": [], "topics": [[2025, 2], [2023, 2], [2019, 2], [2018, 2], [2015, 1], [2014, 1], [2013, 2], [2012, 2], [2011, 2], [2010, 2], [2009, 2], [2008, 1]]},
+    "feelings-and-emotions": {"files": [], "topics": [[2017, 2]]}
+  }}
 }

@@ -33,14 +33,60 @@ def ld(s, change):
 def meta(s, attr, value):
     return re.sub(rf'(<meta {attr} content=")[^"]*"', lambda m: m.group(1) + value + '"', s, count=1)
 
+def topic_label(t):
+    year, num = t[0], 'الأول' if t[1] == 1 else 'الثاني'
+    extra = f' (الدورة ال{t[2]})' if len(t) > 2 else ''
+    return f'{year}{extra} - الموضوع {num}'
+
+def count_ar(n):
+    if n == 1:
+        return 'موضوع واحد'
+    if n == 2:
+        return 'موضوعان'
+    return f'{n} مواضيع' if n <= 10 else f'{n} موضوعاً'
+
+def facts(uname, sname, url, topics):
+    """Visible text and FAQ, written only from the topic list of the PDF."""
+    years = sorted({t[0] for t in topics})
+    span = f'{years[0]}-{years[-1]}' if len(years) > 1 else str(years[0])
+    n = count_ar(len(topics))
+    listed = '، '.join(topic_label(t) for t in topics)
+    intro = (f'تجميعية بكالوريات وحدة {uname} في اللغة الإنجليزية لشعبة {sname}: {n} من امتحانات البكالوريا '
+             f'({span}) مع الإجابة النموذجية، في ملف PDF واحد للقراءة والتحميل مجاناً.')
+    faq = [
+        (f'ما هي المواضيع الموجودة في تجميعية {uname}؟',
+         f'يضم الملف {n} من بكالوريا شعبة {sname}: {listed}.'),
+        ('هل التجميعية مرفقة بالحلول؟',
+         'نعم، كل موضوع في الملف متبوع بإجابته النموذجية.'),
+        (f'كيف أستعمل تجميعية {uname} في المراجعة؟',
+         'راجع ملخص الوحدة ومصطلحاتها أولاً، ثم حلّ كل موضوع في وقت محدد قبل الاطلاع على الإجابة، '
+         'وسجّل الأخطاء المتكررة لتعود إليها.'),
+        ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.'),
+    ]
+    return span, n, intro, faq
+
+def facts_html(uname, url, intro, faq, nl):
+    intro = re.sub(r'\((\d{4}(?:-\d{4})?)\)', r'(<bdi dir="ltr">\1</bdi>)', intro)
+    out = ['<!-- exam-info:start -->', '<div style="max-width:900px;margin:1rem auto 2rem auto;text-align:right;">',
+           f'<p>{intro}</p>',
+           f'<p><a href="{url}/summaries">ملخصات الوحدة</a> · <a href="{url}/vocabulary">المصطلحات</a> · '
+           f'<a href="{url}/paragraphs">الفقرات</a></p>',
+           '<div class="modern-section-header" style="margin-bottom:1.5rem;">',
+           f'<h2>أسئلة شائعة حول تجميعية {uname}</h2>', '</div>', '<div class="crc-faq">']
+    for q, a in faq:
+        out += ['<details>', f'<summary><span>{q}</span> <i class="fas fa-plus"></i></summary>', f'<p>{a}</p>', '</details>']
+    out += ['</div>', '</div>', '<!-- exam-info:end -->']
+    return nl.join(out) + nl
+
 def main():
     data = json.loads(read('scripts/unit-exams.json'))
     index = json.loads(read('search-index.json'))
     cfg = json.loads(read('scripts/related-resources.json'))
     llms = read('llms.txt')
     built = 0
-    for group in ('sci', 'lit'):
-        for unit, files in data[group]['units'].items():
+    for group in ('sci', 'lp', 'le'):
+        for unit, info in data[group]['units'].items():
+            files, topics = info['files'], info['topics']
             if not files:
                 continue
             for st in data[group]['streams']:
@@ -50,11 +96,12 @@ def main():
                 hubf = url[1:] + '.html'
                 hub = read(hubf)
                 unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1)
-                title = f'{BTN} {uname} | مادة اللغة الإنجليزية - شعبة {sname} الثالثة ثانوي | BAC STORY'
+                span, n_topics, intro, faq = facts(uname, sname, url, topics)
+                title = f'تجميعية بكالوريات {uname} مع الحل ({span}) | الإنجليزية - شعبة {sname} | BAC STORY'
                 name = f'{BTN} {uname} - {unit_label} - شعبة {sname}'
-                desc = (f'{BTN} لوحدة {uname}: مواضيع سنوات سابقة في اللغة الإنجليزية لشعبة {sname}، '
-                        'السنة الثالثة ثانوي، بكالوريا 2027، للقراءة والتحميل PDF مجاناً.')
-                kw = f'{uname}, مواضيع {uname}, {BTN}, اللغة الإنجليزية, {sname}, الثالثة ثانوي, بكالوريا 2027'
+                desc = (f'تجميعية بكالوريات وحدة {uname} مع الحل: {n_topics} ({span}) في اللغة الإنجليزية '
+                        f'لشعبة {sname}، مع الإجابة النموذجية، PDF مجاني لتلاميذ بكالوريا 2027.')
+                kw = f'{uname}, مواضيع {uname}, تجميعية {uname}, بكالوريات {uname} مع الحل, {BTN}, اللغة الإنجليزية, {sname}, الثالثة ثانوي, بكالوريا 2027'
 
                 # the page: same layout as the unit's vocabulary page
                 s = read(url[1:] + '/vocabulary.html')
@@ -74,6 +121,12 @@ def main():
                             n['breadcrumb']['itemListElement'][-1]['name'] = BTN
                         if n['@type'] == 'LearningResource':
                             n['learningResourceType'], n['keywords'] = f'{BTN} {unit_label}', kw
+                            years = sorted({t[0] for t in topics})
+                            n['temporalCoverage'] = f'{years[0]}/{years[-1]}'
+                            n['isAccessibleForFree'] = True
+                    graph.append({'@type': 'FAQPage', '@id': full + '#faq', 'mainEntity': [
+                        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}}
+                        for q, a in faq]})
                 s = ld(s, page_ld)
                 s = re.sub(r'(<h1 class="visually-hidden">|<h2>)[^<]*(</h[12]>)',
                            lambda m: m.group(1) + f'{BTN} {uname} - شعبة {sname}' + m.group(2), s, count=2)
@@ -89,6 +142,8 @@ def main():
                 s = re.sub(r'(class="responsive-pdf"[^>]*title=")[^"]*"', lambda m: m.group(1) + f'{BTN} {uname} - {sname}"', s, count=1)
                 s = re.sub(r'<!-- related:start -->.*?<!-- related:end -->',
                            lambda m: '<!-- related:start -->' + nl + '<!-- related:end -->', s, count=1, flags=re.S)
+                s = re.sub(r'<!-- exam-info:start -->.*?<!-- exam-info:end -->\r?\n', '', s, flags=re.S)
+                s = s.replace('<!-- related:start -->', facts_html(uname, url, intro, faq, nl) + '<!-- related:start -->', 1)
                 write(f'{url[1:]}/{SLUG}.html', s)
 
                 # the hub: fourth button and structured data
@@ -113,7 +168,7 @@ def main():
 
                 # search index
                 entry = next(e for e in index if e['url'] == url)
-                item = {'title': name, 'desc': desc, 'url': page_url, 'icon': entry['icon'], 'specialty': entry['specialty'],
+                item = {'title': f'{name} - مع الحل', 'desc': desc, 'url': page_url, 'icon': entry['icon'], 'specialty': entry['specialty'],
                         'keywords': ['تجميعيات', 'مواضيع', uname, 'اللغة', 'الإنجليزية'] + sname.split()}
                 pos = next((i for i, e in enumerate(index) if e['url'] == page_url), None)
                 if pos is None:
