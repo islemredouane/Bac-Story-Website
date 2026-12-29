@@ -10,6 +10,10 @@ SITE = 'https://www.bac-story.com'
 SLUG, BTN = 'bac-exams', 'تجميعيات البكالوريا'
 STREAM = {'sci': 'علوم تجريبية', 'math': 'رياضيات', 'tech': 'تقني رياضي', 'ge': 'تسيير واقتصاد',
           'lp': 'آداب وفلسفة', 'le': 'لغات أجنبية'}
+# how people search for the streams together: (keywords, sentence added to the data)
+SCI_GROUP = (['الشعب العلمية', 'الشعب العلمية تسيير واقتصاد'], 'ضمن الشعب العلمية وتسيير واقتصاد.')
+LIT_GROUP = (['الشعب الأدبية', 'آداب وفلسفة ولغات أجنبية'], 'ضمن الشعب الأدبية.')
+GROUP = {'sci': SCI_GROUP, 'lp': LIT_GROUP, 'le': LIT_GROUP}
 UNIT = {'ethics-in-business': 'Ethics in Business', 'safety-first': 'Safety First', 'astronomy': 'Astronomy',
         'ancient-civilizations': 'Ancient Civilizations', 'education': 'Education',
         'feelings-and-emotions': 'Feelings and Emotions'}
@@ -97,7 +101,10 @@ def main():
                 name = f'{BTN} {uname} - {unit_label} - شعبة {sname}'
                 desc = (f'تجميعية بكالوريات وحدة {uname} مع الحل: {n_topics} ({span}) في اللغة الإنجليزية '
                         f'لشعبة {sname}، مع الإجابة النموذجية، PDF مجاني لتلاميذ بكالوريا 2027.')
+                gkw, gtext = GROUP[group]
                 kw = f'{uname}, مواضيع {uname}, تجميعية {uname}, بكالوريات {uname} مع الحل, {BTN}, اللغة الإنجليزية, {sname}, الثالثة ثانوي, بكالوريا 2027'
+                kw += ''.join(f', {k}, تجميعية {uname} {k}' for k in gkw)
+                desc = f'{desc} {gtext}'
 
                 # the page: same layout as the unit's vocabulary page
                 s = read(url[1:] + '/vocabulary.html')
@@ -120,7 +127,7 @@ def main():
                             years = sorted({t[0] for t in topics})
                             n['temporalCoverage'] = f'{years[0]}/{years[-1]}'
                             n['isAccessibleForFree'] = True
-                            n['abstract'] = intro  # data only, not shown on the page
+                            n['abstract'] = f'{intro} {gtext}'  # data only, not shown on the page
                     graph.append({'@type': 'FAQPage', '@id': full + '#faq', 'mainEntity': [
                         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}}
                         for q, a in faq]})
@@ -166,7 +173,7 @@ def main():
                 # search index
                 entry = next(e for e in index if e['url'] == url)
                 item = {'title': f'{name} - مع الحل', 'desc': desc, 'url': page_url, 'icon': entry['icon'], 'specialty': entry['specialty'],
-                        'keywords': ['تجميعيات', 'مواضيع', uname, 'اللغة', 'الإنجليزية'] + sname.split()}
+                        'keywords': ['تجميعيات', 'مواضيع', uname, 'اللغة', 'الإنجليزية'] + sname.split() + gkw}
                 pos = next((i for i, e in enumerate(index) if e['url'] == page_url), None)
                 if pos is None:
                     index.insert(index.index(entry) + 1, item)
