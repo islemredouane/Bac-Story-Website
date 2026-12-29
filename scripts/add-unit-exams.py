@@ -51,6 +51,8 @@ def facts(uname, sname, url, topics):
     span = f'{years[0]}-{years[-1]}' if len(years) > 1 else str(years[0])
     n = count_ar(len(topics))
     listed = '، '.join(topic_label(t) for t in topics)
+    intro = (f'تجميعية بكالوريات وحدة {uname} في اللغة الإنجليزية لشعبة {sname}: {n} من امتحانات البكالوريا '
+             f'({span}) مع الإجابة النموذجية، في ملف PDF واحد للقراءة والتحميل مجاناً.')
     faq = [
         (f'ما هي المواضيع الموجودة في تجميعية {uname}؟',
          f'يضم الملف {n} من بكالوريا شعبة {sname}: {listed}.'),
@@ -61,7 +63,7 @@ def facts(uname, sname, url, topics):
          'وسجّل الأخطاء المتكررة لتعود إليها.'),
         ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.'),
     ]
-    return span, n, faq
+    return span, n, intro, faq
 
 def faq_html(uname, faq, nl):
     out = ['<!-- exam-info:start -->', '<div style="max-width:900px;margin:1rem auto 2rem auto;text-align:right;">',
@@ -90,7 +92,7 @@ def main():
                 hubf = url[1:] + '.html'
                 hub = read(hubf)
                 unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1)
-                span, n_topics, faq = facts(uname, sname, url, topics)
+                span, n_topics, intro, faq = facts(uname, sname, url, topics)
                 title = f'تجميعية بكالوريات {uname} مع الحل ({span}) | الإنجليزية - شعبة {sname} | BAC STORY'
                 name = f'{BTN} {uname} - {unit_label} - شعبة {sname}'
                 desc = (f'تجميعية بكالوريات وحدة {uname} مع الحل: {n_topics} ({span}) في اللغة الإنجليزية '
@@ -118,6 +120,7 @@ def main():
                             years = sorted({t[0] for t in topics})
                             n['temporalCoverage'] = f'{years[0]}/{years[-1]}'
                             n['isAccessibleForFree'] = True
+                            n['abstract'] = intro  # data only, not shown on the page
                     graph.append({'@type': 'FAQPage', '@id': full + '#faq', 'mainEntity': [
                         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}}
                         for q, a in faq]})
