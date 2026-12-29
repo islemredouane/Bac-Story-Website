@@ -12,7 +12,7 @@
    minutes:      the paper's duration (omit / null = 120). Students can still adjust it ±15.
    sourceName:   shown as a small tag on the card (school, teacher...). Optional.
 
-   Every paper below is a real first-term paper (source: نافع ²⁷).
+   Every paper below is a real first-term paper (source: نافع ²⁷, except the two English papers by الأستاذة سلسبيل, which have no solution).
    Durations are the ones written on each paper; two math papers (math 02, science 01) and one SVT paper (ع تج 07) print none, so they use 120. Physics papers all print theirs.
    ============================================ */
 const simTermPU = id => `https://drive.google.com/file/d/${id}/preview`;
@@ -101,6 +101,7 @@ const simTermData = {
 };
 
 const simEnSci = [
+            T('موضوع الأستاذة سلسبيل', '1muDeIxSa55bAnRCN4vOzH2M2PKSF-XQ3', null, 120),
             T('اختبار الفصل الأول 01', '1AEDA5CBLmirS1oDbW8tb7VaseBTzqo80', '1Y4gB62h3Umb3bv8llNAypbBFYLRi-Cw2', 120, 'نافع ²⁷'),
             T('اختبار الفصل الأول 02', '19iyNUgKjj5gdreiVF0io7hd-6GmVeCRi', '1HjAhfiGaA9w5h0tklEGwK1cUvOK3WnjK', 120, 'نافع ²⁷'),
             T('اختبار الفصل الأول 03', '1Ei92Q5EAu-9UqXp_AnBF79n_1s_JifgL', '1Ri847kjJd-o5u-oF7KHKFSA7LA8U5oV4', 60, 'نافع ²⁷'),
@@ -113,6 +114,7 @@ const simEnSci = [
             T('اختبار الفصل الأول 10', '14mlUhsZL_l3icp-3fsJkfSCG11R0OmaO', '1QVewEzhU3ht_ShgH5qS6yXIPUzckASMl', 120, 'نافع ²⁷')
         ];
 const simEnLit = [
+            T('موضوع الأستاذة سلسبيل', '1jEBJt64tgV6WTDU0A3p6vOx4LmoinhiP', null, 120),
             T('اختبار الفصل الأول 01', '1IcmZZsSAIl778EBLbTrhzHwzfktNbMAx', '1iGy7Tyl-sAMAyJu9JFkytTmaQLBtP_9D', 120, 'نافع ²⁷'),
             T('اختبار الفصل الأول 02', '1uhL_h4L7cQe625ZrvDF3sIIAHYdnVr2T', '1bv7qtgRmcID6iBbDldBXlE-WZjJkXw_u', 120, 'نافع ²⁷'),
             T('اختبار الفصل الأول 03', '1xu7Wk2CUH3FiAlVCKzOOMj4SA8KuNc2J', '13R0Jzb9zzaB3nT5VCt_L1j0d2IohJXK1', 150, 'نافع ²⁷'),
