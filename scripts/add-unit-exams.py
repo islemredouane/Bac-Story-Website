@@ -100,6 +100,7 @@ STREAM_BTN = {'sci': ('science-btn', 'fa-flask'), 'math': ('math-btn', 'fa-calcu
               'tech': ('tech-btn', 'fa-drafting-compass'), 'ge': ('manage-btn', 'fa-chart-pie'),
               'lp': ('literature-btn', 'fa-feather-pointed'), 'le': ('languages-btn', 'fa-language')}
 # order and labels of the stream buttons, as on /resources/resumes-exercises
+FLAG = {'english': 'gb', 'french': 'fr', 'german': 'de', 'italian': 'it', 'spanish': 'es'}
 BTN_ORDER = ('math', 'sci', 'tech', 'ge', 'lp', 'le')
 BTN_LABEL = dict(STREAM, ge='تسيير و اقتصاد', lp='آداب و فلسفة')
 HUB_CRUMBS = [('الرئيسية', SITE + '/'), ('المواضيع', SITE + '/topics'), (HUB_NAME, SITE + HUB)]
@@ -169,7 +170,7 @@ def build_hub(built, index, llms):
            ('ما هي اللغات المتوفرة؟', f'تتوفر حالياً تجميعيات اللغات: {names}.'),
            ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.')]
     body = ['<div class="btn-container">']
-    body += [f'<a class="main-btn" href="{HUB}/{x}"><i class="fas fa-language"></i> {SUBJ[x][1]}</a>' for x in subjects]
+    body += [f'<a class="main-btn" href="{HUB}/{x}"><i><span class="fi fi-{FLAG[x]} fis" style="width:28px;height:28px;border-radius:6px;"></span></i> {SUBJ[x][1]}</a>' for x in subjects]
     body.append('</div>')
     hub_page(HUB, title, desc, kw, HUB_NAME, HUB_CRUMBS, [(f'{HUB}/{x}', SUBJ[x][1]) for x in subjects],
              body, ('/topics', 'العودة للمواضيع'), faq)
