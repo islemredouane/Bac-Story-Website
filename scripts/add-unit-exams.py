@@ -154,28 +154,74 @@ def add_entry(index, url, title, desc, keywords):
     else:
         index[pos] = item
 
+# Physics unit compilations already exist under /resources/<stream>/physics/tajmi3iyat; the hub only links to them.
+PHYSICS = 'العلوم الفيزيائية'
+
+def physics_units():
+    """{stream: [(icon, unit name, url)]}, read from each stream's physics compilations page."""
+    out = {}
+    for st in BTN_ORDER:
+        page = f'resources/{st}/physics/tajmi3iyat.html'
+        if os.path.exists(page):
+            out[st] = [(icon, name.strip(), url) for url, icon, name in re.findall(
+                rf'<a class="main-btn" href="(/resources/{st}/physics/tajmi3iyat/[\w-]+)">\s*<i class="([^"]+)"></i>([^<]+)</a>',
+                read(page))]
+    return {st: rows for st, rows in out.items() if rows}
+
+def build_physics(index):
+    units = physics_units()
+    url, heading = f'{HUB}/physics', 'تجميعيات الفيزياء حسب الوحدات'
+    crumbs = HUB_CRUMBS + [(PHYSICS, SITE + url)]
+    desc = (f'تجميعيات بكالوريات الفيزياء حسب الوحدات: اختر شعبتك ({"، ".join(STREAM[st] for st in units)}) '
+            'وحمّل ملفات PDF مجاناً.')
+    body = ['<div class="specialty-grid">']
+    body += [f'<a class="specialty-btn {STREAM_BTN[st][0]}" href="{url}/{st}"><i class="fas {STREAM_BTN[st][1]}"></i> {BTN_LABEL[st]}</a>'
+             for st in units]
+    body.append('</div>')
+    hub_page(url, f'{heading} | BAC STORY', desc, f'{heading}, تجميعيات الفيزياء, {PHYSICS}, بكالوريا 2027',
+             heading, crumbs, [(f'{url}/{st}', STREAM[st]) for st in units], body, (HUB, 'العودة للتجميعيات'))
+    add_entry(index, url, heading, desc, ['تجميعيات', 'الوحدات', 'الفيزياء', 'الفيزيائية'])
+    for st, rows in units.items():
+        surl, h = f'{url}/{st}', f'{heading} - شعبة {STREAM[st]}'
+        d = f'تجميعيات بكالوريات الفيزياء لشعبة {STREAM[st]} حسب الوحدات: {"، ".join(r[1] for r in rows)}.'
+        if len(d) > 160:
+            d = f'تجميعيات بكالوريات الفيزياء لشعبة {STREAM[st]} حسب الوحدات، ملفات PDF مجانية.'
+        body = ['<div class="btn-container">']
+        body += [f'<a class="main-btn" href="{p}"><i class="{icon}"></i> {name}</a>' for icon, name, p in rows]
+        archive = f'/topics/bac-archives/{st}/physique'
+        if os.path.exists(archive[1:] + '.html'):
+            body.append(f'<a class="main-btn" href="{archive}"><i class="fas fa-box-archive"></i> كل البكالوريات</a>')
+        body.append('</div>')
+        hub_page(surl, f'{h} | BAC STORY', d, f'{h}, تجميعيات الفيزياء {STREAM[st]}, بكالوريا 2027',
+                 h, crumbs + [(STREAM[st], SITE + surl)], [(p, f'{BTN} {name}') for _, name, p in rows],
+                 body, (url, 'العودة للشعب'))
+        add_entry(index, surl, h, d, ['تجميعيات', 'الوحدات', 'الفيزياء'] + STREAM[st].split())
+    return units
+
 def build_hub(built, index, llms):
     """/topics/units-compilations (subject buttons) -> /<subject> (stream buttons) -> /<subject>/<stream>
     (unit buttons, which open the pages inside resources)."""
     full = SITE + HUB
     subjects = [x for x in SUBJ if any(b[0] == x for b in built)]
     names = ' و'.join(SUBJ[x][0] for x in subjects)
+    physics = build_physics(index)
     title = f'{HUB_NAME} مع الحل | BAC STORY'
-    desc = (f'تجميعيات بكالوريات مع الحل مرتبة حسب الوحدات في اللغات: {names}، لكل شعبة، '
-            'ملفات PDF مجانية لتلاميذ بكالوريا 2027.')
+    desc = (f'تجميعيات البكالوريات حسب الوحدات في الفيزياء واللغات: {names}، لكل شعبة، '
+            'ملفات PDF مجانية لبكالوريا 2027.')
     kw = ', '.join([HUB_NAME, 'تجميعيات البكالوريات', 'مواضيع البكالوريا حسب الوحدات', 'بكالوريا 2027']
-                   + [f'تجميعيات {SUBJ[x][1]}' for x in subjects] + SCI_GROUP[0] + LIT_GROUP[0])
+                   + ['تجميعيات الفيزياء'] + [f'تجميعيات {SUBJ[x][1]}' for x in subjects] + SCI_GROUP[0] + LIT_GROUP[0])
     faq = [('ما هي تجميعيات البكالوريات حسب الوحدات؟',
-            'ملفات تجمع مواضيع البكالوريا السابقة الخاصة بوحدة واحدة مع إجاباتها النموذجية، لتراجع كل وحدة على حدة.'),
-           ('ما هي اللغات المتوفرة؟', f'تتوفر حالياً تجميعيات اللغات: {names}.'),
+            'ملفات تجمع مواضيع البكالوريا السابقة الخاصة بوحدة واحدة، لتراجع كل وحدة على حدة.'),
+           ('ما هي المواد المتوفرة؟', f'تتوفر حالياً تجميعيات {PHYSICS} واللغات: {names}.'),
            ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.')]
     body = ['<div class="btn-container">']
+    body.append(f'<a class="main-btn" href="{HUB}/physics"><i class="fa-solid fa-atom"></i> {PHYSICS}</a>')
     body += [f'<a class="main-btn" href="{HUB}/{x}"><i><span class="fi fi-{FLAG[x]} fis" style="width:28px;height:28px;border-radius:6px;"></span></i> {SUBJ[x][1]}</a>' for x in subjects]
     body.append('</div>')
-    hub_page(HUB, title, desc, kw, HUB_NAME, HUB_CRUMBS, [(f'{HUB}/{x}', SUBJ[x][1]) for x in subjects],
+    hub_page(HUB, title, desc, kw, HUB_NAME, HUB_CRUMBS, [(f'{HUB}/physics', PHYSICS)] + [(f'{HUB}/{x}', SUBJ[x][1]) for x in subjects],
              body, ('/topics', 'العودة للمواضيع'), faq)
     add_entry(index, HUB, f'{HUB_NAME} مع الحل', desc,
-              ['تجميعيات', 'الوحدات', 'مواضيع', 'البكالوريا'] + [SUBJ[x][0] for x in subjects])
+              ['تجميعيات', 'الوحدات', 'مواضيع', 'البكالوريا', 'الفيزياء'] + [SUBJ[x][0] for x in subjects])
 
     for x in subjects:
         short, subject_name, archive_file = SUBJ[x]
@@ -243,6 +289,9 @@ def build_hub(built, index, llms):
 
     head = f'## {HUB_NAME}'
     lines = [head, '', f'- [{HUB_NAME}]({full})']
+    for st, rows in physics.items():
+        for _, name, page_url in rows:
+            lines.append(f'- [تجميعية بكالوريات {name} - {PHYSICS} - شعبة {STREAM[st]}]({SITE}{page_url})')
     for subject, st, _, uname, page_url in built:
         lines.append(f'- [تجميعية بكالوريات {uname} مع الحل - {SUBJ[subject][1]} - شعبة {STREAM[st]}]({SITE}{page_url})')
     llms = llms.split('\n' + head)[0].rstrip('\n') + '\n\n' + '\n'.join(lines) + '\n'
