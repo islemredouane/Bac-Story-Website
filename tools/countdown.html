@@ -255,7 +255,7 @@
     var DAYS = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
     var MONTHS = ['جانفي', 'فيفري', 'مارس', 'أفريل', 'ماي', 'جوان', 'جويلية', 'أوت', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
     function $(id) { return document.getElementById(id); }
-    // Arabic number agreement: 1 أسبوع، 2 أسبوعان، 3-10 أسابيع، 11-99 أسبوعاً
+    // Arabic number agreement: 1 أسبوع، 2 أسبوعين، 3-10 أسابيع، 11-99 أسبوعاً
     function count(n, one, two, few, many) {
         var r = n % 100;
         if (n === 1) return one + ' واحد';
@@ -278,8 +278,8 @@
         var weeks = Math.floor(days / 7), rest = days % 7;
         var txt;
         if (diff <= 0) txt = 'حان موعد البكالوريا، بالتوفيق!';
-        else if (weeks === 0) txt = 'باقي ' + count(days, 'يوم', 'يومان', 'أيام', 'يوماً');
-        else txt = 'باقي ' + count(weeks, 'أسبوع', 'أسبوعان', 'أسابيع', 'أسبوعاً') + (rest ? ' و' + count(rest, 'يوم', 'يومان', 'أيام', 'يوماً') : '');
+        else if (weeks === 0) txt = 'باقي ' + count(days, 'يوم', 'يومين', 'أيام', 'يوماً');
+        else txt = 'باقي ' + count(weeks, 'أسبوع', 'أسبوعين', 'أسابيع', 'أسبوعاً') + (rest ? ' و' + count(rest, 'يوم', 'يومين', 'أيام', 'يوماً') : '');
         $('cd-weeks').textContent = txt;
         var pct = progress(now);
         $('cd-pct').textContent = pct + '%';
@@ -301,7 +301,7 @@
         var r = before ? 0 : Math.min(1, (now - holStart) / (holEnd - holStart));
         var pct = (r * 100).toFixed(2), dLeft = Math.max(0, Math.floor(diff / 86400000));
         $('cd-hol-title').textContent = before ? 'عطلة الشتاء تبدأ بعد' : 'عطلة الشتاء تنتهي بعد';
-        $('cd-hol-left').textContent = before ? 'العطلة على الأبواب' : (dLeft === 0 ? 'آخر يوم من العطلة' : 'باقي ' + count(dLeft, 'يوم', 'يومان', 'أيام', 'يوماً') + ' من العطلة');
+        $('cd-hol-left').textContent = before ? 'العطلة على الأبواب' : (dLeft === 0 ? 'آخر يوم من العطلة' : 'باقي ' + count(dLeft, 'يوم', 'يومين', 'أيام', 'يوماً') + ' من العطلة');
         $('cd-hol-pct').textContent = pct + '%';
         $('cd-hol-fill').style.width = pct + '%';
         $('cd-hol-bar').setAttribute('aria-valuenow', pct);
@@ -309,6 +309,25 @@
             ? 'تبدأ مساء ' + DAYS[holStart.getDay()] + ' ' + holStart.getDate() + ' ' + MONTHS[holStart.getMonth()] + ' ' + holStart.getFullYear()
             : 'تنتهي صباح ' + DAYS[holEnd.getDay()] + ' ' + holEnd.getDate() + ' ' + MONTHS[holEnd.getMonth()] + ' ' + holEnd.getFullYear();
     }
+    // Unit under each number follows Arabic agreement: يوم، يومين، أيام، يوماً.
+    // Watches the numbers, so it covers both timers (the main one is filled by script.js).
+    var UNITS = {
+        days: ['يوم', 'يومين', 'أيام', 'يوماً'],
+        hours: ['ساعة', 'ساعتين', 'ساعات', 'ساعة'],
+        min: ['دقيقة', 'دقيقتين', 'دقائق', 'دقيقة'],
+        sec: ['ثانية', 'ثانيتين', 'ثواني', 'ثانية']
+    };
+    document.querySelectorAll('.timer-number').forEach(function (el) {
+        var u = UNITS[el.id.split('-')[1]], label = el.nextElementSibling;
+        function name() {
+            var n = parseInt(el.textContent, 10), r = n % 100;
+            if (isNaN(n)) return;
+            var t = n === 2 ? u[1] : r >= 3 && r <= 10 ? u[2] : r >= 11 ? u[3] : u[0];
+            if (label.textContent !== t) label.textContent = t;
+        }
+        new MutationObserver(name).observe(el, { childList: true });
+        name();
+    });
     render();
     holiday();
     setInterval(function () { render(); holiday(); }, 1000);
@@ -327,7 +346,7 @@
     $('cd-share').addEventListener('click', function () {
         var now = new Date(), days = Math.max(0, Math.floor((target - now) / 86400000));
         var pct = progress(now);
-        var left = 'باقي ' + count(days, 'يوم', 'يومان', 'أيام', 'يوماً') + ' على بكالوريا 2027';
+        var left = 'باقي ' + count(days, 'يوم', 'يومين', 'أيام', 'يوماً') + ' على بكالوريا 2027';
         // Full message sent to WhatsApp / Telegram (the link is added after it by the share card)
         var msg = days > 0
             ? '⏳ ' + left + '\n' +
