@@ -172,28 +172,29 @@ def build_physics(index):
     units = physics_units()
     url, heading = f'{HUB}/physics', 'تجميعيات الفيزياء حسب الوحدات'
     crumbs = HUB_CRUMBS + [(PHYSICS, SITE + url)]
-    desc = (f'تجميعيات بكالوريات الفيزياء حسب الوحدات: اختر شعبتك ({"، ".join(STREAM[st] for st in units)}) '
+    desc = (f'تجميعيات بكالوريات الفيزياء مع الحل حسب الوحدات: اختر شعبتك ({"، ".join(STREAM[st] for st in units)}) '
             'وحمّل ملفات PDF مجاناً.')
+    gkw = ', '.join(SCI_GROUP[0][:1])
     body = ['<div class="specialty-grid">']
     body += [f'<a class="specialty-btn {STREAM_BTN[st][0]}" href="{url}/{st}"><i class="fas {STREAM_BTN[st][1]}"></i> {BTN_LABEL[st]}</a>'
              for st in units]
     body.append('</div>')
-    hub_page(url, f'{heading} | BAC STORY', desc, f'{heading}, تجميعيات الفيزياء, {PHYSICS}, بكالوريا 2027',
+    hub_page(url, f'{heading} مع الحل | BAC STORY', desc, f'{heading}, تجميعيات الفيزياء مع الحل, {PHYSICS}, {gkw}, بكالوريا 2027',
              heading, crumbs, [(f'{url}/{st}', STREAM[st]) for st in units], body, (HUB, 'العودة للتجميعيات'))
     add_entry(index, url, heading, desc, ['تجميعيات', 'الوحدات', 'الفيزياء', 'الفيزيائية'])
     for st, rows in units.items():
         surl, h = f'{url}/{st}', f'{heading} - شعبة {STREAM[st]}'
-        d = f'تجميعيات بكالوريات الفيزياء لشعبة {STREAM[st]} حسب الوحدات: {"، ".join(r[1] for r in rows)}.'
+        d = f'تجميعيات بكالوريات الفيزياء مع الحل لشعبة {STREAM[st]} حسب الوحدات: {"، ".join(r[1] for r in rows)}.'
         if len(d) > 160:
-            d = f'تجميعيات بكالوريات الفيزياء لشعبة {STREAM[st]} حسب الوحدات، ملفات PDF مجانية.'
+            d = f'تجميعيات بكالوريات الفيزياء مع الحل لشعبة {STREAM[st]} حسب الوحدات، ملفات PDF مجانية.'
         body = ['<div class="btn-container">']
         body += [f'<a class="main-btn" href="{p}"><i class="{icon}"></i> {name}</a>' for icon, name, p in rows]
         archive = f'/topics/bac-archives/{st}/physique'
         if os.path.exists(archive[1:] + '.html'):
             body.append(f'<a class="main-btn" href="{archive}"><i class="fas fa-box-archive"></i> كل البكالوريات</a>')
         body.append('</div>')
-        hub_page(surl, f'{h} | BAC STORY', d, f'{h}, تجميعيات الفيزياء {STREAM[st]}, بكالوريا 2027',
-                 h, crumbs + [(STREAM[st], SITE + surl)], [(p, f'{BTN} {name}') for _, name, p in rows],
+        hub_page(surl, f'{h} | BAC STORY', d, f'{h}, تجميعيات الفيزياء {STREAM[st]} مع الحل, {gkw}, بكالوريا 2027',
+                 h, crumbs + [(STREAM[st], SITE + surl)], [(p, f'تجميعية بكالوريات {name} مع الحل') for _, name, p in rows],
                  body, (url, 'العودة للشعب'))
         add_entry(index, surl, h, d, ['تجميعيات', 'الوحدات', 'الفيزياء'] + STREAM[st].split())
     return units
@@ -206,12 +207,12 @@ def build_hub(built, index, llms):
     names = ' و'.join(SUBJ[x][0] for x in subjects)
     physics = build_physics(index)
     title = f'{HUB_NAME} مع الحل | BAC STORY'
-    desc = (f'تجميعيات البكالوريات حسب الوحدات في الفيزياء واللغات: {names}، لكل شعبة، '
+    desc = (f'تجميعيات البكالوريات مع الحل حسب الوحدات في الفيزياء و{names}، لكل شعبة، '
             'ملفات PDF مجانية لبكالوريا 2027.')
     kw = ', '.join([HUB_NAME, 'تجميعيات البكالوريات', 'مواضيع البكالوريا حسب الوحدات', 'بكالوريا 2027']
                    + ['تجميعيات الفيزياء'] + [f'تجميعيات {SUBJ[x][1]}' for x in subjects] + SCI_GROUP[0] + LIT_GROUP[0])
     faq = [('ما هي تجميعيات البكالوريات حسب الوحدات؟',
-            'ملفات تجمع مواضيع البكالوريا السابقة الخاصة بوحدة واحدة، لتراجع كل وحدة على حدة.'),
+            'ملفات تجمع مواضيع البكالوريا السابقة الخاصة بوحدة واحدة مع حلولها، لتراجع كل وحدة على حدة.'),
            ('ما هي المواد المتوفرة؟', f'تتوفر حالياً تجميعيات {PHYSICS} واللغات: {names}.'),
            ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.')]
     body = ['<div class="btn-container">']
