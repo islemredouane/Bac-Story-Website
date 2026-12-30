@@ -8348,8 +8348,8 @@
 "2026-12-27"
 ],
 "tools/countdown.html": [
-"61d1513e10354bda",
-"2026-12-27"
+"b20b58d3564e27b5",
+"2026-12-30"
 ],
 "tools/exam-sheet.html": [
 "5ca7c8111b5d1d52",
@@ -10688,7 +10688,7 @@
 "2026-12-27"
 ],
 "topics/units-compilations.html": [
-"6b47da60b533eeb6",
+"4875175b93030e56",
 "2026-12-30"
 ],
 "topics/units-compilations/english.html": [
@@ -10753,6 +10753,22 @@
 ],
 "topics/units-compilations/italian.html": [
 "74f2b9acdedac7c0",
+"2026-12-30"
+],
+"topics/units-compilations/physics.html": [
+"540e9e103abbabc9",
+"2026-12-30"
+],
+"topics/units-compilations/physics/math.html": [
+"e49fecdfd33273b5",
+"2026-12-30"
+],
+"topics/units-compilations/physics/sci.html": [
+"4487a3582f20655b",
+"2026-12-30"
+],
+"topics/units-compilations/physics/tech.html": [
+"fe5e495a8714e8a3",
 "2026-12-30"
 ],
 "topics/units-compilations/spanish.html": [
