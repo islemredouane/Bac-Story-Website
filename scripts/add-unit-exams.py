@@ -185,17 +185,19 @@ def build_hub(built, index, llms):
         sdesc = (f'تجميعيات بكالوريات {subject_name} حسب الوحدات مع الحل: اختر شعبتك '
                  f'({"، ".join(STREAM[st] for st in streams)}) وحمّل ملفات PDF مجاناً.')
         crumbs = HUB_CRUMBS + [(subject_name, SITE + url)]
+        single = len(streams) == 1  # one stream only: the subject page is the units list itself
         body = ['<div class="specialty-grid">']
         body += [f'<a class="specialty-btn {STREAM_BTN[st][0]}" href="{url}/{st}"><i class="fas {STREAM_BTN[st][1]}"></i> {BTN_LABEL[st]}</a>'
                  for st in streams]
         body.append('</div>')
-        hub_page(url, f'{heading} مع الحل | BAC STORY', sdesc, f'{heading}, تجميعيات {subject_name}, بكالوريا 2027',
-                 heading, crumbs, [(f'{url}/{st}', STREAM[st]) for st in streams], body, (HUB, 'العودة للتجميعيات'))
-        add_entry(index, url, heading, sdesc, ['تجميعيات', 'الوحدات', short] + subject_name.split())
+        if not single:
+            hub_page(url, f'{heading} مع الحل | BAC STORY', sdesc, f'{heading}, تجميعيات {subject_name}, بكالوريا 2027',
+                     heading, crumbs, [(f'{url}/{st}', STREAM[st]) for st in streams], body, (HUB, 'العودة للتجميعيات'))
+            add_entry(index, url, heading, sdesc, ['تجميعيات', 'الوحدات', short] + subject_name.split())
 
         for st in streams:
             rows = [b for b in built if b[0] == x and b[1] == st]
-            surl = f'{url}/{st}'
+            surl = url if single else f'{url}/{st}'
             h = f'تجميعيات {subject_name} حسب الوحدات - شعبة {STREAM[st]}'
             d = (f'تجميعيات بكالوريات {subject_name} لشعبة {STREAM[st]} حسب الوحدات مع الحل: '
                  f'{"، ".join(b[3] for b in rows)}.')
@@ -209,8 +211,16 @@ def build_hub(built, index, llms):
                 body.append(f'<a class="main-btn" href="{archive}"><i class="fas fa-box-archive"></i> كل البكالوريات</a>')
             body.append('</div>')
             hub_page(surl, f'{h} | BAC STORY', d, f'{h}, تجميعيات {subject_name} {STREAM[st]}, بكالوريا 2027',
-                     h, crumbs + [(STREAM[st], SITE + surl)], [(p, f'{BTN} {u}') for _, _, _, u, p in rows],
-                     body, (url, 'العودة للشعب'))
+                     h, crumbs if single else crumbs + [(STREAM[st], SITE + surl)],
+                     [(p, f'{BTN} {u}') for _, _, _, u, p in rows],
+                     body, (HUB, 'العودة للتجميعيات') if single else (url, 'العودة للشعب'))
+            if single:  # drop the old stream page and its search entry
+                old = f'{url}/{st}'
+                index[:] = [e for e in index if e['url'] != old]
+                if os.path.exists(old[1:] + '.html'):
+                    os.remove(old[1:] + '.html')
+                    if not os.listdir(url[1:]):
+                        os.rmdir(url[1:])
             add_entry(index, surl, h, d, ['تجميعيات', 'الوحدات', short] + STREAM[st].split())
 
     topics = read('topics.html')

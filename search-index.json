@@ -54196,8 +54196,8 @@
     ]
   },
   {
-    "title": "تجميعيات اللغة الإيطالية حسب الوحدات",
-    "desc": "تجميعيات بكالوريات اللغة الإيطالية حسب الوحدات مع الحل: اختر شعبتك (لغات أجنبية) وحمّل ملفات PDF مجاناً.",
+    "title": "تجميعيات اللغة الإيطالية حسب الوحدات - شعبة لغات أجنبية",
+    "desc": "تجميعيات بكالوريات اللغة الإيطالية لشعبة لغات أجنبية حسب الوحدات مع الحل، ملفات PDF مجانية.",
     "url": "/topics/units-compilations/italian",
     "icon": "fas fa-layer-group",
     "specialty": null,
@@ -54205,27 +54205,13 @@
       "تجميعيات",
       "الوحدات",
       "الإيطالية",
-      "اللغة",
-      "الإيطالية"
-    ]
-  },
-  {
-    "title": "تجميعيات اللغة الإيطالية حسب الوحدات - شعبة لغات أجنبية",
-    "desc": "تجميعيات بكالوريات اللغة الإيطالية لشعبة لغات أجنبية حسب الوحدات مع الحل، ملفات PDF مجانية.",
-    "url": "/topics/units-compilations/italian/le",
-    "icon": "fas fa-layer-group",
-    "specialty": null,
-    "keywords": [
-      "تجميعيات",
-      "الوحدات",
-      "الإيطالية",
       "لغات",
       "أجنبية"
     ]
   },
   {
-    "title": "تجميعيات اللغة الألمانية حسب الوحدات",
-    "desc": "تجميعيات بكالوريات اللغة الألمانية حسب الوحدات مع الحل: اختر شعبتك (لغات أجنبية) وحمّل ملفات PDF مجاناً.",
+    "title": "تجميعيات اللغة الألمانية حسب الوحدات - شعبة لغات أجنبية",
+    "desc": "تجميعيات بكالوريات اللغة الألمانية لشعبة لغات أجنبية حسب الوحدات مع الحل: Kunst und Kultur، Landeskunde، Wissenschaft, Technik, Medien، Umwelt und Naturschutz.",
     "url": "/topics/units-compilations/german",
     "icon": "fas fa-layer-group",
     "specialty": null,
@@ -54233,42 +54219,14 @@
       "تجميعيات",
       "الوحدات",
       "الألمانية",
-      "اللغة",
-      "الألمانية"
-    ]
-  },
-  {
-    "title": "تجميعيات اللغة الألمانية حسب الوحدات - شعبة لغات أجنبية",
-    "desc": "تجميعيات بكالوريات اللغة الألمانية لشعبة لغات أجنبية حسب الوحدات مع الحل: Kunst und Kultur، Landeskunde، Wissenschaft, Technik, Medien، Umwelt und Naturschutz.",
-    "url": "/topics/units-compilations/german/le",
-    "icon": "fas fa-layer-group",
-    "specialty": null,
-    "keywords": [
-      "تجميعيات",
-      "الوحدات",
-      "الألمانية",
       "لغات",
       "أجنبية"
     ]
   },
   {
-    "title": "تجميعيات اللغة الإسبانية حسب الوحدات",
-    "desc": "تجميعيات بكالوريات اللغة الإسبانية حسب الوحدات مع الحل: اختر شعبتك (لغات أجنبية) وحمّل ملفات PDF مجاناً.",
-    "url": "/topics/units-compilations/spanish",
-    "icon": "fas fa-layer-group",
-    "specialty": null,
-    "keywords": [
-      "تجميعيات",
-      "الوحدات",
-      "الإسبانية",
-      "اللغة",
-      "الإسبانية"
-    ]
-  },
-  {
     "title": "تجميعيات اللغة الإسبانية حسب الوحدات - شعبة لغات أجنبية",
     "desc": "تجميعيات بكالوريات اللغة الإسبانية لشعبة لغات أجنبية حسب الوحدات مع الحل، ملفات PDF مجانية.",
-    "url": "/topics/units-compilations/spanish/le",
+    "url": "/topics/units-compilations/spanish",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
