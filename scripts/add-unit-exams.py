@@ -49,9 +49,12 @@ def meta(s, attr, value):
     return re.sub(rf'(<meta {attr} content=")[^"]*"', lambda m: m.group(1) + value + '"', s, count=1)
 
 def topic_label(t):
-    year, num = t[0], 'الأول' if t[1] == 1 else 'الثاني'
+    num = {1: 'الأول', 2: 'الثاني'}.get(t[1])
     extra = f' (الدورة ال{t[2]})' if len(t) > 2 else ''
-    return f'{year}{extra} - الموضوع {num}'
+    return f'{t[0]}{extra}' + (f' - الموضوع {num}' if num else '')
+
+def years_of(topics):
+    return sorted({t[0] for t in topics if t[0]})
 
 def count_ar(n):
     if n == 1:
@@ -60,18 +63,22 @@ def count_ar(n):
         return 'موضوعان'
     return f'{n} مواضيع' if n <= 10 else f'{n} موضوعاً'
 
-def facts(uname, sname, subject, topics):
+def facts(uname, sname, subject, topics, unsolved=0):
     """Years, count and FAQ, written only from the topic list of the PDF."""
-    years = sorted({t[0] for t in topics})
+    years = years_of(topics)
     span = f'{years[0]}-{years[-1]}' if len(years) > 1 else str(years[0])
     n = count_ar(len(topics))
-    listed = '، '.join(topic_label(t) for t in topics)
+    listed = '، '.join(topic_label(t) for t in topics if t[0])
+    undated = sum(1 for t in topics if not t[0])
+    if undated:
+        listed += f'، إضافة إلى {count_ar(undated)} دون سنة محددة'
     intro = (f'تجميعية بكالوريات وحدة {uname} في {SUBJ[subject][1]} لشعبة {sname}: {n} من امتحانات البكالوريا '
              f'({span}) مع الإجابة النموذجية، في ملف PDF واحد للقراءة والتحميل مجاناً.')
     faq = [
         (f'ما هي المواضيع الموجودة في تجميعية {uname}؟',
          f'يضم الملف {n} من بكالوريا شعبة {sname}: {listed}.'),
         ('هل التجميعية مرفقة بالحلول؟',
+         'معظم المواضيع متبوعة بإجابتها النموذجية، وبعضها دون حل.' if unsolved else
          'نعم، كل موضوع في الملف متبوع بإجابته النموذجية.'),
         (f'كيف أستعمل تجميعية {uname} في المراجعة؟',
          'راجع ملخص الوحدة ومصطلحاتها أولاً، ثم حلّ كل موضوع في وقت محدد قبل الاطلاع على الإجابة، '
@@ -200,7 +207,7 @@ def main():
                 hub = read(hubf)
                 unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1) if english else ''
                 label = BTN if english else f'تجميعية {uname}'
-                span, n_topics, intro, faq = facts(uname, sname, subject, topics)
+                span, n_topics, intro, faq = facts(uname, sname, subject, topics, info.get('unsolved', 0))
                 title = f'تجميعية بكالوريات {uname} مع الحل ({span}) | {short} - شعبة {sname} | BAC STORY'
                 name = ' - '.join(x for x in (f'{BTN} {uname}', unit_label, f'شعبة {sname}') if x)
                 desc = (f'تجميعية بكالوريات وحدة {uname} مع الحل: {n_topics} ({span}) في {full_subject} '
@@ -228,7 +235,7 @@ def main():
                             n['breadcrumb']['itemListElement'][-1]['name'] = BTN
                         if n['@type'] == 'LearningResource':
                             n['learningResourceType'], n['keywords'] = f'{BTN} {unit_label}'.strip(), kw
-                            years = sorted({t[0] for t in topics})
+                            years = years_of(topics)
                             n['temporalCoverage'] = f'{years[0]}/{years[-1]}'
                             n['isAccessibleForFree'] = True
                             n['abstract'] = f'{intro} {gtext}'  # data only, not shown on the page
