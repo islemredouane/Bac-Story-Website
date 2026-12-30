@@ -1,6 +1,4 @@
-#
-/topics/unit-compilations/* /topics/units-compilations/:splat 301
- Cloudflare Pages handles clean URLs automatically (no .html needed)
+# Cloudflare Pages handles clean URLs automatically (no .html needed)
 # No redirects required — domain redirects handled at Cloudflare DNS level
 # Telegram links: post bac-story.com/tg/<page> instead of bac-story.com/<page>.
 # The visitor lands on the same page with UTM tags, so GA4 counts the visit as
@@ -396,6 +394,9 @@
 /resources/math/history /resources/math/hist-geo 301
 /resources/sci/history /resources/sci/hist-geo 301
 /resources/tech/history /resources/tech/hist-geo 301
+
+# Unit compilations hub renamed: its subject and stream pages
+/topics/unit-compilations/* /topics/units-compilations/:splat 301
 
 # Any other old /resources/engineering/... page -> same path under /tech/ (rename of 21 Sep 2026).
 # Keep this last: the specific engineering rules above must win.
