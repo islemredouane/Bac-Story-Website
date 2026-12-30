@@ -1,4 +1,6 @@
-# Cloudflare Pages handles clean URLs automatically (no .html needed)
+#
+/topics/unit-compilations/* /topics/units-compilations/:splat 301
+ Cloudflare Pages handles clean URLs automatically (no .html needed)
 # No redirects required — domain redirects handled at Cloudflare DNS level
 # Telegram links: post bac-story.com/tg/<page> instead of bac-story.com/<page>.
 # The visitor lands on the same page with UTM tags, so GA4 counts the visit as
@@ -6,6 +8,8 @@
 # 302 (not 301) so the tags can be changed later without stale browser caches.
 /tg /?utm_source=telegram&utm_medium=social&utm_campaign=channel 302
 # (the /tg/* wildcard rule is in the wildcard section at the end)
+# Unit compilations hub renamed
+/topics/unit-compilations /topics/units-compilations 301
 # Old app icons (renamed so installed apps and browsers fetch the new rounded ones)
 /icon-192.png /app-icon-192.png 301
 /icon-512.png /app-icon-512.png 301

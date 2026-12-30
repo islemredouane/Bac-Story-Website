@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the "تجميعيات البكالوريات" page of each language unit from scripts/unit-exams.json:
 page, button on the unit hub (English) or the subject page (other languages), the hub page
-/topics/unit-compilations, structured data, recommendation cards, search index, llms.txt.
+/topics/units-compilations, structured data, recommendation cards, search index, llms.txt.
 Safe to run again after adding or changing files. Afterwards run build-related.py,
 stamp-versions.py, commit, then generate-sitemap.py."""
 import json, os, re
@@ -26,7 +26,7 @@ SUBJ = {'english': ('الإنجليزية', 'اللغة الإنجليزية', '
 FRENCH_CARDS = {'l-appel': ['appeal-text-summary', 'appeal-compte-rendu'],
                 'le-texte-argumentatif': ['argumentative-text-summary', 'argumentative-compte-rendu'],
                 'le-texte-d-histoire': ['history-text-summary', 'history-compte-rendu']}
-HUB = '/topics/unit-compilations'
+HUB = '/topics/units-compilations'
 HUB_NAME = 'تجميعيات البكالوريات حسب الوحدات'
 
 def read(p):
@@ -154,7 +154,7 @@ def add_entry(index, url, title, desc, keywords):
         index[pos] = item
 
 def build_hub(built, index, llms):
-    """/topics/unit-compilations (subject buttons) -> /<subject> (stream buttons) -> /<subject>/<stream>
+    """/topics/units-compilations (subject buttons) -> /<subject> (stream buttons) -> /<subject>/<stream>
     (unit buttons, which open the pages inside resources)."""
     full = SITE + HUB
     subjects = [x for x in SUBJ if any(b[0] == x for b in built)]

@@ -53986,7 +53986,7 @@
   {
     "title": "تجميعيات البكالوريات حسب الوحدات مع الحل",
     "desc": "تجميعيات بكالوريات مع الحل مرتبة حسب الوحدات في اللغات: الإنجليزية والفرنسية والإيطالية والألمانية والإسبانية، لكل شعبة، ملفات PDF مجانية لتلاميذ بكالوريا 2027.",
-    "url": "/topics/unit-compilations",
+    "url": "/topics/units-compilations",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54004,7 +54004,7 @@
   {
     "title": "تجميعيات اللغة الإنجليزية حسب الوحدات",
     "desc": "تجميعيات بكالوريات اللغة الإنجليزية حسب الوحدات مع الحل: اختر شعبتك (رياضيات، علوم تجريبية، تقني رياضي، تسيير واقتصاد، آداب وفلسفة، لغات أجنبية) وحمّل ملفات PDF مجاناً.",
-    "url": "/topics/unit-compilations/english",
+    "url": "/topics/units-compilations/english",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54018,7 +54018,7 @@
   {
     "title": "تجميعيات اللغة الإنجليزية حسب الوحدات - شعبة علوم تجريبية",
     "desc": "تجميعيات بكالوريات اللغة الإنجليزية لشعبة علوم تجريبية حسب الوحدات مع الحل: Ethics in Business، Safety First، Astronomy.",
-    "url": "/topics/unit-compilations/english/sci",
+    "url": "/topics/units-compilations/english/sci",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54032,7 +54032,7 @@
   {
     "title": "تجميعيات اللغة الإنجليزية حسب الوحدات - شعبة رياضيات",
     "desc": "تجميعيات بكالوريات اللغة الإنجليزية لشعبة رياضيات حسب الوحدات مع الحل: Ethics in Business، Safety First، Astronomy.",
-    "url": "/topics/unit-compilations/english/math",
+    "url": "/topics/units-compilations/english/math",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54045,7 +54045,7 @@
   {
     "title": "تجميعيات اللغة الإنجليزية حسب الوحدات - شعبة تقني رياضي",
     "desc": "تجميعيات بكالوريات اللغة الإنجليزية لشعبة تقني رياضي حسب الوحدات مع الحل: Ethics in Business، Safety First، Astronomy.",
-    "url": "/topics/unit-compilations/english/tech",
+    "url": "/topics/units-compilations/english/tech",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54059,7 +54059,7 @@
   {
     "title": "تجميعيات اللغة الإنجليزية حسب الوحدات - شعبة تسيير واقتصاد",
     "desc": "تجميعيات بكالوريات اللغة الإنجليزية لشعبة تسيير واقتصاد حسب الوحدات مع الحل: Ethics in Business، Safety First، Astronomy.",
-    "url": "/topics/unit-compilations/english/ge",
+    "url": "/topics/units-compilations/english/ge",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54073,7 +54073,7 @@
   {
     "title": "تجميعيات اللغة الإنجليزية حسب الوحدات - شعبة آداب وفلسفة",
     "desc": "تجميعيات بكالوريات اللغة الإنجليزية لشعبة آداب وفلسفة حسب الوحدات مع الحل: Ancient Civilizations، Ethics in Business، Education، Feelings and Emotions.",
-    "url": "/topics/unit-compilations/english/lp",
+    "url": "/topics/units-compilations/english/lp",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54087,7 +54087,7 @@
   {
     "title": "تجميعيات اللغة الإنجليزية حسب الوحدات - شعبة لغات أجنبية",
     "desc": "تجميعيات بكالوريات اللغة الإنجليزية لشعبة لغات أجنبية حسب الوحدات مع الحل: Ancient Civilizations، Ethics in Business، Education، Feelings and Emotions.",
-    "url": "/topics/unit-compilations/english/le",
+    "url": "/topics/units-compilations/english/le",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54101,7 +54101,7 @@
   {
     "title": "تجميعيات اللغة الفرنسية حسب الوحدات",
     "desc": "تجميعيات بكالوريات اللغة الفرنسية حسب الوحدات مع الحل: اختر شعبتك (رياضيات، علوم تجريبية، تقني رياضي، تسيير واقتصاد، آداب وفلسفة، لغات أجنبية) وحمّل ملفات PDF مجاناً.",
-    "url": "/topics/unit-compilations/french",
+    "url": "/topics/units-compilations/french",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54115,7 +54115,7 @@
   {
     "title": "تجميعيات اللغة الفرنسية حسب الوحدات - شعبة علوم تجريبية",
     "desc": "تجميعيات بكالوريات اللغة الفرنسية لشعبة علوم تجريبية حسب الوحدات مع الحل: L'appel، Le texte argumentatif، Le texte d'histoire.",
-    "url": "/topics/unit-compilations/french/sci",
+    "url": "/topics/units-compilations/french/sci",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54129,7 +54129,7 @@
   {
     "title": "تجميعيات اللغة الفرنسية حسب الوحدات - شعبة رياضيات",
     "desc": "تجميعيات بكالوريات اللغة الفرنسية لشعبة رياضيات حسب الوحدات مع الحل: L'appel، Le texte argumentatif، Le texte d'histoire.",
-    "url": "/topics/unit-compilations/french/math",
+    "url": "/topics/units-compilations/french/math",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54142,7 +54142,7 @@
   {
     "title": "تجميعيات اللغة الفرنسية حسب الوحدات - شعبة تقني رياضي",
     "desc": "تجميعيات بكالوريات اللغة الفرنسية لشعبة تقني رياضي حسب الوحدات مع الحل: L'appel، Le texte argumentatif، Le texte d'histoire.",
-    "url": "/topics/unit-compilations/french/tech",
+    "url": "/topics/units-compilations/french/tech",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54156,7 +54156,7 @@
   {
     "title": "تجميعيات اللغة الفرنسية حسب الوحدات - شعبة تسيير واقتصاد",
     "desc": "تجميعيات بكالوريات اللغة الفرنسية لشعبة تسيير واقتصاد حسب الوحدات مع الحل: L'appel، Le texte argumentatif، Le texte d'histoire.",
-    "url": "/topics/unit-compilations/french/ge",
+    "url": "/topics/units-compilations/french/ge",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54170,7 +54170,7 @@
   {
     "title": "تجميعيات اللغة الفرنسية حسب الوحدات - شعبة آداب وفلسفة",
     "desc": "تجميعيات بكالوريات اللغة الفرنسية لشعبة آداب وفلسفة حسب الوحدات مع الحل: L'appel، Le texte argumentatif، Le texte d'histoire.",
-    "url": "/topics/unit-compilations/french/lp",
+    "url": "/topics/units-compilations/french/lp",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54184,7 +54184,7 @@
   {
     "title": "تجميعيات اللغة الفرنسية حسب الوحدات - شعبة لغات أجنبية",
     "desc": "تجميعيات بكالوريات اللغة الفرنسية لشعبة لغات أجنبية حسب الوحدات مع الحل: L'appel، Le texte argumentatif، Le texte d'histoire.",
-    "url": "/topics/unit-compilations/french/le",
+    "url": "/topics/units-compilations/french/le",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54198,7 +54198,7 @@
   {
     "title": "تجميعيات اللغة الإيطالية حسب الوحدات",
     "desc": "تجميعيات بكالوريات اللغة الإيطالية حسب الوحدات مع الحل: اختر شعبتك (لغات أجنبية) وحمّل ملفات PDF مجاناً.",
-    "url": "/topics/unit-compilations/italian",
+    "url": "/topics/units-compilations/italian",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54212,7 +54212,7 @@
   {
     "title": "تجميعيات اللغة الإيطالية حسب الوحدات - شعبة لغات أجنبية",
     "desc": "تجميعيات بكالوريات اللغة الإيطالية لشعبة لغات أجنبية حسب الوحدات مع الحل، ملفات PDF مجانية.",
-    "url": "/topics/unit-compilations/italian/le",
+    "url": "/topics/units-compilations/italian/le",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54226,7 +54226,7 @@
   {
     "title": "تجميعيات اللغة الألمانية حسب الوحدات",
     "desc": "تجميعيات بكالوريات اللغة الألمانية حسب الوحدات مع الحل: اختر شعبتك (لغات أجنبية) وحمّل ملفات PDF مجاناً.",
-    "url": "/topics/unit-compilations/german",
+    "url": "/topics/units-compilations/german",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54240,7 +54240,7 @@
   {
     "title": "تجميعيات اللغة الألمانية حسب الوحدات - شعبة لغات أجنبية",
     "desc": "تجميعيات بكالوريات اللغة الألمانية لشعبة لغات أجنبية حسب الوحدات مع الحل: Kunst und Kultur، Landeskunde، Wissenschaft, Technik, Medien، Umwelt und Naturschutz.",
-    "url": "/topics/unit-compilations/german/le",
+    "url": "/topics/units-compilations/german/le",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54254,7 +54254,7 @@
   {
     "title": "تجميعيات اللغة الإسبانية حسب الوحدات",
     "desc": "تجميعيات بكالوريات اللغة الإسبانية حسب الوحدات مع الحل: اختر شعبتك (لغات أجنبية) وحمّل ملفات PDF مجاناً.",
-    "url": "/topics/unit-compilations/spanish",
+    "url": "/topics/units-compilations/spanish",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
@@ -54268,7 +54268,7 @@
   {
     "title": "تجميعيات اللغة الإسبانية حسب الوحدات - شعبة لغات أجنبية",
     "desc": "تجميعيات بكالوريات اللغة الإسبانية لشعبة لغات أجنبية حسب الوحدات مع الحل، ملفات PDF مجانية.",
-    "url": "/topics/unit-compilations/spanish/le",
+    "url": "/topics/units-compilations/spanish/le",
     "icon": "fas fa-layer-group",
     "specialty": null,
     "keywords": [
