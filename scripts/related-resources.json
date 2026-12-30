@@ -74,6 +74,24 @@
           "title": "Le compte rendu - نص النداء",
           "desc": "L'appel, Le texte exhortatif، الأستاذة سالي",
           "cta": "افتح المنهجية"
+        },
+        "l-appel/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا L'appel",
+          "desc": "مواضيع سنوات سابقة في وحدة L'appel",
+          "cta": "افتح المواضيع"
+        },
+        "le-texte-argumentatif/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Le texte argumentatif",
+          "desc": "مواضيع سنوات سابقة في وحدة Le texte argumentatif",
+          "cta": "افتح المواضيع"
+        },
+        "le-texte-d-histoire/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Le texte d'histoire",
+          "desc": "مواضيع سنوات سابقة في وحدة Le texte d'histoire",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -183,6 +201,33 @@
             "history-text-summary",
             "subject-plan",
             "bac-topics"
+          ]
+        },
+        "l-appel/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "appeal-text-summary",
+            "appeal-compte-rendu",
+            "summaries",
+            "history-text-summary"
+          ]
+        },
+        "le-texte-argumentatif/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "argumentative-text-summary",
+            "argumentative-compte-rendu",
+            "summaries",
+            "history-text-summary"
+          ]
+        },
+        "le-texte-d-histoire/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "history-text-summary",
+            "history-compte-rendu",
+            "summaries",
+            "argumentative-text-summary"
           ]
         }
       }
@@ -44794,6 +44839,30 @@
           "desc": "تابع بالصفحة التالية في نفس القسم",
           "cta": "افتح الصفحة",
           "url": "/resources/le/german/vocabulary"
+        },
+        "kunst-und-kultur/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Kunst und Kultur",
+          "desc": "مواضيع سنوات سابقة في وحدة Kunst und Kultur",
+          "cta": "افتح المواضيع"
+        },
+        "landeskunde/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Landeskunde",
+          "desc": "مواضيع سنوات سابقة في وحدة Landeskunde",
+          "cta": "افتح المواضيع"
+        },
+        "wissenschaft-technik-medien/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Wissenschaft, Technik, Medien",
+          "desc": "مواضيع سنوات سابقة في وحدة Wissenschaft, Technik, Medien",
+          "cta": "افتح المواضيع"
+        },
+        "umwelt-und-naturschutz/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Umwelt und Naturschutz",
+          "desc": "مواضيع سنوات سابقة في وحدة Umwelt und Naturschutz",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -44904,6 +44973,42 @@
             "x-bactopics",
             "x-sim"
           ]
+        },
+        "kunst-und-kultur/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "grammar",
+            "moktasabat",
+            "x-sim"
+          ]
+        },
+        "landeskunde/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "grammar",
+            "moktasabat",
+            "x-sim"
+          ]
+        },
+        "wissenschaft-technik-medien/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "grammar",
+            "moktasabat",
+            "x-sim"
+          ]
+        },
+        "umwelt-und-naturschutz/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "grammar",
+            "moktasabat",
+            "x-sim"
+          ]
         }
       }
     },
@@ -45011,6 +45116,30 @@
           "desc": "تابع بالصفحة التالية في نفس القسم",
           "cta": "افتح الصفحة",
           "url": "/resources/le/spanish/vocabulary"
+        },
+        "educacion-idiomas-y-lectura/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Educación, Idiomas y Lectura",
+          "desc": "مواضيع سنوات سابقة في وحدة Educación, Idiomas y Lectura",
+          "cta": "افتح المواضيع"
+        },
+        "familia-sociedad-y-deporte/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Familia, Sociedad y Deporte",
+          "desc": "مواضيع سنوات سابقة في وحدة Familia, Sociedad y Deporte",
+          "cta": "افتح المواضيع"
+        },
+        "tecnologia-redes-y-medios/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Tecnología, Redes y Medios",
+          "desc": "مواضيع سنوات سابقة في وحدة Tecnología, Redes y Medios",
+          "cta": "افتح المواضيع"
+        },
+        "derechos-humanos-y-medio-ambiente/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Derechos Humanos y Medio Ambiente",
+          "desc": "مواضيع سنوات سابقة في وحدة Derechos Humanos y Medio Ambiente",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -45093,6 +45222,42 @@
             "summaries",
             "x-exc",
             "x-sol"
+          ]
+        },
+        "educacion-idiomas-y-lectura/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "grammar",
+            "moktasabat",
+            "x-sim"
+          ]
+        },
+        "familia-sociedad-y-deporte/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "grammar",
+            "moktasabat",
+            "x-sim"
+          ]
+        },
+        "tecnologia-redes-y-medios/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "grammar",
+            "moktasabat",
+            "x-sim"
+          ]
+        },
+        "derechos-humanos-y-medio-ambiente/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "grammar",
+            "moktasabat",
+            "x-sim"
           ]
         }
       }
@@ -45180,6 +45345,30 @@
           "desc": "الوحدات والقواعد والوضعية في ملف واحد",
           "cta": "افتح الخطة",
           "url": "/plans/subject-plans/italian"
+        },
+        "ambiente-e-sostenibilita/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ambiente e Sostenibilità",
+          "desc": "مواضيع سنوات سابقة في وحدة Ambiente e Sostenibilità",
+          "cta": "افتح المواضيع"
+        },
+        "tecnologia-e-media/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Tecnologia e Media",
+          "desc": "مواضيع سنوات سابقة في وحدة Tecnologia e Media",
+          "cta": "افتح المواضيع"
+        },
+        "alimentazione-moda-e-lavoro/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Alimentazione, Moda e Lavoro",
+          "desc": "مواضيع سنوات سابقة في وحدة Alimentazione, Moda e Lavoro",
+          "cta": "افتح المواضيع"
+        },
+        "famiglia-societa-e-cultura/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Famiglia, Società e Cultura",
+          "desc": "مواضيع سنوات سابقة في وحدة Famiglia, Società e Cultura",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -45234,6 +45423,42 @@
             "topics",
             "summaries",
             "x-subjplan",
+            "x-sim"
+          ]
+        },
+        "ambiente-e-sostenibilita/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "paragraphs",
+            "program",
+            "x-sim"
+          ]
+        },
+        "tecnologia-e-media/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "paragraphs",
+            "program",
+            "x-sim"
+          ]
+        },
+        "alimentazione-moda-e-lavoro/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "paragraphs",
+            "program",
+            "x-sim"
+          ]
+        },
+        "famiglia-societa-e-cultura/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "summaries",
+            "paragraphs",
+            "program",
             "x-sim"
           ]
         }
@@ -55843,6 +56068,12 @@
           "title": "فقرات Ethics in Business",
           "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
           "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ethics in Business",
+          "desc": "مواضيع سنوات سابقة في وحدة Ethics in Business",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -55871,6 +56102,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "ethics-in-business/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "ethics-in-business/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -55941,6 +56181,12 @@
           "title": "فقرات Ethics in Business",
           "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
           "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ethics in Business",
+          "desc": "مواضيع سنوات سابقة في وحدة Ethics in Business",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -55969,6 +56215,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "ethics-in-business/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "ethics-in-business/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56039,6 +56294,12 @@
           "title": "فقرات Ethics in Business",
           "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
           "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ethics in Business",
+          "desc": "مواضيع سنوات سابقة في وحدة Ethics in Business",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56067,6 +56328,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "ethics-in-business/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "ethics-in-business/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56137,6 +56407,12 @@
           "title": "فقرات Ethics in Business",
           "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
           "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ethics in Business",
+          "desc": "مواضيع سنوات سابقة في وحدة Ethics in Business",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56165,6 +56441,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "ethics-in-business/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "ethics-in-business/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56235,6 +56520,12 @@
           "title": "فقرات Ethics in Business",
           "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
           "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ethics in Business",
+          "desc": "مواضيع سنوات سابقة في وحدة Ethics in Business",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56263,6 +56554,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "ethics-in-business/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "ethics-in-business/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56333,6 +56633,12 @@
           "title": "فقرات Ethics in Business",
           "desc": "الفقرات المقررة والنموذجية للوحدة Ethics in Business",
           "cta": "افتح الصفحة"
+        },
+        "ethics-in-business/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ethics in Business",
+          "desc": "مواضيع سنوات سابقة في وحدة Ethics in Business",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56361,6 +56667,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "ethics-in-business/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "ethics-in-business/summaries",
+            "ethics-in-business/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56431,6 +56746,12 @@
           "title": "فقرات Safety First",
           "desc": "الفقرات المقررة والنموذجية للوحدة Safety First",
           "cta": "افتح الصفحة"
+        },
+        "safety-first/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Safety First",
+          "desc": "مواضيع سنوات سابقة في وحدة Safety First",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56459,6 +56780,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "safety-first/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/summaries",
+            "safety-first/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56529,6 +56859,12 @@
           "title": "فقرات Safety First",
           "desc": "الفقرات المقررة والنموذجية للوحدة Safety First",
           "cta": "افتح الصفحة"
+        },
+        "safety-first/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Safety First",
+          "desc": "مواضيع سنوات سابقة في وحدة Safety First",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56557,6 +56893,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "safety-first/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/summaries",
+            "safety-first/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56627,6 +56972,12 @@
           "title": "فقرات Safety First",
           "desc": "الفقرات المقررة والنموذجية للوحدة Safety First",
           "cta": "افتح الصفحة"
+        },
+        "safety-first/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Safety First",
+          "desc": "مواضيع سنوات سابقة في وحدة Safety First",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56655,6 +57006,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "safety-first/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/summaries",
+            "safety-first/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56725,6 +57085,12 @@
           "title": "فقرات Safety First",
           "desc": "الفقرات المقررة والنموذجية للوحدة Safety First",
           "cta": "افتح الصفحة"
+        },
+        "safety-first/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Safety First",
+          "desc": "مواضيع سنوات سابقة في وحدة Safety First",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56753,6 +57119,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "safety-first/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "safety-first/summaries",
+            "safety-first/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56823,6 +57198,12 @@
           "title": "فقرات Astronomy",
           "desc": "الفقرات المقررة والنموذجية للوحدة Astronomy",
           "cta": "افتح الصفحة"
+        },
+        "astronomy/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Astronomy",
+          "desc": "مواضيع سنوات سابقة في وحدة Astronomy",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56851,6 +57232,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "astronomy/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/summaries",
+            "astronomy/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -56921,6 +57311,12 @@
           "title": "فقرات Astronomy",
           "desc": "الفقرات المقررة والنموذجية للوحدة Astronomy",
           "cta": "افتح الصفحة"
+        },
+        "astronomy/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Astronomy",
+          "desc": "مواضيع سنوات سابقة في وحدة Astronomy",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -56949,6 +57345,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "astronomy/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/summaries",
+            "astronomy/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -57019,6 +57424,12 @@
           "title": "فقرات Astronomy",
           "desc": "الفقرات المقررة والنموذجية للوحدة Astronomy",
           "cta": "افتح الصفحة"
+        },
+        "astronomy/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Astronomy",
+          "desc": "مواضيع سنوات سابقة في وحدة Astronomy",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -57047,6 +57458,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "astronomy/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/summaries",
+            "astronomy/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -57117,6 +57537,12 @@
           "title": "فقرات Astronomy",
           "desc": "الفقرات المقررة والنموذجية للوحدة Astronomy",
           "cta": "افتح الصفحة"
+        },
+        "astronomy/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Astronomy",
+          "desc": "مواضيع سنوات سابقة في وحدة Astronomy",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -57145,6 +57571,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "astronomy/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "astronomy/summaries",
+            "astronomy/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -57215,6 +57650,12 @@
           "title": "فقرات Ancient Civilizations",
           "desc": "الفقرات المقررة والنموذجية للوحدة Ancient Civilizations",
           "cta": "افتح الصفحة"
+        },
+        "ancient-civilizations/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ancient Civilizations",
+          "desc": "مواضيع سنوات سابقة في وحدة Ancient Civilizations",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -57243,6 +57684,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "ancient-civilizations/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "ancient-civilizations/summaries",
+            "ancient-civilizations/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -57313,6 +57763,12 @@
           "title": "فقرات Ancient Civilizations",
           "desc": "الفقرات المقررة والنموذجية للوحدة Ancient Civilizations",
           "cta": "افتح الصفحة"
+        },
+        "ancient-civilizations/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Ancient Civilizations",
+          "desc": "مواضيع سنوات سابقة في وحدة Ancient Civilizations",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -57341,6 +57797,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "ancient-civilizations/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "ancient-civilizations/summaries",
+            "ancient-civilizations/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -57411,6 +57876,12 @@
           "title": "فقرات Education",
           "desc": "الفقرات المقررة والنموذجية للوحدة Education",
           "cta": "افتح الصفحة"
+        },
+        "education/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Education",
+          "desc": "مواضيع سنوات سابقة في وحدة Education",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -57439,6 +57910,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "education/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "education/summaries",
+            "education/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -57509,6 +57989,12 @@
           "title": "فقرات Education",
           "desc": "الفقرات المقررة والنموذجية للوحدة Education",
           "cta": "افتح الصفحة"
+        },
+        "education/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Education",
+          "desc": "مواضيع سنوات سابقة في وحدة Education",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -57537,6 +58023,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "education/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "education/summaries",
+            "education/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -57607,6 +58102,12 @@
           "title": "فقرات Feelings and Emotions",
           "desc": "الفقرات المقررة والنموذجية للوحدة Feelings and Emotions",
           "cta": "افتح الصفحة"
+        },
+        "feelings-and-emotions/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Feelings and Emotions",
+          "desc": "مواضيع سنوات سابقة في وحدة Feelings and Emotions",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -57635,6 +58136,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "feelings-and-emotions/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "feelings-and-emotions/summaries",
+            "feelings-and-emotions/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
@@ -57705,6 +58215,12 @@
           "title": "فقرات Feelings and Emotions",
           "desc": "الفقرات المقررة والنموذجية للوحدة Feelings and Emotions",
           "cta": "افتح الصفحة"
+        },
+        "feelings-and-emotions/bac-exams": {
+          "icon": "fa-layer-group",
+          "title": "تجميعيات البكالوريا Feelings and Emotions",
+          "desc": "مواضيع سنوات سابقة في وحدة Feelings and Emotions",
+          "cta": "افتح المواضيع"
         }
       },
       "pages": {
@@ -57733,6 +58249,15 @@
             "paragraph-writing",
             "x-exc",
             "x-plans"
+          ]
+        },
+        "feelings-and-emotions/bac-exams": {
+          "badge": "التالي",
+          "recommend": [
+            "feelings-and-emotions/summaries",
+            "feelings-and-emotions/vocabulary",
+            "x-exc",
+            "x-sol"
           ]
         }
       }
