@@ -2504,8 +2504,12 @@
 "2026-12-27"
 ],
 "resources/ge/english/astronomy.html": [
-"52d860b299207af7",
-"2026-12-28"
+"2e2ff0233e2b8fa3",
+"2026-12-30"
+],
+"resources/ge/english/astronomy/bac-exams.html": [
+"44f99d7ce0c33566",
+"2026-12-30"
 ],
 "resources/ge/english/astronomy/paragraphs.html": [
 "b82d451939bddf7c",
@@ -2524,8 +2528,12 @@
 "2026-12-27"
 ],
 "resources/ge/english/ethics-in-business.html": [
-"0379a39a6296db1c",
-"2026-12-28"
+"f072e61b34119079",
+"2026-12-30"
+],
+"resources/ge/english/ethics-in-business/bac-exams.html": [
+"295fa5b970e9246d",
+"2026-12-30"
 ],
 "resources/ge/english/ethics-in-business/paragraphs.html": [
 "8c811aa98bc44a7e",
@@ -2552,8 +2560,12 @@
 "2026-12-27"
 ],
 "resources/ge/english/safety-first.html": [
-"a2974ed9b5189cab",
-"2026-12-28"
+"19a9f91e93b5595a",
+"2026-12-30"
+],
+"resources/ge/english/safety-first/bac-exams.html": [
+"d3e9645b650c638b",
+"2026-12-30"
 ],
 "resources/ge/english/safety-first/paragraphs.html": [
 "a91441d50dd31842",
@@ -2576,8 +2588,8 @@
 "2026-12-27"
 ],
 "resources/ge/french.html": [
-"7fdf83fb1f72b744",
-"2026-12-27"
+"18f136cf8e804264",
+"2026-12-30"
 ],
 "resources/ge/french/appeal-compte-rendu.html": [
 "422b4b370dab5b5c",
@@ -2606,6 +2618,18 @@
 "resources/ge/french/history-text-summary.html": [
 "92a199bb8d818c01",
 "2026-12-27"
+],
+"resources/ge/french/l-appel/bac-exams.html": [
+"6b46aca93059f3f6",
+"2026-12-30"
+],
+"resources/ge/french/le-texte-argumentatif/bac-exams.html": [
+"7cd82ff78e304a58",
+"2026-12-30"
+],
+"resources/ge/french/le-texte-d-histoire/bac-exams.html": [
+"2c1b6472497f79b2",
+"2026-12-30"
 ],
 "resources/ge/french/paragraphs.html": [
 "9bdfd86c3da87f51",
@@ -3152,8 +3176,12 @@
 "2026-12-27"
 ],
 "resources/le/english/ancient-civilizations.html": [
-"c6721a2f1512c521",
-"2026-12-28"
+"16b8c06c707d6e71",
+"2026-12-30"
+],
+"resources/le/english/ancient-civilizations/bac-exams.html": [
+"27720e9db956620a",
+"2026-12-30"
 ],
 "resources/le/english/ancient-civilizations/paragraphs.html": [
 "f75def3ed8990bc9",
@@ -3168,8 +3196,12 @@
 "2026-12-28"
 ],
 "resources/le/english/education.html": [
-"52586b96dc2c0315",
-"2026-12-28"
+"683c8e9090469da3",
+"2026-12-30"
+],
+"resources/le/english/education/bac-exams.html": [
+"c62dbb9ea39626a3",
+"2026-12-30"
 ],
 "resources/le/english/education/paragraphs.html": [
 "dcfa150bf9854dac",
@@ -3184,8 +3216,12 @@
 "2026-12-28"
 ],
 "resources/le/english/ethics-in-business.html": [
-"795deb58e51c9794",
-"2026-12-28"
+"1f4ede64db1ed7b9",
+"2026-12-30"
+],
+"resources/le/english/ethics-in-business/bac-exams.html": [
+"3e111927b529e754",
+"2026-12-30"
 ],
 "resources/le/english/ethics-in-business/paragraphs.html": [
 "5043f708536b09d2",
@@ -3200,8 +3236,12 @@
 "2026-12-28"
 ],
 "resources/le/english/feelings-and-emotions.html": [
-"42c6548fec13a0f6",
-"2026-12-28"
+"12cb7a98719f2865",
+"2026-12-30"
+],
+"resources/le/english/feelings-and-emotions/bac-exams.html": [
+"cec29dd897b146fe",
+"2026-12-30"
 ],
 "resources/le/english/feelings-and-emotions/paragraphs.html": [
 "a52401d21586632c",
@@ -3240,8 +3280,8 @@
 "2026-12-29"
 ],
 "resources/le/french.html": [
-"37e9381440f9ddbe",
-"2026-12-27"
+"a9cd6313107228fe",
+"2026-12-30"
 ],
 "resources/le/french/appeal-compte-rendu.html": [
 "c58c18fd782489c6",
@@ -3271,6 +3311,18 @@
 "53eaaef30bfb5c0e",
 "2026-12-27"
 ],
+"resources/le/french/l-appel/bac-exams.html": [
+"d82e255a2e351ea7",
+"2026-12-30"
+],
+"resources/le/french/le-texte-argumentatif/bac-exams.html": [
+"f92c592df3f40fc6",
+"2026-12-30"
+],
+"resources/le/french/le-texte-d-histoire/bac-exams.html": [
+"60a0f871c9de5485",
+"2026-12-30"
+],
 "resources/le/french/moktasabat.html": [
 "d406253a1d148dc0",
 "2026-12-27"
@@ -3292,8 +3344,8 @@
 "2026-12-27"
 ],
 "resources/le/german.html": [
-"ae2179911663f53a",
-"2026-12-27"
+"497ff4b7a77c0d94",
+"2026-12-30"
 ],
 "resources/le/german/exercises.html": [
 "cc1103457c91152b",
@@ -3302,6 +3354,14 @@
 "resources/le/german/grammar.html": [
 "75b8ecb81a034694",
 "2026-12-27"
+],
+"resources/le/german/kunst-und-kultur/bac-exams.html": [
+"0d2a367937e10da1",
+"2026-12-30"
+],
+"resources/le/german/landeskunde/bac-exams.html": [
+"528471d8d40ae0ed",
+"2026-12-30"
 ],
 "resources/le/german/moktasabat.html": [
 "958410ddeda293e4",
@@ -3323,6 +3383,10 @@
 "bdb5dc9c576cb469",
 "2026-12-27"
 ],
+"resources/le/german/umwelt-und-naturschutz/bac-exams.html": [
+"e5b8c01ccf769a2a",
+"2026-12-30"
+],
 "resources/le/german/unit-1.html": [
 "3b01f06d4ea89f7d",
 "2026-12-27"
@@ -3342,6 +3406,10 @@
 "resources/le/german/vocabulary.html": [
 "c3c87cb64e07070e",
 "2026-12-27"
+],
+"resources/le/german/wissenschaft-technik-medien/bac-exams.html": [
+"c14573ecf8256fac",
+"2026-12-30"
 ],
 "resources/le/hist-geo.html": [
 "6972e3e27ea170e7",
@@ -3496,8 +3564,20 @@
 "2026-12-27"
 ],
 "resources/le/italian.html": [
-"af18b7edab5274f0",
-"2026-12-28"
+"8eec01f67b24d584",
+"2026-12-30"
+],
+"resources/le/italian/alimentazione-moda-e-lavoro/bac-exams.html": [
+"39ce0545bd17cd4a",
+"2026-12-30"
+],
+"resources/le/italian/ambiente-e-sostenibilita/bac-exams.html": [
+"da8a5b0cffa559c2",
+"2026-12-30"
+],
+"resources/le/italian/famiglia-societa-e-cultura/bac-exams.html": [
+"a67a6532f5c85347",
+"2026-12-30"
 ],
 "resources/le/italian/grammar.html": [
 "4d02a9898bd71cb1",
@@ -3514,6 +3594,10 @@
 "resources/le/italian/summaries.html": [
 "25f341e76abef7b1",
 "2026-12-27"
+],
+"resources/le/italian/tecnologia-e-media/bac-exams.html": [
+"77d62ab8b5d14ae5",
+"2026-12-30"
 ],
 "resources/le/italian/topics.html": [
 "c357bde80f04632d",
@@ -3732,12 +3816,24 @@
 "2026-12-27"
 ],
 "resources/le/spanish.html": [
-"4075cb21c85497c7",
-"2026-12-27"
+"a082864fa7e0a50e",
+"2026-12-30"
+],
+"resources/le/spanish/derechos-humanos-y-medio-ambiente/bac-exams.html": [
+"29446e8977df89ea",
+"2026-12-30"
+],
+"resources/le/spanish/educacion-idiomas-y-lectura/bac-exams.html": [
+"173058f1819d5b9e",
+"2026-12-30"
 ],
 "resources/le/spanish/exercises.html": [
 "08299a277df30c66",
 "2026-12-27"
+],
+"resources/le/spanish/familia-sociedad-y-deporte/bac-exams.html": [
+"1d07cf9b595ad881",
+"2026-12-30"
 ],
 "resources/le/spanish/grammar.html": [
 "bf5e46263b0af22d",
@@ -3762,6 +3858,10 @@
 "resources/le/spanish/summaries.html": [
 "d697017c7ebf1515",
 "2026-12-27"
+],
+"resources/le/spanish/tecnologia-redes-y-medios/bac-exams.html": [
+"edd6b5e427c92bb5",
+"2026-12-30"
 ],
 "resources/le/spanish/topics.html": [
 "c54329b455eb2690",
@@ -3872,8 +3972,12 @@
 "2026-12-27"
 ],
 "resources/lp/english/ancient-civilizations.html": [
-"9ed4822f7b1ac530",
-"2026-12-28"
+"cf9520fadba9ee8f",
+"2026-12-30"
+],
+"resources/lp/english/ancient-civilizations/bac-exams.html": [
+"824b20f3a2cbdb0f",
+"2026-12-30"
 ],
 "resources/lp/english/ancient-civilizations/paragraphs.html": [
 "aaa04c24618e3e64",
@@ -3888,8 +3992,12 @@
 "2026-12-28"
 ],
 "resources/lp/english/education.html": [
-"10f3755a1dee93c1",
-"2026-12-28"
+"07621c7b6117974c",
+"2026-12-30"
+],
+"resources/lp/english/education/bac-exams.html": [
+"27ac598a8c803b08",
+"2026-12-30"
 ],
 "resources/lp/english/education/paragraphs.html": [
 "15efd72848f731f7",
@@ -3904,8 +4012,12 @@
 "2026-12-28"
 ],
 "resources/lp/english/ethics-in-business.html": [
-"c5578091db89979b",
-"2026-12-28"
+"e475aded84b80e2b",
+"2026-12-30"
+],
+"resources/lp/english/ethics-in-business/bac-exams.html": [
+"8a6d8ae8b83c2f3d",
+"2026-12-30"
 ],
 "resources/lp/english/ethics-in-business/paragraphs.html": [
 "49c57471ad1326f3",
@@ -3920,8 +4032,12 @@
 "2026-12-28"
 ],
 "resources/lp/english/feelings-and-emotions.html": [
-"3e319b4563ed8445",
-"2026-12-28"
+"81c1541cd56d990b",
+"2026-12-30"
+],
+"resources/lp/english/feelings-and-emotions/bac-exams.html": [
+"03b38e9e852dd8e6",
+"2026-12-30"
 ],
 "resources/lp/english/feelings-and-emotions/paragraphs.html": [
 "b04434ddaca98519",
@@ -3960,8 +4076,8 @@
 "2026-12-29"
 ],
 "resources/lp/french.html": [
-"493eefd3e1abcc17",
-"2026-12-27"
+"4124ff505b75370f",
+"2026-12-30"
 ],
 "resources/lp/french/appeal-compte-rendu.html": [
 "0a2bf44b8683e612",
@@ -3990,6 +4106,18 @@
 "resources/lp/french/history-text-summary.html": [
 "b1023b9da0b13fc8",
 "2026-12-27"
+],
+"resources/lp/french/l-appel/bac-exams.html": [
+"c2e441f7c699dec5",
+"2026-12-30"
+],
+"resources/lp/french/le-texte-argumentatif/bac-exams.html": [
+"7f54b1c547940104",
+"2026-12-30"
+],
+"resources/lp/french/le-texte-d-histoire/bac-exams.html": [
+"fcdcb55f13f1fefd",
+"2026-12-30"
 ],
 "resources/lp/french/paragraphs.html": [
 "e2da4efacf59f91b",
@@ -4640,8 +4768,12 @@
 "2026-12-27"
 ],
 "resources/math/english/astronomy.html": [
-"bf486924c00169b0",
-"2026-12-28"
+"b740fc154ce3553e",
+"2026-12-30"
+],
+"resources/math/english/astronomy/bac-exams.html": [
+"e7ece3aa51eef25c",
+"2026-12-30"
 ],
 "resources/math/english/astronomy/paragraphs.html": [
 "78105c4e90c1efad",
@@ -4660,8 +4792,12 @@
 "2026-12-27"
 ],
 "resources/math/english/ethics-in-business.html": [
-"54b7fd665b0bfcb4",
-"2026-12-28"
+"cf9a917294f34bdc",
+"2026-12-30"
+],
+"resources/math/english/ethics-in-business/bac-exams.html": [
+"1b64b650f24812f7",
+"2026-12-30"
 ],
 "resources/math/english/ethics-in-business/paragraphs.html": [
 "f4ca1972070bac50",
@@ -4688,8 +4824,12 @@
 "2026-12-27"
 ],
 "resources/math/english/safety-first.html": [
-"be96387a83af1f5d",
-"2026-12-28"
+"72bc5a775ae78f83",
+"2026-12-30"
+],
+"resources/math/english/safety-first/bac-exams.html": [
+"8395ec67054b042b",
+"2026-12-30"
 ],
 "resources/math/english/safety-first/paragraphs.html": [
 "b872720e7fe3d386",
@@ -4712,8 +4852,8 @@
 "2026-12-27"
 ],
 "resources/math/french.html": [
-"b41d1c9cf58ff9b8",
-"2026-12-27"
+"ad7a31322a069000",
+"2026-12-30"
 ],
 "resources/math/french/appeal-compte-rendu.html": [
 "6fdb992e28f76cfb",
@@ -4742,6 +4882,18 @@
 "resources/math/french/history-text-summary.html": [
 "84c404a9375c7d85",
 "2026-12-27"
+],
+"resources/math/french/l-appel/bac-exams.html": [
+"02a15ca56366d477",
+"2026-12-30"
+],
+"resources/math/french/le-texte-argumentatif/bac-exams.html": [
+"056894b6298a5d21",
+"2026-12-30"
+],
+"resources/math/french/le-texte-d-histoire/bac-exams.html": [
+"62b80a8800773b4b",
+"2026-12-30"
 ],
 "resources/math/french/paragraphs.html": [
 "d8d7341ac5560cb2",
@@ -5604,8 +5756,12 @@
 "2026-12-27"
 ],
 "resources/sci/english/astronomy.html": [
-"cad3fb85cf0df79a",
-"2026-12-28"
+"40316295d36993b7",
+"2026-12-30"
+],
+"resources/sci/english/astronomy/bac-exams.html": [
+"33d6d49b3862de4f",
+"2026-12-30"
 ],
 "resources/sci/english/astronomy/paragraphs.html": [
 "468ab92b6cc31fbc",
@@ -5624,8 +5780,12 @@
 "2026-12-27"
 ],
 "resources/sci/english/ethics-in-business.html": [
-"540cefcf22e85a6e",
-"2026-12-28"
+"2cb20dfccc0ca49d",
+"2026-12-30"
+],
+"resources/sci/english/ethics-in-business/bac-exams.html": [
+"586a365098af87a5",
+"2026-12-30"
 ],
 "resources/sci/english/ethics-in-business/paragraphs.html": [
 "98b3169658ad48db",
@@ -5652,8 +5812,12 @@
 "2026-12-27"
 ],
 "resources/sci/english/safety-first.html": [
-"91821a4b9f0f60e0",
-"2026-12-28"
+"1c51730412488782",
+"2026-12-30"
+],
+"resources/sci/english/safety-first/bac-exams.html": [
+"f5a5b7bc0e09478d",
+"2026-12-30"
 ],
 "resources/sci/english/safety-first/paragraphs.html": [
 "4d9d1a934d2f8359",
@@ -5676,8 +5840,8 @@
 "2026-12-27"
 ],
 "resources/sci/french.html": [
-"4d611f8c6c3566a8",
-"2026-12-27"
+"e907c14bff8d55f6",
+"2026-12-30"
 ],
 "resources/sci/french/appeal-compte-rendu.html": [
 "aac6a7013541f871",
@@ -5706,6 +5870,18 @@
 "resources/sci/french/history-text-summary.html": [
 "7bf4839fca0b2e34",
 "2026-12-27"
+],
+"resources/sci/french/l-appel/bac-exams.html": [
+"13018ee617842eaf",
+"2026-12-30"
+],
+"resources/sci/french/le-texte-argumentatif/bac-exams.html": [
+"72ab9e8c2fee86d1",
+"2026-12-30"
+],
+"resources/sci/french/le-texte-d-histoire/bac-exams.html": [
+"7441df3a1387d6a6",
+"2026-12-30"
 ],
 "resources/sci/french/paragraphs.html": [
 "dff0a8865ab1fb35",
@@ -6840,8 +7016,12 @@
 "2026-12-27"
 ],
 "resources/tech/english/astronomy.html": [
-"8a2616c7cf41115a",
-"2026-12-28"
+"c4f161a69f668121",
+"2026-12-30"
+],
+"resources/tech/english/astronomy/bac-exams.html": [
+"dd2be1c398898422",
+"2026-12-30"
 ],
 "resources/tech/english/astronomy/paragraphs.html": [
 "ed1b38f14c769a20",
@@ -6860,8 +7040,12 @@
 "2026-12-27"
 ],
 "resources/tech/english/ethics-in-business.html": [
-"41c617477e3d5680",
-"2026-12-28"
+"f138e775f4435915",
+"2026-12-30"
+],
+"resources/tech/english/ethics-in-business/bac-exams.html": [
+"3f34ae12a3d37217",
+"2026-12-30"
 ],
 "resources/tech/english/ethics-in-business/paragraphs.html": [
 "5d10b7f4dc5b5361",
@@ -6888,8 +7072,12 @@
 "2026-12-27"
 ],
 "resources/tech/english/safety-first.html": [
-"0b92df5a29d09150",
-"2026-12-28"
+"455c55375efe6afd",
+"2026-12-30"
+],
+"resources/tech/english/safety-first/bac-exams.html": [
+"a464dc18a145627b",
+"2026-12-30"
 ],
 "resources/tech/english/safety-first/paragraphs.html": [
 "35d7106ab21817f5",
@@ -6912,8 +7100,8 @@
 "2026-12-27"
 ],
 "resources/tech/french.html": [
-"e911895883de4d31",
-"2026-12-27"
+"9a7f7dd7b67baaac",
+"2026-12-30"
 ],
 "resources/tech/french/appeal-compte-rendu.html": [
 "83d1f0b68722dbcb",
@@ -6942,6 +7130,18 @@
 "resources/tech/french/history-text-summary.html": [
 "330b0098c25d2825",
 "2026-12-27"
+],
+"resources/tech/french/l-appel/bac-exams.html": [
+"70e4ba4444ed8365",
+"2026-12-30"
+],
+"resources/tech/french/le-texte-argumentatif/bac-exams.html": [
+"d9b6da13f2b1fc32",
+"2026-12-30"
+],
+"resources/tech/french/le-texte-d-histoire/bac-exams.html": [
+"d38cfd98c0ac21fb",
+"2026-12-30"
 ],
 "resources/tech/french/paragraphs.html": [
 "e5d05ca2d0cb6a50",
@@ -8228,8 +8428,8 @@
 "2026-12-27"
 ],
 "topics.html": [
-"2394b16e251da254",
-"2026-12-27"
+"0a501ebb8cf7ffec",
+"2026-12-30"
 ],
 "topics/achbal-eloma.html": [
 "7efe0275520ebd31",
@@ -10486,6 +10686,90 @@
 "topics/excellence-topics/tech/process.html": [
 "eacfc14486bf3851",
 "2026-12-27"
+],
+"topics/unit-compilations.html": [
+"c3612c13cefbe842",
+"2026-12-30"
+],
+"topics/unit-compilations/english.html": [
+"28434873d84aa20e",
+"2026-12-30"
+],
+"topics/unit-compilations/english/ge.html": [
+"a9e1329076e6e2bd",
+"2026-12-30"
+],
+"topics/unit-compilations/english/le.html": [
+"dea007b97c7e1e75",
+"2026-12-30"
+],
+"topics/unit-compilations/english/lp.html": [
+"19ff0b0987e4a586",
+"2026-12-30"
+],
+"topics/unit-compilations/english/math.html": [
+"f0c18c63e5bc4df1",
+"2026-12-30"
+],
+"topics/unit-compilations/english/sci.html": [
+"e2c702a0ecd71f3f",
+"2026-12-30"
+],
+"topics/unit-compilations/english/tech.html": [
+"0f42b3e885f9d011",
+"2026-12-30"
+],
+"topics/unit-compilations/french.html": [
+"302e30f830294227",
+"2026-12-30"
+],
+"topics/unit-compilations/french/ge.html": [
+"1c02bf21c0458fc9",
+"2026-12-30"
+],
+"topics/unit-compilations/french/le.html": [
+"ba783678d7e9bf32",
+"2026-12-30"
+],
+"topics/unit-compilations/french/lp.html": [
+"60c2123b4f7cd74e",
+"2026-12-30"
+],
+"topics/unit-compilations/french/math.html": [
+"410db7132ade7808",
+"2026-12-30"
+],
+"topics/unit-compilations/french/sci.html": [
+"1146b5a024ca5d5c",
+"2026-12-30"
+],
+"topics/unit-compilations/french/tech.html": [
+"d48bb542612e003b",
+"2026-12-30"
+],
+"topics/unit-compilations/german.html": [
+"c87db8badde48333",
+"2026-12-30"
+],
+"topics/unit-compilations/german/le.html": [
+"985a10455b673074",
+"2026-12-30"
+],
+"topics/unit-compilations/italian.html": [
+"4b84f8fc49a56228",
+"2026-12-30"
+],
+"topics/unit-compilations/italian/le.html": [
+"3bf10a6e4b33b3ce",
+"2026-12-30"
+],
+"topics/unit-compilations/spanish.html": [
+"a8d7431f3ba31bf4",
+"2026-12-30"
+],
+"topics/unit-compilations/spanish/le.html": [
+"55280687c033060f",
+"2026-12-30"
 ],
 "university.html": [
 "3ae1e7a036263650",
