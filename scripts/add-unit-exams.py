@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the "تجميعيات البكالوريا" page of each language unit from scripts/unit-exams.json:
+"""Builds the "تجميعيات البكالوريات" page of each language unit from scripts/unit-exams.json:
 page, button on the unit hub (English) or the subject page (other languages), the hub page
 /topics/unit-compilations, structured data, recommendation cards, search index, llms.txt.
 Safe to run again after adding or changing files. Afterwards run build-related.py,
@@ -8,7 +8,7 @@ import json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 SITE = 'https://www.bac-story.com'
-SLUG, BTN = 'bac-exams', 'تجميعيات البكالوريا'
+SLUG, BTN = 'bac-exams', 'تجميعيات البكالوريات'
 STREAM = {'sci': 'علوم تجريبية', 'math': 'رياضيات', 'tech': 'تقني رياضي', 'ge': 'تسيير واقتصاد',
           'lp': 'آداب وفلسفة', 'le': 'لغات أجنبية'}
 # how people search for the streams together: (keywords, sentence added to the data)
@@ -27,7 +27,7 @@ FRENCH_CARDS = {'l-appel': ['appeal-text-summary', 'appeal-compte-rendu'],
                 'le-texte-argumentatif': ['argumentative-text-summary', 'argumentative-compte-rendu'],
                 'le-texte-d-histoire': ['history-text-summary', 'history-compte-rendu']}
 HUB = '/topics/unit-compilations'
-HUB_NAME = 'تجميعيات البكالوريا حسب الوحدات'
+HUB_NAME = 'تجميعيات البكالوريات حسب الوحدات'
 
 def read(p):
     with open(p, encoding='utf-8', newline='') as f:
@@ -141,7 +141,7 @@ def hub_page(path, title, desc, kw, heading, crumbs, links, body, back, faq=None
 
 def add_entry(index, url, title, desc, keywords):
     base = next((e for e in index if e['url'] == '/topics/bac-topics'), None)
-    item = {'title': title, 'desc': desc, 'url': url, 'icon': 'fa-layer-group',
+    item = {'title': title, 'desc': desc, 'url': url, 'icon': 'fas fa-layer-group',
             'specialty': base['specialty'] if base else 'all', 'keywords': keywords}
     pos = next((i for i, e in enumerate(index) if e['url'] == url), None)
     if pos is None:
@@ -156,11 +156,11 @@ def build_hub(built, index, llms):
     subjects = [x for x in SUBJ if any(b[0] == x for b in built)]
     names = ' و'.join(SUBJ[x][0] for x in subjects)
     title = f'{HUB_NAME} مع الحل | BAC STORY'
-    desc = (f'تجميعيات بكالوريا مع الحل مرتبة حسب الوحدات في اللغات: {names}، لكل شعبة، '
+    desc = (f'تجميعيات بكالوريات مع الحل مرتبة حسب الوحدات في اللغات: {names}، لكل شعبة، '
             'ملفات PDF مجانية لتلاميذ بكالوريا 2027.')
-    kw = ', '.join([HUB_NAME, 'تجميعيات البكالوريا', 'مواضيع البكالوريا حسب الوحدات', 'بكالوريا 2027']
+    kw = ', '.join([HUB_NAME, 'تجميعيات البكالوريات', 'مواضيع البكالوريا حسب الوحدات', 'بكالوريا 2027']
                    + [f'تجميعيات {SUBJ[x][1]}' for x in subjects] + SCI_GROUP[0] + LIT_GROUP[0])
-    faq = [('ما هي تجميعيات البكالوريا حسب الوحدات؟',
+    faq = [('ما هي تجميعيات البكالوريات حسب الوحدات؟',
             'ملفات تجمع مواضيع البكالوريا السابقة الخاصة بوحدة واحدة مع إجاباتها النموذجية، لتراجع كل وحدة على حدة.'),
            ('ما هي اللغات المتوفرة؟', f'تتوفر حالياً تجميعيات اللغات: {names}.'),
            ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.')]
@@ -177,7 +177,7 @@ def build_hub(built, index, llms):
         streams = [st for st in STREAM if any(b[0] == x and b[1] == st for b in built)]
         url = f'{HUB}/{x}'
         heading = f'تجميعيات {subject_name} حسب الوحدات'
-        sdesc = (f'تجميعيات بكالوريا {subject_name} حسب الوحدات مع الحل: اختر شعبتك '
+        sdesc = (f'تجميعيات بكالوريات {subject_name} حسب الوحدات مع الحل: اختر شعبتك '
                  f'({"، ".join(STREAM[st] for st in streams)}) وحمّل ملفات PDF مجاناً.')
         crumbs = HUB_CRUMBS + [(subject_name, SITE + url)]
         body = ['<div class="specialty-grid">']
@@ -192,8 +192,10 @@ def build_hub(built, index, llms):
             rows = [b for b in built if b[0] == x and b[1] == st]
             surl = f'{url}/{st}'
             h = f'تجميعيات {subject_name} حسب الوحدات - شعبة {STREAM[st]}'
-            d = (f'تجميعيات بكالوريا {subject_name} لشعبة {STREAM[st]} حسب الوحدات مع الحل: '
+            d = (f'تجميعيات بكالوريات {subject_name} لشعبة {STREAM[st]} حسب الوحدات مع الحل: '
                  f'{"، ".join(b[3] for b in rows)}.')
+            if len(d) > 160:
+                d = f'تجميعيات بكالوريات {subject_name} لشعبة {STREAM[st]} حسب الوحدات مع الحل، ملفات PDF مجانية.'
             body = ['<div class="btn-container">']
             body += [f'<a class="main-btn" href="{p}"><i class="fas fa-layer-group"></i> <bdi dir="ltr">{u}</bdi></a>'
                      for _, _, _, u, p in rows]
@@ -224,8 +226,11 @@ def build_hub(built, index, llms):
             raise SystemExit('navbar: archive link not found')
         write('components/navbar.html', navbar)
 
-    if full not in llms:
-        llms = llms.rstrip('\n') + f'\n- [{HUB_NAME}]({full})\n'
+    head = f'## {HUB_NAME}'
+    lines = [head, '', f'- [{HUB_NAME}]({full})']
+    for subject, st, _, uname, page_url in built:
+        lines.append(f'- [تجميعية بكالوريات {uname} مع الحل - {SUBJ[subject][1]} - شعبة {STREAM[st]}]({SITE}{page_url})')
+    llms = llms.split('\n' + head)[0].rstrip('\n') + '\n\n' + '\n'.join(lines) + '\n'
     return llms
 
 def main():
@@ -257,13 +262,12 @@ def main():
                 label = BTN if english else f'تجميعية {uname}'
                 span, n_topics, intro, faq = facts(uname, sname, subject, topics, info.get('unsolved', 0))
                 title = f'تجميعية بكالوريات {uname} مع الحل ({span}) | {short} - شعبة {sname} | BAC STORY'
-                name = ' - '.join(x for x in (f'{BTN} {uname}', unit_label, f'شعبة {sname}') if x)
-                desc = (f'تجميعية بكالوريات وحدة {uname} مع الحل: {n_topics} ({span}) في {full_subject} '
-                        f'لشعبة {sname}، مع الإجابة النموذجية، PDF مجاني لتلاميذ بكالوريا 2027.')
+                name = f'تجميعية بكالوريات {uname} مع الحل - {full_subject} - شعبة {sname}'
+                desc = f'تجميعية بكالوريات {uname} مع الحل: {n_topics} ({span}) في {full_subject} لشعبة {sname}، PDF مجاني.'
                 gkw, gtext = LIT_GROUP if st in ('lp', 'le') else SCI_GROUP
                 kw = f'{uname}, مواضيع {uname}, تجميعية {uname}, بكالوريات {uname} مع الحل, {BTN}, {full_subject}, {sname}, الثالثة ثانوي, بكالوريا 2027'
                 kw += ''.join(f', {k}, تجميعية {uname} {k}' for k in gkw)
-                desc = f'{desc} {gtext}'
+                desc = f'{desc} {gtext}' if len(desc) + len(gtext) < 160 else desc
 
                 # the page: same layout as the unit's vocabulary page (or the subject's summaries page)
                 s = read(source[1:] + '.html')
@@ -280,7 +284,7 @@ def main():
                     for n in graph:
                         n['name'], n['description'] = name, desc
                         if 'breadcrumb' in n:
-                            n['breadcrumb']['itemListElement'][-1]['name'] = BTN
+                            n['breadcrumb']['itemListElement'][-1]['name'] = f'تجميعية بكالوريات {uname}'
                         if n['@type'] == 'LearningResource':
                             n['learningResourceType'], n['keywords'] = f'{BTN} {unit_label}'.strip(), kw
                             years = years_of(topics)
@@ -292,7 +296,7 @@ def main():
                         for q, a in faq]})
                 s = ld(s, page_ld)
                 s = re.sub(r'(<h1 class="visually-hidden">|<h2>)[^<]*(</h[12]>)',
-                           lambda m: m.group(1) + f'{BTN} {uname} - شعبة {sname}' + m.group(2), s, count=2)
+                           lambda m: m.group(1) + name + m.group(2), s, count=2)
                 tabs = nl.join(
                     f'                        <button class="pdf-switcher-tab{" active" if i == 0 else ""}" '
                     f'onclick="switchPdf(this, \'{fid}\')"><i class="fas fa-file-pdf"></i> {label}</button>'
@@ -347,10 +351,6 @@ def main():
                 else:
                     index[pos] = item
 
-                # llms.txt lists only some streams
-                if full not in llms:
-                    llms = re.sub(rf'(  - \[[^\n]*\]\({re.escape(SITE + (url if english else source))}\)\r?\n)',
-                                  lambda m: m.group(1) + f'    - [{BTN} {uname}]({full})\n', llms, count=1)
                 built.append((subject, st, unit, uname, page_url))
     if built:
         llms = build_hub(built, index, llms)
