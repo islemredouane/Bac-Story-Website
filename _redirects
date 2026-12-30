@@ -6,8 +6,6 @@
 # 302 (not 301) so the tags can be changed later without stale browser caches.
 /tg /?utm_source=telegram&utm_medium=social&utm_campaign=channel 302
 # (the /tg/* wildcard rule is in the wildcard section at the end)
-# Unit compilations hub renamed
-/topics/unit-compilations /topics/units-compilations 301
 # Old app icons (renamed so installed apps and browsers fetch the new rounded ones)
 /icon-192.png /app-icon-192.png 301
 /icon-512.png /app-icon-512.png 301
@@ -394,9 +392,6 @@
 /resources/math/history /resources/math/hist-geo 301
 /resources/sci/history /resources/sci/hist-geo 301
 /resources/tech/history /resources/tech/hist-geo 301
-
-# Unit compilations hub renamed: its subject and stream pages
-/topics/unit-compilations/* /topics/units-compilations/:splat 301
 
 # Any other old /resources/engineering/... page -> same path under /tech/ (rename of 21 Sep 2026).
 # Keep this last: the specific engineering rules above must win.
