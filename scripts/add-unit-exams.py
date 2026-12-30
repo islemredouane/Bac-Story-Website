@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Builds the "تجميعيات البكالوريا" page of each English unit from scripts/unit-exams.json:
-page, fourth button on the unit hub, structured data, recommendation cards, search index, llms.txt.
+"""Builds the "تجميعيات البكالوريا" page of each language unit from scripts/unit-exams.json:
+page, button on the unit hub (English) or the subject page (other languages), the hub page
+/topics/unit-compilations, structured data, recommendation cards, search index, llms.txt.
 Safe to run again after adding or changing files. Afterwards run build-related.py,
 stamp-versions.py, commit, then generate-sitemap.py."""
 import json, os, re
@@ -13,10 +14,20 @@ STREAM = {'sci': 'علوم تجريبية', 'math': 'رياضيات', 'tech': '�
 # how people search for the streams together: (keywords, sentence added to the data)
 SCI_GROUP = (['الشعب العلمية', 'الشعب العلمية تسيير واقتصاد'], 'ضمن الشعب العلمية وتسيير واقتصاد.')
 LIT_GROUP = (['الشعب الأدبية', 'آداب وفلسفة ولغات أجنبية'], 'ضمن الشعب الأدبية.')
-GROUP = {'sci': SCI_GROUP, 'lp': LIT_GROUP, 'le': LIT_GROUP}
 UNIT = {'ethics-in-business': 'Ethics in Business', 'safety-first': 'Safety First', 'astronomy': 'Astronomy',
         'ancient-civilizations': 'Ancient Civilizations', 'education': 'Education',
-        'feelings-and-emotions': 'Feelings and Emotions'}
+        'feelings-and-emotions': 'Feelings and Emotions', 'l-appel': "L'appel",
+        'le-texte-argumentatif': 'Le texte argumentatif', 'le-texte-d-histoire': "Le texte d'histoire"}
+# subject folder -> (short name, full name, file name under /topics/bac-archives/<stream>/)
+SUBJ = {'english': ('الإنجليزية', 'اللغة الإنجليزية', 'anglais'), 'french': ('الفرنسية', 'اللغة الفرنسية', 'francais'),
+        'italian': ('الإيطالية', 'اللغة الإيطالية', 'italien'), 'german': ('الألمانية', 'اللغة الألمانية', 'allemand'),
+        'spanish': ('الإسبانية', 'اللغة الإسبانية', 'espagnol')}
+# the French summaries shown first on each French unit's page
+FRENCH_CARDS = {'l-appel': ['appeal-text-summary', 'appeal-compte-rendu'],
+                'le-texte-argumentatif': ['argumentative-text-summary', 'argumentative-compte-rendu'],
+                'le-texte-d-histoire': ['history-text-summary', 'history-compte-rendu']}
+HUB = '/topics/unit-compilations'
+HUB_NAME = 'تجميعيات البكالوريا حسب الوحدات'
 
 def read(p):
     with open(p, encoding='utf-8', newline='') as f:
@@ -49,13 +60,13 @@ def count_ar(n):
         return 'موضوعان'
     return f'{n} مواضيع' if n <= 10 else f'{n} موضوعاً'
 
-def facts(uname, sname, url, topics):
+def facts(uname, sname, subject, topics):
     """Years, count and FAQ, written only from the topic list of the PDF."""
     years = sorted({t[0] for t in topics})
     span = f'{years[0]}-{years[-1]}' if len(years) > 1 else str(years[0])
     n = count_ar(len(topics))
     listed = '، '.join(topic_label(t) for t in topics)
-    intro = (f'تجميعية بكالوريات وحدة {uname} في اللغة الإنجليزية لشعبة {sname}: {n} من امتحانات البكالوريا '
+    intro = (f'تجميعية بكالوريات وحدة {uname} في {SUBJ[subject][1]} لشعبة {sname}: {n} من امتحانات البكالوريا '
              f'({span}) مع الإجابة النموذجية، في ملف PDF واحد للقراءة والتحميل مجاناً.')
     faq = [
         (f'ما هي المواضيع الموجودة في تجميعية {uname}؟',
@@ -72,44 +83,137 @@ def facts(uname, sname, url, topics):
 def faq_html(uname, faq, nl):
     out = ['<!-- exam-info:start -->', '<div style="max-width:900px;margin:1rem auto 2rem auto;text-align:right;">',
            '<div class="modern-section-header" style="margin-bottom:1.5rem;">',
-           f'<h2>أسئلة شائعة حول تجميعية {uname}</h2>', '</div>', '<div class="crc-faq">']
+           f'<h2>أسئلة شائعة حول {uname if uname == "التجميعيات" else "تجميعية " + uname}</h2>', '</div>', '<div class="crc-faq">']
     for q, a in faq:
         out += ['<details>', f'<summary><span>{q}</span> <i class="fas fa-plus"></i></summary>', f'<p>{a}</p>', '</details>']
     out += ['</div>', '</div>', '<!-- exam-info:end -->']
     return nl.join(out) + nl
+
+def build_hub(built, index, llms):
+    """/topics/unit-compilations: every unit page that exists, by subject then stream."""
+    full = SITE + HUB
+    subjects = [x for x in SUBJ if any(b[0] == x for b in built)]
+    names = ' و'.join(SUBJ[x][0] for x in subjects)
+    title = f'{HUB_NAME} مع الحل | {"، ".join(SUBJ[x][0] for x in subjects)} | BAC STORY'
+    desc = (f'تجميعيات بكالوريا مع الحل مرتبة حسب الوحدات في اللغات: {names}، لكل شعبة، '
+            'ملفات PDF مجانية لتلاميذ بكالوريا 2027.')
+    kw = ', '.join([HUB_NAME, 'تجميعيات البكالوريا', 'مواضيع البكالوريا حسب الوحدات', 'بكالوريا 2027']
+                   + [f'تجميعيات {SUBJ[x][1]}' for x in subjects] + SCI_GROUP[0] + LIT_GROUP[0])
+    faq = [('ما هي تجميعيات البكالوريا حسب الوحدات؟',
+            'ملفات تجمع مواضيع البكالوريا السابقة الخاصة بوحدة واحدة مع إجاباتها النموذجية، لتراجع كل وحدة على حدة.'),
+           ('ما هي اللغات المتوفرة؟', f'تتوفر حالياً تجميعيات اللغات: {names}.'),
+           ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.')]
+
+    s = read('topics/bac-archives.html')
+    nl = '\r\n' if '\r\n' in s else '\n'
+    s = s.replace(f'"{SITE}/topics/bac-archives"', f'"{full}"')
+    s = re.sub(r'<title>.*?</title>', lambda m: f'<title>{title}</title>', s, count=1)
+    for attr, value in [('name="description"', desc), ('property="og:description"', desc), ('name="twitter:description"', desc),
+                        ('property="og:title"', title), ('name="twitter:title"', title), ('name="keywords"', kw),
+                        ('property="og:url"', full)]:
+        s = re.sub(rf'(<meta[^>]*?content=")[^"]*("[^>]*?{attr})', lambda m: m.group(1) + value + m.group(2), s)
+        s = re.sub(rf'(<meta {attr} content=")[^"]*"', lambda m: m.group(1) + value + '"', s)
+    graph = [
+        {'@type': 'CollectionPage', '@id': full + '#webpage', 'url': full, 'name': title, 'description': desc,
+         'inLanguage': 'ar', 'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website', 'name': 'BAC STORY', 'url': SITE},
+         'mainEntity': {'@type': 'ItemList', 'itemListElement': [
+             {'@type': 'ListItem', 'position': i + 1, 'url': SITE + p, 'name': f'{BTN} {u} - شعبة {STREAM[st]}'}
+             for i, (_, st, _, u, p) in enumerate(built)]}},
+        {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in
+            enumerate([('الرئيسية', SITE + '/'), ('المواضيع', SITE + '/topics'), (HUB_NAME, full)])]},
+        {'@type': 'FAQPage', '@id': full + '#faq', 'mainEntity': [
+            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]
+    block = ('<script type="application/ld+json">\n'
+             + json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=4)
+             + '\n    </script>').replace('\n', nl)
+    s = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: block, s, count=1, flags=re.S)
+
+    out = ['<div class="resource-content active">', '<div class="container">', '<div class="ad-card-inject"></div>',
+           f'<h1 class="visually-hidden">{HUB_NAME}</h1>']
+    for x in subjects:
+        for st in STREAM:
+            rows = [b for b in built if b[0] == x and b[1] == st]
+            if not rows:
+                continue
+            out += ['<div class="modern-section-header">', f'<h2>{SUBJ[x][1]} - شعبة {STREAM[st]}</h2>', '</div>',
+                    '<div class="btn-container">']
+            out += [f'<a class="main-btn" href="{p}"><i class="fas fa-layer-group"></i> <bdi dir="ltr">{u}</bdi></a>'
+                    for _, _, _, u, p in rows]
+            archive = f'/topics/bac-archives/{st}/{SUBJ[x][2]}'
+            if os.path.exists(archive[1:] + '.html'):
+                out.append(f'<a class="main-btn" href="{archive}"><i class="fas fa-box-archive"></i> كل البكالوريات</a>')
+            out.append('</div>')
+    out += [faq_html('التجميعيات', faq, nl).rstrip(),
+            '<div style="text-align:center;margin-top:1.5rem;">',
+            '<a class="modern-cta-btn" href="/topics"><i class="fas fa-arrow-right"></i> العودة للمواضيع</a>',
+            '</div>', '</div>', '</div>', '']
+    a = s.index('<div class="resource-content active">')
+    b = s.index('<div id="global-cta-placeholder">')
+    write(HUB[1:] + '.html', s[:a] + nl.join(out) + s[b:])
+
+    topics = read('topics.html')
+    if f'href="{HUB}"' not in topics:
+        tnl = '\r\n' if '\r\n' in topics else '\n'
+        button = f'<a class="main-btn" href="{HUB}">{tnl}<i class="fas fa-layer-group"></i> {HUB_NAME}{tnl}                </a>{tnl}'
+        write('topics.html', topics.replace('<a class="main-btn" href="/topics/achbal-eloma">',
+                                            button + '<a class="main-btn" href="/topics/achbal-eloma">', 1))
+
+    item = {'title': f'{HUB_NAME} مع الحل', 'desc': desc, 'url': HUB, 'icon': 'fa-layer-group', 'specialty': 'all',
+            'keywords': ['تجميعيات', 'الوحدات', 'مواضيع', 'البكالوريا'] + [SUBJ[x][0] for x in subjects]}
+    base = next((e for e in index if e['url'] == '/topics/bac-topics'), None)
+    if base:
+        item['specialty'] = base['specialty']
+    pos = next((i for i, e in enumerate(index) if e['url'] == HUB), None)
+    if pos is None:
+        index.append(item)
+    else:
+        index[pos] = item
+    if full not in llms:
+        llms = llms.rstrip('\n') + f'\n- [{HUB_NAME}]({full})\n'
+    return llms
 
 def main():
     data = json.loads(read('scripts/unit-exams.json'))
     index = json.loads(read('search-index.json'))
     cfg = json.loads(read('scripts/related-resources.json'))
     llms = read('llms.txt')
-    built = 0
-    for group in ('sci', 'lp', 'le'):
-        for unit, info in data[group]['units'].items():
+    built = []
+    for group, cfg_group in data.items():
+        if group.startswith('_'):
+            continue
+        subject = cfg_group.get('subject', 'english')
+        short, full_subject, _ = SUBJ[subject]
+        english = subject == 'english'
+        for unit, info in cfg_group['units'].items():
             files, topics = info['files'], info['topics']
-            if not files:
+            if not files or not topics:
                 continue
-            for st in data[group]['streams']:
-                uname, sname = UNIT[unit], STREAM[st]
-                url = f'/resources/{st}/english/{unit}'
+            for st in cfg_group['streams']:
+                uname, sname = info.get('name') or UNIT[unit], STREAM[st]
+                base = f'/resources/{st}/{subject}'
+                url = f'{base}/{unit}'
                 page_url, full = f'{url}/{SLUG}', f'{SITE}{url}/{SLUG}'
-                hubf = url[1:] + '.html'
+                # English units have their own hub and vocabulary page; the other languages do not
+                hubf = url[1:] + '.html' if english else base[1:] + '.html'
+                source = f'{url}/vocabulary' if english else f'{base}/summaries'
                 hub = read(hubf)
-                unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1)
-                span, n_topics, intro, faq = facts(uname, sname, url, topics)
-                title = f'تجميعية بكالوريات {uname} مع الحل ({span}) | الإنجليزية - شعبة {sname} | BAC STORY'
-                name = f'{BTN} {uname} - {unit_label} - شعبة {sname}'
-                desc = (f'تجميعية بكالوريات وحدة {uname} مع الحل: {n_topics} ({span}) في اللغة الإنجليزية '
+                unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1) if english else ''
+                label = BTN if english else f'تجميعية {uname}'
+                span, n_topics, intro, faq = facts(uname, sname, subject, topics)
+                title = f'تجميعية بكالوريات {uname} مع الحل ({span}) | {short} - شعبة {sname} | BAC STORY'
+                name = ' - '.join(x for x in (f'{BTN} {uname}', unit_label, f'شعبة {sname}') if x)
+                desc = (f'تجميعية بكالوريات وحدة {uname} مع الحل: {n_topics} ({span}) في {full_subject} '
                         f'لشعبة {sname}، مع الإجابة النموذجية، PDF مجاني لتلاميذ بكالوريا 2027.')
-                gkw, gtext = GROUP[group]
-                kw = f'{uname}, مواضيع {uname}, تجميعية {uname}, بكالوريات {uname} مع الحل, {BTN}, اللغة الإنجليزية, {sname}, الثالثة ثانوي, بكالوريا 2027'
+                gkw, gtext = LIT_GROUP if st in ('lp', 'le') else SCI_GROUP
+                kw = f'{uname}, مواضيع {uname}, تجميعية {uname}, بكالوريات {uname} مع الحل, {BTN}, {full_subject}, {sname}, الثالثة ثانوي, بكالوريا 2027'
                 kw += ''.join(f', {k}, تجميعية {uname} {k}' for k in gkw)
                 desc = f'{desc} {gtext}'
 
-                # the page: same layout as the unit's vocabulary page
-                s = read(url[1:] + '/vocabulary.html')
+                # the page: same layout as the unit's vocabulary page (or the subject's summaries page)
+                s = read(source[1:] + '.html')
                 nl = '\r\n' if '\r\n' in s else '\n'
-                old = f'{SITE}{url}/vocabulary'
+                old = SITE + source
                 s = s.replace(old, full)
                 s = re.sub(r'<title>.*?</title>', lambda m: f'<title>{title}</title>', s, count=1)
                 for a in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
@@ -123,7 +227,7 @@ def main():
                         if 'breadcrumb' in n:
                             n['breadcrumb']['itemListElement'][-1]['name'] = BTN
                         if n['@type'] == 'LearningResource':
-                            n['learningResourceType'], n['keywords'] = f'{BTN} {unit_label}', kw
+                            n['learningResourceType'], n['keywords'] = f'{BTN} {unit_label}'.strip(), kw
                             years = sorted({t[0] for t in topics})
                             n['temporalCoverage'] = f'{years[0]}/{years[-1]}'
                             n['isAccessibleForFree'] = True
@@ -150,30 +254,38 @@ def main():
                 s = s.replace('<!-- related:end -->' + nl, '<!-- related:end -->' + nl + faq_html(uname, faq, nl), 1)
                 write(f'{url[1:]}/{SLUG}.html', s)
 
-                # the hub: fourth button and structured data
+                # the hub or subject page: one button and structured data
                 if f'href="{page_url}"' not in hub:
                     hnl = '\r\n' if '\r\n' in hub else '\n'
                     button = (f'                <a class="main-btn" href="{page_url}">{hnl}'
-                              f'                    <i class="fas fa-layer-group"></i> {BTN}{hnl}                </a>{hnl}')
+                              f'                    <i class="fas fa-layer-group"></i> {label}{hnl}                </a>{hnl}')
                     hub = re.sub(r'(<div class="btn-container">.*?)([ \t]*</div>)',
                                  lambda m: m.group(1) + button + m.group(2), hub, count=1, flags=re.S)
                     def hub_ld(graph):
                         w = next(n for n in graph if n['@type'] == 'WebPage')
-                        w['hasPart'].append({'@type': 'WebPage', '@id': full + '#webpage', 'url': full,
-                                             'name': f'{BTN} - {w["breadcrumb"]["itemListElement"][-1]["name"]}'})
+                        w.setdefault('hasPart', []).append({'@type': 'WebPage', '@id': full + '#webpage', 'url': full,
+                                             'name': name})
                     write(hubf, ld(hub, hub_ld))
 
                 # recommendation cards
-                g = cfg['groups'][f'english-units-{unit}-{st}']
-                key = f'{unit}/{SLUG}'
+                if english:
+                    g = cfg['groups'][f'english-units-{unit}-{st}']
+                    key, recommend = f'{unit}/{SLUG}', [f'{unit}/summaries', f'{unit}/vocabulary', 'x-exc', 'x-sol']
+                else:
+                    g = next(g for g in cfg['groups'].values()
+                             if g['path'] == f'/resources/{{stream}}/{subject}/{{slug}}' and st in g['streams'])
+                    key = f'{unit}/{SLUG}'
+                    first = FRENCH_CARDS.get(unit, []) + ['summaries']
+                    rest = [k for k in g['catalog'] if k not in first and '/' not in k]
+                    recommend = (first + rest)[:4]
                 g['catalog'][key] = {'icon': 'fa-layer-group', 'title': f'{BTN} {uname}',
                                      'desc': f'مواضيع سنوات سابقة في وحدة {uname}', 'cta': 'افتح المواضيع'}
-                g['pages'][key] = {'badge': 'التالي', 'recommend': [f'{unit}/summaries', f'{unit}/vocabulary', 'x-exc', 'x-sol']}
+                g['pages'][key] = {'badge': 'التالي', 'recommend': recommend}
 
                 # search index
-                entry = next(e for e in index if e['url'] == url)
+                entry = next(e for e in index if e['url'] == (url if english else source))
                 item = {'title': f'{name} - مع الحل', 'desc': desc, 'url': page_url, 'icon': entry['icon'], 'specialty': entry['specialty'],
-                        'keywords': ['تجميعيات', 'مواضيع', uname, 'اللغة', 'الإنجليزية'] + sname.split() + gkw}
+                        'keywords': ['تجميعيات', 'مواضيع', uname] + full_subject.split() + sname.split() + gkw}
                 pos = next((i for i, e in enumerate(index) if e['url'] == page_url), None)
                 if pos is None:
                     index.insert(index.index(entry) + 1, item)
@@ -182,13 +294,14 @@ def main():
 
                 # llms.txt lists only some streams
                 if full not in llms:
-                    llms = re.sub(rf'(  - \[[^\n]*\]\({re.escape(SITE + url)}\)\r?\n)',
+                    llms = re.sub(rf'(  - \[[^\n]*\]\({re.escape(SITE + (url if english else source))}\)\r?\n)',
                                   lambda m: m.group(1) + f'    - [{BTN} {uname}]({full})\n', llms, count=1)
-                built += 1
+                built.append((subject, st, unit, uname, page_url))
     if built:
+        llms = build_hub(built, index, llms)
         write('search-index.json', json.dumps(index, ensure_ascii=False, indent=2) + '\n')
         write('scripts/related-resources.json', json.dumps(cfg, ensure_ascii=False, indent=2) + '\n')
         write('llms.txt', llms)
-    print(f'{built} exam pages built')
+    print(f'{len(built)} exam pages built')
 
 main()
