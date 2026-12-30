@@ -96,21 +96,14 @@ def faq_html(uname, faq, nl):
     out += ['</div>', '</div>', '<!-- exam-info:end -->']
     return nl.join(out) + nl
 
-def build_hub(built, index, llms):
-    """/topics/unit-compilations: every unit page that exists, by subject then stream."""
-    full = SITE + HUB
-    subjects = [x for x in SUBJ if any(b[0] == x for b in built)]
-    names = ' و'.join(SUBJ[x][0] for x in subjects)
-    title = f'{HUB_NAME} مع الحل | {"، ".join(SUBJ[x][0] for x in subjects)} | BAC STORY'
-    desc = (f'تجميعيات بكالوريا مع الحل مرتبة حسب الوحدات في اللغات: {names}، لكل شعبة، '
-            'ملفات PDF مجانية لتلاميذ بكالوريا 2027.')
-    kw = ', '.join([HUB_NAME, 'تجميعيات البكالوريا', 'مواضيع البكالوريا حسب الوحدات', 'بكالوريا 2027']
-                   + [f'تجميعيات {SUBJ[x][1]}' for x in subjects] + SCI_GROUP[0] + LIT_GROUP[0])
-    faq = [('ما هي تجميعيات البكالوريا حسب الوحدات؟',
-            'ملفات تجمع مواضيع البكالوريا السابقة الخاصة بوحدة واحدة مع إجاباتها النموذجية، لتراجع كل وحدة على حدة.'),
-           ('ما هي اللغات المتوفرة؟', f'تتوفر حالياً تجميعيات اللغات: {names}.'),
-           ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.')]
+STREAM_BTN = {'sci': ('science-btn', 'fa-flask'), 'math': ('math-btn', 'fa-square-root-variable'),
+              'tech': ('tech-btn', 'fa-drafting-compass'), 'ge': ('manage-btn', 'fa-chart-pie'),
+              'lp': ('literature-btn', 'fa-feather-pointed'), 'le': ('languages-btn', 'fa-language')}
+HUB_CRUMBS = [('الرئيسية', SITE + '/'), ('المواضيع', SITE + '/topics'), (HUB_NAME, SITE + HUB)]
 
+def hub_page(path, title, desc, kw, heading, crumbs, links, body, back, faq=None):
+    """One page of the hub, made from the bac-archives page. links: (url, name) for the ItemList."""
+    full = SITE + path
     s = read('topics/bac-archives.html')
     nl = '\r\n' if '\r\n' in s else '\n'
     s = s.replace(f'"{SITE}/topics/bac-archives"', f'"{full}"')
@@ -124,40 +117,94 @@ def build_hub(built, index, llms):
         {'@type': 'CollectionPage', '@id': full + '#webpage', 'url': full, 'name': title, 'description': desc,
          'inLanguage': 'ar', 'isPartOf': {'@type': 'WebSite', '@id': SITE + '/#website', 'name': 'BAC STORY', 'url': SITE},
          'mainEntity': {'@type': 'ItemList', 'itemListElement': [
-             {'@type': 'ListItem', 'position': i + 1, 'url': SITE + p, 'name': f'{BTN} {u} - شعبة {STREAM[st]}'}
-             for i, (_, st, _, u, p) in enumerate(built)]}},
+             {'@type': 'ListItem', 'position': i + 1, 'url': SITE + u, 'name': n} for i, (u, n) in enumerate(links)]}},
         {'@type': 'BreadcrumbList', 'itemListElement': [
-            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in
-            enumerate([('الرئيسية', SITE + '/'), ('المواضيع', SITE + '/topics'), (HUB_NAME, full)])]},
-        {'@type': 'FAQPage', '@id': full + '#faq', 'mainEntity': [
-            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}]
+            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(crumbs)]}]
+    if faq:
+        graph.append({'@type': 'FAQPage', '@id': full + '#faq', 'mainEntity': [
+            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]})
     block = ('<script type="application/ld+json">\n'
              + json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=4)
              + '\n    </script>').replace('\n', nl)
     s = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: block, s, count=1, flags=re.S)
-
     out = ['<div class="resource-content active">', '<div class="container">', '<div class="ad-card-inject"></div>',
-           f'<h1 class="visually-hidden">{HUB_NAME}</h1>']
-    for x in subjects:
-        for st in STREAM:
-            rows = [b for b in built if b[0] == x and b[1] == st]
-            if not rows:
-                continue
-            out += ['<div class="modern-section-header">', f'<h2>{SUBJ[x][1]} - شعبة {STREAM[st]}</h2>', '</div>',
-                    '<div class="btn-container">']
-            out += [f'<a class="main-btn" href="{p}"><i class="fas fa-layer-group"></i> <bdi dir="ltr">{u}</bdi></a>'
-                    for _, _, _, u, p in rows]
-            archive = f'/topics/bac-archives/{st}/{SUBJ[x][2]}'
-            if os.path.exists(archive[1:] + '.html'):
-                out.append(f'<a class="main-btn" href="{archive}"><i class="fas fa-box-archive"></i> كل البكالوريات</a>')
-            out.append('</div>')
-    out += [faq_html('التجميعيات', faq, nl).rstrip(),
-            '<div style="text-align:center;margin-top:1.5rem;">',
-            '<a class="modern-cta-btn" href="/topics"><i class="fas fa-arrow-right"></i> العودة للمواضيع</a>',
+           f'<h1 class="visually-hidden">{heading}</h1>', '<div class="modern-section-header">', f'<h2>{heading}</h2>', '</div>']
+    out += body
+    if faq:
+        out.append(faq_html('التجميعيات', faq, nl).rstrip())
+    out += ['<div style="text-align:center;margin-top:1.5rem;">',
+            f'<a class="modern-cta-btn" href="{back[0]}"><i class="fas fa-arrow-right"></i> {back[1]}</a>',
             '</div>', '</div>', '</div>', '']
     a = s.index('<div class="resource-content active">')
     b = s.index('<div id="global-cta-placeholder">')
-    write(HUB[1:] + '.html', s[:a] + nl.join(out) + s[b:])
+    write(path[1:] + '.html', s[:a] + nl.join(out) + s[b:])
+
+def add_entry(index, url, title, desc, keywords):
+    base = next((e for e in index if e['url'] == '/topics/bac-topics'), None)
+    item = {'title': title, 'desc': desc, 'url': url, 'icon': 'fa-layer-group',
+            'specialty': base['specialty'] if base else 'all', 'keywords': keywords}
+    pos = next((i for i, e in enumerate(index) if e['url'] == url), None)
+    if pos is None:
+        index.append(item)
+    else:
+        index[pos] = item
+
+def build_hub(built, index, llms):
+    """/topics/unit-compilations (subject buttons) -> /<subject> (stream buttons) -> /<subject>/<stream>
+    (unit buttons, which open the pages inside resources)."""
+    full = SITE + HUB
+    subjects = [x for x in SUBJ if any(b[0] == x for b in built)]
+    names = ' و'.join(SUBJ[x][0] for x in subjects)
+    title = f'{HUB_NAME} مع الحل | BAC STORY'
+    desc = (f'تجميعيات بكالوريا مع الحل مرتبة حسب الوحدات في اللغات: {names}، لكل شعبة، '
+            'ملفات PDF مجانية لتلاميذ بكالوريا 2027.')
+    kw = ', '.join([HUB_NAME, 'تجميعيات البكالوريا', 'مواضيع البكالوريا حسب الوحدات', 'بكالوريا 2027']
+                   + [f'تجميعيات {SUBJ[x][1]}' for x in subjects] + SCI_GROUP[0] + LIT_GROUP[0])
+    faq = [('ما هي تجميعيات البكالوريا حسب الوحدات؟',
+            'ملفات تجمع مواضيع البكالوريا السابقة الخاصة بوحدة واحدة مع إجاباتها النموذجية، لتراجع كل وحدة على حدة.'),
+           ('ما هي اللغات المتوفرة؟', f'تتوفر حالياً تجميعيات اللغات: {names}.'),
+           ('هل التحميل مجاني؟', 'نعم، القراءة والتحميل مجاناً على BAC STORY.')]
+    body = ['<div class="btn-container">']
+    body += [f'<a class="main-btn" href="{HUB}/{x}"><i class="fas fa-language"></i> {SUBJ[x][1]}</a>' for x in subjects]
+    body.append('</div>')
+    hub_page(HUB, title, desc, kw, HUB_NAME, HUB_CRUMBS, [(f'{HUB}/{x}', SUBJ[x][1]) for x in subjects],
+             body, ('/topics', 'العودة للمواضيع'), faq)
+    add_entry(index, HUB, f'{HUB_NAME} مع الحل', desc,
+              ['تجميعيات', 'الوحدات', 'مواضيع', 'البكالوريا'] + [SUBJ[x][0] for x in subjects])
+
+    for x in subjects:
+        short, subject_name, archive_file = SUBJ[x]
+        streams = [st for st in STREAM if any(b[0] == x and b[1] == st for b in built)]
+        url = f'{HUB}/{x}'
+        heading = f'تجميعيات {subject_name} حسب الوحدات'
+        sdesc = (f'تجميعيات بكالوريا {subject_name} حسب الوحدات مع الحل: اختر شعبتك '
+                 f'({"، ".join(STREAM[st] for st in streams)}) وحمّل ملفات PDF مجاناً.')
+        crumbs = HUB_CRUMBS + [(subject_name, SITE + url)]
+        body = ['<div class="specialty-grid">']
+        body += [f'<a class="specialty-btn {STREAM_BTN[st][0]}" href="{url}/{st}"><i class="fas {STREAM_BTN[st][1]}"></i> {STREAM[st]}</a>'
+                 for st in streams]
+        body.append('</div>')
+        hub_page(url, f'{heading} مع الحل | BAC STORY', sdesc, f'{heading}, تجميعيات {subject_name}, بكالوريا 2027',
+                 heading, crumbs, [(f'{url}/{st}', STREAM[st]) for st in streams], body, (HUB, 'العودة للتجميعيات'))
+        add_entry(index, url, heading, sdesc, ['تجميعيات', 'الوحدات', short] + subject_name.split())
+
+        for st in streams:
+            rows = [b for b in built if b[0] == x and b[1] == st]
+            surl = f'{url}/{st}'
+            h = f'تجميعيات {subject_name} حسب الوحدات - شعبة {STREAM[st]}'
+            d = (f'تجميعيات بكالوريا {subject_name} لشعبة {STREAM[st]} حسب الوحدات مع الحل: '
+                 f'{"، ".join(b[3] for b in rows)}.')
+            body = ['<div class="btn-container">']
+            body += [f'<a class="main-btn" href="{p}"><i class="fas fa-layer-group"></i> <bdi dir="ltr">{u}</bdi></a>'
+                     for _, _, _, u, p in rows]
+            archive = f'/topics/bac-archives/{st}/{archive_file}'
+            if os.path.exists(archive[1:] + '.html'):
+                body.append(f'<a class="main-btn" href="{archive}"><i class="fas fa-box-archive"></i> كل البكالوريات</a>')
+            body.append('</div>')
+            hub_page(surl, f'{h} | BAC STORY', d, f'{h}, تجميعيات {subject_name} {STREAM[st]}, بكالوريا 2027',
+                     h, crumbs + [(STREAM[st], SITE + surl)], [(p, f'{BTN} {u}') for _, _, _, u, p in rows],
+                     body, (url, 'العودة للشعب'))
+            add_entry(index, surl, h, d, ['تجميعيات', 'الوحدات', short] + STREAM[st].split())
 
     topics = read('topics.html')
     if f'href="{HUB}"' not in topics:
@@ -177,16 +224,6 @@ def build_hub(built, index, llms):
             raise SystemExit('navbar: archive link not found')
         write('components/navbar.html', navbar)
 
-    item = {'title': f'{HUB_NAME} مع الحل', 'desc': desc, 'url': HUB, 'icon': 'fa-layer-group', 'specialty': 'all',
-            'keywords': ['تجميعيات', 'الوحدات', 'مواضيع', 'البكالوريا'] + [SUBJ[x][0] for x in subjects]}
-    base = next((e for e in index if e['url'] == '/topics/bac-topics'), None)
-    if base:
-        item['specialty'] = base['specialty']
-    pos = next((i for i, e in enumerate(index) if e['url'] == HUB), None)
-    if pos is None:
-        index.append(item)
-    else:
-        index[pos] = item
     if full not in llms:
         llms = llms.rstrip('\n') + f'\n- [{HUB_NAME}]({full})\n'
     return llms
