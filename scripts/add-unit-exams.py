@@ -218,7 +218,7 @@ def build_hub(built, index, llms):
     navbar = read('components/navbar.html')
     if f'href="{HUB}"' not in navbar:
         link = (f'<a href="{HUB}"><i class="fas fa-layer-group" aria-hidden="true"></i>'
-                '<span>تجميعية البكالوريات حسب الوحدات</span></a>')
+                '<span>تجميعيات البكالوريات حسب الوحدات</span></a>')
         navbar, n = re.subn(r'(\r?\n([ \t]*)<a href="/topics/bac-archives">[^\n]*?</a>)',
                             lambda m: m.group(1) + ('\r\n' if '\r\n' in m.group(1) else '\n') + m.group(2) + link,
                             navbar, count=1)
