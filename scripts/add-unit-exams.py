@@ -263,7 +263,7 @@ def main():
                 source = f'{url}/vocabulary' if english else f'{base}/summaries'
                 hub = read(hubf)
                 unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1) if english else ''
-                label = BTN if english else f'تجميعية {uname}'
+                label = 'تجميعية بكالوريات الوحدة' if english else f'تجميعية {uname}'
                 span, n_topics, intro, faq = facts(uname, sname, subject, topics, info.get('unsolved', 0))
                 title = f'تجميعية بكالوريات {uname} مع الحل ({span}) | {short} - شعبة {sname} | BAC STORY'
                 name = f'تجميعية بكالوريات {uname} مع الحل - {full_subject} - شعبة {sname}'
@@ -336,6 +336,10 @@ def main():
                         w.setdefault('hasPart', []).append({'@type': 'WebPage', '@id': full + '#webpage', 'url': full,
                                              'name': name})
                     write(hubf, ld(hub, hub_ld))
+                else:  # keep the button's label up to date
+                    new = re.sub(rf'(href="{re.escape(page_url)}">\s*<i [^>]*></i> )[^\r\n<]*', lambda m: m.group(1) + label, hub)
+                    if new != hub:
+                        write(hubf, new)
 
                 # recommendation cards
                 if english:
