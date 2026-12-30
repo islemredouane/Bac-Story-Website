@@ -96,9 +96,12 @@ def faq_html(uname, faq, nl):
     out += ['</div>', '</div>', '<!-- exam-info:end -->']
     return nl.join(out) + nl
 
-STREAM_BTN = {'sci': ('science-btn', 'fa-flask'), 'math': ('math-btn', 'fa-square-root-variable'),
+STREAM_BTN = {'sci': ('science-btn', 'fa-flask'), 'math': ('math-btn', 'fa-calculator'),
               'tech': ('tech-btn', 'fa-drafting-compass'), 'ge': ('manage-btn', 'fa-chart-pie'),
               'lp': ('literature-btn', 'fa-feather-pointed'), 'le': ('languages-btn', 'fa-language')}
+# order and labels of the stream buttons, as on /resources/resumes-exercises
+BTN_ORDER = ('math', 'sci', 'tech', 'ge', 'lp', 'le')
+BTN_LABEL = dict(STREAM, ge='تسيير و اقتصاد', lp='آداب و فلسفة')
 HUB_CRUMBS = [('الرئيسية', SITE + '/'), ('المواضيع', SITE + '/topics'), (HUB_NAME, SITE + HUB)]
 
 def hub_page(path, title, desc, kw, heading, crumbs, links, body, back, faq=None):
@@ -130,11 +133,12 @@ def hub_page(path, title, desc, kw, heading, crumbs, links, body, back, faq=None
     out = ['<div class="resource-content active">', '<div class="container">', '<div class="ad-card-inject"></div>',
            f'<h1 class="visually-hidden">{heading}</h1>', '<div class="modern-section-header">', f'<h2>{heading}</h2>', '</div>']
     out += body
-    if faq:
-        out.append(faq_html('التجميعيات', faq, nl).rstrip())
     out += ['<div style="text-align:center;margin-top:1.5rem;">',
             f'<a class="modern-cta-btn" href="{back[0]}"><i class="fas fa-arrow-right"></i> {back[1]}</a>',
-            '</div>', '</div>', '</div>', '']
+            '</div>']
+    if faq:
+        out.append(faq_html('التجميعيات', faq, nl).rstrip())
+    out += ['</div>', '</div>', '']
     a = s.index('<div class="resource-content active">')
     b = s.index('<div id="global-cta-placeholder">')
     write(path[1:] + '.html', s[:a] + nl.join(out) + s[b:])
@@ -174,14 +178,14 @@ def build_hub(built, index, llms):
 
     for x in subjects:
         short, subject_name, archive_file = SUBJ[x]
-        streams = [st for st in STREAM if any(b[0] == x and b[1] == st for b in built)]
+        streams = [st for st in BTN_ORDER if any(b[0] == x and b[1] == st for b in built)]
         url = f'{HUB}/{x}'
         heading = f'تجميعيات {subject_name} حسب الوحدات'
         sdesc = (f'تجميعيات بكالوريات {subject_name} حسب الوحدات مع الحل: اختر شعبتك '
                  f'({"، ".join(STREAM[st] for st in streams)}) وحمّل ملفات PDF مجاناً.')
         crumbs = HUB_CRUMBS + [(subject_name, SITE + url)]
         body = ['<div class="specialty-grid">']
-        body += [f'<a class="specialty-btn {STREAM_BTN[st][0]}" href="{url}/{st}"><i class="fas {STREAM_BTN[st][1]}"></i> {STREAM[st]}</a>'
+        body += [f'<a class="specialty-btn {STREAM_BTN[st][0]}" href="{url}/{st}"><i class="fas {STREAM_BTN[st][1]}"></i> {BTN_LABEL[st]}</a>'
                  for st in streams]
         body.append('</div>')
         hub_page(url, f'{heading} مع الحل | BAC STORY', sdesc, f'{heading}, تجميعيات {subject_name}, بكالوريا 2027',
@@ -303,6 +307,9 @@ def main():
                     for i, (label, fid) in enumerate(files))
                 s = re.sub(r'(id="pdfTabPill"></span>\r?\n).*?(\r?\n\s*</div>\r?\n\s*</div>\r?\n\s*<div class="pdf-wrapper">)',
                            lambda m: m.group(1) + tabs + m.group(2), s, count=1, flags=re.S)
+                if len(files) == 1:  # nothing to switch between
+                    s, n = re.subn(r'[ \t]*<div class="pdf-switcher-wrap">.*?(?=<div class="pdf-wrapper">)', ' ' * 16, s, count=1, flags=re.S)
+                    assert n == 1, full
                 first = files[0][1]
                 s = re.sub(r'(id="pdfFrame" src="https://drive\.google\.com/file/d/)[^/]+', lambda m: m.group(1) + first, s)
                 s = re.sub(r'(export=download&id=)[\w-]{20,}', lambda m: m.group(1) + first, s)
@@ -311,6 +318,10 @@ def main():
                            lambda m: '<!-- related:start -->' + nl + '<!-- related:end -->', s, count=1, flags=re.S)
                 s = re.sub(r'<!-- exam-info:start -->.*?<!-- exam-info:end -->\r?\n', '', s, flags=re.S)
                 s = s.replace('<!-- related:end -->' + nl, '<!-- related:end -->' + nl + faq_html(uname, faq, nl), 1)
+                # back button above the questions
+                s, n = re.subn(r'(<!-- exam-info:start -->.*?<!-- exam-info:end -->\r?\n)\s*?([ \t]*<div style="text-align:center;margin-top:1\.5rem;">\s*<a [^>]*class="modern-cta-btn">.*?</a>\s*</div>\r?\n)',
+                               lambda m: m.group(2) + m.group(1), s, count=1, flags=re.S)
+                assert n == 1, full
                 write(f'{url[1:]}/{SLUG}.html', s)
 
                 # the hub or subject page: one button and structured data
