@@ -4,53 +4,12 @@
  */
 
 // ─── PAGE LOADER ─────────────────────────────────────────────────────────────
-// Every page draws the loader itself, with a tiny inline <script> right after <body>, so it is on
-// screen as soon as style.css arrives instead of after this file has downloaded (on a slow phone
-// that was a blank white screen for seconds). That inline copy sets window.__bsLoaderAt.
-// The code below is the fallback for a page without it: same markup, so keep the two in sync.
+// Every page decides about the loader itself, in a tiny inline <script> right after <body>: the
+// intro on the first page of a visit (it sets window.__bsLoaderAt), nothing on the next ones.
 const _loaderShownAt = window.__bsLoaderAt || Date.now();
 const _LOADER_MIN_MS = 1000; // visible for at least 1.0 s for animation
 let _loaderDismissed = false;
-
-(function injectLoader() {
-    // The page's inline loader already drew it (or already removed it because this file came
-    // too late, see its 6 s failsafe): never draw a second one over a page that is showing.
-    if (!window.__bsLoaderAt && !document.getElementById('page-loader')) try {
-        const loader = document.createElement('div');
-        loader.id = 'page-loader';
-        loader.className = 'page-loader';
-        // HTML matches the CSS classes in style.css exactly
-        loader.innerHTML = `
-            <div class="loader-orb"></div>
-            <div class="loader-orb loader-orb--2"></div>
-            <div class="loader-content">
-                <div class="loader-letters">
-                    <span class="ll">B</span>
-                    <span class="ll">A</span>
-                    <span class="ll">C</span>
-                    <span class="loader-gap"></span>
-                    <span class="ll">S</span>
-                    <span class="ll">T</span>
-                    <span class="ll">O</span>
-                    <span class="ll">R</span>
-                    <span class="ll">Y</span>
-                </div>
-                <div class="loader-divider"><span></span></div>
-                <div class="loader-tagline">منصة التميز في البكالوريا</div>
-                <div class="loader-bar">
-                    <div class="loader-bar-fill"></div>
-                    <div class="loader-bar-glow"></div>
-                </div>
-            </div>`;
-        (document.body || document.documentElement).prepend(loader);
-    } catch (e) {
-        console.warn('Loader inject error', e);
-    }
-    // The loader now covers the screen, so the page behind it can be painted right away
-    // (style.css keeps the body hidden until this class exists). The visitor still sees the
-    // loader first; the page just no longer waits for the whole boot sequence to start painting.
-    document.documentElement.classList.add('loader-up');
-})();
+document.documentElement.classList.add('loader-up'); // style.css shows the page
 
 // Safety Watchdog: the loader normally leaves when the page has finished booting (bootPage ->
 // hideLoader). If boot is very slow or stuck, it still never blocks the screen for more than 6 s.
@@ -114,22 +73,32 @@ async function injectComponent(selector, url) {
 // ─── HIDE LOADER ─────────────────────────────────────────────────────────────
 function hideLoader() {
     if (_loaderDismissed) return;
-    const loader = document.getElementById('page-loader');
-    if (!loader) {
-        _loaderDismissed = true;
-        return;
-    }
     _loaderDismissed = true;
-    const elapsed = Date.now() - _loaderShownAt;
-    const delay   = Math.max(0, _LOADER_MIN_MS - elapsed);
-    setTimeout(function () {
+    const ready = () => document.documentElement.classList.add('bs-ready'); // stops the slow-page line
+    const loader = document.getElementById('page-loader');
+    if (!loader) return ready();
+    setTimeout(function () { ready(); _liftLoader(loader); }, Math.max(0, _LOADER_MIN_MS - (Date.now() - _loaderShownAt)));
+}
+
+// The intro shrinks into the navbar and its wordmark lands on the navbar one; without a navbar
+// on screen (or with reduced motion) it simply fades.
+function _liftLoader(loader) {
+    const fade = () => {
         loader.classList.add('loader-hiding');
-        loader.style.pointerEvents = 'none';
-        loader.addEventListener('transitionend', () => {
-            if (loader.parentNode) loader.remove();
-        }, { once: true });
-        setTimeout(() => { if (loader.parentNode) loader.remove(); }, 600);
-    }, delay);
+        setTimeout(() => loader.remove(), 250);
+    };
+    const word = loader.querySelector('.nl-word');
+    const nav = document.querySelector('.navbar');
+    const brand = nav && nav.querySelector('.nav-brand a');
+    if (!word || !brand || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return fade();
+    const n = nav.getBoundingClientRect(), b = brand.getBoundingClientRect(), w = word.getBoundingClientRect();
+    if (!b.width || n.top < -1) return fade();
+    const scale = parseFloat(getComputedStyle(brand).fontSize) / parseFloat(getComputedStyle(word).fontSize);
+    loader.style.setProperty('--nav-h', n.bottom + 'px');
+    word.style.transform = 'translate(' + (b.left + b.width / 2 - w.left - w.width / 2) + 'px,' +
+        (b.top + b.height / 2 - w.top - w.height / 2) + 'px) scale(' + scale + ')';
+    loader.classList.add('loader-lift');
+    setTimeout(fade, 560);
 }
 
 // ─── GLOBAL CTA SECTION ──────────────────────────────────────────────────────
