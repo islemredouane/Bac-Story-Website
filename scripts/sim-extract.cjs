@@ -11,7 +11,7 @@ src=src.replace(/\bconst (examData|simTermData)\b/g,'var $1').replace(/\nsimApp\
 const f=new Function(src+';return examData;');
 const ex=f();
 const out={};
-for(const [k,v] of Object.entries(ex)){out[k]={label:v.label,icon:v.icon,subjects:v.subjects.map(s=>({
+for(const [k,v] of Object.entries(ex)){out[k]={label:v.label,icon:v.icon,order:v.order,subjects:v.subjects.map(s=>({
  name:s.name,duration:s.duration,icon:s.icon,
  term:(s.termExams||[]).map(t=>({label:t.label,duration:t.duration,source:t.sourceLabel||''})),
  bac:[{label:'البكالوريا التجريبية للقناة',year:'2026',duration:s.duration}].filter(()=>!!s.examUrl).concat((s.extraExams||[]).map(e=>({label:e.label,year:e.year||'',duration:e.duration||s.duration})))}))}}

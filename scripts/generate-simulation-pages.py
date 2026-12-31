@@ -40,7 +40,7 @@ STREAM_TITLE = {  # how the stream is named in titles and sentences
     'lang_german': 'لغات أجنبية (ألمانية)', 'lang_spanish': 'لغات أجنبية (إسبانية)', 'lang_italian': 'لغات أجنبية (إيطالية)',
 }
 STREAM_ICON = {
-    'tech_elec': 'fas fa-bolt', 'tech_civil': 'fas fa-hard-hat', 'tech_mech': 'fas fa-cogs', 'tech_process': 'fas fa-flask',
+    'tech_elec': 'fas fa-car-battery', 'tech_civil': 'fas fa-hard-hat', 'tech_mech': 'fas fa-tools', 'tech_process': 'fas fa-road',
 }
 STREAM_FLAG = {'lang_german': 'fi-de', 'lang_spanish': 'fi-es', 'lang_italian': 'fi-it'}
 STREAM_SHORT = {  # card titles inside the group pages
@@ -49,7 +49,7 @@ STREAM_SHORT = {  # card titles inside the group pages
 }
 GROUPS = {
     'technical': {
-        'title': 'تقني رياضي', 'streams': ['tech_elec', 'tech_civil', 'tech_mech', 'tech_process'],
+        'title': 'تقني رياضي', 'streams': ['tech_civil', 'tech_elec', 'tech_mech', 'tech_process'],
         'h': 'اختر تخصصك في شعبة تقني رياضي', 'icon': 'fas fa-drafting-compass', 'cls': 'tech',
         'intro': 'شعبة تقني رياضي فيها أربعة تخصصات هندسية، ولكل تخصص مادته التكنولوجية الخاصة. اختر تخصصك لتجد موادّه واختبارات الفصل الأول ومواضيع البكالوريا التجريبية الخاصة به.',
     },
@@ -276,9 +276,12 @@ def build_stream(key, data):
         crumbs.append((GROUPS[group]['title'], f'{SITE}/simulation/{group}'))
     crumbs.append((name, url))
     cards = []
-    for s in st['subjects']:
+    for s in (st['subjects'][i] for i in st['order']):
         ic = s['icon']
-        ico = f'<i class="{ic}"></i>' if ic.startswith('fa') else f'<span class="tamazight-icon">{ic}</span>'
+        if ic.startswith('flag:'):
+            ico = f'<span class="fi fi-{ic[5:]} fis" style="width:28px;height:28px;border-radius:6px;"></span>'
+        else:
+            ico = f'<i class="{ic}"></i>' if ic.startswith('fa') else f'<span class="tamazight-icon">{ic}</span>'
         cards.append(
             f'<a class="sim-subject-card" href="/simulation/{slug}/{subject_slug(s["name"])}">'
             f'<div class="sim-subj-icon-wrap">{ico}</div>'

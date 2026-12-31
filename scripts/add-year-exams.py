@@ -5,7 +5,7 @@ Drive file ids are read from scripts/year-exams.json ({file name: id}). A page i
 when its file has an id, so the script can be re-run as uploads arrive. After running it:
 build-related.py, stamp-versions.py, commit, generate-sitemap.py.
 """
-import html, json, pathlib, re
+import html, json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://www.bac-story.com'
@@ -16,7 +16,7 @@ YEARS = range(2023, 2007, -1)
 STREAMS = {
     'matheleme': ('رياضيات', 'math-btn', 'fa-square-root-variable', 'رياضيات'),
     'sci': ('علوم تجريبية', 'science-btn', 'fa-flask', 'علوم تجريبية'),
-    'tech': ('تقني رياضي', 'tech-btn', 'fa-drafting-compass', 'هندسة'),
+    'tech': ('تقني رياضي', 'tech-btn', 'fa-drafting-compass', 'تقني رياضي'),
     'ge': ('تسيير واقتصاد', 'manage-btn', 'fa-chart-pie', 'تسيير واقتصاد'),
     'lp': ('آداب وفلسفة', 'literature-btn', 'fa-feather-pointed', 'آداب وفلسفة'),
     'le': ('لغات أجنبية', 'languages-btn', 'fa-language', 'لغات أجنبية'),
@@ -239,5 +239,6 @@ def main():
         text = (ROOT / 'llms.txt').read_text(encoding='utf-8').split('\n' + head)[0].rstrip('\n')
         (ROOT / 'llms.txt').write_text(text + '\n\n' + head + '\n' + '\n'.join(llms) + '\n', encoding='utf-8')
     print(len(index), 'pages built for', len(years), 'years')
+    subprocess.run([sys.executable, str(ROOT / 'scripts/order-subject-buttons.py')], check=True)
 
 main()

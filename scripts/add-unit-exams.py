@@ -436,3 +436,7 @@ def main():
     print(f'{len(built)} exam pages built')
 
 main()
+
+# same button order and icons as the rest of the site
+import subprocess, sys, pathlib
+subprocess.run([sys.executable, str(pathlib.Path(__file__).resolve().parent / 'order-subject-buttons.py')], check=True)

@@ -61,7 +61,7 @@ const coefficients = {
         'management-english-grade':     2,
         'management-philo-grade':       2,
         'management-islamics-grade':    2,
-        'management-tamazight-grade':   1,  // optional
+        'management-tamazight-grade':   2,  // optional
         'management-sport-grade':       1,  // optional
     },
 
