@@ -265,37 +265,273 @@ button i, a i, .btn i {
 @keyframes nlUp { from { opacity: 0; transform: translateY(16px); } }
 @keyframes nlSweep { from { transform: translateX(100%); } to { transform: translateX(-225%); } }
 
-/* next pages of a visit */
-html.bs-quick .page-loader { background: #fff; }
-html.bs-quick .nl-word { color: #2c5cc5; }
-html.bs-quick .nl-tag { color: var(--text-light); }
-html.bs-quick .nl-line { background: rgba(44, 92, 197, .12); }
+/* next pages of a visit: the original white loader (.ll letters), it only appears and fades */
+html.bs-quick .page-loader { background: #fff; overflow: hidden; transition: opacity .6s cubic-bezier(.4, 0, .2, 1); }
 
-/* navbar stand-in until shared.js injects the real one: same height, colour and wordmark */
-#navbar-placeholder:empty {
-    position: fixed;
-    top: 0;
+/* ── Subtle background tint (matches site's light feel) ─────────── */
+.loader-orb {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    filter: blur(90px);
+}
+
+.loader-orb:first-child {
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(44, 92, 197, 0.07) 0%, transparent 70%);
+    top: -150px;
+    left: calc(50% - 300px);
+    animation: loaderOrbFloat1 7s ease-in-out infinite;
+}
+
+.loader-orb--2 {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(44, 92, 197, 0.05) 0%, transparent 70%);
+    bottom: -100px;
+    right: 5%;
+    animation: loaderOrbFloat2 9s ease-in-out -4s infinite;
+}
+
+/* ── Main content ──────────────────────────────────────────────── */
+.loader-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    z-index: 1;
+}
+
+/* ── Letter row ────────────────────────────────────────────────── */
+.loader-letters {
+    display: flex;
+    align-items: baseline;
+    direction: ltr;
+    font-family: 'Pattaya', serif;
+    font-size: clamp(3.2rem, 11vw, 5.5rem);
+    line-height: 1;
+    letter-spacing: 3px;
+}
+
+/* individual letter — single brand blue */
+.ll {
+    display: inline-block;
+    opacity: 0;
+    color: #2c5cc5;
+    transform: translateY(-44px) scale(0.75);
+    animation: loaderLetterIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* space between BAC and STORY */
+.loader-gap {
+    width: 0.35em;
+    opacity: 1;
+    transform: none;
+    animation: none;
+}
+
+/* stagger delays */
+.ll:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.ll:nth-child(2) {
+    animation-delay: 0.13s;
+}
+
+.ll:nth-child(3) {
+    animation-delay: 0.21s;
+}
+
+.ll:nth-child(5) {
+    animation-delay: 0.36s;
+}
+
+.ll:nth-child(6) {
+    animation-delay: 0.44s;
+}
+
+.ll:nth-child(7) {
+    animation-delay: 0.52s;
+}
+
+.ll:nth-child(8) {
+    animation-delay: 0.60s;
+}
+
+.ll:nth-child(9) {
+    animation-delay: 0.68s;
+}
+
+/* ── Sweep divider line ─────────────────────────────────────────── */
+.loader-divider {
+    width: 100%;
+    height: 1.5px;
+    margin: 1rem 0 0.9rem;
+    overflow: hidden;
+    opacity: 0;
+    animation: loaderFadeIn 0.3s ease 1s forwards;
+}
+
+.loader-divider span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, transparent 0%, #2c5cc5 45%, #ff6b35 80%, transparent 100%);
+    transform: translateX(-100%);
+    animation: loaderLineSweep 0.75s cubic-bezier(0.4, 0, 0.2, 1) 1.05s forwards;
+}
+
+/* ── Arabic tagline ─────────────────────────────────────────────── */
+.loader-tagline {
+    font-family: 'Tajawal', sans-serif;
+    font-size: clamp(0.85rem, 2.5vw, 1rem);
+    color: var(--text-light);
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    direction: rtl;
+    opacity: 0;
+    animation: loaderFadeIn 0.5s ease 1.25s forwards;
+}
+
+/* ── Progress bar ───────────────────────────────────────────────── */
+.loader-bar {
+    position: relative;
+    width: min(260px, 60vw);
+    height: 2px;
+    background: rgba(44, 92, 197, 0.12);
+    border-radius: 2px;
+    margin-top: 1.8rem;
+    overflow: visible;
+    opacity: 0;
+    animation: loaderFadeIn 0.4s ease 1.35s forwards;
+}
+
+.loader-bar-fill {
+    height: 100%;
+    width: 100%;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #2c5cc5 0%, #4a7be8 100%);
+    /* scaleX instead of width: drawn by the GPU, no repaint every frame. It grows from the right,
+       as the old width animation did on this right-to-left page. */
+    transform: scaleX(0);
+    transform-origin: right center;
+    animation: loaderBarFill 2.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1.45s forwards;
+}
+
+/* glowing dot moving along the bar. The element spans the bar and is moved with translateX
+   (a percentage of the bar's width, like the old "left"), so the GPU moves it without a repaint
+   every frame; the dot itself is ::before, centred on the element's left edge. */
+.loader-bar-glow {
+    position: absolute;
+    top: 50%;
     left: 0;
     width: 100%;
-    height: 84px;
-    z-index: 1000;
-    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
-}
-#navbar-placeholder:empty::after { content: 'BAC STORY'; position: absolute; direction: ltr; top: 27px; right: max(2rem, calc((100% - 1400px) / 2 + 2rem)); font: 400 1.8rem/1 'Pattaya', cursive; letter-spacing: 3px; color: #fff; }
-@media (max-width: 1100px) {
-    #navbar-placeholder:empty { height: 57px; }
-    #navbar-placeholder:empty::after { top: 16px; right: 50%; transform: translateX(50%); font-size: 1.5rem; white-space: nowrap; }
-}
-@media (max-width: 768px) {
-    #navbar-placeholder:empty { height: 65px; }
-    #navbar-placeholder:empty::after { top: 20px; }
+    height: 0;
+    animation: loaderDotTrack 2.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1.45s forwards;
 }
 
-/* the ad strip's place, while the stand-in is showing */
-html:not(.ad-strip-off) #navbar-placeholder:empty::before { content: ''; position: absolute; top: 100%; left: 0; width: 100%; height: 65px; background: linear-gradient(135deg, #1e3fa0 0%, #2c5cc5 55%, #3d6dd8 100%); }
+.loader-bar-glow::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #2c5cc5;
+    box-shadow: 0 0 8px 2px rgba(44, 92, 197, 0.33);
+}
+
+/* ── Keyframes ──────────────────────────────────────────────────── */
+@keyframes loaderLetterIn {
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes loaderFadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes loaderLineSweep {
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes loaderBarFill {
+    0% {
+        transform: scaleX(0);
+    }
+
+    50% {
+        transform: scaleX(0.65);
+    }
+
+    80% {
+        transform: scaleX(0.88);
+    }
+
+    100% {
+        transform: scaleX(1);
+    }
+}
+
+@keyframes loaderDotTrack {
+    0% {
+        transform: translateX(0%);
+    }
+
+    50% {
+        transform: translateX(65%);
+    }
+
+    80% {
+        transform: translateX(88%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes loaderOrbFloat1 {
+
+    0%,
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(-24px);
+        opacity: 0.6;
+    }
+}
+
+@keyframes loaderOrbFloat2 {
+
+    0%,
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(-18px);
+        opacity: 0.5;
+    }
+}
 
 @media (prefers-reduced-motion: reduce) {
     .nl-word span, .nl-tag { animation: none; }
+    .ll, .loader-divider, .loader-tagline, .loader-bar { animation: none; opacity: 1; transform: none; }
     .nl-line i { animation: none; width: 100%; }
 }
 
