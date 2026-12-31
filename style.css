@@ -6913,8 +6913,12 @@ body.pdf-body-lock [id="footer-placeholder"] {
         text-align: right;
     }
 
-    .ad-card-rail > i {
+    .ad-card-rail > i,
+    .ad-card-rail > .ad-card-logo-tile {
         align-self: center;
+    }
+
+    .ad-card-rail > i {
         font-size: 1.125rem;
     }
 
