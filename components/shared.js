@@ -4,10 +4,10 @@
  */
 
 // ─── PAGE LOADER ─────────────────────────────────────────────────────────────
-// Every page decides about the loader itself, in a tiny inline <script> right after <body>: the
-// intro on the first page of a visit (it sets window.__bsLoaderAt), nothing on the next ones.
+// Every page draws the loader itself, in a tiny inline <script> right after <body>: the blue intro
+// on the first page of a visit, the light one (html.bs-quick) on the next ones.
 const _loaderShownAt = window.__bsLoaderAt || Date.now();
-const _LOADER_MIN_MS = 1000; // visible for at least 1.0 s for animation
+const _LOADER_MIN_MS = document.documentElement.classList.contains('bs-quick') ? 1000 : 1250; // the letters finish landing
 let _loaderDismissed = false;
 document.documentElement.classList.add('loader-up'); // style.css shows the page
 
@@ -87,14 +87,13 @@ async function injectComponent(selector, url) {
 function hideLoader() {
     if (_loaderDismissed) return;
     _loaderDismissed = true;
-    const ready = () => document.documentElement.classList.add('bs-ready'); // stops the slow-page line
     const loader = document.getElementById('page-loader');
-    if (!loader) return ready();
-    setTimeout(function () { ready(); _liftLoader(loader); }, Math.max(0, _LOADER_MIN_MS - (Date.now() - _loaderShownAt)));
+    if (!loader) return;
+    setTimeout(function () { _liftLoader(loader); }, Math.max(0, _LOADER_MIN_MS - (Date.now() - _loaderShownAt)));
 }
 
-// The intro shrinks into the navbar and its wordmark lands on the navbar one; without a navbar
-// on screen (or with reduced motion) it simply fades.
+// The intro shrinks into the navbar and its wordmark lands on the navbar one; the page-change
+// loader, a page without a navbar and reduced motion simply fade.
 function _liftLoader(loader) {
     const fade = () => {
         loader.classList.add('loader-hiding');
@@ -103,7 +102,7 @@ function _liftLoader(loader) {
     const word = loader.querySelector('.nl-word');
     const nav = document.querySelector('.navbar');
     const brand = nav && nav.querySelector('.nav-brand a');
-    if (!word || !brand || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return fade();
+    if (!word || !brand || document.documentElement.classList.contains('bs-quick') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return fade();
     const n = nav.getBoundingClientRect(), b = brand.getBoundingClientRect(), w = word.getBoundingClientRect();
     if (!b.width || n.top < -1) return fade();
     const scale = parseFloat(getComputedStyle(brand).fontSize) / parseFloat(getComputedStyle(word).fontSize);
