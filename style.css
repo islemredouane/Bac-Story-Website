@@ -302,13 +302,23 @@ html.bs-quick:not(.bs-ready)::before {
     #navbar-placeholder:empty::after { top: 20px; }
 }
 
+/* the ad strip's place, while the stand-in is showing */
+html:not(.ad-strip-off) #navbar-placeholder:empty::before { content: ''; position: absolute; top: 100%; left: 0; width: 100%; height: 65px; background: linear-gradient(135deg, #1e3fa0 0%, #2c5cc5 55%, #3d6dd8 100%); }
+
 @media (prefers-reduced-motion: no-preference) {
-    /* cross-fade between pages (browsers without it just load as usual); the navbar stays put */
+    /* Between pages (browsers without it just load as usual): the old page leaves, then the new
+       one rises in, so the two are never readable on top of each other. The bars stay put. */
     @view-transition { navigation: auto; }
     .navbar, #navbar-placeholder:empty { view-transition-name: bs-nav; }
-    ::view-transition-old(root) { animation-duration: .15s; }
-    ::view-transition-new(root) { animation-duration: .25s; }
+    .mobile-bottom-bar { view-transition-name: bs-bar; }
+    html:not(:has(.nav-links.active)) .ad-strip { view-transition-name: bs-strip; }
+    /* leaving from the open phone menu: it fades away with the page */
+    .navbar:has(.nav-links.active) { view-transition-name: none; }
+    ::view-transition-old(root) { animation: bsPageOut .09s ease-out both; mix-blend-mode: normal; }
+    ::view-transition-new(root) { animation: bsPageIn .24s cubic-bezier(.23, 1, .32, 1) .07s both; mix-blend-mode: normal; }
 }
+@keyframes bsPageOut { to { opacity: 0; } }
+@keyframes bsPageIn { from { opacity: 0; transform: translateY(8px); } }
 @media (prefers-reduced-motion: reduce) {
     .nl-word span, .nl-tag, .nl-line i { animation: none; }
     html.bs-quick:not(.bs-ready)::before { animation: bsLineShow .2s ease 1s forwards; }
@@ -11744,6 +11754,7 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
     .dropdown-btn::after { transition: transform .3s var(--ease-drawer); }
 
     .nav-links > a:active, .dropdown-btn:active, .nav-utility a:active, .dropdown-content a:active { scale: 0.97; }
+    .nav-links a.is-going { opacity: .6; }
     .nav-links > a, .dropdown-btn, .nav-utility a { transition: background-color .2s ease, scale .14s var(--ease-out); }
 
     /* the bottom bar slides away under the menu instead of vanishing */

@@ -43,10 +43,23 @@ function _fetchComponent(url) {
         .finally(function () { if (timer) clearTimeout(timer); });
 }
 
+// Navbar/footer/search HTML is kept for the tab's lifetime (the ?v= in the address changes when
+// they do), so the next page draws them in its first frame instead of waiting for the network.
+function _getComponent(url) {
+    try {
+        const kept = sessionStorage.getItem('bs_c:' + url);
+        if (kept) return Promise.resolve(kept);
+    } catch (e) {}
+    return _fetchComponent(url).then(function (html) {
+        try { sessionStorage.setItem('bs_c:' + url, html); } catch (e) {}
+        return html;
+    });
+}
+
 if (document.getElementById('navbar-placeholder')) {
     [_NAVBAR_URL, _FOOTER_URL, _SEARCH_URL].forEach(function (u) {
         try {
-            const p = _fetchComponent(u);
+            const p = _getComponent(u);
             p.catch(function () {});               // errors are handled where the result is used
             _componentFetches[u] = p;
         } catch (e) {}
@@ -58,11 +71,11 @@ async function injectComponent(selector, url) {
     const early = _componentFetches[url];
     delete _componentFetches[url];
     try {
-        html = await (early || _fetchComponent(url));
+        html = await (early || _getComponent(url));
     } catch (e) {
         if (early) {
             // The early download failed (slow network): try once more now, like before.
-            try { html = await _fetchComponent(url); } catch (e2) { e = e2; }
+            try { html = await _getComponent(url); } catch (e2) { e = e2; }
         }
         if (html === null) { console.warn(`Could not load component: ${url}`, e); return; }
     }
@@ -313,9 +326,21 @@ function setupMobileMenu() {
         if (e.key === 'Escape' && navLinks.classList.contains('active')) toggleMenu(false);
     });
 
-    // Close on link click
+    // Links to another page leave the menu up, so it fades straight into that page (closing it
+    // first showed the old page again for a moment). Same-page and new-tab links close it.
     navLinks.querySelectorAll('a:not(.dropdown-btn)').forEach(link => {
-        link.addEventListener('click', () => toggleMenu(false));
+        link.addEventListener('click', (e) => {
+            const stays = link.target === '_blank' || e.ctrlKey || e.metaKey || e.shiftKey ||
+                link.origin !== location.origin || link.pathname === location.pathname;
+            if (stays) toggleMenu(false);
+            else link.classList.add('is-going');
+        });
+    });
+    // coming back with the Back button restores the page as it was left
+    window.addEventListener('pageshow', (e) => {
+        if (!e.persisted) return;
+        toggleMenu(false);
+        navLinks.querySelectorAll('.is-going').forEach(l => l.classList.remove('is-going'));
     });
 
     // Mobile dropdowns
@@ -1095,6 +1120,9 @@ function injectAdStrip() {
     const ads = BAC_ADS.getActiveStripAds();
     if (!ads.length) return noStrip();
 
+    // after the intro, later pages show the strip in place: no entrance on every click
+    const still = document.documentElement.classList.contains('bs-quick');
+    if (still) _setNavbarHeightVar();
     requestAnimationFrame(_setNavbarHeightVar);
     document.fonts.ready.then(_setNavbarHeightVar);
     window.addEventListener('load', _setNavbarHeightVar);
@@ -1114,7 +1142,7 @@ function injectAdStrip() {
     }
 
     const strip = document.createElement('div');
-    strip.className = 'ad-strip is-hidden';
+    strip.className = still ? 'ad-strip' : 'ad-strip is-hidden';
     strip.innerHTML = `
         <div class="ad-strip-inner">
             <div class="ad-strip-content">${buildContentHTML(ads[0])}</div>
@@ -1326,6 +1354,9 @@ async function bootPage() {
             injectComponent('#footer-placeholder', _FOOTER_URL)
         ]);
 
+        // Right with the navbar, so the two appear together
+        try { injectAdStrip(); } catch (e) { console.warn('AdStrip error', e); }
+
         // Ensure search placeholder is at body level for max z-index
         if (!document.getElementById('search-placeholder')) {
             const sp = document.createElement('div');
@@ -1338,7 +1369,6 @@ async function bootPage() {
         try { setupMobileMenu(); } catch (e) { console.warn('MobileMenu error', e); }
         try { setupNavbarScroll(); } catch (e) { console.warn('NavbarScroll error', e); }
         try { setupSearch(); } catch (e) { console.warn('Search error', e); }
-        try { injectAdStrip(); } catch (e) { console.warn('AdStrip error', e); }
         try { injectAdCards(); } catch (e) { console.warn('AdCards error', e); }
         try { setupScrollToTop(); } catch (e) { console.warn('ScrollToTop error', e); }
         try { setupSpecFilterTabs(); } catch (e) { console.warn('SpecFilter error', e); }
