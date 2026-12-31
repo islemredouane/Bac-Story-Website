@@ -6908,7 +6908,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
         white-space: nowrap;
         justify-content: flex-start;
         gap: 12px;
-        padding: 12px 16px;
+        padding: 14px 16px 10px;
         margin: 0 12px;
         text-align: right;
     }
@@ -6920,6 +6920,9 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
     .ad-card-rail > i {
         font-size: 1.125rem;
+        /* optical centre: Tajawal digits sit above the middle of their line box */
+        position: relative;
+        top: -2px;
     }
 
     .ad-card-rail b {
@@ -6994,7 +6997,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
     }
 
     .ad-card-rail {
-        padding: 8px 12px;
+        padding: 10px 12px 6px;
     }
 }
 
