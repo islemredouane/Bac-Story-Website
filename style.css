@@ -12121,3 +12121,115 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
 .calc-act--back:hover { box-shadow: 0 12px 30px rgba(44, 92, 197, .3); }
 .calc-act:focus-visible { outline: 3px solid #ff6b35; outline-offset: 3px; }
 @media (max-width: 560px) { .calc-actions { flex-direction: column; align-items: stretch; max-width: 420px; padding-inline: 1rem; } .calc-act { width: 100%; white-space: normal; } }
+
+/* ============================================================
+   NAVIGATION MOTION
+   Rules: move only transform/opacity (the accordion height is the one exception),
+   ease-out on the way in, leave faster than you arrive, stay near 150-300ms
+   (400ms for the full-screen menu), and keep fades only for reduced motion.
+   ============================================================ */
+:root {
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-move: cubic-bezier(0.65, 0, 0.35, 1);
+    --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* press feedback */
+.bottom-nav-item:active, .main-btn:active, .specialty-btn:active, .modern-cta-btn:active,
+.nav-icon-btn:active, .hamburger:active { scale: 0.96; }
+.bottom-nav-item, .main-btn, .specialty-btn, .modern-cta-btn, .nav-icon-btn, .hamburger { -webkit-tap-highlight-color: transparent; }
+
+@media (min-width: 1101px) {
+    .nav-links { position: relative; }
+    /* one highlight that glides from item to item (positioned by shared.js) */
+    .nav-pill {
+        position: absolute; top: 0; left: 0; width: 0; height: 0; border-radius: var(--border-radius);
+        background: #fff; opacity: 0; pointer-events: none;
+        transition: transform .32s var(--ease-move), width .32s var(--ease-move), opacity .18s ease;
+    }
+    .nav-links.has-pill > a:hover, .nav-links.has-pill .dropdown-btn:hover { background-color: transparent; }
+    .nav-links > a.is-lit, .nav-links .dropdown-btn.is-lit { color: var(--primary-color); transition: color .2s ease; }
+    .dropdown-btn::after { transition: transform .25s var(--ease-out); }
+    .dropdown:hover .dropdown-btn::after, .dropdown:focus-within .dropdown-btn::after { transform: rotate(180deg); }
+
+    /* panels stay laid out so they can animate out as well as in */
+    .dropdown .dropdown-content, .dropdown:hover .dropdown-content {
+        display: block; animation: none; visibility: hidden; opacity: 0;
+        transform: translateY(-8px) scale(0.97); transform-origin: top right;
+        transition: opacity .14s ease .06s, transform .16s ease .06s, visibility 0s linear .22s;
+    }
+    .dropdown.dropdown--mega .dropdown-content {
+        display: grid; width: max-content; grid-template-columns: repeat(2, minmax(230px, max-content)); gap: 0 14px; padding: 14px 14px 8px;
+    }
+    .dropdown.dropdown--end .dropdown-content { transform-origin: top left; }
+    .dropdown:hover .dropdown-content, .dropdown:focus-within .dropdown-content {
+        visibility: visible; opacity: 1; transform: none;
+        transition: opacity .18s ease, transform .24s var(--ease-out), visibility 0s;
+    }
+}
+
+@media (max-width: 1100px) {
+    .nav-pill { display: none; }
+
+    /* full-screen menu: slides in, leaves quicker */
+    .nav-links {
+        transition: transform .28s var(--ease-drawer), opacity .24s ease, visibility 0s linear .28s;
+    }
+    .nav-links.active {
+        transition: transform .42s var(--ease-drawer), opacity .25s ease, visibility 0s;
+    }
+    /* its rows arrive one after another */
+    .nav-links.active > :not(.menu-close) { animation: navRowIn .42s var(--ease-out) backwards; }
+    .nav-links.active > :nth-child(2) { animation-delay: .06s; }
+    .nav-links.active > :nth-child(3) { animation-delay: .095s; }
+    .nav-links.active > :nth-child(4) { animation-delay: .13s; }
+    .nav-links.active > :nth-child(5) { animation-delay: .165s; }
+    .nav-links.active > :nth-child(6) { animation-delay: .2s; }
+    .nav-links.active > :nth-child(7) { animation-delay: .235s; }
+    .nav-links.active > :nth-child(8) { animation-delay: .27s; }
+    .nav-links.active > :nth-child(n+9) { animation-delay: .3s; }
+    .nav-links.active > .menu-close { animation: navCloseIn .42s var(--ease-out) .08s backwards; }
+
+    /* groups open to their real height (--h, set by shared.js) */
+    .dropdown-content {
+        overflow: hidden;
+        transition: max-height .3s var(--ease-drawer), opacity .18s ease, padding .3s var(--ease-drawer), margin .3s var(--ease-drawer), visibility 0s linear .3s;
+    }
+    .dropdown.active .dropdown-content {
+        overflow: hidden; max-height: var(--h, 800px);
+        transition: max-height .36s var(--ease-drawer), opacity .25s ease, padding .36s var(--ease-drawer), margin .36s var(--ease-drawer), visibility 0s;
+    }
+    .dropdown.active .dropdown-content a { animation: navRowIn .34s var(--ease-out) backwards; }
+    .dropdown.active .dropdown-content a:nth-of-type(2) { animation-delay: .03s; }
+    .dropdown.active .dropdown-content a:nth-of-type(3) { animation-delay: .06s; }
+    .dropdown.active .dropdown-content a:nth-of-type(4) { animation-delay: .09s; }
+    .dropdown.active .dropdown-content a:nth-of-type(5) { animation-delay: .12s; }
+    .dropdown.active .dropdown-content a:nth-of-type(n+6) { animation-delay: .15s; }
+    .dropdown-btn::after { transition: transform .3s var(--ease-drawer); }
+
+    .nav-links > a:active, .dropdown-btn:active, .nav-utility a:active, .dropdown-content a:active { scale: 0.97; }
+    .nav-links > a, .dropdown-btn, .nav-utility a { transition: background-color .2s ease, scale .14s var(--ease-out); }
+
+    /* the bottom bar slides away under the menu instead of vanishing */
+    .mobile-bottom-bar { transition: transform .4s var(--ease-drawer), opacity .25s ease, visibility 0s; }
+    .navbar:has(.nav-links.active) ~ .mobile-bottom-bar {
+        display: flex !important; transform: translateY(160%); opacity: 0; visibility: hidden;
+        transition: transform .25s var(--ease-drawer), opacity .2s ease, visibility 0s linear .25s;
+    }
+}
+
+@keyframes navRowIn { from { opacity: 0; translate: 0 12px; } to { opacity: 1; translate: 0 0; } }
+@keyframes navCloseIn { from { opacity: 0; rotate: -90deg; } to { opacity: 1; rotate: 0deg; } }
+
+@media (prefers-reduced-motion: reduce) {
+    .nav-links, .nav-links.active, .mobile-bottom-bar, .navbar:has(.nav-links.active) ~ .mobile-bottom-bar { transition: opacity .2s ease, visibility 0s; transform: none; }
+    .nav-links.active > *, .dropdown.active .dropdown-content a { animation: none !important; }
+    .dropdown .dropdown-content { transform: none !important; }
+    .dropdown.active .dropdown-content, .dropdown-content { transition: opacity .2s ease; }
+    .nav-pill { transition: opacity .18s ease; }
+    .bottom-nav-item:active, .main-btn:active, .specialty-btn:active, .modern-cta-btn:active,
+    .nav-icon-btn:active, .hamburger:active, .nav-links > a:active, .dropdown-btn:active { scale: 1; }
+}
+@media (prefers-reduced-motion: reduce) and (max-width: 1100px) {
+    .nav-links:not(.active) { visibility: hidden; }
+}

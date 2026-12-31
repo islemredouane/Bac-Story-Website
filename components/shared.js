@@ -65,7 +65,7 @@ setTimeout(function () {
 // ─── COMPONENT INJECTOR ───────────────────────────────────────────────────────
 // Component URLs (?v= is set by scripts/stamp-versions.py). They are requested as soon as this
 // script runs, in parallel, so the navbar/footer/search are usually ready by DOMContentLoaded.
-const _NAVBAR_URL = '/components/navbar?v=c1f49a74fa';
+const _NAVBAR_URL = '/components/navbar?v=b9028a9e27';
 const _FOOTER_URL = '/components/footer?v=24507b5617';
 const _SEARCH_URL = '/components/search?v=ce552ee685';
 const _componentFetches = {};
@@ -332,6 +332,7 @@ function setupMobileMenu() {
         if (hamburger) hamburger.classList.toggle('active', show);
         if (bottomMenuBtn) bottomMenuBtn.classList.toggle('active', show);
         if (navOverlay) navOverlay.classList.toggle('active', show);
+        if (hamburger) hamburger.setAttribute('aria-expanded', show ? 'true' : 'false');
         document.body.style.overflow = show ? 'hidden' : '';
     };
 
@@ -339,6 +340,9 @@ function setupMobileMenu() {
     if (bottomMenuBtn) bottomMenuBtn.addEventListener('click', () => toggleMenu(true));
     if (menuClose) menuClose.addEventListener('click', () => toggleMenu(false));
     if (navOverlay) navOverlay.addEventListener('click', () => toggleMenu(false));
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navLinks.classList.contains('active')) toggleMenu(false);
+    });
 
     // Close on link click
     navLinks.querySelectorAll('a:not(.dropdown-btn)').forEach(link => {
@@ -358,18 +362,58 @@ function setupMobileMenu() {
 
                 // Close all other dropdowns
                 navLinks.querySelectorAll('.dropdown').forEach(d => {
-                    if (d !== dropdown) d.classList.remove('active');
+                    if (d === dropdown) return;
+                    d.classList.remove('active');
+                    const other = d.querySelector('.dropdown-btn');
+                    if (other) other.setAttribute('aria-expanded', 'false');
                 });
 
-                // Toggle this one
-                if (!isOpen) {
-                    dropdown.classList.add('active');
-                } else {
-                    dropdown.classList.remove('active');
-                }
+                // Toggle this one; --h is its real height, so the slide is timed to what is shown
+                const content = dropdown.querySelector('.dropdown-content');
+                if (content) content.style.setProperty('--h', (content.scrollHeight + 32) + 'px');
+                dropdown.classList.toggle('active', !isOpen);
+                btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+                // a group closing above can push this one out of view
+                if (!isOpen) setTimeout(() => btn.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 380);
             }
         });
     });
+
+    setupNavPill(navLinks);
+}
+
+// Desktop: one highlight that glides between the top menu items.
+function setupNavPill(navLinks) {
+    if (!window.matchMedia('(min-width: 1101px) and (hover: hover)').matches) return;
+    const pill = document.createElement('span');
+    pill.className = 'nav-pill';
+    pill.setAttribute('aria-hidden', 'true');
+    navLinks.prepend(pill);
+    navLinks.classList.add('has-pill');
+    let lit = null;
+    const light = (el) => {
+        if (lit) lit.classList.remove('is-lit');
+        const fresh = !lit;
+        lit = el;
+        if (!el) { pill.style.opacity = '0'; return; }
+        const box = el.getBoundingClientRect();
+        const base = navLinks.getBoundingClientRect();
+        // the first hover appears in place; only moves between items glide
+        if (fresh) pill.style.transition = 'opacity .18s ease';
+        pill.style.width = box.width + 'px';
+        pill.style.height = box.height + 'px';
+        pill.style.transform = 'translate(' + (box.left - base.left) + 'px,' + (box.top - base.top) + 'px)';
+        pill.style.opacity = '1';
+        if (fresh) { void pill.offsetWidth; pill.style.transition = ''; }
+        el.classList.add('is-lit');
+    };
+    navLinks.querySelectorAll(':scope > .dropdown, :scope > a').forEach(item => {
+        const target = item.matches('a') ? item : item.querySelector('.dropdown-btn');
+        item.addEventListener('mouseenter', () => light(target));
+        item.addEventListener('focusin', () => light(target));
+    });
+    navLinks.addEventListener('mouseleave', () => light(null));
+    navLinks.addEventListener('focusout', (e) => { if (!navLinks.contains(e.relatedTarget)) light(null); });
 }
 
 // Run fn once the browser has drawn the next frame (layout already computed, so reading
