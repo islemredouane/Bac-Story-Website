@@ -90,16 +90,20 @@ def build(slug, p):
         switcher = SWITCHER.format(tabs='\n'.join(
             f'<button class="pdf-switcher-tab{" active" if i == 0 else ""}" onclick="switchPdf(this, \'{fid}\')">'
             f'<i class="fas fa-file-pdf"></i> {esc(label)}</button>' for i, (label, fid) in enumerate(files)))
-    s, n = re.subn(r'(<section class="pdf-viewer"[^>]*>\n).*?(<div class="pdf-wrapper">)',
-                   lambda m: m[1] + switcher + m[2], s, count=1, flags=re.S)
+    # the switcher sits below the Telegram button; drop the old one first so a re-run doesn't double it
+    s = re.sub(r'<div class="pdf-switcher-wrap">.*?</button>\n</div>\n</div>\n', '', s, count=1, flags=re.S)
+    s, n = re.subn(r'(<section class="pdf-viewer"[^>]*>\n).*?(<div class="pdf-wrapper">\n<a class="telegram-btn".*?</a>\n)',
+                   lambda m: m[1] + m[2] + switcher, s, count=1, flags=re.S)
     assert n == 1, slug
     s = re.sub(r'<iframe ([^>]*)class="responsive-pdf"[^>]*></iframe>',
                f'<iframe allowfullscreen="" class="responsive-pdf" loading="lazy" title="{esc(name)}" '
                f'src="https://drive.google.com/file/d/{first}/preview"></iframe>', s, count=1)
-    s = re.sub(r'(export=download&amp;id=)[\w-]+', lambda m: m[1] + first, s, count=1)
+    s = re.sub(r'(export=download&amp;id=)[^"]*', lambda m: m[1] + first, s, count=1)
     if p.get('back'):
         s = re.sub(r'href="/topics/achbal-eloma[^"]*"><i class="fas fa-arrow-right"></i>[^<]*</a>',
                    f'href="{HUB}"><i class="fas fa-arrow-right"></i> {p["back"]}</a>', s, count=1)
+    if 'global-cta-placeholder' not in s:  # the rotating cards at the bottom
+        s = s.replace('<div id="footer-placeholder"></div>', '<div id="global-cta-placeholder"></div>\n<div id="footer-placeholder"></div>', 1)
     s = s.replace(PILL, '')
     if switcher:
         s = s.replace('<div id="footer-placeholder"></div>\n', '<div id="footer-placeholder"></div>\n' + PILL, 1)
