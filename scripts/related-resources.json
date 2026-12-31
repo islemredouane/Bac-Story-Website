@@ -445,6 +445,12 @@
           "title": "خطة التميز في الإيطالية",
           "desc": "خطة مراجعة منظّمة للمادة",
           "cta": "افتح الخطة"
+        },
+        "subject-plans/german": {
+          "icon": "fa-language",
+          "title": "خطة التميز في الألمانية",
+          "desc": "خطة مراجعة منظّمة للمادة",
+          "cta": "افتح الخطة"
         }
       },
       "pages": {
@@ -611,6 +617,15 @@
           ]
         },
         "subject-plans/italian": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "bac-topics",
+            "simulation",
+            "subject-plans-hub"
+          ]
+        },
+        "subject-plans/german": {
           "badge": "الأحدث",
           "recommend": [
             "monthly/december",
@@ -44863,6 +44878,13 @@
           "title": "تجميعيات البكالوريات Umwelt und Naturschutz",
           "desc": "مواضيع سنوات سابقة في وحدة Umwelt und Naturschutz",
           "cta": "افتح المواضيع"
+        },
+        "x-subjplan": {
+          "icon": "fa-list-check",
+          "title": "خطة التميز في اللغة الألمانية",
+          "desc": "الوحدات والقواعد والفقرات في ملف واحد",
+          "cta": "افتح الخطة",
+          "url": "/plans/subject-plans/german"
         }
       },
       "pages": {
@@ -44880,7 +44902,7 @@
           "recommend": [
             "moktasabat",
             "paragraphs",
-            "x-topic",
+            "x-subjplan",
             "x-exc"
           ]
         },
@@ -44889,7 +44911,7 @@
           "recommend": [
             "paragraphs",
             "program",
-            "x-plans",
+            "x-subjplan",
             "x-exc"
           ]
         },
@@ -44907,7 +44929,7 @@
           "recommend": [
             "summaries",
             "topics",
-            "x-bactopics",
+            "x-subjplan",
             "x-topic"
           ]
         },
@@ -44970,7 +44992,7 @@
           "recommend": [
             "unit-4",
             "unit-3",
-            "x-bactopics",
+            "x-subjplan",
             "x-sim"
           ]
         },
