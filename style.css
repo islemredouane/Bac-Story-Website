@@ -1246,7 +1246,7 @@ body.search-active .mobile-bottom-bar,
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, #1a3a8f, #3d6ee0);
+    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
     border-radius: inherit;
     opacity: 0;
     z-index: -1;
@@ -1255,7 +1255,7 @@ body.search-active .mobile-bottom-bar,
 
 .dropdown-content a:hover::before {
     opacity: 1;
-    box-shadow: 0 4px 12px rgba(44, 92, 197, 0.21);
+    box-shadow: 0 4px 12px rgba(26, 58, 143, 0.21);
 }
 
 .dropdown-content a:last-child {
@@ -1565,11 +1565,10 @@ body.search-active .mobile-bottom-bar,
 
     .dropdown-content a:hover,
     .dropdown-content a:active {
-        background: linear-gradient(135deg, #1a3a8f, #2c5cc5);
+        background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
         color: white !important;
         border-radius: 8px;
         transform: translateX(-3px);
-        filter: drop-shadow(0 3px 8px rgba(26, 58, 143, 0.3));
     }
 
     .telegram-btn {
