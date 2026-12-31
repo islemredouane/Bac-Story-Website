@@ -44993,37 +44993,37 @@
         "kunst-und-kultur/bac-exams": {
           "badge": "التالي",
           "recommend": [
+            "unit-2",
             "summaries",
             "grammar",
-            "moktasabat",
-            "x-sim"
+            "moktasabat"
           ]
         },
         "landeskunde/bac-exams": {
           "badge": "التالي",
           "recommend": [
+            "unit-1",
             "summaries",
             "grammar",
-            "moktasabat",
-            "x-sim"
+            "moktasabat"
           ]
         },
         "wissenschaft-technik-medien/bac-exams": {
           "badge": "التالي",
           "recommend": [
+            "unit-3",
             "summaries",
             "grammar",
-            "moktasabat",
-            "x-sim"
+            "moktasabat"
           ]
         },
         "umwelt-und-naturschutz/bac-exams": {
           "badge": "التالي",
           "recommend": [
+            "unit-4",
             "summaries",
             "grammar",
-            "moktasabat",
-            "x-sim"
+            "moktasabat"
           ]
         }
       }

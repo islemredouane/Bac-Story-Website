@@ -2592,7 +2592,7 @@
 "2026-12-31"
 ],
 "resources/ge/french.html": [
-"4b278cc143ce2ba4",
+"f41125988d74e8e3",
 "2026-12-31"
 ],
 "resources/ge/french/appeal-compte-rendu.html": [
@@ -2600,7 +2600,7 @@
 "2026-12-31"
 ],
 "resources/ge/french/appeal-text-summary.html": [
-"050c2f005e393874",
+"51af60688102dbe3",
 "2026-12-31"
 ],
 "resources/ge/french/argumentative-compte-rendu.html": [
@@ -2608,7 +2608,7 @@
 "2026-12-31"
 ],
 "resources/ge/french/argumentative-text-summary.html": [
-"79baf3ae9c5bf037",
+"c5c989f6115e8975",
 "2026-12-31"
 ],
 "resources/ge/french/compte-rendu.html": [
@@ -2620,19 +2620,19 @@
 "2026-12-31"
 ],
 "resources/ge/french/history-text-summary.html": [
-"c39c50e12f8a9418",
+"2f843032b352adfd",
 "2026-12-31"
 ],
 "resources/ge/french/l-appel/bac-exams.html": [
-"eb99195ac0b95fb2",
+"6571165cc8e9f3c6",
 "2026-12-31"
 ],
 "resources/ge/french/le-texte-argumentatif/bac-exams.html": [
-"e30b298341d778c7",
+"7544b60c6b7e6ee4",
 "2026-12-31"
 ],
 "resources/ge/french/le-texte-d-histoire/bac-exams.html": [
-"f5c12fd2cfe7ee6a",
+"39e76346e6b30927",
 "2026-12-31"
 ],
 "resources/ge/french/paragraphs.html": [
@@ -3284,7 +3284,7 @@
 "2026-12-31"
 ],
 "resources/le/french.html": [
-"9429eb925523e66f",
+"286fe00a7799820b",
 "2026-12-31"
 ],
 "resources/le/french/appeal-compte-rendu.html": [
@@ -3292,7 +3292,7 @@
 "2026-12-31"
 ],
 "resources/le/french/appeal-text-summary.html": [
-"7de163f9109a3078",
+"378236c42940ce94",
 "2026-12-31"
 ],
 "resources/le/french/argumentative-compte-rendu.html": [
@@ -3300,7 +3300,7 @@
 "2026-12-31"
 ],
 "resources/le/french/argumentative-text-summary.html": [
-"6a0990c27036cd51",
+"6180cb7b54fac024",
 "2026-12-31"
 ],
 "resources/le/french/compte-rendu.html": [
@@ -3312,19 +3312,19 @@
 "2026-12-31"
 ],
 "resources/le/french/history-text-summary.html": [
-"6b1a111e6ece9945",
+"c6a36cefa7566e53",
 "2026-12-31"
 ],
 "resources/le/french/l-appel/bac-exams.html": [
-"87443c3e743c74fc",
+"2fc9f62d64caf443",
 "2026-12-31"
 ],
 "resources/le/french/le-texte-argumentatif/bac-exams.html": [
-"47080960011a0062",
+"881ace74f249b15a",
 "2026-12-31"
 ],
 "resources/le/french/le-texte-d-histoire/bac-exams.html": [
-"311181dad65b1a42",
+"3da519f3783cfc4b",
 "2026-12-31"
 ],
 "resources/le/french/moktasabat.html": [
@@ -3348,7 +3348,7 @@
 "2026-12-31"
 ],
 "resources/le/german.html": [
-"ce8dc053212d41d8",
+"09749723bab683d6",
 "2026-12-31"
 ],
 "resources/le/german/exercises.html": [
@@ -3360,11 +3360,11 @@
 "2026-12-31"
 ],
 "resources/le/german/kunst-und-kultur/bac-exams.html": [
-"8c685a0131d699a7",
+"a7aaa39aa3895974",
 "2026-12-31"
 ],
 "resources/le/german/landeskunde/bac-exams.html": [
-"96a46dbb53b86889",
+"b532d0a04f84f567",
 "2026-12-31"
 ],
 "resources/le/german/moktasabat.html": [
@@ -3388,23 +3388,23 @@
 "2026-12-31"
 ],
 "resources/le/german/umwelt-und-naturschutz/bac-exams.html": [
-"aa41e921b0cea100",
+"9baf4811e87d2a6c",
 "2026-12-31"
 ],
 "resources/le/german/unit-1.html": [
-"8cfbb4e8253546bc",
+"229c3f9efc171506",
 "2026-12-31"
 ],
 "resources/le/german/unit-2.html": [
-"f850f218f843b6c5",
+"a7bdc046f01061fa",
 "2026-12-31"
 ],
 "resources/le/german/unit-3.html": [
-"4248ff27342d9642",
+"ad779a5f6886284f",
 "2026-12-31"
 ],
 "resources/le/german/unit-4.html": [
-"159ad4f01a8fb79e",
+"b4dc386483848e72",
 "2026-12-31"
 ],
 "resources/le/german/vocabulary.html": [
@@ -3412,7 +3412,7 @@
 "2026-12-31"
 ],
 "resources/le/german/wissenschaft-technik-medien/bac-exams.html": [
-"f25e19ac8036807b",
+"328d84c80489e34e",
 "2026-12-31"
 ],
 "resources/le/hist-geo.html": [
@@ -3568,7 +3568,7 @@
 "2026-12-31"
 ],
 "resources/le/italian.html": [
-"3b7a8d20cc507bb0",
+"2efc4bebf9fadbba",
 "2026-12-31"
 ],
 "resources/le/italian/alimentazione-moda-e-lavoro/bac-exams.html": [
@@ -3820,7 +3820,7 @@
 "2026-12-31"
 ],
 "resources/le/spanish.html": [
-"b882e82015bd3522",
+"3669c5ea4641ea40",
 "2026-12-31"
 ],
 "resources/le/spanish/derechos-humanos-y-medio-ambiente/bac-exams.html": [
@@ -4080,7 +4080,7 @@
 "2026-12-31"
 ],
 "resources/lp/french.html": [
-"64e1035f90cd978a",
+"b5a335d487c7c9fd",
 "2026-12-31"
 ],
 "resources/lp/french/appeal-compte-rendu.html": [
@@ -4088,7 +4088,7 @@
 "2026-12-31"
 ],
 "resources/lp/french/appeal-text-summary.html": [
-"04f4e25f96f4190f",
+"942850ce1a76bdfd",
 "2026-12-31"
 ],
 "resources/lp/french/argumentative-compte-rendu.html": [
@@ -4096,7 +4096,7 @@
 "2026-12-31"
 ],
 "resources/lp/french/argumentative-text-summary.html": [
-"717a5a915936d791",
+"ed1166a4552355d1",
 "2026-12-31"
 ],
 "resources/lp/french/compte-rendu.html": [
@@ -4108,19 +4108,19 @@
 "2026-12-31"
 ],
 "resources/lp/french/history-text-summary.html": [
-"8bb72ee989c6412e",
+"579d04f573f204f8",
 "2026-12-31"
 ],
 "resources/lp/french/l-appel/bac-exams.html": [
-"584f84a64cac926d",
+"46b0049c54ec8ef5",
 "2026-12-31"
 ],
 "resources/lp/french/le-texte-argumentatif/bac-exams.html": [
-"40db16e59da55277",
+"e02b1bd31ad271ad",
 "2026-12-31"
 ],
 "resources/lp/french/le-texte-d-histoire/bac-exams.html": [
-"9705197fdd05d9fa",
+"db4f72e7856486cc",
 "2026-12-31"
 ],
 "resources/lp/french/paragraphs.html": [
@@ -4856,7 +4856,7 @@
 "2026-12-31"
 ],
 "resources/math/french.html": [
-"41eacecbf40fb824",
+"f1156092109d851a",
 "2026-12-31"
 ],
 "resources/math/french/appeal-compte-rendu.html": [
@@ -4864,7 +4864,7 @@
 "2026-12-31"
 ],
 "resources/math/french/appeal-text-summary.html": [
-"12cb813fc639653e",
+"4e3ab9800313cb8c",
 "2026-12-31"
 ],
 "resources/math/french/argumentative-compte-rendu.html": [
@@ -4872,7 +4872,7 @@
 "2026-12-31"
 ],
 "resources/math/french/argumentative-text-summary.html": [
-"63ab6b2c9ca81d7d",
+"50278eb296c46b25",
 "2026-12-31"
 ],
 "resources/math/french/compte-rendu.html": [
@@ -4884,19 +4884,19 @@
 "2026-12-31"
 ],
 "resources/math/french/history-text-summary.html": [
-"ef90c8dec5d5311a",
+"a4e01d41f012c73b",
 "2026-12-31"
 ],
 "resources/math/french/l-appel/bac-exams.html": [
-"ce8e26e56a49643d",
+"9448bc74c2e1a367",
 "2026-12-31"
 ],
 "resources/math/french/le-texte-argumentatif/bac-exams.html": [
-"2558f63ab9baf042",
+"afec103fcae8f230",
 "2026-12-31"
 ],
 "resources/math/french/le-texte-d-histoire/bac-exams.html": [
-"8c168467f7bce5e6",
+"50e79909e93a4dc9",
 "2026-12-31"
 ],
 "resources/math/french/paragraphs.html": [
@@ -5844,7 +5844,7 @@
 "2026-12-31"
 ],
 "resources/sci/french.html": [
-"e4b35ccc3f9e3363",
+"7159873e0bfd4dc2",
 "2026-12-31"
 ],
 "resources/sci/french/appeal-compte-rendu.html": [
@@ -5852,7 +5852,7 @@
 "2026-12-31"
 ],
 "resources/sci/french/appeal-text-summary.html": [
-"a19b8e9dd30ea2de",
+"f66c21c195ade0d0",
 "2026-12-31"
 ],
 "resources/sci/french/argumentative-compte-rendu.html": [
@@ -5860,7 +5860,7 @@
 "2026-12-31"
 ],
 "resources/sci/french/argumentative-text-summary.html": [
-"98ca3b64c6c8c74b",
+"d812c85aeea66314",
 "2026-12-31"
 ],
 "resources/sci/french/compte-rendu.html": [
@@ -5872,19 +5872,19 @@
 "2026-12-31"
 ],
 "resources/sci/french/history-text-summary.html": [
-"0bd29171830d110f",
+"b8f0638358cbeac6",
 "2026-12-31"
 ],
 "resources/sci/french/l-appel/bac-exams.html": [
-"07f1c0fa292ba191",
+"3c79acb9b796e5fa",
 "2026-12-31"
 ],
 "resources/sci/french/le-texte-argumentatif/bac-exams.html": [
-"c8335374bc06a23e",
+"fa4382f0e577267e",
 "2026-12-31"
 ],
 "resources/sci/french/le-texte-d-histoire/bac-exams.html": [
-"8f8a9b99e8a66702",
+"a059031f66883e5c",
 "2026-12-31"
 ],
 "resources/sci/french/paragraphs.html": [
@@ -7104,7 +7104,7 @@
 "2026-12-31"
 ],
 "resources/tech/french.html": [
-"dc2da1208f6069e3",
+"92ac9e9e8041f2ee",
 "2026-12-31"
 ],
 "resources/tech/french/appeal-compte-rendu.html": [
@@ -7112,7 +7112,7 @@
 "2026-12-31"
 ],
 "resources/tech/french/appeal-text-summary.html": [
-"82663ddaa0ef8c40",
+"3ad552030b902f58",
 "2026-12-31"
 ],
 "resources/tech/french/argumentative-compte-rendu.html": [
@@ -7120,7 +7120,7 @@
 "2026-12-31"
 ],
 "resources/tech/french/argumentative-text-summary.html": [
-"e5066e34b11b7ea5",
+"224f376d3e00c7fb",
 "2026-12-31"
 ],
 "resources/tech/french/compte-rendu.html": [
@@ -7132,19 +7132,19 @@
 "2026-12-31"
 ],
 "resources/tech/french/history-text-summary.html": [
-"a27712865ace5256",
+"d5b202fbf5ba27a7",
 "2026-12-31"
 ],
 "resources/tech/french/l-appel/bac-exams.html": [
-"8895e627cba84240",
+"3a7a7229a00b8687",
 "2026-12-31"
 ],
 "resources/tech/french/le-texte-argumentatif/bac-exams.html": [
-"b45a7e8335677393",
+"464bf725a741ed12",
 "2026-12-31"
 ],
 "resources/tech/french/le-texte-d-histoire/bac-exams.html": [
-"645d19efe8789e82",
+"7fb8b6fff402306e",
 "2026-12-31"
 ],
 "resources/tech/french/paragraphs.html": [
