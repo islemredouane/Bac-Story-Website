@@ -97,7 +97,7 @@ function hideLoader() {
 function _liftLoader(loader) {
     const fade = () => {
         loader.classList.add('loader-hiding');
-        setTimeout(() => loader.remove(), 250);
+        setTimeout(() => loader.remove(), document.documentElement.classList.contains('bs-quick') ? 600 : 250);
     };
     const word = loader.querySelector('.nl-word');
     const nav = document.querySelector('.navbar');
