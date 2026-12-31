@@ -1,0 +1,333 @@
+{
+  "math-sci": {
+    "subject": "الرياضيات",
+    "short": "رياضيات",
+    "stream": "شعبة علوم تجريبية",
+    "specialty": "sci",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2015,
+      2026
+    ],
+    "year_list": [
+      2026,
+      2025,
+      2023,
+      2022,
+      2021,
+      2019,
+      2018,
+      2016,
+      2015
+    ],
+    "solved": true,
+    "files": [
+      [
+        "التجميعية 2015-2025",
+        "1k-_XS2ff36dk-MFqyC838yaBkRfnlXlS"
+      ],
+      [
+        "2026 الفصل الأول",
+        "1sDRmdtugv8tM_Iauc8EsGOTnoqDue10L"
+      ],
+      [
+        "2023",
+        "1oDCnbF6AndSHKxPLbrHerO_fvzcGNtVM"
+      ],
+      [
+        "2022",
+        "1aykslCzSFYeaIt2tPPa_qCjdKPX04YJY"
+      ],
+      [
+        "2021",
+        "1yp10VRj4qsuJ_eSv34GH7xWIc6qvnyWV"
+      ],
+      [
+        "2019",
+        "1fFR2EMjqR0s5H9RjMh9EQwE7aXtRJire"
+      ],
+      [
+        "2018",
+        "1IHJdK-wEd9UBZUMbejz_6pEUfhmlFMKc"
+      ],
+      [
+        "2016",
+        "1IVGRSsgf-17TfG-Ne2fjpjhqPSGif9K-"
+      ],
+      [
+        "2015",
+        "12YJt6NsiqVI28Hymo7VoVpZd1MKuGuPU"
+      ]
+    ]
+  },
+  "math-matheleme": {
+    "subject": "الرياضيات",
+    "short": "رياضيات",
+    "stream": "شعبة رياضيات",
+    "specialty": "matheleme",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2015,
+      2026
+    ],
+    "year_list": [
+      2026,
+      2025,
+      2024,
+      2020,
+      2019,
+      2018,
+      2016,
+      2015
+    ],
+    "solved": true,
+    "files": [
+      [
+        "التجميعية 2015-2025",
+        "1chiLCQjRUru5sGUlkgedKEKT8VJw7UQF"
+      ],
+      [
+        "2026 الفصل الثاني",
+        "1BC92EL1mNqxi5vFeAqeyplNHjEoU56nK"
+      ],
+      [
+        "2025",
+        "1PVrMIagrwNSr74_WGrrInuZsqCs9vJP2"
+      ],
+      [
+        "2024",
+        "1WqceqIAPn3K2aMqV4BU5hiNfH21ixBex"
+      ],
+      [
+        "2020",
+        "1Zsqnw3Cx7yF4NfIChnidu7bbGEpdDCn4"
+      ],
+      [
+        "2019",
+        "1PXpUvlmkTH93YPVKbU4CKSGapQB1iRRA"
+      ],
+      [
+        "2018",
+        "1b9-_hT5bdNDETbDH470lAZPbbJG1xXZx"
+      ],
+      [
+        "2016",
+        "1qN-St74oQJ--31_UqjVNmToZYO8OiioE"
+      ]
+    ]
+  },
+  "physique-matheleme": {
+    "subject": "العلوم الفيزيائية",
+    "short": "فيزياء",
+    "stream": "شعبة رياضيات",
+    "specialty": "matheleme",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2016,
+      2026
+    ],
+    "year_list": [
+      2026,
+      2024,
+      2016
+    ],
+    "solved": true,
+    "files": [
+      [
+        "التجميعية 2016-2024",
+        "1b0DYrhneRMdFPOoiTtbMwbnFWEhMHxze"
+      ],
+      [
+        "2026",
+        "1G9QtfQZD9dz0bP3Cyj1zNWJOXlF8L3Ng"
+      ]
+    ]
+  },
+  "physique-tech": {
+    "subject": "العلوم الفيزيائية",
+    "short": "فيزياء",
+    "stream": "شعبة تقني رياضي",
+    "specialty": "tech",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2016,
+      2026
+    ],
+    "year_list": [
+      2026,
+      2024,
+      2016
+    ],
+    "solved": true,
+    "files": [
+      [
+        "التجميعية 2016-2024",
+        "1b0DYrhneRMdFPOoiTtbMwbnFWEhMHxze"
+      ],
+      [
+        "2026",
+        "1G9QtfQZD9dz0bP3Cyj1zNWJOXlF8L3Ng"
+      ]
+    ]
+  },
+  "physique-sci": {
+    "subject": "العلوم الفيزيائية",
+    "short": "فيزياء",
+    "stream": "شعبة علوم تجريبية",
+    "specialty": "sci",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2015,
+      2026
+    ],
+    "year_list": [
+      2026,
+      2025,
+      2015
+    ],
+    "solved": true,
+    "files": [
+      [
+        "التجميعية 2015-2025",
+        "1j_S_fZ03mwheOj6DJ7aWIaPzancCswyr"
+      ],
+      [
+        "2026",
+        "19svkY2huyeD8xsA22XAYiVBK8ZagPDUB"
+      ]
+    ]
+  },
+  "sci-matheleme": {
+    "subject": "العلوم الطبيعية",
+    "short": "علوم",
+    "stream": "شعبة رياضيات",
+    "specialty": "matheleme",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2019,
+      2026
+    ],
+    "year_list": [
+      2026,
+      2025,
+      2019
+    ],
+    "solved": true,
+    "files": [
+      [
+        "2026",
+        "17HWTXvy68qoTK30bIzDsB5Md4kr3eOJx"
+      ],
+      [
+        "2025",
+        "1hyR_gnVCjMuAJscjs_mN0V-ebJDr2eLN"
+      ],
+      [
+        "2019",
+        "1AhKcuSAHzx5fsm2jymUsb6jyedDsw6Bf"
+      ]
+    ]
+  },
+  "sci-sci": {
+    "subject": "العلوم الطبيعية",
+    "short": "علوم",
+    "stream": "شعبة علوم تجريبية",
+    "specialty": "sci",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2019,
+      2025
+    ],
+    "year_list": [
+      2025,
+      2024,
+      2019
+    ],
+    "solved": false,
+    "files": [
+      [
+        "2025 حل الموضوع الأول",
+        "1RlP9iaE-JuEtX2uECboBDCL4me220YIe"
+      ],
+      [
+        "2024 بدون حل",
+        "1hGj0dWcl0CtGg-5mQINMQsj0Fw_h-I4f"
+      ],
+      [
+        "2019",
+        "1VlKazmN2DiL8TMIxdB6fAfm09_78ltTl"
+      ]
+    ]
+  },
+  "french": {
+    "subject": "اللغة الفرنسية",
+    "short": "فرنسية",
+    "stream": "شعبتي رياضيات وعلوم تجريبية",
+    "specialty": "sci",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2019,
+      2019
+    ],
+    "year_list": [
+      2019
+    ],
+    "solved": true,
+    "files": [
+      [
+        "2019",
+        "1U1bosOCMBwWLGLtTaeedHZ_2xhrx8QIG"
+      ]
+    ],
+    "back": "العودة إلى مواضيع أشبال الأمة"
+  },
+  "tamazight": {
+    "subject": "اللغة الأمازيغية",
+    "short": "أمازيغية",
+    "stream": "شعبتي رياضيات وعلوم تجريبية",
+    "specialty": "sci",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2025,
+      2025
+    ],
+    "year_list": [
+      2025
+    ],
+    "solved": true,
+    "files": [
+      [
+        "2025",
+        "1TBsxQGPbakGTY5-KcmW4iu3D1edPisnb"
+      ]
+    ],
+    "back": "العودة إلى مواضيع أشبال الأمة"
+  },
+  "history-geo": {
+    "subject": "التاريخ والجغرافيا",
+    "short": "تاريخ وجغرافيا",
+    "stream": "شعبتي رياضيات وعلوم تجريبية",
+    "specialty": "sci",
+    "icon": "fa-solid fa-person-military-rifle",
+    "years": [
+      2024,
+      2025
+    ],
+    "year_list": [
+      2025,
+      2024
+    ],
+    "solved": false,
+    "files": [
+      [
+        "2025",
+        "1LqqyXQ9SS9aNCBLwLLfFHIkyN8Erov1W"
+      ],
+      [
+        "2024 بدون حل",
+        "1pRQ9EA4eE6vuBHa1qYRlcRbcPIcOwux3"
+      ]
+    ],
+    "back": "العودة إلى مواضيع أشبال الأمة"
+  }
+}

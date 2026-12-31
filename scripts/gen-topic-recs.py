@@ -190,12 +190,14 @@ SIMHUB = {'matheleme': '/simulation/math', 'sci': '/simulation/science', 'tech':
 ACH = {'matheleme': 'matheleme', 'sci': 'sci', 'tech': 'tech'}
 for f in sorted(os.listdir(os.path.join(ROOT, 'topics', 'achbal-eloma'))):
     if not f.endswith('.html'): continue
-    name = f[:-5]; kind, st = name.rsplit('-', 1)
-    if st not in STREAMS: continue
+    name = f[:-5]; kind, _, st = name.rpartition('-')
+    single = {'french': 'francais', 'tamazight': 'tamazight', 'history-geo': 'histoire-geo'}.get(name)
+    if single: kind, st = name, 'sci'   # one paper for both scientific streams
+    elif st not in STREAMS: continue
     sk = STREAMS[st]; pages, catalog = {}, {}
     gk = f'ach-{name}'
-    if kind in ('math', 'physique', 'sci'):
-        x = {'math': 'math', 'physique': 'physique', 'sci': 'sciences-nat'}[kind]; ar = SUBJ[x][0]
+    if single or kind in ('math', 'physique', 'sci'):
+        x = single or {'math': 'math', 'physique': 'physique', 'sci': 'sciences-nat'}[kind]; ar = SUBJ[x][0]
         c = cards_for(st, x, ar, 'topics', 'ach')
         add(pages, catalog, name, pick(c, ['res', 'sim', 'year', 'exc', 'chan']), 'ابدأ بالمراجعة', ar)
     else:   # all subjects, one session

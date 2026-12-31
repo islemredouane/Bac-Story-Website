@@ -58261,6 +58261,153 @@
           ]
         }
       }
+    },
+    "ach-french": {
+      "path": "/topics/achbal-eloma/{slug}",
+      "heading": "تابع تحضيرك - {shuba}",
+      "streams": [
+        "sci"
+      ],
+      "catalog": {
+        "/resources/sci/french": {
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين اللغة الفرنسية",
+          "desc": "راجع دروس المادة وطبّق عليها قبل الموضوع التالي",
+          "cta": "تصفّح المراجعة",
+          "url": "/resources/sci/french"
+        },
+        "/simulation/science/french": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة اللغة الفرنسية بالمؤقت",
+          "desc": "اختبر نفسك في ظروف الامتحان الحقيقي مع التصحيح بعده",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/science/french"
+        },
+        "/bac-2026/sci/topics/francais": {
+          "icon": "fa-file-contract",
+          "title": "موضوع اللغة الفرنسية بكالوريا 2026",
+          "desc": "جرّب موضوعًا من دورة أخرى بنفس الشعبة",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/francais"
+        },
+        "/topics/excellence-topics/sci/french": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في اللغة الفرنسية",
+          "desc": "مواضيع مقترحة للتدرب بمستوى أعلى",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/sci/french"
+        }
+      },
+      "pages": {
+        "french": {
+          "badge": "ابدأ بالمراجعة",
+          "heading": "تابع تحضيرك في اللغة الفرنسية - {shuba}",
+          "recommend": [
+            "/resources/sci/french",
+            "/simulation/science/french",
+            "/bac-2026/sci/topics/francais",
+            "/topics/excellence-topics/sci/french"
+          ]
+        }
+      }
+    },
+    "ach-history-geo": {
+      "path": "/topics/achbal-eloma/{slug}",
+      "heading": "تابع تحضيرك - {shuba}",
+      "streams": [
+        "sci"
+      ],
+      "catalog": {
+        "/resources/sci/hist-geo": {
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين التاريخ والجغرافيا",
+          "desc": "راجع دروس المادة وطبّق عليها قبل الموضوع التالي",
+          "cta": "تصفّح المراجعة",
+          "url": "/resources/sci/hist-geo"
+        },
+        "/simulation/science/history-geography": {
+          "icon": "fa-stopwatch",
+          "title": "محاكاة التاريخ والجغرافيا بالمؤقت",
+          "desc": "اختبر نفسك في ظروف الامتحان الحقيقي مع التصحيح بعده",
+          "cta": "ابدأ المحاكاة",
+          "url": "/simulation/science/history-geography"
+        },
+        "/bac-2026/sci/topics/histoire-geo": {
+          "icon": "fa-file-contract",
+          "title": "موضوع التاريخ والجغرافيا بكالوريا 2026",
+          "desc": "جرّب موضوعًا من دورة أخرى بنفس الشعبة",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/histoire-geo"
+        },
+        "/topics/excellence-topics/sci/histgeo": {
+          "icon": "fa-medal",
+          "title": "مواضيع التميز في التاريخ والجغرافيا",
+          "desc": "مواضيع مقترحة للتدرب بمستوى أعلى",
+          "cta": "افتح المواضيع",
+          "url": "/topics/excellence-topics/sci/histgeo"
+        }
+      },
+      "pages": {
+        "history-geo": {
+          "badge": "ابدأ بالمراجعة",
+          "heading": "تابع تحضيرك في التاريخ والجغرافيا - {shuba}",
+          "recommend": [
+            "/resources/sci/hist-geo",
+            "/simulation/science/history-geography",
+            "/bac-2026/sci/topics/histoire-geo",
+            "/topics/excellence-topics/sci/histgeo"
+          ]
+        }
+      }
+    },
+    "ach-tamazight": {
+      "path": "/topics/achbal-eloma/{slug}",
+      "heading": "تابع تحضيرك - {shuba}",
+      "streams": [
+        "sci"
+      ],
+      "catalog": {
+        "/resources/sci/Tamaziɣt": {
+          "icon": "fa-book-open",
+          "title": "ملخصات وتمارين اللغة الأمازيغية",
+          "desc": "راجع دروس المادة وطبّق عليها قبل الموضوع التالي",
+          "cta": "تصفّح المراجعة",
+          "url": "/resources/sci/Tamaziɣt"
+        },
+        "/bac-2026/sci/topics/tamazight": {
+          "icon": "fa-file-contract",
+          "title": "موضوع اللغة الأمازيغية بكالوريا 2026",
+          "desc": "جرّب موضوعًا من دورة أخرى بنفس الشعبة",
+          "cta": "افتح الموضوع",
+          "url": "/bac-2026/sci/topics/tamazight"
+        },
+        "/topics/bac-2025/sci/topics/tamazight": {
+          "icon": "fa-file-contract",
+          "title": "موضوع اللغة الأمازيغية بكالوريا 2025",
+          "desc": "جرّب موضوعًا من دورة أخرى بنفس الشعبة",
+          "cta": "افتح الموضوع",
+          "url": "/topics/bac-2025/sci/topics/tamazight"
+        },
+        "/topics/bac-2024/sci/topics/tamazight": {
+          "icon": "fa-file-contract",
+          "title": "موضوع اللغة الأمازيغية بكالوريا 2024",
+          "desc": "جرّب موضوعًا من دورة أخرى بنفس الشعبة",
+          "cta": "افتح الموضوع",
+          "url": "/topics/bac-2024/sci/topics/tamazight"
+        }
+      },
+      "pages": {
+        "tamazight": {
+          "badge": "ابدأ بالمراجعة",
+          "heading": "تابع تحضيرك في اللغة الأمازيغية - {shuba}",
+          "recommend": [
+            "/resources/sci/Tamaziɣt",
+            "/bac-2026/sci/topics/tamazight",
+            "/topics/bac-2025/sci/topics/tamazight",
+            "/topics/bac-2024/sci/topics/tamazight"
+          ]
+        }
+      }
     }
   },
   "shuba": {

@@ -10990,6 +10990,14 @@ button, a.main-btn, a.spec-detail-btn, .modern-cta-btn, .spec-nav-btn, .gcta-btn
 .pdf-switcher-tab.active {
     color: #fff;
 }
+/* many files (أشبال الأمة years): the bar scrolls sideways */
+.pdf-switcher-toggle.is-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.pdf-switcher-toggle.is-scroll::-webkit-scrollbar { display: none; }
+.pdf-switcher-toggle.is-scroll .pdf-switcher-tab { flex-shrink: 0; width: auto !important; min-width: 0 !important; }
 @media (max-width: 600px) {
     .pdf-switcher-wrap { display: flex; justify-content: center; }
     .pdf-switcher-toggle { max-width: 100%; }
