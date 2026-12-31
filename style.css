@@ -8005,14 +8005,14 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 .adp-pkg--featured .adp-pkg-btn--tg {
-    background: linear-gradient(135deg, #2c5cc5, #1e3fa0);
+    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
     border: none;
     box-shadow: 0 6px 22px rgba(44, 92, 197, 0.21);
     color: white;
 }
 
 .adp-pkg--featured .adp-pkg-btn--tg:hover {
-    background: linear-gradient(135deg, #3d6dd8, #2c5cc5);
+    background: linear-gradient(135deg, #2c5cc5 0%, #3d6ee0 55%, #5585f0 100%);
     box-shadow: 0 10px 28px rgba(44, 92, 197, 0.27);
     color: white;
 }
@@ -8097,7 +8097,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 /* ── PACKAGES ─────────────────────────────────────────────── */
 .adp-packages {
     padding: 5.5rem 1.5rem;
-    background: linear-gradient(145deg, #162560 0%, #1e3fa0 100%);
+    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);   /* same as .navbar and footer */
     direction: rtl;
     position: relative;
     overflow: hidden;
@@ -8106,9 +8106,12 @@ body.pdf-body-lock [id="footer-placeholder"] {
 .adp-packages::before {
     content: '';
     position: absolute;
-    inset: 0;
-    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-    background-size: 28px 28px;
+    top: -90px;
+    left: -70px;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.14) 0%, transparent 70%);
     pointer-events: none;
 }
 
@@ -8129,7 +8132,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 .adp-packages-header p {
     font-family: 'Tajawal', sans-serif;
     font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.4);
+    color: rgba(255, 255, 255, 0.82);
     margin: 0;
 }
 
@@ -8142,8 +8145,8 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 .adp-pkg {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.09);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 24px;
     padding: 2rem 1.6rem;
     display: flex;
@@ -8154,8 +8157,8 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 .adp-pkg:hover {
     transform: translateY(-5px);
-    border-color: rgba(255, 255, 255, 0.18);
-    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.14);
 }
 
 .adp-pkg--featured {
@@ -8197,13 +8200,13 @@ body.pdf-body-lock [id="footer-placeholder"] {
     width: 60px;
     height: 60px;
     border-radius: 16px;
-    background: rgba(44, 92, 197, 0.12);
+    background: rgba(255, 255, 255, 0.14);
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0 auto 1rem;
     font-size: 1.4rem;
-    color: #5b86e5;
+    color: #fff;
 }
 
 .adp-pkg--featured .adp-pkg-icon {
@@ -8226,7 +8229,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 .adp-pkg-sub {
     font-family: 'Tajawal', sans-serif;
     font-size: 0.8rem;
-    color: rgba(255, 255, 255, 0.38);
+    color: rgba(255, 255, 255, 0.78);
     margin: 0;
 }
 
@@ -8244,7 +8247,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 .adp-pkg-list li {
     font-family: 'Tajawal', sans-serif;
     font-size: 0.875rem;
-    color: rgba(255, 255, 255, 0.65);
+    color: rgba(255, 255, 255, 0.9);
     padding: 0.45rem 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     display: flex;
@@ -8296,13 +8299,13 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 .adp-pkg--featured .adp-pkg-btn {
-    background: linear-gradient(135deg, #2c5cc5, #1e3fa0);
+    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
     border: none;
     box-shadow: 0 6px 22px rgba(44, 92, 197, 0.21);
 }
 
 .adp-pkg--featured .adp-pkg-btn:hover {
-    background: linear-gradient(135deg, #3d6dd8, #2c5cc5);
+    background: linear-gradient(135deg, #2c5cc5 0%, #3d6ee0 55%, #5585f0 100%);
     box-shadow: 0 12px 32px rgba(44, 92, 197, 0.30);
     color: white;
 }
@@ -8353,7 +8356,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
     width: 58px;
     height: 58px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #2c5cc5, #1e3fa0);
+    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
     color: white;
     font-family: 'Pattaya', serif;
     font-size: 1.2rem;
