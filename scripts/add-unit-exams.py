@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the "تجميعيات البكالوريات" page of each language unit from scripts/unit-exams.json:
-page, button on the unit hub (English) or the subject page (other languages), the hub page
+page, button inside the unit (never one button per unit on the subject page), the hub page
 /topics/units-compilations, structured data, recommendation cards, search index, llms.txt.
 Safe to run again after adding or changing files. Afterwards run build-related.py,
 stamp-versions.py, commit, then generate-sitemap.py."""
@@ -26,6 +26,16 @@ SUBJ = {'english': ('الإنجليزية', 'اللغة الإنجليزية', '
 FRENCH_CARDS = {'l-appel': ['appeal-text-summary', 'appeal-compte-rendu'],
                 'le-texte-argumentatif': ['argumentative-text-summary', 'argumentative-compte-rendu'],
                 'le-texte-d-histoire': ['history-text-summary', 'history-compte-rendu']}
+# the page of each unit that holds its compilation button: slug -> (page, button label, back label)
+UNIT_PAGE = {
+    'german': {'landeskunde': ('unit-1', 'تجميعية بكالوريات الوحدة', 'العودة للوحدة الأولى'),
+               'kunst-und-kultur': ('unit-2', 'تجميعية بكالوريات الوحدة', 'العودة للوحدة الثانية'),
+               'wissenschaft-technik-medien': ('unit-3', 'تجميعية بكالوريات الوحدة', 'العودة للوحدة الثالثة'),
+               'umwelt-und-naturschutz': ('unit-4', 'تجميعية بكالوريات الوحدة', 'العودة للوحدة الرابعة')},
+    'french': {'le-texte-d-histoire': ('history-text-summary', 'تجميعية بكالوريات النص التاريخي', 'العودة لملخص النص التاريخي'),
+               'le-texte-argumentatif': ('argumentative-text-summary', 'تجميعية بكالوريات النص الحجاجي', 'العودة لملخص النص الحجاجي'),
+               'l-appel': ('appeal-text-summary', 'تجميعية بكالوريات نص النداء', 'العودة لملخص نص النداء')}}
+# Italian and Spanish have no unit pages: their subject page gets one button to the units list
 HUB = '/topics/units-compilations'
 HUB_NAME = 'تجميعيات البكالوريات حسب الوحدات'
 
@@ -295,8 +305,20 @@ def build_hub(built, index, llms):
             lines.append(f'- [تجميعية بكالوريات {name} - {PHYSICS} - شعبة {STREAM[st]}]({SITE}{page_url})')
     for subject, st, _, uname, page_url in built:
         lines.append(f'- [تجميعية بكالوريات {uname} مع الحل - {SUBJ[subject][1]} - شعبة {STREAM[st]}]({SITE}{page_url})')
-    llms = llms.split('\n' + head)[0].rstrip('\n') + '\n\n' + '\n'.join(lines) + '\n'
-    return llms
+    # replace only this section: the ones after it stay
+    before, _, old = llms.partition('\n' + head)
+    after = old[old.index('\n## '):] if '\n## ' in old else '\n'
+    return before.rstrip('\n') + '\n\n' + '\n'.join(lines) + ('\n' + after if after != '\n' else '\n')
+
+def remove_button(s, page_url, full):
+    s = re.sub(rf'[ \t]*<a class="main-btn" href="{re.escape(page_url)}">.*?</a>\r?\n', '', s, flags=re.S)
+    def f(graph):
+        for n in graph:
+            if 'hasPart' in n:
+                n['hasPart'] = [x for x in n['hasPart'] if x.get('url') != full]
+                if not n['hasPart']:
+                    del n['hasPart']
+    return ld(s, f) if f'"{full}"' in s else s
 
 def main():
     data = json.loads(read('scripts/unit-exams.json'))
@@ -320,7 +342,8 @@ def main():
                 url = f'{base}/{unit}'
                 page_url, full = f'{url}/{SLUG}', f'{SITE}{url}/{SLUG}'
                 # English units have their own hub and vocabulary page; the other languages do not
-                hubf = url[1:] + '.html' if english else base[1:] + '.html'
+                unit_page = UNIT_PAGE.get(subject, {}).get(unit)
+                hubf = (url if english else f'{base}/{unit_page[0]}' if unit_page else base)[1:] + '.html'
                 source = f'{url}/vocabulary' if english else f'{base}/summaries'
                 hub = read(hubf)
                 unit_label = re.search(r'<h2>(الوحدة [^:]+):', hub).group(1) if english else ''
@@ -383,10 +406,49 @@ def main():
                 s, n = re.subn(r'(<!-- exam-info:start -->.*?<!-- exam-info:end -->\r?\n)\s*?([ \t]*<div style="text-align:center;margin-top:1\.5rem;">\s*<a [^>]*class="modern-cta-btn">.*?</a>\s*</div>\r?\n)',
                                lambda m: m.group(2) + m.group(1), s, count=1, flags=re.S)
                 assert n == 1, full
+                if unit_page:  # back to the unit, not to the subject
+                    up = f'{SITE}{base}/{unit_page[0]}'
+                    s, n = re.subn(r'<a href="[^"]*" class="modern-cta-btn"><i class="fas fa-arrow-right"></i>[^<]*</a>',
+                                   lambda m: f'<a href="{up}" class="modern-cta-btn"><i class="fas fa-arrow-right"></i> {unit_page[2]}</a>', s, count=1)
+                    assert n == 1, full
+                    def crumb(graph):
+                        for n in graph:
+                            b = n if n['@type'] == 'BreadcrumbList' else n.get('breadcrumb')
+                            if b and 'itemListElement' in b:
+                                b['itemListElement'].insert(-1, {'@type': 'ListItem', 'position': 0, 'name': unit_page[2].replace('العودة لل', 'ال').replace('العودة ل', ''), 'item': up})
+                                for i, x in enumerate(b['itemListElement']):
+                                    x['position'] = i + 1
+                    s = ld(s, crumb)
                 write(f'{url[1:]}/{SLUG}.html', s)
 
-                # the hub or subject page: one button and structured data
-                if f'href="{page_url}"' not in hub:
+                # the unit: one button and structured data
+                if not english:  # no button per unit on the subject page
+                    sf = base[1:] + '.html'
+                    before = read(sf)
+                    after = remove_button(before, page_url, full)
+                    if not unit_page and f'href="{HUB}/{subject}"' not in after:
+                        snl = '\r\n' if '\r\n' in after else '\n'
+                        one = (f'                <a class="main-btn" href="{HUB}/{subject}">{snl}'
+                               f'                    <i class="fas fa-layer-group"></i> {HUB_NAME}{snl}                </a>{snl}')
+                        after = re.sub(r'(<div class="btn-container">.*?)([ \t]*</div>)',
+                                       lambda m: m.group(1) + one + m.group(2), after, count=1, flags=re.S)
+                    if after != before:
+                        write(sf, after)
+                if unit_page:
+                    hnl = '\r\n' if '\r\n' in hub else '\n'
+                    if f'href="{page_url}"' not in hub:
+                        button = (f'                <div style="margin-bottom:20px;">{hnl}'
+                                  f'                    <a href="{page_url}" class="modern-cta-btn"><i class="fas fa-layer-group"></i> {unit_page[1]}</a>{hnl}'
+                                  f'                </div>{hnl}')
+                        hub, n = re.subn(r'(class="search-telegram-btn">.*?</a>\r?\n)', lambda m: m.group(1) + button, hub, count=1, flags=re.S)
+                        assert n == 1, hubf
+                        def unit_ld(graph):
+                            w = next(n for n in graph if n['@type'] in ('WebPage', 'LearningResource'))
+                            w.setdefault('hasPart', []).append({'@type': 'WebPage', '@id': full + '#webpage', 'url': full, 'name': name})
+                        write(hubf, ld(hub, unit_ld))
+                elif not english:
+                    pass
+                elif f'href="{page_url}"' not in hub:
                     hnl = '\r\n' if '\r\n' in hub else '\n'
                     button = (f'                <a class="main-btn" href="{page_url}">{hnl}'
                               f'                    <i class="fas fa-layer-group"></i> {label}{hnl}                </a>{hnl}')
@@ -410,7 +472,7 @@ def main():
                     g = next(g for g in cfg['groups'].values()
                              if g['path'] == f'/resources/{{stream}}/{subject}/{{slug}}' and st in g['streams'])
                     key = f'{unit}/{SLUG}'
-                    first = FRENCH_CARDS.get(unit, []) + ['summaries']
+                    first = (FRENCH_CARDS.get(unit) or ([unit_page[0]] if unit_page else [])) + ['summaries']
                     rest = [k for k in g['catalog'] if k not in first and '/' not in k]
                     recommend = (first + rest)[:4]
                 g['catalog'][key] = {'icon': 'fa-layer-group', 'title': f'{BTN} {uname}',
