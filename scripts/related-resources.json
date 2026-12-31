@@ -445,12 +445,6 @@
           "title": "خطة التميز في الإيطالية",
           "desc": "خطة مراجعة منظّمة للمادة",
           "cta": "افتح الخطة"
-        },
-        "subject-plans/german": {
-          "icon": "fa-language",
-          "title": "خطة التميز في الألمانية",
-          "desc": "خطة مراجعة منظّمة للمادة",
-          "cta": "افتح الخطة"
         }
       },
       "pages": {
@@ -44880,10 +44874,10 @@
           "cta": "افتح المواضيع"
         },
         "x-subjplan": {
+          "cta": "افتح الخطة",
+          "desc": "الوحدات والقواعد والوضعية في ملف واحد",
           "icon": "fa-list-check",
           "title": "خطة التميز في اللغة الألمانية",
-          "desc": "الوحدات والقواعد والفقرات في ملف واحد",
-          "cta": "افتح الخطة",
           "url": "/plans/subject-plans/german"
         }
       },
@@ -44902,8 +44896,8 @@
           "recommend": [
             "moktasabat",
             "paragraphs",
-            "x-subjplan",
-            "x-exc"
+            "x-topic",
+            "x-subjplan"
           ]
         },
         "moktasabat": {
@@ -44911,7 +44905,7 @@
           "recommend": [
             "paragraphs",
             "program",
-            "x-subjplan",
+            "x-plans",
             "x-exc"
           ]
         },
