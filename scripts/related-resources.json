@@ -618,6 +618,15 @@
             "simulation",
             "subject-plans-hub"
           ]
+        },
+        "subject-plans/german": {
+          "badge": "الأحدث",
+          "recommend": [
+            "monthly/december",
+            "bac-topics",
+            "simulation",
+            "subject-plans-hub"
+          ]
         }
       }
     },
@@ -44863,6 +44872,13 @@
           "title": "تجميعيات البكالوريات Umwelt und Naturschutz",
           "desc": "مواضيع سنوات سابقة في وحدة Umwelt und Naturschutz",
           "cta": "افتح المواضيع"
+        },
+        "x-subjplan": {
+          "cta": "افتح الخطة",
+          "desc": "الوحدات والقواعد والوضعية في ملف واحد",
+          "icon": "fa-list-check",
+          "title": "خطة التميز في اللغة الألمانية",
+          "url": "/plans/subject-plans/german"
         }
       },
       "pages": {
@@ -44881,7 +44897,7 @@
             "moktasabat",
             "paragraphs",
             "x-topic",
-            "x-exc"
+            "x-subjplan"
           ]
         },
         "moktasabat": {
@@ -44907,7 +44923,7 @@
           "recommend": [
             "summaries",
             "topics",
-            "x-bactopics",
+            "x-subjplan",
             "x-topic"
           ]
         },
@@ -44970,7 +44986,7 @@
           "recommend": [
             "unit-4",
             "unit-3",
-            "x-bactopics",
+            "x-subjplan",
             "x-sim"
           ]
         },
