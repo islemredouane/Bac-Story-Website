@@ -6904,6 +6904,8 @@ body.pdf-body-lock [id="footer-placeholder"] {
     .ad-card.no-stat .ad-card-rail {
         flex: none;
         flex-direction: row;
+        align-items: baseline;
+        white-space: nowrap;
         justify-content: flex-start;
         gap: 12px;
         padding: 12px 16px;
@@ -6912,6 +6914,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
     }
 
     .ad-card-rail > i {
+        align-self: center;
         font-size: 1.125rem;
     }
 
