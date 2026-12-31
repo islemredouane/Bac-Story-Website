@@ -324,8 +324,7 @@ const simSpa = [
     T('اختبار الفصل الأول 06', '15M4mSUnVTGI1ZaCwIW0MVU6WKQq-a2Kp', '1exubgeRNZmOQhdvsETKsTDGV0Ll0vEwt', 120, 'BAC STORY'),
     T('اختبار الفصل الأول 07', '1hVbtQyGwzvwlqzM-mXpfW9ZLTxA8qwUk', '1C9opXMdwbBxGQBCh3dta99zgfvPYsm2_', 180, 'BAC STORY'),
     T('اختبار الفصل الأول 08', '1A7dPrMU8YhVNU5i8DxkTwzQnAuABR2DV', '1yZKaNHrOVqlIQKJnBJ8ywUimMfOJKi1P', 120, 'BAC STORY'),
-    T('اختبار الفصل الأول 09', '1w401fq7jrm-FuaK1LiQHts1YZMUHrFGN', '15NF8cQUpsVbBROggrGv5kmri9GcKXirZ', 180, 'BAC STORY'),
-    T('اختبار الفصل الأول 10', '1COq7QdZkpmvOROo-mVOjd7JZqBy3vj7P', '196mjXc05_W-r8BDQKZ81vb-2NrzYlMM1', 120, 'BAC STORY')
+    T('اختبار الفصل الأول 09', '1w401fq7jrm-FuaK1LiQHts1YZMUHrFGN', '15NF8cQUpsVbBROggrGv5kmri9GcKXirZ', 180, 'BAC STORY')
 ];
 simTermData.lang_spanish["اللغة الإسبانية"] = simSpa;
 
