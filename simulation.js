@@ -406,12 +406,12 @@ const examData = {
     ['tech_elec','tech_civil','tech_mech','tech_process'].forEach(sp => append(gs(sp,'الرياضيات'), [ch25('1tijI0A11Q9NCRWtpiwkBm4-l_S341QW0','1OcWlHda7sMKCrj42QqVWotZReysXyg3m')]));
 
     // ── العلوم الفيزيائية ──────────────────────────────────────────────────
-    append(gs('science','العلوم الفيزيائية'), [ch25('1IgPS3Ku_0Ma1az354qscA3eSoL97KJur','1VQFMhIUH2dheM7-w-qa7C4TCSRkDfHwW'), ch25('14zKuCg5E8EyBzLSJmLLp1oSz8ZRaq3dQ','1DNljb8e-jf9TqlFxchpjLNu47DcD0AEV')]);
-    ['math','tech_elec','tech_civil','tech_mech','tech_process'].forEach(sp => append(gs(sp,'العلوم الفيزيائية'), [ch25('1wv5enNecBYAyTvqL-5i76YzAj-lAm1Bs','1ttLump9L-G6SrvZ7mzIQ_mWVOcOM1BY6')]));
+    append(gs('science','العلوم الفيزيائية'), [ch25('14zKuCg5E8EyBzLSJmLLp1oSz8ZRaq3dQ','1DNljb8e-jf9TqlFxchpjLNu47DcD0AEV')]);
+    ['math','tech_elec','tech_civil','tech_mech','tech_process'].forEach(sp => append(gs(sp,'العلوم الفيزيائية'), [ch25('1IgPS3Ku_0Ma1az354qscA3eSoL97KJur','1VQFMhIUH2dheM7-w-qa7C4TCSRkDfHwW')]));
 
     // ── العلوم الطبيعية ────────────────────────────────────────────────────
     append(gs('math','العلوم الطبيعية'),    [ch25('1eewIXNeBswcabob3liAi1XaDFdHbCyPk','1qJC5xijMn_lMufP6J9RqlIkJxHwCHWdQ')]);
-    append(gs('science','العلوم الطبيعية'), [ch25('1IZsaHc-m5sevJQUjbYc8ixNH4cN0HP5Q','1vLWdyy7psMYdUJMA4OVWmp7aIDEvmQGM')]);
+    append(gs('science','العلوم الطبيعية'), [ch25('1s5yytOJzYSUCk--ZSrxpUJ6xeQTgggOw','1y7dAcazeuagOuUmscFc8rgciweDPaTPC')]);
 
     // ── اللغة العربية (علمي + تقني + تسيير فقط) ──────────────────────────
     ['math','science','tech_elec','tech_civil','tech_mech','tech_process','management'].forEach(sp => append(gs(sp,'اللغة العربية'), [ch25('1b4e-y-1cC2PaXvkA6vad0wtwDGgu9p9w','1u5mPzx_A6e6JT4zf2pzBJfxxDTa1NXAA')]));
