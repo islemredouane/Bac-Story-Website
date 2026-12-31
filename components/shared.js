@@ -4,10 +4,11 @@
  */
 
 // ─── PAGE LOADER ─────────────────────────────────────────────────────────────
-// Every page draws the loader itself, in a tiny inline <script> right after <body>: the blue intro
-// on the first page of a visit, the light one (html.bs-quick) on the next ones.
+// Every page draws the loader itself, in a tiny inline <script> right after <body>: the same
+// mark (.ll letters) on every page. html.bs-quick (visited within the last 30 min) only affects
+// the ad strip's entrance, not this loader.
 const _loaderShownAt = window.__bsLoaderAt || Date.now();
-const _LOADER_MIN_MS = document.documentElement.classList.contains('bs-quick') ? 1000 : 1250; // the letters finish landing
+const _LOADER_MIN_MS = 1000; // the letters finish landing
 let _loaderDismissed = false;
 document.documentElement.classList.add('loader-up'); // style.css shows the page
 
@@ -92,25 +93,10 @@ function hideLoader() {
     setTimeout(function () { _liftLoader(loader); }, Math.max(0, _LOADER_MIN_MS - (Date.now() - _loaderShownAt)));
 }
 
-// The intro shrinks into the navbar and its wordmark lands on the navbar one; the page-change
-// loader, a page without a navbar and reduced motion simply fade.
+// The loader simply fades out.
 function _liftLoader(loader) {
-    const fade = () => {
-        loader.classList.add('loader-hiding');
-        setTimeout(() => loader.remove(), document.documentElement.classList.contains('bs-quick') ? 600 : 250);
-    };
-    const word = loader.querySelector('.nl-word');
-    const nav = document.querySelector('.navbar');
-    const brand = nav && nav.querySelector('.nav-brand a');
-    if (!word || !brand || document.documentElement.classList.contains('bs-quick') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return fade();
-    const n = nav.getBoundingClientRect(), b = brand.getBoundingClientRect(), w = word.getBoundingClientRect();
-    if (!b.width || n.top < -1) return fade();
-    const scale = parseFloat(getComputedStyle(brand).fontSize) / parseFloat(getComputedStyle(word).fontSize);
-    loader.style.setProperty('--nav-h', n.bottom + 'px');
-    word.style.transform = 'translate(' + (b.left + b.width / 2 - w.left - w.width / 2) + 'px,' +
-        (b.top + b.height / 2 - w.top - w.height / 2) + 'px) scale(' + scale + ')';
-    loader.classList.add('loader-lift');
-    setTimeout(fade, 560);
+    loader.classList.add('loader-hiding');
+    setTimeout(() => loader.remove(), 600);
 }
 
 // ─── GLOBAL CTA SECTION ──────────────────────────────────────────────────────

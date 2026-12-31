@@ -219,10 +219,9 @@ button i, a i, .btn i {
 
 /* ============================================
    PAGE LOADER — BAC STORY
-   The inline script after <body> draws it on every page. First page of a visit (a visit ends
-   after 30 minutes without activity): the blue intro, which lifts into the navbar (_liftLoader
-   in shared.js). Next pages (html.bs-quick): the same mark on white, which fades out. A navbar
-   stand-in holds the bar's place until the real one is injected.
+   The inline script after <body> draws it on every page: the same white mark (.ll letters), which
+   only appears and fades (_liftLoader in shared.js). A navbar stand-in holds the bar's place until
+   the real one is injected.
    ============================================ */
 .page-loader {
     position: fixed;
@@ -231,42 +230,12 @@ button i, a i, .btn i {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);
+    background: #fff;
+    overflow: hidden;
     clip-path: inset(0 0 0 0);
-    transition: opacity .2s ease;
+    transition: opacity .6s cubic-bezier(.4, 0, .2, 1);
 }
 .page-loader.loader-hiding { opacity: 0; pointer-events: none; }
-.page-loader.loader-lift { pointer-events: none; clip-path: inset(0 0 calc(100% - var(--nav-h, 65px)) 0); transition: clip-path .55s cubic-bezier(.65, 0, .35, 1), opacity .2s ease; }
-
-.nl-word {
-    direction: ltr;
-    white-space: nowrap;
-    font: 400 clamp(2.8rem, 11vw, 4.5rem)/1 'Pattaya', cursive;
-    letter-spacing: .115em;
-    color: #fff;
-    transition: transform .55s cubic-bezier(.65, 0, .35, 1);
-}
-.nl-word span { display: inline-block; animation: nlLetter .5s cubic-bezier(.34, 1.56, .64, 1) both; }
-.nl-word .nl-gap { width: .3em; }
-.nl-word span:nth-child(1) { animation-delay: 50ms; }
-.nl-word span:nth-child(2) { animation-delay: 130ms; }
-.nl-word span:nth-child(3) { animation-delay: 210ms; }
-.nl-word span:nth-child(5) { animation-delay: 360ms; }
-.nl-word span:nth-child(6) { animation-delay: 440ms; }
-.nl-word span:nth-child(7) { animation-delay: 520ms; }
-.nl-word span:nth-child(8) { animation-delay: 600ms; }
-.nl-word span:nth-child(9) { animation-delay: 680ms; }
-.nl-under { position: absolute; top: calc(50% + 3rem); left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; transition: opacity .18s ease; }
-.loader-lift .nl-under { opacity: 0; }
-.nl-line { position: relative; width: 200px; height: 4px; border-radius: 4px; overflow: hidden; background: rgba(255, 255, 255, .18); }
-.nl-line i { position: absolute; top: 0; bottom: 0; right: 0; width: 45%; border-radius: 4px; background: #ff6b35; animation: nlSweep 1.1s cubic-bezier(.65, 0, .35, 1) infinite; }
-.nl-tag { font: 500 1rem 'Tajawal', sans-serif; color: rgba(255, 255, 255, .9); direction: rtl; animation: nlUp .45s cubic-bezier(.23, 1, .32, 1) .25s both; }
-@keyframes nlLetter { from { opacity: 0; transform: translateY(-44px) scale(.75); } }
-@keyframes nlUp { from { opacity: 0; transform: translateY(16px); } }
-@keyframes nlSweep { from { transform: translateX(100%); } to { transform: translateX(-225%); } }
-
-/* next pages of a visit: the original white loader (.ll letters), it only appears and fades */
-html.bs-quick .page-loader { background: #fff; overflow: hidden; transition: opacity .6s cubic-bezier(.4, 0, .2, 1); }
 
 /* ── Subtle background tint (matches site's light feel) ─────────── */
 .loader-orb {
@@ -530,9 +499,7 @@ html.bs-quick .page-loader { background: #fff; overflow: hidden; transition: opa
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .nl-word span, .nl-tag { animation: none; }
     .ll, .loader-divider, .loader-tagline, .loader-bar { animation: none; opacity: 1; transform: none; }
-    .nl-line i { animation: none; width: 100%; }
 }
 
 /* ============================================
@@ -1763,9 +1730,9 @@ body.search-active .mobile-bottom-bar {
    and nobody sees them. The rule follows the loader itself, so they start as soon as it begins to
    fade, however it goes away (normal boot, a failed boot, or a failsafe), and simply run in a
    browser without :has(). */
-body:has(> #page-loader:not(.loader-hiding):not(.loader-lift)) .shiny-text,
-body:has(> #page-loader:not(.loader-hiding):not(.loader-lift)) .crc-stat-num,
-body:has(> #page-loader:not(.loader-hiding):not(.loader-lift)) .hp-wall-skel-card {
+body:has(> #page-loader:not(.loader-hiding)) .shiny-text,
+body:has(> #page-loader:not(.loader-hiding)) .crc-stat-num,
+body:has(> #page-loader:not(.loader-hiding)) .hp-wall-skel-card {
     animation-play-state: paused;
 }
 
