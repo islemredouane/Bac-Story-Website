@@ -270,7 +270,6 @@ html.bs-quick .page-loader { background: #fff; }
 html.bs-quick .nl-word { color: #2c5cc5; }
 html.bs-quick .nl-tag { color: var(--text-light); }
 html.bs-quick .nl-line { background: rgba(44, 92, 197, .12); }
-html.bs-quick .nl-line i { background: linear-gradient(90deg, #ff6b35, #2c5cc5 75%); }
 
 /* navbar stand-in until shared.js injects the real one: same height, colour and wordmark */
 #navbar-placeholder:empty {
