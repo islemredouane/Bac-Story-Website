@@ -6571,6 +6571,11 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
     .ad-strip-headline {
         font-size: 0.8rem;
+        line-height: 1.35;
+        white-space: normal;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
     }
 
     .ad-strip-cta {
