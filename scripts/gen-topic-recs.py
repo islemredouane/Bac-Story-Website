@@ -63,7 +63,7 @@ def cards_for(st, x, ar, kind, year):
                 title=f'{word} {ar} بكالوريا {y}', desc='جرّب موضوعًا من دورة أخرى بنفس الشعبة' if kind=='topics' else 'قارن طريقة الحل مع دورة أخرى', cta='افتح الموضوع' if kind=='topics' else 'افتح التصحيح')))
     if year != 'archives':
         u = f'/topics/bac-archives/{st}/{ax}'
-        if exists(u): c['arch'] = [(u, dict(icon='fa-folder-open', title=f'تجميعية بكالوريات {ar}', desc='مواضيع الدورات السابقة قبل 2024 في ملف واحد', cta='افتح التجميعية'))]
+        if exists(u): c['arch'] = [(u, dict(icon='fa-folder-open', title=f'تجميعية بكالوريات {ar}', desc='مواضيع وحلول 2008-2026 في ملف واحد', cta='افتح التجميعية'))]
     u = f'/resources/{rs}/{rx}'
     if exists(u): c['res'] = [(u, dict(icon='fa-book-open', title=f'ملخصات وتمارين {ar}', desc='راجع دروس المادة وطبّق عليها قبل الموضوع التالي', cta='تصفّح المراجعة'))]
     su, picker = sim_url(st, x)
