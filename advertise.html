@@ -27,7 +27,7 @@
 <link rel="preload" href="/components/navbar?v=b9028a9e27" as="fetch" crossorigin/>
 <link rel="preload" href="/components/footer?v=c0accf0079" as="fetch" crossorigin/>
 <link rel="preload" href="/components/search?v=ce552ee685" as="fetch" crossorigin/>
-<link href="/style.css?v=8f9185275e" rel="stylesheet"/>
+<link href="/style.css?v=2abbdb4c42" rel="stylesheet"/>
 <link as="style" href="/fonts/fa/fa.css?v=1b58faf6ae" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
 <noscript><link href="/fonts/fa/fa.css?v=1b58faf6ae" rel="stylesheet"/>
 </noscript>
@@ -38,7 +38,6 @@
         /* ── Hero: white + orbs (feedback-hero style) ── */
         .adp-hero {
             background: var(--bg-primary, #ffffff);
-            padding: 5rem 1.5rem 4rem;
         }
         .adp-hero::before, .adp-hero::after { display: none; }
 
@@ -176,9 +175,8 @@
         /* ── Why stack cards (ScrollStack) ── */
         .adp-why-stack {
             max-width: 720px;
-            margin: 3.5rem auto 0;
-            padding-bottom: 7rem;
-            position: relative;
+            margin: 0 auto;
+                        position: relative;
         }
         .adp-scard {
             position: sticky;
@@ -243,7 +241,7 @@
         .adp-scard-title { font-size: 1.05rem; font-weight: 800; color: #0f172a; margin-bottom: .28rem; font-family: 'Tajawal', sans-serif; }
         .adp-scard-desc { font-size: .86rem; color: #64748b; line-height: 1.6; font-family: 'Tajawal', sans-serif; }
         @media (max-width: 600px) {
-            .adp-why-stack { margin-top: 2rem; padding-bottom: 4.5rem; }
+            .adp-why-stack { margin-top: 0; }
             .adp-scard {
                 flex-direction: column;
                 align-items: flex-start;
@@ -307,7 +305,7 @@
             .adp-stat-val { font-size: 1.9rem; }
         }
         @media (max-width: 600px) {
-            .adp-hero { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+            .adp-hero { padding-top: 2.5rem; }
             .adp-audience,
             .adp-packages { padding-left: 0.75rem; padding-right: 0.75rem; }
         }
@@ -325,9 +323,12 @@
         .adp-urgency-btn--tg { transition: transform 0.35s ease, box-shadow 0.35s ease, background 0.35s ease, color 0.35s ease; }
 
         /* ── Ad Preview Section ── */
-        .adp-preview { padding: 3rem 1.5rem; }
+        /* No top space: the section above is white too, so its bottom space is the gap. */
+        .adp-preview { padding: 0 1.5rem var(--adp-gap); }
+        .adp-preview .adprev-pane { margin-bottom: 0; }
+        .adp-urgency .adp-urgency-note { margin-bottom: 0; }
 
-        .adprev-toggle-wrap { text-align: center; margin: 2rem 0 2rem; }
+        .adprev-toggle-wrap { text-align: center; margin: 0 0 2rem; }
         .adprev-toggle {
             display: inline-flex;
             align-items: center;
@@ -381,7 +382,7 @@
             transform: translateY(-3px);
         }
         @media (max-width: 600px) {
-            .adp-preview { padding: 2rem 0.5rem; }
+            .adp-preview { padding-left: 0.5rem; padding-right: 0.5rem; }
             .adprev-toggle-wrap { display: flex; justify-content: center; }
             .adprev-toggle { max-width: 100%; }
             .adprev-tab { padding: 0.5rem 0.9rem; font-size: 0.8rem; }

@@ -7594,7 +7594,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 /* ── HERO ─────────────────────────────────────────────────── */
 .adp-hero {
     background: linear-gradient(135deg, #1e3fa0 0%, #2c5cc5 55%, #3d6dd8 100%);
-    padding: 7rem 1.5rem 5.5rem;
+    padding: 4rem 1.5rem var(--adp-gap);
     text-align: center;
     position: relative;
     overflow: hidden;
@@ -7753,6 +7753,11 @@ body.pdf-body-lock [id="footer-placeholder"] {
 }
 
 /* ── SHARED LAYOUT ────────────────────────────────────────── */
+/* One vertical rhythm for /advertise, on the 8px grid: space above and below every section,
+   and between a section heading and its content. */
+:root { --adp-gap: 5rem; --adp-head: 3rem; }
+@media (max-width: 600px) { :root { --adp-gap: 3.5rem; --adp-head: 2rem; } }
+
 .adp-section-wrap {
     max-width: 1100px;
     margin: 0 auto;
@@ -7782,7 +7787,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 /* ── AUDIENCE INSIGHTS ────────────────────────────────────── */
 .adp-audience {
-    padding: 5.5rem 1.5rem;
+    padding: var(--adp-gap) 1.5rem;
     background: #f8faff;
 }
 
@@ -8077,13 +8082,13 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 /* ── WHY SECTION ──────────────────────────────────────────── */
 .adp-why {
-    padding: 5.5rem 1.5rem;
+    padding: var(--adp-gap) 1.5rem;
     background: white;
 }
 
 .adp-why-header {
     text-align: center;
-    margin-bottom: 3rem;
+    margin-bottom: var(--adp-head);
 }
 
 .adp-why-header h2 {
@@ -8096,7 +8101,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 /* ── PACKAGES ─────────────────────────────────────────────── */
 .adp-packages {
-    padding: 5.5rem 1.5rem;
+    padding: var(--adp-gap) 1.5rem;
     background: linear-gradient(135deg, #1a3a8f 0%, #2c5cc5 55%, #3d6ee0 100%);   /* same as .navbar and footer */
     direction: rtl;
     position: relative;
@@ -8117,7 +8122,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 .adp-packages-header {
     text-align: center;
-    margin-bottom: 3rem;
+    margin-bottom: var(--adp-head);
     position: relative;
 }
 
@@ -8312,13 +8317,13 @@ body.pdf-body-lock [id="footer-placeholder"] {
 
 /* ── STEPS ────────────────────────────────────────────────── */
 .adp-steps {
-    padding: 5.5rem 1.5rem;
+    padding: var(--adp-gap) 1.5rem;
     background: #f8faff;
 }
 
 .adp-steps-header {
     text-align: center;
-    margin-bottom: 3.5rem;
+    margin-bottom: var(--adp-head);
 }
 
 .adp-steps-header h2 {
@@ -8386,7 +8391,7 @@ body.pdf-body-lock [id="footer-placeholder"] {
 /* ── URGENCY CTA ──────────────────────────────────────────── */
 .adp-urgency {
     background: linear-gradient(135deg, #e85a1a 0%, #c43d00 100%);
-    padding: 5.5rem 1.5rem;
+    padding: var(--adp-gap) 1.5rem;
     text-align: center;
     direction: rtl;
     position: relative;
