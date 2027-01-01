@@ -3396,11 +3396,19 @@
 "2027-01-01"
 ],
 "resources/le/german/exams.html": [
-"08f14d9334ab3b6c",
+"bcf0d0bdc19119be",
 "2027-01-01"
 ],
 "resources/le/german/exams/term-1.html": [
-"1623263ddec2bb2f",
+"5855bded994a5ad7",
+"2027-01-01"
+],
+"resources/le/german/exams/term-2.html": [
+"e4b3aa45c11f5ab8",
+"2027-01-01"
+],
+"resources/le/german/exams/term-3.html": [
+"4164b72619884c59",
 "2027-01-01"
 ],
 "resources/le/german/exercises.html": [
@@ -19828,8 +19836,8 @@
 "2026-12-31"
 ],
 "topics/excellence-topics/le/german.html": [
-"796eb3767d2d37a7",
-"2026-12-31"
+"9bc617d5a168c67d",
+"2027-01-01"
 ],
 "topics/excellence-topics/le/histgeo.html": [
 "0c8cded9d91f4ee0",
