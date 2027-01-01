@@ -1,3 +1,7 @@
+/resources/ge/law/topics /resources/ge/law/exams 301
+/resources/ge/accounting/topics /resources/ge/accounting/exams 301
+/resources/ge/economics/topics /resources/ge/economics/exams 301
+/resources/le/italian/topics /resources/le/italian/exams 301
 # Term-exam pages merged into the subject's existing page (1 Jan 2027).
 /resources/ge/math/exams /resources/ge/math/preparation 301
 /resources/ge/math/exams/term-1 /resources/ge/math/preparation/part-1 301

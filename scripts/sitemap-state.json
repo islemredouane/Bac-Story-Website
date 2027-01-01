@@ -2376,7 +2376,7 @@
 "2026-12-31"
 ],
 "resources/ge/accounting.html": [
-"04a0a579d4587285",
+"ea845b9d5d568cb7",
 "2027-01-01"
 ],
 "resources/ge/accounting/assignments.html": [
@@ -2384,11 +2384,19 @@
 "2026-12-31"
 ],
 "resources/ge/accounting/exams.html": [
-"396c486191852940",
+"7bed8ea3762f40ab",
 "2027-01-01"
 ],
 "resources/ge/accounting/exams/term-1.html": [
-"fd1a27ecc4594557",
+"7e2c96d9f5b451ae",
+"2027-01-01"
+],
+"resources/ge/accounting/exams/term-2.html": [
+"a1db67f897a6f707",
+"2027-01-01"
+],
+"resources/ge/accounting/exams/term-3.html": [
+"5bbd1776b2386a22",
 "2027-01-01"
 ],
 "resources/ge/accounting/exercises.html": [
@@ -2404,16 +2412,12 @@
 "2026-12-31"
 ],
 "resources/ge/accounting/program.html": [
-"221dff31db85da7e",
-"2026-12-31"
+"988216c726b4ba74",
+"2027-01-01"
 ],
 "resources/ge/accounting/summaries.html": [
-"3bb46b122b4b4ec7",
-"2026-12-31"
-],
-"resources/ge/accounting/topics.html": [
-"de1eb7b36334f101",
-"2026-12-31"
+"5c9a7bee261ead03",
+"2027-01-01"
 ],
 "resources/ge/arabic.html": [
 "8eb8df8891950de6",
@@ -2484,15 +2488,23 @@
 "2027-01-01"
 ],
 "resources/ge/economics.html": [
-"b757ce506860a91c",
+"221862f8b62735ff",
 "2027-01-01"
 ],
 "resources/ge/economics/exams.html": [
-"5c9c764d43c79a26",
+"64272daa7840b532",
 "2027-01-01"
 ],
 "resources/ge/economics/exams/term-1.html": [
-"d36f105e581bc2ca",
+"2e3ea51427f4e426",
+"2027-01-01"
+],
+"resources/ge/economics/exams/term-2.html": [
+"ff50de6af46570e2",
+"2027-01-01"
+],
+"resources/ge/economics/exams/term-3.html": [
+"81e857cc5ab6f11f",
 "2027-01-01"
 ],
 "resources/ge/economics/exercises.html": [
@@ -2508,16 +2520,12 @@
 "2026-12-31"
 ],
 "resources/ge/economics/situations.html": [
-"5461a1524c09fd08",
-"2026-12-31"
+"88512958109258f6",
+"2027-01-01"
 ],
 "resources/ge/economics/summaries.html": [
-"0ebdf0a93e3329d2",
-"2026-12-31"
-],
-"resources/ge/economics/topics.html": [
-"2e0b798c1e16871b",
-"2026-12-31"
+"4fd23671ff91576b",
+"2027-01-01"
 ],
 "resources/ge/english.html": [
 "a3a6939126fad986",
@@ -2828,7 +2836,7 @@
 "2027-01-01"
 ],
 "resources/ge/law.html": [
-"cb150661228e419a",
+"271232010310afe2",
 "2027-01-01"
 ],
 "resources/ge/law/assignments.html": [
@@ -2836,11 +2844,19 @@
 "2026-12-31"
 ],
 "resources/ge/law/exams.html": [
-"0c10a0a6537b6a8b",
+"4ae1b06e4e7fea0d",
 "2027-01-01"
 ],
 "resources/ge/law/exams/term-1.html": [
-"fb4d7cf7fdbfc164",
+"2103b0ea3dab547d",
+"2027-01-01"
+],
+"resources/ge/law/exams/term-2.html": [
+"bdec05f352a03ec5",
+"2027-01-01"
+],
+"resources/ge/law/exams/term-3.html": [
+"3f0409576f472d91",
 "2027-01-01"
 ],
 "resources/ge/law/first-rank.html": [
@@ -2852,16 +2868,12 @@
 "2026-12-31"
 ],
 "resources/ge/law/program.html": [
-"72aebff0f3d171e9",
-"2026-12-31"
+"36966aeb97615a8c",
+"2027-01-01"
 ],
 "resources/ge/law/summaries.html": [
-"6c1b1341f9c2b19e",
-"2026-12-31"
-],
-"resources/ge/law/topics.html": [
-"272fda9339de5a79",
-"2026-12-31"
+"51cc272f1c7e0fa7",
+"2027-01-01"
 ],
 "resources/ge/math.html": [
 "c627ed649ab91254",
@@ -3608,7 +3620,7 @@
 "2027-01-01"
 ],
 "resources/le/italian.html": [
-"0ba14edd111962c1",
+"e39a5c715956fc21",
 "2027-01-01"
 ],
 "resources/le/italian/alimentazione-moda-e-lavoro/bac-exams.html": [
@@ -3620,11 +3632,15 @@
 "2026-12-31"
 ],
 "resources/le/italian/exams.html": [
-"2b2144bd4539119c",
+"bb7f2cdf2a64c674",
 "2027-01-01"
 ],
 "resources/le/italian/exams/term-1.html": [
-"6231a2e7eee2d92d",
+"4ed543b1ab6f6e90",
+"2027-01-01"
+],
+"resources/le/italian/exams/term-3.html": [
+"f3090f6528e5ca79",
 "2027-01-01"
 ],
 "resources/le/italian/famiglia-societa-e-cultura/bac-exams.html": [
@@ -3640,24 +3656,20 @@
 "2026-12-31"
 ],
 "resources/le/italian/program.html": [
-"60083c166bb1ffd5",
-"2026-12-31"
+"23a2baa0f180ec37",
+"2027-01-01"
 ],
 "resources/le/italian/summaries.html": [
-"06ba8f7698fbc54a",
-"2026-12-31"
+"ee67c9f7f23a6cca",
+"2027-01-01"
 ],
 "resources/le/italian/tecnologia-e-media/bac-exams.html": [
 "dffa42469660aceb",
 "2026-12-31"
 ],
-"resources/le/italian/topics.html": [
-"95f40e66c4d8881f",
-"2026-12-31"
-],
 "resources/le/italian/vocabulary.html": [
-"d44eab9ed67f2d1c",
-"2026-12-31"
+"b1ef6223b2fe1945",
+"2027-01-01"
 ],
 "resources/le/math.html": [
 "c9e5e5a46c6e580c",
@@ -6984,7 +6996,7 @@
 "2027-01-01"
 ],
 "resources/tech/civil-engineering/preparation/term-1.html": [
-"fff1b66e8e85c456",
+"de5076d25f8123f8",
 "2027-01-01"
 ],
 "resources/tech/civil-engineering/preparation/term-2.html": [
@@ -7064,7 +7076,7 @@
 "2027-01-01"
 ],
 "resources/tech/electrical-engineering/preparation/term-1.html": [
-"d56e9a1e732613f3",
+"521e4cc396f9c4b5",
 "2027-01-01"
 ],
 "resources/tech/electrical-engineering/preparation/term-2.html": [
@@ -7960,7 +7972,7 @@
 "2027-01-01"
 ],
 "resources/tech/road-engineering/preparation/term-1.html": [
-"03484c867aedc59c",
+"3f5bfad5368b6895",
 "2027-01-01"
 ],
 "resources/tech/road-engineering/preparation/term-2.html": [

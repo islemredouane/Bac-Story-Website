@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the /topics/term-exams pages: a stream/specialty picker leading straight to each
 subject's /resources/<stream>/<subject>/exams page (the الفصل الأول/الثاني/الثالث picker, term-1
-content built by scripts/build-term1-exams.py, term-2/3 pending). No new exam content is built
+content built by the one-off term exam build (pages are now edited directly), term-2/3 pending). No new exam content is built
 here, only a hub tying existing pages together, modeled on /topics/units-compilations and
 /topics/channel-exams.
 
@@ -85,7 +85,7 @@ PREP_FOLDER = {
     ('tech', 'التكنولوجيا (هندسة مدنية)'): 'civil-engineering', ('tech', 'التكنولوجيا (هندسة كهربائية)'): 'electrical-engineering', ('tech', 'التكنولوجيا (هندسة طرائق)'): 'road-engineering',
     ('le', 'الرياضيات'): 'math',
 }
-# built by scripts/build-term1-exams.py: (general_stream, subject) -> resources subject-folder name
+# built by the one-off term exam build (pages are now edited directly): (general_stream, subject) -> resources subject-folder name
 EXAMS_FOLDER = {
     ('math', 'اللغة الفرنسية'): 'french',
     ('sci', 'اللغة الفرنسية'): 'french',

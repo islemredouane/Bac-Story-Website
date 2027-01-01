@@ -45329,10 +45329,10 @@
         },
         "topics": {
           "icon": "fa-file-alt",
-          "title": "اختبارات الفصل الأول ومواضيع تجريبية في الإيطالية",
-          "desc": "ارجع إلى الصفحة السابقة في القسم",
+          "title": "الإختبارات الفصلية",
+          "desc": "اختبارات الفصل الأول والثاني ومواضيع تجريبية",
           "cta": "افتح الصفحة",
-          "url": "/resources/le/italian/topics"
+          "url": "/resources/le/italian/exams"
         },
         "x-plans": {
           "icon": "fa-medal",
@@ -45559,10 +45559,10 @@
         },
         "topics": {
           "icon": "fa-file-alt",
-          "title": "مواضيع واختبارات مقترحة في المحاسبة",
-          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "title": "الإختبارات الفصلية",
+          "desc": "اختبارات الفصل الأول والثاني ومواضيع تجريبية",
           "cta": "افتح الصفحة",
-          "url": "/resources/ge/accounting/topics"
+          "url": "/resources/ge/accounting/exams"
         },
         "x-sol": {
           "icon": "fa-check-double",
@@ -45703,10 +45703,10 @@
         },
         "topics": {
           "icon": "fa-file-alt",
-          "title": "مواضيع واختبارات مقترحة في الاقتصاد والمناجمنت",
-          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "title": "الإختبارات الفصلية",
+          "desc": "اختبارات الفصل الأول والثاني ومواضيع تجريبية",
           "cta": "افتح الصفحة",
-          "url": "/resources/ge/economics/topics"
+          "url": "/resources/ge/economics/exams"
         },
         "x-sol": {
           "icon": "fa-check-double",
@@ -45845,10 +45845,10 @@
         },
         "topics": {
           "icon": "fa-file-alt",
-          "title": "مواضيع واختبارات مقترحة في القانون",
-          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "title": "الإختبارات الفصلية",
+          "desc": "اختبارات الفصل الأول والثاني ومواضيع تجريبية",
           "cta": "افتح الصفحة",
-          "url": "/resources/ge/law/topics"
+          "url": "/resources/ge/law/exams"
         },
         "x-bactopics": {
           "icon": "fa-folder-open",
