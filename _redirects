@@ -436,3 +436,4 @@
 # Any other old /resources/engineering/... page -> same path under /tech/ (rename of 21 Sep 2026).
 # Keep this last: the specific engineering rules above must win.
 /resources/engineering/* /resources/tech/:splat 301
+/resources/le/german/topics /resources/le/german/exams 301

@@ -44802,10 +44802,10 @@
         },
         "topics": {
           "icon": "fa-file-alt",
-          "title": "مواضيع واختبارات مقترحة في الألمانية",
-          "desc": "تابع بالصفحة التالية في نفس القسم",
+          "title": "الإختبارات الفصلية",
+          "desc": "اختبر نفسك على مواضيع الفصول الثلاثة",
           "cta": "افتح الصفحة",
-          "url": "/resources/le/german/topics"
+          "url": "/resources/le/german/exams"
         },
         "x-bactopics": {
           "icon": "fa-folder-open",
@@ -44934,15 +44934,6 @@
             "unit-1",
             "x-topic",
             "x-sim"
-          ]
-        },
-        "topics": {
-          "badge": "بعد المراجعة",
-          "recommend": [
-            "unit-1",
-            "unit-2",
-            "x-sol",
-            "x-topic"
           ]
         },
         "unit-1": {
