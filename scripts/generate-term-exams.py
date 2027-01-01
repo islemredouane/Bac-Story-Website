@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
-"""Builds the /topics/term-exams pages: a stream/specialty picker leading straight to the best
-available "اختبارات الفصول" content for each subject — a real resources term-1-exams page where
-one exists (arabic/english/hist-geo/islamics across the 6 general streams, and the mechanical-
-engineering technology exams), and the matching /simulation/<stream>/<subject> page otherwise
-(covers every other subject: math, physics, french, the 3rd foreign language, law/economics/
-accounting for management...). No new exam content is built here, only a hub tying existing
-pages together, modeled on /topics/units-compilations and /topics/channel-exams.
+"""Builds the /topics/term-exams pages: a stream/specialty picker leading straight to each
+subject's /resources/<stream>/<subject>/exams page (the الفصل الأول/الثاني/الثالث picker, term-1
+content built by scripts/build-term1-exams.py, term-2/3 pending). No new exam content is built
+here, only a hub tying existing pages together, modeled on /topics/units-compilations and
+/topics/channel-exams.
 
 Run after changing the subject/stream data below:
     python3 scripts/generate-term-exams.py
@@ -76,20 +74,17 @@ SUBJECT_ICON = {
 }
 # real resources term-exam pages: the 4 common subjects across the 6 general streams
 TERM1_SLUG = {'اللغة العربية': 'arabic', 'اللغة الإنجليزية': 'english', 'تاريخ وجغرافيا': 'hist-geo', 'العلوم الإسلامية': 'islamics'}
-# matching /simulation subject slugs (reused from scripts/generate-simulation-pages.py)
-SIM_SUBJECT_SLUG = {
-    'الرياضيات': 'math', 'العلوم الفيزيائية': 'physics', 'العلوم الطبيعية': 'natural-sciences',
-    'اللغة العربية': 'arabic', 'اللغة الفرنسية': 'french', 'اللغة الإنجليزية': 'english',
-    'تاريخ وجغرافيا': 'history-geography', 'العلوم الإسلامية': 'islamic-sciences',
-    'التسيير المحاسبي والمالي': 'accounting', 'الاقتصاد والمناجمنت': 'economics', 'القانون': 'law',
-    'اللغة الألمانية': 'german', 'اللغة الإسبانية': 'spanish', 'اللغة الإيطالية': 'italian',
+# built by scripts/build-term1-exams.py: (general_stream, subject) -> resources subject-folder name
+EXAMS_FOLDER = {
+    ('math', 'الرياضيات'): 'math', ('math', 'العلوم الفيزيائية'): 'physics', ('math', 'العلوم الطبيعية'): 'science', ('math', 'اللغة الفرنسية'): 'french',
+    ('sci', 'العلوم الطبيعية'): 'science', ('sci', 'الرياضيات'): 'math', ('sci', 'العلوم الفيزيائية'): 'physics', ('sci', 'اللغة الفرنسية'): 'french',
+    ('ge', 'الاقتصاد والمناجمنت'): 'economics', ('ge', 'التسيير المحاسبي والمالي'): 'accounting', ('ge', 'القانون'): 'law', ('ge', 'الرياضيات'): 'math', ('ge', 'اللغة الفرنسية'): 'french',
+    ('lp', 'الرياضيات'): 'math', ('lp', 'اللغة الفرنسية'): 'french',
+    ('tech', 'الرياضيات'): 'math', ('tech', 'العلوم الفيزيائية'): 'physics', ('tech', 'اللغة الفرنسية'): 'french',
+    ('tech', 'التكنولوجيا (هندسة مدنية)'): 'civil-engineering', ('tech', 'التكنولوجيا (هندسة كهربائية)'): 'electrical-engineering', ('tech', 'التكنولوجيا (هندسة طرائق)'): 'road-engineering',
+    ('le', 'الرياضيات'): 'math', ('le', 'اللغة الفرنسية'): 'french',
+    ('le', 'اللغة الألمانية'): 'german', ('le', 'اللغة الإسبانية'): 'spanish', ('le', 'اللغة الإيطالية'): 'italian',
 }
-
-
-def sim_subject_slug(name):
-    if name.startswith('التكنولوجيا'):
-        return 'technology'
-    return SIM_SUBJECT_SLUG[name]
 
 
 def resolve_link(stream_key, general_stream, subject):
@@ -97,7 +92,7 @@ def resolve_link(stream_key, general_stream, subject):
         return f'/resources/{general_stream}/{TERM1_SLUG[subject]}/term-1-exams'
     if stream_key == 'tech_mech' and subject == 'التكنولوجيا (هندسة ميكانيكية)':
         return '/resources/tech/mechanical-engineering/exams'
-    return f'/simulation/{STREAM_SLUG[stream_key]}/{sim_subject_slug(subject)}'
+    return f'/resources/{general_stream}/{EXAMS_FOLDER[(general_stream, subject)]}/exams'
 
 
 def icon_html(icon):

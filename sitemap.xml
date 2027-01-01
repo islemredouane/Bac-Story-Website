@@ -2378,11 +2378,19 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/accounting</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/accounting/assignments</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/accounting/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/accounting/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/accounting/exercises</loc>
@@ -2478,7 +2486,15 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/economics</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/economics/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/economics/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/economics/exercises</loc>
@@ -2594,7 +2610,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/french</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/french/appeal-compte-rendu</loc>
@@ -2615,6 +2631,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/ge/french/compte-rendu</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/french/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/french/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/french/history-compte-rendu</loc>
@@ -2810,11 +2834,19 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/law</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/law/assignments</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/law/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/law/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/law/first-rank</loc>
@@ -2838,7 +2870,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/math</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/math/dawal</loc>
@@ -2879,6 +2911,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/ge/math/elkhalil/probability</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/math/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/ge/math/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/ge/math/excellence</loc>
@@ -3286,7 +3326,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/french</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/french/appeal-compte-rendu</loc>
@@ -3307,6 +3347,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/le/french/compte-rendu</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/french/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/french/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/french/history-compte-rendu</loc>
@@ -3350,7 +3398,15 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/german</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/german/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/german/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/german/exercises</loc>
@@ -3570,7 +3626,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/italian</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/italian/alimentazione-moda-e-lavoro/bac-exams</loc>
@@ -3579,6 +3635,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/le/italian/ambiente-e-sostenibilita/bac-exams</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/italian/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/italian/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/italian/famiglia-societa-e-cultura/bac-exams</loc>
@@ -3614,7 +3678,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/math</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/math/algebra</loc>
@@ -3639,6 +3703,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/le/math/dawal/resume</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/math/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/math/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/math/foroud</loc>
@@ -3822,7 +3894,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/spanish</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/spanish/derechos-humanos-y-medio-ambiente/bac-exams</loc>
@@ -3831,6 +3903,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/le/spanish/educacion-idiomas-y-lectura/bac-exams</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/spanish/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/le/spanish/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/le/spanish/exercises</loc>
@@ -4082,7 +4162,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/lp/french</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/lp/french/appeal-compte-rendu</loc>
@@ -4103,6 +4183,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/lp/french/compte-rendu</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/lp/french/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/lp/french/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/lp/french/history-compte-rendu</loc>
@@ -4298,7 +4386,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/lp/math</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/lp/math/algebra</loc>
@@ -4323,6 +4411,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/lp/math/dawal/resume</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/lp/math/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/lp/math/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/lp/math/foroud</loc>
@@ -4858,7 +4954,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/french</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/french/appeal-compte-rendu</loc>
@@ -4879,6 +4975,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/math/french/compte-rendu</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/math/french/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/math/french/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/french/history-compte-rendu</loc>
@@ -5114,7 +5218,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/math</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/math/algebra</loc>
@@ -5155,6 +5259,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/math/math/elkhalil/sequences</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/math/math/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/math/math/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/math/merniz</loc>
@@ -5282,7 +5394,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/physics</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/physics/a3mida/exercises</loc>
@@ -5395,6 +5507,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/math/physics/electricity/resume</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/math/physics/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/math/physics/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/physics/mechanics</loc>
@@ -5554,7 +5674,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/science</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/science/bonya-protein</loc>
@@ -5571,6 +5691,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/math/science/diagrams</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/math/science/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/math/science/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/math/science/experiments</loc>
@@ -5846,7 +5974,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/french</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/french/appeal-compte-rendu</loc>
@@ -5867,6 +5995,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/sci/french/compte-rendu</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/sci/french/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/sci/french/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/french/history-compte-rendu</loc>
@@ -6106,7 +6242,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/math</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/math/complex</loc>
@@ -6143,6 +6279,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/sci/math/elkhalil/dawal</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/sci/math/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/sci/math/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/math/merniz</loc>
@@ -6290,7 +6434,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/physics</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/physics/acides</loc>
@@ -6395,6 +6539,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/sci/physics/electricity/resume</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/sci/physics/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/sci/physics/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/physics/mechanics</loc>
@@ -6550,7 +6702,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/science</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/science/bonya-protein</loc>
@@ -6575,6 +6727,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/sci/science/diagrams</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/sci/science/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/sci/science/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/sci/science/experiments</loc>
@@ -6842,11 +7002,19 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/civil-engineering</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/civil-engineering-books</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/civil-engineering/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/civil-engineering/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/civil-engineering/exercises</loc>
@@ -6958,7 +7126,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/electrical-engineering</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/electrical-engineering-books</loc>
@@ -6971,6 +7139,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/tech/electrical-engineering/annales</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/electrical-engineering/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/electrical-engineering/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/electrical-engineering/exercises</loc>
@@ -7106,7 +7282,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/french</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/french/appeal-compte-rendu</loc>
@@ -7127,6 +7303,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/tech/french/compte-rendu</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/french/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/french/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/french/history-compte-rendu</loc>
@@ -7366,7 +7550,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/math</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/math/algebra/exercises</loc>
@@ -7391,6 +7575,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/tech/math/elkhalil</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/math/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/math/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/math/preparation/bac-blanc</loc>
@@ -7582,7 +7774,7 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/physics</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/physics/a3mida</loc>
@@ -7699,6 +7891,14 @@
   <url>
     <loc>https://www.bac-story.com/resources/tech/physics/electricity/resume</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/physics/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/physics/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/physics/mechanics</loc>
@@ -7854,11 +8054,19 @@
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/road-engineering</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/road-engineering-books</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/road-engineering/exams</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bac-story.com/resources/tech/road-engineering/exams/term-1</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.bac-story.com/resources/tech/road-engineering/exercises</loc>
