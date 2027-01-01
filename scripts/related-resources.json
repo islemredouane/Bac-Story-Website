@@ -9644,6 +9644,12 @@
           "desc": "تصفّح مواضيع البكالوريا حسب السنة والشعبة",
           "cta": "تصفّح المواضيع",
           "url": "/topics/bac-topics"
+        },
+        "exercises/building-applications": {
+          "icon": "fa-pen-to-square",
+          "title": "تطبيقات البناء والمنشأ العلوي",
+          "desc": "سلاسل وتمارين للتدرّب",
+          "cta": "افتح التمارين"
         }
       },
       "pages": {
@@ -9957,6 +9963,19 @@
           "base": [
             "preparation/term-1",
             "exercises/area-calculations"
+          ]
+        },
+        "exercises/building-applications": {
+          "badge": "التالي",
+          "recommend": [
+            "exercises/other",
+            "unit-conversion",
+            "x-plans",
+            "x-bactopics"
+          ],
+          "base": [
+            "exercises/other",
+            "unit-conversion"
           ]
         }
       }
