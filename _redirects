@@ -1,3 +1,39 @@
+# Term-exam pages merged into the subject's existing page (1 Jan 2027).
+/resources/ge/math/exams /resources/ge/math/preparation 301
+/resources/ge/math/exams/term-1 /resources/ge/math/preparation/part-1 301
+/resources/le/math/exams /resources/le/math/preparation 301
+/resources/le/math/exams/term-1 /resources/le/math/preparation/part-1 301
+/resources/lp/math/exams /resources/lp/math/preparation 301
+/resources/lp/math/exams/term-1 /resources/lp/math/preparation/part-1 301
+/resources/math/math/exams /resources/math/math/preparation 301
+/resources/math/math/exams/term-1 /resources/math/math/preparation/part-1 301
+/resources/math/physics/exams /resources/math/physics/preparation 301
+/resources/math/physics/exams/term-1 /resources/math/physics/preparation/part-1 301
+/resources/math/science/exams /resources/math/science/preparation 301
+/resources/math/science/exams/term-1 /resources/math/science/preparation/part-1 301
+/resources/sci/math/exams /resources/sci/math/preparation 301
+/resources/sci/math/exams/term-1 /resources/sci/math/preparation/part-1 301
+/resources/sci/physics/exams /resources/sci/physics/preparation 301
+/resources/sci/physics/exams/term-1 /resources/sci/physics/preparation/part-1 301
+/resources/sci/science/exams /resources/sci/science/preparation 301
+/resources/sci/science/exams/term-1 /resources/sci/science/preparation/part-1 301
+/resources/tech/civil-engineering/exams /resources/tech/civil-engineering/preparation 301
+/resources/tech/civil-engineering/exams/term-1 /resources/tech/civil-engineering/preparation/term-1 301
+/resources/tech/electrical-engineering/exams /resources/tech/electrical-engineering/preparation 301
+/resources/tech/electrical-engineering/exams/term-1 /resources/tech/electrical-engineering/preparation/term-1 301
+/resources/tech/math/exams /resources/tech/math/preparation 301
+/resources/tech/math/exams/term-1 /resources/tech/math/preparation/part-1 301
+/resources/tech/physics/exams /resources/tech/physics/preparation 301
+/resources/tech/physics/exams/term-1 /resources/tech/physics/preparation/part-1 301
+/resources/tech/road-engineering/exams /resources/tech/road-engineering/preparation 301
+/resources/tech/road-engineering/exams/term-1 /resources/tech/road-engineering/preparation/term-1 301
+/resources/math/french/exams/term-1 /resources/math/french/preparatory-topics 301
+/resources/sci/french/exams/term-1 /resources/sci/french/preparatory-topics 301
+/resources/ge/french/exams/term-1 /resources/ge/french/preparatory-topics 301
+/resources/lp/french/exams/term-1 /resources/lp/french/preparatory-topics 301
+/resources/tech/french/exams/term-1 /resources/tech/french/preparatory-topics 301
+/resources/le/french/exams/term-1 /resources/le/french/preparatory-topics 301
+
 # Cloudflare Pages handles clean URLs automatically (no .html needed)
 # No redirects required — domain redirects handled at Cloudflare DNS level
 # Telegram links: post bac-story.com/tg/<page> instead of bac-story.com/<page>.

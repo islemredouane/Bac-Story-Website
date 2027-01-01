@@ -310,7 +310,7 @@ def build_overview(folder, group, subject):
     stream_url = STREAM_URL[group]
     url = f'{SITE}/resources/{folder}/exams'
     title = f'الإختبارات الفصلية في {subject} لـ{stream_short} | BAC STORY'
-    desc = f'نماذج الإختبارات الفصلية (الفصل الأول، الثاني، الثالث) في مادة {subject} لـ{stream_breadcrumb} للسنة الثالثة ثانوي، بكالوريا 2027.'
+    desc = f'نماذج الإختبارات الفصلية (الفصل الأول، الفصل الثاني، ومواضيع تجريبية للفصل الثالث) في مادة {subject} لـ{stream_breadcrumb} للسنة الثالثة ثانوي، بكالوريا 2027.'
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "name": f"الإختبارات الفصلية في {subject} لـ{stream_short}", "description": desc,
          "url": url, "inLanguage": "ar",
@@ -328,6 +328,9 @@ def build_overview(folder, group, subject):
          "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
          "provider": {"@type": "EducationalOrganization", "name": "BAC STORY", "url": SITE}},
     ]}, ensure_ascii=False)
+
+    term1_href = (f'/resources/{folder}/preparatory-topics' if folder.endswith('/french')
+                  else f'/resources/{folder}/exams/term-1')
 
     def soon_btn(icon, label):
         return (f'                <span class="main-btn" aria-disabled="true" style="opacity:.5;cursor:not-allowed;pointer-events:none;position:relative;">\n'
@@ -349,6 +352,7 @@ def build_overview(folder, group, subject):
     }})(window,document,'script','dataLayer','GTM-T5H3TNJ4');</script>
     <!-- End Google Tag Manager -->
     <meta name="description" content="{desc}">
+    <meta name="keywords" content="الإختبارات الفصلية {subject}, اختبارات الفصل الأول {subject}, اختبارات الفصل الثاني {subject}, اختبارات الفصل الثالث {subject}, مواضيع تجريبية {subject}, {stream_short}, بكالوريا 2027">
     <meta name="author" content="redouane mohamed islem">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="{url}">
@@ -395,10 +399,10 @@ def build_overview(folder, group, subject):
             </div>
 
             <div class="btn-container">
-                <a class="main-btn" href="/resources/{folder}/exams/term-1">
+                <a class="main-btn" href="{term1_href}">
                     <i class="fas fa-file-alt"></i> اختبارات الفصل الأول
                 </a>
-{soon_btn('fa-file-signature', 'اختبارات الفصل الثاني')}{soon_btn('fa-tasks', 'اختبارات الفصل الثالث')}            </div>
+{soon_btn('fa-file-signature', 'اختبارات الفصل الثاني')}{soon_btn('fa-tasks', 'مواضيع تجريبية')}            </div>
 
             <div style="text-align:center;margin-top:1.5rem;">
                 <a href="/resources/{folder}" class="modern-cta-btn"><i class="fas fa-arrow-right"></i> العودة لـ مادة {subject}</a>
@@ -439,7 +443,8 @@ def main():
     for folder, group, sim_stream, sim_subject in NEW_PAGES:
         subject = subject_display(folder)
         build_overview(folder, group, subject)
-        build_page(folder, group, sim_stream, sim_subject)
+        if not folder.endswith('/french'):  # French term 1 is the existing preparatory-topics page
+            build_page(folder, group, sim_stream, sim_subject)
         add_hub_button(folder)
     print(f'Built {len(NEW_PAGES)} exams overview + term-1 pages and updated their hub buttons.')
 

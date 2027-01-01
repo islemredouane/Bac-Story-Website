@@ -406,7 +406,7 @@ To prevent cognitive overload during the third-year secondary curriculum, BAC ST
     - German: https://www.bac-story.com/topics/term-exams/languages/german
     - Spanish: https://www.bac-story.com/topics/term-exams/languages/spanish
     - Italian: https://www.bac-story.com/topics/term-exams/languages/italian
-  - Each subject links to its own /resources/<stream>/<subject>/exams page: a الفصل الأول/الثاني/الثالث picker, with الفصل الأول already populated with exam+model-solution PDF pairs (الفصل الثاني/الثالث pending).
+  - Each subject has one الإختبارات الفصلية page under /resources with الفصل الأول, الفصل الثاني and مواضيع تجريبية (الفصل الثالث), where available.
 
 ---
 
