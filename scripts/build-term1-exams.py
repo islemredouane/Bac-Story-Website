@@ -94,7 +94,7 @@ def build_page(folder, group, sim_stream, sim_subject):
     n = len(items)
     url = f'{SITE}/resources/{folder}/exams/term-1'
     overview_url = f'{SITE}/resources/{folder}/exams'
-    title = f'اختبارات الفصل الأول في {subject} مع الحل — {stream_short} | BAC STORY'
+    title = f'اختبارات الفصل الأول في {subject} مع الحل لـ{stream_short} | BAC STORY'
     desc = (f'{n} اختبارات الفصل الأول في مادة {subject} مع الحل النموذجي لـ{stream_breadcrumb} '
             f'(للسنة الثالثة ثانوي، بكالوريا 2027، 3 ثانوي). معاينة وتحميل بصيغة PDF مجاناً على BAC STORY.')
     keywords = f'اختبارات الفصل الأول {subject}, اختبارات الثلاثي الأول {subject}, {subject}, {stream_short}, حل نموذجي, بكالوريا 2027, BAC DZ'
@@ -151,7 +151,7 @@ def build_page(folder, group, sim_stream, sim_subject):
         "@graph": [
             {
                 "@type": "WebPage", "@id": f"{url}#webpage",
-                "name": f"اختبارات الفصل الأول في {subject} مع الحل — {stream_short}",
+                "name": f"اختبارات الفصل الأول في {subject} مع الحل لـ{stream_short}",
                 "description": desc, "url": url, "inLanguage": "ar", "dateModified": TODAY,
                 "isPartOf": {"@type": "WebSite", "@id": f"{SITE}/#website", "name": "BAC STORY", "url": SITE},
                 "publisher": {"@type": "EducationalOrganization", "name": "BAC STORY", "url": SITE},
@@ -160,13 +160,13 @@ def build_page(folder, group, sim_stream, sim_subject):
                     {"@type": "ListItem", "position": 2, "name": "المصادر الدراسية", "item": f"{SITE}/resources"},
                     {"@type": "ListItem", "position": 3, "name": stream_breadcrumb, "item": f"{SITE}{stream_url}"},
                     {"@type": "ListItem", "position": 4, "name": f"مادة {subject}", "item": f"{SITE}/resources/{folder}"},
-                    {"@type": "ListItem", "position": 5, "name": "اختبارات الفصول", "item": overview_url},
+                    {"@type": "ListItem", "position": 5, "name": "الإختبارات الفصلية", "item": overview_url},
                     {"@type": "ListItem", "position": 6, "name": "اختبارات الفصل الأول", "item": url},
                 ]},
             },
             {
                 "@type": "LearningResource", "@id": f"{url}#learningresource",
-                "name": f"اختبارات الفصل الأول في {subject} مع الحل — {stream_short}",
+                "name": f"اختبارات الفصل الأول في {subject} مع الحل لـ{stream_short}",
                 "description": desc, "url": url, "educationalLevel": "بكالوريا، ثالثة ثانوي",
                 "learningResourceType": "اختبارات وفروض محلولة", "educationalUse": "المراجعة والتحضير للبكالوريا",
                 "inLanguage": "ar", "keywords": keywords,
@@ -218,9 +218,9 @@ def build_page(folder, group, sim_stream, sim_subject):
     <div class="resource-content active">
         <div class="container">
             <div class="ad-card-inject"></div>
-            <h1 class="visually-hidden">اختبارات الفصل الأول في {subject} مع الحل — {stream_breadcrumb}</h1>
+            <h1 class="visually-hidden">اختبارات الفصل الأول في {subject} مع الحل لـ{stream_breadcrumb}</h1>
             <div class="modern-section-header">
-                <h2>اختبارات الفصل الأول في {subject} — {stream_short}</h2>
+                <h2>اختبارات الفصل الأول في {subject} لـ{stream_short}</h2>
             </div>
 
             <section class="pdf-viewer" style="text-align:center;padding-bottom:40px;">
@@ -237,7 +237,7 @@ def build_page(folder, group, sim_stream, sim_subject):
                 <div class="pdf-wrapper">
                     <div class="pdf-iframe-wrap">
                     <iframe id="pdfFrame" src="https://drive.google.com/file/d/{first_exam_id}/preview"
-                        class="responsive-pdf" loading="lazy" allowfullscreen title="اختبارات الفصل الأول في {subject} — {stream_short}"></iframe>
+                        class="responsive-pdf" loading="lazy" allowfullscreen title="اختبارات الفصل الأول في {subject} لـ{stream_short}"></iframe>
                     </div>
 
                     <div class="pdf-buttons">
@@ -253,7 +253,7 @@ def build_page(folder, group, sim_stream, sim_subject):
             </section>
 
             <div style="text-align:center;margin-top:1.5rem;">
-                <a href="/resources/{folder}/exams" class="modern-cta-btn"><i class="fas fa-arrow-right"></i> العودة لاختبارات الفصول</a>
+                <a href="/resources/{folder}/exams" class="modern-cta-btn"><i class="fas fa-arrow-right"></i> العودة للإختبارات الفصلية</a>
             </div>
         </div>
     </div>
@@ -318,10 +318,10 @@ def build_overview(folder, group, subject):
     stream_breadcrumb = STREAM_BREADCRUMB[group]
     stream_url = STREAM_URL[group]
     url = f'{SITE}/resources/{folder}/exams'
-    title = f'اختبارات الفصول في {subject} — {stream_short} | BAC STORY'
-    desc = f'نماذج اختبارات الفصول (الفصل الأول، الثاني، الثالث) في مادة {subject} لـ{stream_breadcrumb} للسنة الثالثة ثانوي، بكالوريا 2027.'
+    title = f'الإختبارات الفصلية في {subject} لـ{stream_short} | BAC STORY'
+    desc = f'نماذج الإختبارات الفصلية (الفصل الأول، الثاني، الثالث) في مادة {subject} لـ{stream_breadcrumb} للسنة الثالثة ثانوي، بكالوريا 2027.'
     ld = json.dumps({"@context": "https://schema.org", "@graph": [
-        {"@type": "WebPage", "name": f"اختبارات الفصول في {subject} — {stream_short}", "description": desc,
+        {"@type": "WebPage", "name": f"الإختبارات الفصلية في {subject} لـ{stream_short}", "description": desc,
          "url": url, "inLanguage": "ar",
          "publisher": {"@type": "EducationalOrganization", "name": "BAC STORY", "url": SITE},
          "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
@@ -329,9 +329,9 @@ def build_overview(folder, group, subject):
              {"@type": "ListItem", "position": 2, "name": "المصادر الدراسية", "item": f"{SITE}/resources"},
              {"@type": "ListItem", "position": 3, "name": stream_breadcrumb, "item": f"{SITE}{stream_url}"},
              {"@type": "ListItem", "position": 4, "name": f"مادة {subject}", "item": f"{SITE}/resources/{folder}"},
-             {"@type": "ListItem", "position": 5, "name": "اختبارات الفصول", "item": url},
+             {"@type": "ListItem", "position": 5, "name": "الإختبارات الفصلية", "item": url},
          ]}},
-        {"@type": "LearningResource", "name": f"اختبارات الفصول في {subject} — {stream_short}", "description": desc,
+        {"@type": "LearningResource", "name": f"الإختبارات الفصلية في {subject} لـ{stream_short}", "description": desc,
          "url": url, "educationalLevel": "بكالوريا، ثالثة ثانوي", "learningResourceType": "دليل مصادر دراسية",
          "inLanguage": "ar", "about": {"@type": "Thing", "name": subject},
          "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
@@ -398,7 +398,7 @@ def build_overview(folder, group, subject):
     <div class="resource-content active">
         <div class="container">
             <div class="ad-card-inject"></div>
-            <h1 class="visually-hidden">اختبارات الفصول — مادة {subject} — شعبة {stream_short}</h1>
+            <h1 class="visually-hidden">الإختبارات الفصلية لمادة {subject} - شعبة {stream_short}</h1>
             <div class="modern-section-header">
                 <h2>اختبارات {subject}</h2>
             </div>
@@ -430,7 +430,7 @@ def build_overview(folder, group, subject):
 def add_hub_button(folder):
     path = f'resources/{folder}.html'
     html = open(path, encoding='utf-8').read()
-    btn = f'                <a class="main-btn" href="/resources/{folder}/exams">\n                    <i class="fas fa-graduation-cap"></i> اختبارات الفصول\n                </a>\n'
+    btn = f'                <a class="main-btn" href="/resources/{folder}/exams">\n                    <i class="fas fa-graduation-cap"></i> الإختبارات الفصلية\n                </a>\n'
     if f'/resources/{folder}/exams' in html:
         return  # already linked
     m = re.search(r'( *)<a class="main-btn" href="/topics/bac-topics">', html)

@@ -2376,7 +2376,7 @@
 "2026-12-31"
 ],
 "resources/ge/accounting.html": [
-"e5c0903281d1d1f7",
+"04a0a579d4587285",
 "2027-01-01"
 ],
 "resources/ge/accounting/assignments.html": [
@@ -2384,11 +2384,11 @@
 "2026-12-31"
 ],
 "resources/ge/accounting/exams.html": [
-"dff1657447204f8d",
+"c34f74ba4c3683a0",
 "2027-01-01"
 ],
 "resources/ge/accounting/exams/term-1.html": [
-"1409b3ae0a4b9b6d",
+"fd1a27ecc4594557",
 "2027-01-01"
 ],
 "resources/ge/accounting/exercises.html": [
@@ -2484,15 +2484,15 @@
 "2026-12-31"
 ],
 "resources/ge/economics.html": [
-"8e5b62ee89eecb35",
+"b757ce506860a91c",
 "2027-01-01"
 ],
 "resources/ge/economics/exams.html": [
-"2bc9f2485b00361d",
+"59e8997f69e1cfab",
 "2027-01-01"
 ],
 "resources/ge/economics/exams/term-1.html": [
-"14b294decbf90893",
+"d36f105e581bc2ca",
 "2027-01-01"
 ],
 "resources/ge/economics/exercises.html": [
@@ -2608,7 +2608,7 @@
 "2026-12-31"
 ],
 "resources/ge/french.html": [
-"ab701e7cea5d260e",
+"33476d8f0447ebef",
 "2027-01-01"
 ],
 "resources/ge/french/appeal-compte-rendu.html": [
@@ -2632,11 +2632,11 @@
 "2026-12-31"
 ],
 "resources/ge/french/exams.html": [
-"7b2edb2d13871b4f",
+"c852e14a65573c4c",
 "2027-01-01"
 ],
 "resources/ge/french/exams/term-1.html": [
-"507e41325f57ee05",
+"a3d7ae58a42a3d2c",
 "2027-01-01"
 ],
 "resources/ge/french/history-compte-rendu.html": [
@@ -2832,7 +2832,7 @@
 "2026-12-31"
 ],
 "resources/ge/law.html": [
-"e489af3db7dcf80e",
+"cb150661228e419a",
 "2027-01-01"
 ],
 "resources/ge/law/assignments.html": [
@@ -2840,11 +2840,11 @@
 "2026-12-31"
 ],
 "resources/ge/law/exams.html": [
-"5f9c5e72ea9ebaf8",
+"8cd45011ca5e4456",
 "2027-01-01"
 ],
 "resources/ge/law/exams/term-1.html": [
-"8a6604ef6cb7d13b",
+"fb4d7cf7fdbfc164",
 "2027-01-01"
 ],
 "resources/ge/law/first-rank.html": [
@@ -2868,7 +2868,7 @@
 "2026-12-31"
 ],
 "resources/ge/math.html": [
-"7e86b1bfca0c46e7",
+"88200c279f1d3460",
 "2027-01-01"
 ],
 "resources/ge/math/dawal.html": [
@@ -2912,11 +2912,11 @@
 "2026-12-31"
 ],
 "resources/ge/math/exams.html": [
-"a59b487b3487f8ed",
+"f83e9569d2ace30f",
 "2027-01-01"
 ],
 "resources/ge/math/exams/term-1.html": [
-"11b2592411fe0ee0",
+"8ea80507d0ac6707",
 "2027-01-01"
 ],
 "resources/ge/math/excellence.html": [
@@ -3324,7 +3324,7 @@
 "2027-01-01"
 ],
 "resources/le/french.html": [
-"7dc591e9d2db5894",
+"044c0e2afac7d87c",
 "2027-01-01"
 ],
 "resources/le/french/appeal-compte-rendu.html": [
@@ -3348,11 +3348,11 @@
 "2026-12-31"
 ],
 "resources/le/french/exams.html": [
-"275aa16069dd2601",
+"feb7a5e20f82e614",
 "2027-01-01"
 ],
 "resources/le/french/exams/term-1.html": [
-"66ead360031223e1",
+"5632e2690443b6a8",
 "2027-01-01"
 ],
 "resources/le/french/history-compte-rendu.html": [
@@ -3396,15 +3396,15 @@
 "2026-12-31"
 ],
 "resources/le/german.html": [
-"689f3aa0965bc688",
+"a75eaf4f215891e1",
 "2027-01-01"
 ],
 "resources/le/german/exams.html": [
-"2deb1957955f3a65",
+"3bd75718350d002b",
 "2027-01-01"
 ],
 "resources/le/german/exams/term-1.html": [
-"a11d2a12580eafa7",
+"1623263ddec2bb2f",
 "2027-01-01"
 ],
 "resources/le/german/exercises.html": [
@@ -3624,7 +3624,7 @@
 "2026-12-31"
 ],
 "resources/le/italian.html": [
-"7fd54498b823ff28",
+"0ba14edd111962c1",
 "2027-01-01"
 ],
 "resources/le/italian/alimentazione-moda-e-lavoro/bac-exams.html": [
@@ -3636,11 +3636,11 @@
 "2026-12-31"
 ],
 "resources/le/italian/exams.html": [
-"9f134868032f6ef8",
+"c18521773aeb11a7",
 "2027-01-01"
 ],
 "resources/le/italian/exams/term-1.html": [
-"c76499c83bb3cc1f",
+"6231a2e7eee2d92d",
 "2027-01-01"
 ],
 "resources/le/italian/famiglia-societa-e-cultura/bac-exams.html": [
@@ -3676,7 +3676,7 @@
 "2026-12-31"
 ],
 "resources/le/math.html": [
-"115017fd4ce99ae7",
+"d995117f45389650",
 "2027-01-01"
 ],
 "resources/le/math/algebra.html": [
@@ -3704,11 +3704,11 @@
 "2026-12-31"
 ],
 "resources/le/math/exams.html": [
-"ed019e272780fb4d",
+"fca47338cfc60e1d",
 "2027-01-01"
 ],
 "resources/le/math/exams/term-1.html": [
-"0275c2834948011c",
+"2cb602fccd1027a7",
 "2027-01-01"
 ],
 "resources/le/math/foroud.html": [
@@ -3892,7 +3892,7 @@
 "2026-12-31"
 ],
 "resources/le/spanish.html": [
-"dd9c209fc0be6489",
+"1364392c0f87e131",
 "2027-01-01"
 ],
 "resources/le/spanish/derechos-humanos-y-medio-ambiente/bac-exams.html": [
@@ -3904,11 +3904,11 @@
 "2026-12-31"
 ],
 "resources/le/spanish/exams.html": [
-"5d481655f802e77a",
+"d301646ce6eeea9d",
 "2027-01-01"
 ],
 "resources/le/spanish/exams/term-1.html": [
-"b4c19c1f478afb09",
+"b2034049c9d34af1",
 "2027-01-01"
 ],
 "resources/le/spanish/exercises.html": [
@@ -4160,7 +4160,7 @@
 "2027-01-01"
 ],
 "resources/lp/french.html": [
-"fb1e594956925519",
+"23cb65aa7daac355",
 "2027-01-01"
 ],
 "resources/lp/french/appeal-compte-rendu.html": [
@@ -4184,11 +4184,11 @@
 "2026-12-31"
 ],
 "resources/lp/french/exams.html": [
-"b634abf6590ea38c",
+"692d876ebbccee90",
 "2027-01-01"
 ],
 "resources/lp/french/exams/term-1.html": [
-"9e110480285d8521",
+"ad54462e3ff98af8",
 "2027-01-01"
 ],
 "resources/lp/french/history-compte-rendu.html": [
@@ -4384,7 +4384,7 @@
 "2026-12-31"
 ],
 "resources/lp/math.html": [
-"8c45f58dd7717e4d",
+"18d176224d8ad3a6",
 "2027-01-01"
 ],
 "resources/lp/math/algebra.html": [
@@ -4412,11 +4412,11 @@
 "2026-12-31"
 ],
 "resources/lp/math/exams.html": [
-"a1cd41c25043bce9",
+"108988306ba31d85",
 "2027-01-01"
 ],
 "resources/lp/math/exams/term-1.html": [
-"66fd8446f1cee509",
+"97a622578a89f16a",
 "2027-01-01"
 ],
 "resources/lp/math/foroud.html": [
@@ -4952,7 +4952,7 @@
 "2026-12-31"
 ],
 "resources/math/french.html": [
-"a842eb63b9314965",
+"035d8a3432b88d13",
 "2027-01-01"
 ],
 "resources/math/french/appeal-compte-rendu.html": [
@@ -4976,11 +4976,11 @@
 "2026-12-31"
 ],
 "resources/math/french/exams.html": [
-"c571d6601cf2b390",
+"c8cde7075a503d73",
 "2027-01-01"
 ],
 "resources/math/french/exams/term-1.html": [
-"e8b2620963eb6dae",
+"7545812e194b2867",
 "2027-01-01"
 ],
 "resources/math/french/history-compte-rendu.html": [
@@ -5216,7 +5216,7 @@
 "2026-12-31"
 ],
 "resources/math/math.html": [
-"f354d35f3088d8a7",
+"2b9e34a133b6171e",
 "2027-01-01"
 ],
 "resources/math/math/algebra.html": [
@@ -5260,11 +5260,11 @@
 "2026-12-31"
 ],
 "resources/math/math/exams.html": [
-"21dc10eb2740a7ea",
+"c38adeadfbc23427",
 "2027-01-01"
 ],
 "resources/math/math/exams/term-1.html": [
-"795f91fdbc971ce5",
+"c2728093a8fc8abe",
 "2027-01-01"
 ],
 "resources/math/math/merniz.html": [
@@ -5392,7 +5392,7 @@
 "2026-12-31"
 ],
 "resources/math/physics.html": [
-"0791f8e1917cc943",
+"8d9f3d748e43e026",
 "2027-01-01"
 ],
 "resources/math/physics/a3mida/exercises.html": [
@@ -5508,11 +5508,11 @@
 "2026-12-31"
 ],
 "resources/math/physics/exams.html": [
-"80b84ed847b8ef14",
+"c489fe8632113079",
 "2027-01-01"
 ],
 "resources/math/physics/exams/term-1.html": [
-"b8bdef02c0a736ab",
+"d9ad8420832b1722",
 "2027-01-01"
 ],
 "resources/math/physics/mechanics.html": [
@@ -5672,7 +5672,7 @@
 "2026-12-31"
 ],
 "resources/math/science.html": [
-"4592ed88c30464a6",
+"956afbe6c2fdeb7f",
 "2027-01-01"
 ],
 "resources/math/science/bonya-protein.html": [
@@ -5692,11 +5692,11 @@
 "2026-12-31"
 ],
 "resources/math/science/exams.html": [
-"70440168e71e4196",
+"b6394c36dd638077",
 "2027-01-01"
 ],
 "resources/math/science/exams/term-1.html": [
-"533cb215d9064046",
+"b0c6edaf165b5724",
 "2027-01-01"
 ],
 "resources/math/science/experiments.html": [
@@ -5972,7 +5972,7 @@
 "2026-12-31"
 ],
 "resources/sci/french.html": [
-"dffb39f81cc92962",
+"43f6d7bda6f6a22b",
 "2027-01-01"
 ],
 "resources/sci/french/appeal-compte-rendu.html": [
@@ -5996,11 +5996,11 @@
 "2026-12-31"
 ],
 "resources/sci/french/exams.html": [
-"984046954e6c531f",
+"2f7431742aed39f4",
 "2027-01-01"
 ],
 "resources/sci/french/exams/term-1.html": [
-"60effb5689420471",
+"0c408f67eb6e7123",
 "2027-01-01"
 ],
 "resources/sci/french/history-compte-rendu.html": [
@@ -6240,7 +6240,7 @@
 "2026-12-31"
 ],
 "resources/sci/math.html": [
-"eb152257f6dd8a5c",
+"3ed02ffb4646907b",
 "2027-01-01"
 ],
 "resources/sci/math/complex.html": [
@@ -6280,11 +6280,11 @@
 "2026-12-31"
 ],
 "resources/sci/math/exams.html": [
-"835c210f98784163",
+"ba2cc739e23e24cc",
 "2027-01-01"
 ],
 "resources/sci/math/exams/term-1.html": [
-"9706a2876aa9389a",
+"1c12c59b456425a2",
 "2027-01-01"
 ],
 "resources/sci/math/merniz.html": [
@@ -6432,7 +6432,7 @@
 "2026-12-31"
 ],
 "resources/sci/physics.html": [
-"eda70cc233b1fa4e",
+"93b30e17ab293bfa",
 "2027-01-01"
 ],
 "resources/sci/physics/acides.html": [
@@ -6540,11 +6540,11 @@
 "2026-12-31"
 ],
 "resources/sci/physics/exams.html": [
-"e74588c0514db8a6",
+"12213648bdbcebb8",
 "2027-01-01"
 ],
 "resources/sci/physics/exams/term-1.html": [
-"8d59f4f3203285e2",
+"91f1af731b4cf20a",
 "2027-01-01"
 ],
 "resources/sci/physics/mechanics.html": [
@@ -6700,7 +6700,7 @@
 "2026-12-31"
 ],
 "resources/sci/science.html": [
-"3bc5c5ade71e1ad6",
+"f1d9bce99322998c",
 "2027-01-01"
 ],
 "resources/sci/science/bonya-protein.html": [
@@ -6728,11 +6728,11 @@
 "2026-12-31"
 ],
 "resources/sci/science/exams.html": [
-"3ae95782aaf5f5e5",
+"fa0134fb9b932fa4",
 "2027-01-01"
 ],
 "resources/sci/science/exams/term-1.html": [
-"e878d5034c48bc9f",
+"e0059645fc9ce636",
 "2027-01-01"
 ],
 "resources/sci/science/experiments.html": [
@@ -7004,15 +7004,15 @@
 "2026-12-31"
 ],
 "resources/tech/civil-engineering.html": [
-"9497ab5632420000",
+"e954b097619ff9d3",
 "2027-01-01"
 ],
 "resources/tech/civil-engineering/exams.html": [
-"2534db8f81b31723",
+"5bf6590c761a17ca",
 "2027-01-01"
 ],
 "resources/tech/civil-engineering/exams/term-1.html": [
-"917ed6877df60946",
+"09220e3af22564d8",
 "2027-01-01"
 ],
 "resources/tech/civil-engineering/exercises.html": [
@@ -7128,7 +7128,7 @@
 "2026-12-31"
 ],
 "resources/tech/electrical-engineering.html": [
-"ad4082774150b84a",
+"5bfdeda41db6cdb4",
 "2027-01-01"
 ],
 "resources/tech/electrical-engineering/activities.html": [
@@ -7140,11 +7140,11 @@
 "2026-12-31"
 ],
 "resources/tech/electrical-engineering/exams.html": [
-"2f56f6fef7cdf1ec",
+"c2e1f9b1192926a5",
 "2027-01-01"
 ],
 "resources/tech/electrical-engineering/exams/term-1.html": [
-"57db81c5f37b8084",
+"f38fe0f3b445d3dd",
 "2027-01-01"
 ],
 "resources/tech/electrical-engineering/exercises.html": [
@@ -7280,7 +7280,7 @@
 "2026-12-31"
 ],
 "resources/tech/french.html": [
-"c145e1940372b421",
+"60d412f53c924d91",
 "2027-01-01"
 ],
 "resources/tech/french/appeal-compte-rendu.html": [
@@ -7304,11 +7304,11 @@
 "2026-12-31"
 ],
 "resources/tech/french/exams.html": [
-"5ce5bea17cf726b8",
+"c7859e722de9d70b",
 "2027-01-01"
 ],
 "resources/tech/french/exams/term-1.html": [
-"17abdce0bb276bc4",
+"defc81e8eb88573c",
 "2027-01-01"
 ],
 "resources/tech/french/history-compte-rendu.html": [
@@ -7548,7 +7548,7 @@
 "2026-12-31"
 ],
 "resources/tech/math.html": [
-"94e900db7bfb6aff",
+"7997e2154eb235bd",
 "2027-01-01"
 ],
 "resources/tech/math/algebra/exercises.html": [
@@ -7576,11 +7576,11 @@
 "2026-12-31"
 ],
 "resources/tech/math/exams.html": [
-"d2360f8fff601aa6",
+"440bbafb6e39d1fd",
 "2027-01-01"
 ],
 "resources/tech/math/exams/term-1.html": [
-"1923bebffb219a3e",
+"a577089a990e421d",
 "2027-01-01"
 ],
 "resources/tech/math/preparation/bac-blanc.html": [
@@ -7772,7 +7772,7 @@
 "2026-12-31"
 ],
 "resources/tech/physics.html": [
-"63fdf750d0589558",
+"3837caf98006a949",
 "2027-01-01"
 ],
 "resources/tech/physics/a3mida.html": [
@@ -7892,11 +7892,11 @@
 "2026-12-31"
 ],
 "resources/tech/physics/exams.html": [
-"3227916d8b7fde7b",
+"d65eb2c522539b0b",
 "2027-01-01"
 ],
 "resources/tech/physics/exams/term-1.html": [
-"617fc993ef13d213",
+"f7f6ef00f57badb9",
 "2027-01-01"
 ],
 "resources/tech/physics/mechanics.html": [
@@ -8056,15 +8056,15 @@
 "2026-12-31"
 ],
 "resources/tech/road-engineering.html": [
-"39bda7710b033bf1",
+"edf6c2427679dc9e",
 "2027-01-01"
 ],
 "resources/tech/road-engineering/exams.html": [
-"f354669ff02f2c5d",
+"3a0959bcad5faf23",
 "2027-01-01"
 ],
 "resources/tech/road-engineering/exams/term-1.html": [
-"60ca0375c4529343",
+"313b2ff4ffa36c64",
 "2027-01-01"
 ],
 "resources/tech/road-engineering/exercises.html": [
@@ -8640,7 +8640,7 @@
 "2026-12-31"
 ],
 "topics.html": [
-"860fa047f59e8cf9",
+"af09ea191d3f5d54",
 "2027-01-01"
 ],
 "topics/achbal-eloma.html": [
@@ -20236,59 +20236,59 @@
 "2026-12-31"
 ],
 "topics/term-exams.html": [
-"39b025ec3b0b6cf0",
+"0ef581b3abbee4d4",
 "2027-01-01"
 ],
 "topics/term-exams/languages.html": [
-"f030431d5dba88f8",
+"3642b0efc600b8e3",
 "2027-01-01"
 ],
 "topics/term-exams/languages/german.html": [
-"3e92b3fd15b23c81",
+"4ba921caa8478661",
 "2027-01-01"
 ],
 "topics/term-exams/languages/italian.html": [
-"efa73563b5c5a840",
+"9bc502329f5b3dc8",
 "2027-01-01"
 ],
 "topics/term-exams/languages/spanish.html": [
-"3b73e8535aaa7819",
+"0c594201f7e3d30e",
 "2027-01-01"
 ],
 "topics/term-exams/literature.html": [
-"6c74e8b646069c9f",
+"ac5162718c4e636a",
 "2027-01-01"
 ],
 "topics/term-exams/management.html": [
-"c603a353ae8429a5",
+"e2b29d023740d152",
 "2027-01-01"
 ],
 "topics/term-exams/math.html": [
-"9cb4a58b07d1a001",
+"c73fd2b29cae7a8e",
 "2027-01-01"
 ],
 "topics/term-exams/science.html": [
-"2a555004145da4dc",
+"1784e4588ab40a62",
 "2027-01-01"
 ],
 "topics/term-exams/tech.html": [
-"97670b5baf732b82",
+"61d24d090bc7e66a",
 "2027-01-01"
 ],
 "topics/term-exams/tech/civil-engineering.html": [
-"6e028f63c6ae5c32",
+"0152bb2364cb0b5a",
 "2027-01-01"
 ],
 "topics/term-exams/tech/electrical-engineering.html": [
-"ef0910c7650deab2",
+"c895e4f5088afa69",
 "2027-01-01"
 ],
 "topics/term-exams/tech/mechanical-engineering.html": [
-"ab720cf6b7d07669",
+"a4f50c60c18f0b42",
 "2027-01-01"
 ],
 "topics/term-exams/tech/process-engineering.html": [
-"4943c4bc19f9f370",
+"f1fa74ff00d5b908",
 "2027-01-01"
 ],
 "topics/units-compilations.html": [

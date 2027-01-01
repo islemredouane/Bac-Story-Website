@@ -188,7 +188,7 @@ HEAD = """<!DOCTYPE html>
 def breadcrumbs(*items):
     els = [{'@type': 'ListItem', 'position': 1, 'name': 'BAC STORY', 'item': f'{SITE}/'},
            {'@type': 'ListItem', 'position': 2, 'name': 'المواضيع', 'item': f'{SITE}/topics'},
-           {'@type': 'ListItem', 'position': 3, 'name': 'اختبارات الفصول', 'item': f'{SITE}/topics/term-exams'}]
+           {'@type': 'ListItem', 'position': 3, 'name': 'الإختبارات الفصلية', 'item': f'{SITE}/topics/term-exams'}]
     pos = 4
     for name, url in items:
         els.append({'@type': 'ListItem', 'position': pos, 'name': name, 'item': url})
@@ -230,11 +230,11 @@ def btn_grid(entries):
 # ── 1. hub: /topics/term-exams ──
 page(
     '/topics/term-exams',
-    'اختبارات الفصول لجميع الشعب | BAC STORY',
+    'الإختبارات الفصلية لجميع الشعب | BAC STORY',
     'اختبارات الفصل الأول (ومواضيع الفصل الثاني والثالث حيث تتوفر) مع الحل لكل مادة وشعبة: رياضيات، علوم تجريبية، تسيير واقتصاد، آداب وفلسفة، تقني رياضي ولغات أجنبية. مجاناً على BAC STORY.',
-    'اختبارات الفصول، اختبارات الفصل الأول، اختبارات الفصل الثاني، مواضيع مع الحل، البكالوريا 2027، BAC STORY',
-    'اختبارات الفصول لجميع الشعب',
-    'اختبارات الفصول — اختر شعبتك',
+    'الإختبارات الفصلية، اختبارات الفصل الأول، اختبارات الفصل الثاني، مواضيع مع الحل، البكالوريا 2027، BAC STORY',
+    'الإختبارات الفصلية لجميع الشعب',
+    'الإختبارات الفصلية',
     specialty_grid([
         ('/topics/term-exams/math', 'رياضيات', ('fas', 'fa-square-root-variable'), 'math-btn'),
         ('/topics/term-exams/science', 'علوم تجريبية', ('fas', 'fa-flask'), 'science-btn'),
@@ -249,11 +249,11 @@ page(
 # ── 2. group pages: tech, languages ──
 page(
     '/topics/term-exams/tech',
-    'اختبارات الفصول لشعبة تقني رياضي | BAC STORY',
+    'الإختبارات الفصلية لشعبة تقني رياضي | BAC STORY',
     'اختبارات الفصل الأول مع الحل لكل تخصص من شعبة تقني رياضي: الهندسة المدنية، الكهربائية، الميكانيكية وهندسة الطرائق، إضافة لموادّ الشعبة المشتركة.',
-    'اختبارات الفصول تقني رياضي، الهندسة المدنية، الهندسة الكهربائية، الهندسة الميكانيكية، هندسة الطرائق، BAC STORY',
-    'اختبارات الفصول - شعبة تقني رياضي',
-    'شعبة تقني رياضي — اختر تخصصك',
+    'الإختبارات الفصلية تقني رياضي، الهندسة المدنية، الهندسة الكهربائية، الهندسة الميكانيكية، هندسة الطرائق، BAC STORY',
+    'الإختبارات الفصلية - شعبة تقني رياضي',
+    'شعبة تقني رياضي',
     btn_grid([
         ('/topics/term-exams/tech/civil-engineering', 'الهندسة المدنية', ('fas', 'fa-hard-hat')),
         ('/topics/term-exams/tech/electrical-engineering', 'الهندسة الكهربائية', ('fas', 'fa-car-battery')),
@@ -265,11 +265,11 @@ page(
 )
 page(
     '/topics/term-exams/languages',
-    'اختبارات الفصول لشعبة لغات أجنبية | BAC STORY',
+    'الإختبارات الفصلية لشعبة لغات أجنبية | BAC STORY',
     'اختبارات الفصل الأول مع الحل لكل لغة ثالثة من شعبة لغات أجنبية: الألمانية، الإسبانية والإيطالية، إضافة لموادّ الشعبة المشتركة.',
-    'اختبارات الفصول لغات أجنبية، اللغة الألمانية، اللغة الإسبانية، اللغة الإيطالية، BAC STORY',
-    'اختبارات الفصول - شعبة لغات أجنبية',
-    'شعبة لغات أجنبية — اختر لغتك الثالثة',
+    'الإختبارات الفصلية لغات أجنبية، اللغة الألمانية، اللغة الإسبانية، اللغة الإيطالية، BAC STORY',
+    'الإختبارات الفصلية - شعبة لغات أجنبية',
+    'شعبة لغات أجنبية',
     btn_grid([
         ('/topics/term-exams/languages/german', 'اللغة الألمانية', ('flag', 'fi-de')),
         ('/topics/term-exams/languages/spanish', 'اللغة الإسبانية', ('flag', 'fi-es')),
@@ -297,15 +297,15 @@ for key, name, general_stream, icon, group in STREAMS:
         back_url, back_label = '/topics/term-exams/languages', 'رجوع للغات'
     else:
         crumbs = [(name, f'{SITE}{path}')]
-    faq = [(f'أين أجد اختبارات الفصول لشعبة {name}؟',
+    faq = [(f'أين أجد الإختبارات الفصلية لشعبة {name}؟',
             f'تجد هنا اختبارات الفصل الأول مع الحل لكل مادة في شعبة {name}، وحيث تتوفر مواضيع الفصل الثاني والثالث كذلك.')]
     page(
         path,
-        f'اختبارات الفصول - {name} | BAC STORY',
+        f'الإختبارات الفصلية - {name} | BAC STORY',
         f'اختبارات الفصل الأول مع الحل في كل مواد شعبة {name}: {"، ".join(subjects)}. مجاناً على BAC STORY.',
-        f'اختبارات الفصول {name}، اختبار الفصل الأول، ' + '، '.join(subjects) + '، BAC STORY',
-        f'اختبارات الفصول - شعبة {name}',
-        f'شعبة {name} — اختر المادة',
+        f'الإختبارات الفصلية {name}، اختبار الفصل الأول، ' + '، '.join(subjects) + '، BAC STORY',
+        f'الإختبارات الفصلية - شعبة {name}',
+        f'شعبة {name}',
         btn_grid(entries),
         back_url, back_label,
         extra_crumbs=crumbs, faq=faq,
