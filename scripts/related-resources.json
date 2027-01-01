@@ -45112,10 +45112,10 @@
         },
         "topics": {
           "icon": "fa-file-alt",
-          "title": "مواضيع واختبارات مقترحة في الإسبانية",
-          "desc": "ارجع إلى الصفحة السابقة في القسم",
+          "title": "الإختبارات الفصلية",
+          "desc": "اختبر نفسك على مواضيع الفصول الثلاثة",
           "cta": "افتح الصفحة",
-          "url": "/resources/le/spanish/topics"
+          "url": "/resources/le/spanish/exams"
         },
         "vocabulary": {
           "icon": "fa-file-alt",
@@ -45211,15 +45211,6 @@
             "vocabulary",
             "x-sim",
             "x-plans"
-          ]
-        },
-        "topics": {
-          "badge": "بعد المراجعة",
-          "recommend": [
-            "vocabulary",
-            "roumaissa",
-            "x-topic",
-            "x-exc"
           ]
         },
         "vocabulary": {
