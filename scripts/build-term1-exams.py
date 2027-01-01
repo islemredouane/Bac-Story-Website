@@ -42,33 +42,24 @@ STREAM_URL = {
 
 # (folder path under resources/, display group, sim-data stream key, sim-data subject key)
 NEW_PAGES = [
-    ('math/math', 'math', 'math', 'الرياضيات'),
-    ('math/physics', 'math', 'math', 'العلوم الفيزيائية'),
-    ('math/science', 'math', 'math', 'العلوم الطبيعية'),
+    # Math, physics, science subjects and the 3 tech engineering specialties are NOT listed here:
+    # they already had their own /resources/<stream>/<subject>/preparation hub (part-1/part-2/bac-blanc
+    # or term-1/term-2/experimental) before this build, with real term-1 AND term-2 content, so building
+    # a second "exams" page for them duplicated the existing one. generate-term-exams.py's
+    # resolve_link() routes those straight to their existing /preparation page instead (PREP_FOLDER).
     ('math/french', 'math', 'math', 'اللغة الفرنسية'),
 
-    ('sci/science', 'science', 'science', 'العلوم الطبيعية'),
-    ('sci/math', 'science', 'science', 'الرياضيات'),
-    ('sci/physics', 'science', 'science', 'العلوم الفيزيائية'),
     ('sci/french', 'science', 'science', 'اللغة الفرنسية'),
 
     ('ge/economics', 'management', 'management', 'الاقتصاد والمناجمنت'),
     ('ge/accounting', 'management', 'management', 'التسيير المحاسبي والمالي'),
     ('ge/law', 'management', 'management', 'القانون'),
-    ('ge/math', 'management', 'management', 'الرياضيات'),
     ('ge/french', 'management', 'management', 'اللغة الفرنسية'),
 
-    ('lp/math', 'literature', 'literature', 'الرياضيات'),
     ('lp/french', 'literature', 'literature', 'اللغة الفرنسية'),
 
-    ('tech/math', 'tech', 'tech_civil', 'الرياضيات'),
-    ('tech/physics', 'tech', 'tech_civil', 'العلوم الفيزيائية'),
     ('tech/french', 'tech', 'tech_civil', 'اللغة الفرنسية'),
-    ('tech/civil-engineering', 'tech', 'tech_civil', 'التكنولوجيا (هندسة مدنية)'),
-    ('tech/electrical-engineering', 'tech', 'tech_elec', 'التكنولوجيا (هندسة كهربائية)'),
-    ('tech/road-engineering', 'tech', 'tech_process', 'التكنولوجيا (هندسة طرائق)'),
 
-    ('le/math', 'languages', 'lang_german', 'الرياضيات'),
     ('le/french', 'languages', 'lang_german', 'اللغة الفرنسية'),
     ('le/german', 'languages', 'lang_german', 'اللغة الألمانية'),
     ('le/spanish', 'languages', 'lang_spanish', 'اللغة الإسبانية'),

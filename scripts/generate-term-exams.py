@@ -74,15 +74,25 @@ SUBJECT_ICON = {
 }
 # real resources term-exam pages: the 4 common subjects across the 6 general streams
 TERM1_SLUG = {'اللغة العربية': 'arabic', 'اللغة الإنجليزية': 'english', 'تاريخ وجغرافيا': 'hist-geo', 'العلوم الإسلامية': 'islamics'}
+# already has its own /resources/<stream>/<subject>/preparation hub (part-1/part-2/bac-blanc or
+# term-1/term-2/experimental) predating this build: route straight there, build nothing new.
+PREP_FOLDER = {
+    ('math', 'الرياضيات'): 'math', ('math', 'العلوم الفيزيائية'): 'physics', ('math', 'العلوم الطبيعية'): 'science',
+    ('sci', 'العلوم الطبيعية'): 'science', ('sci', 'الرياضيات'): 'math', ('sci', 'العلوم الفيزيائية'): 'physics',
+    ('ge', 'الرياضيات'): 'math',
+    ('lp', 'الرياضيات'): 'math',
+    ('tech', 'الرياضيات'): 'math', ('tech', 'العلوم الفيزيائية'): 'physics',
+    ('tech', 'التكنولوجيا (هندسة مدنية)'): 'civil-engineering', ('tech', 'التكنولوجيا (هندسة كهربائية)'): 'electrical-engineering', ('tech', 'التكنولوجيا (هندسة طرائق)'): 'road-engineering',
+    ('le', 'الرياضيات'): 'math',
+}
 # built by scripts/build-term1-exams.py: (general_stream, subject) -> resources subject-folder name
 EXAMS_FOLDER = {
-    ('math', 'الرياضيات'): 'math', ('math', 'العلوم الفيزيائية'): 'physics', ('math', 'العلوم الطبيعية'): 'science', ('math', 'اللغة الفرنسية'): 'french',
-    ('sci', 'العلوم الطبيعية'): 'science', ('sci', 'الرياضيات'): 'math', ('sci', 'العلوم الفيزيائية'): 'physics', ('sci', 'اللغة الفرنسية'): 'french',
-    ('ge', 'الاقتصاد والمناجمنت'): 'economics', ('ge', 'التسيير المحاسبي والمالي'): 'accounting', ('ge', 'القانون'): 'law', ('ge', 'الرياضيات'): 'math', ('ge', 'اللغة الفرنسية'): 'french',
-    ('lp', 'الرياضيات'): 'math', ('lp', 'اللغة الفرنسية'): 'french',
-    ('tech', 'الرياضيات'): 'math', ('tech', 'العلوم الفيزيائية'): 'physics', ('tech', 'اللغة الفرنسية'): 'french',
-    ('tech', 'التكنولوجيا (هندسة مدنية)'): 'civil-engineering', ('tech', 'التكنولوجيا (هندسة كهربائية)'): 'electrical-engineering', ('tech', 'التكنولوجيا (هندسة طرائق)'): 'road-engineering',
-    ('le', 'الرياضيات'): 'math', ('le', 'اللغة الفرنسية'): 'french',
+    ('math', 'اللغة الفرنسية'): 'french',
+    ('sci', 'اللغة الفرنسية'): 'french',
+    ('ge', 'الاقتصاد والمناجمنت'): 'economics', ('ge', 'التسيير المحاسبي والمالي'): 'accounting', ('ge', 'القانون'): 'law', ('ge', 'اللغة الفرنسية'): 'french',
+    ('lp', 'اللغة الفرنسية'): 'french',
+    ('tech', 'اللغة الفرنسية'): 'french',
+    ('le', 'اللغة الفرنسية'): 'french',
     ('le', 'اللغة الألمانية'): 'german', ('le', 'اللغة الإسبانية'): 'spanish', ('le', 'اللغة الإيطالية'): 'italian',
 }
 
@@ -92,6 +102,8 @@ def resolve_link(stream_key, general_stream, subject):
         return f'/resources/{general_stream}/{TERM1_SLUG[subject]}/term-1-exams'
     if stream_key == 'tech_mech' and subject == 'التكنولوجيا (هندسة ميكانيكية)':
         return '/resources/tech/mechanical-engineering/exams'
+    if (general_stream, subject) in PREP_FOLDER:
+        return f'/resources/{general_stream}/{PREP_FOLDER[(general_stream, subject)]}/preparation'
     return f'/resources/{general_stream}/{EXAMS_FOLDER[(general_stream, subject)]}/exams'
 
 
