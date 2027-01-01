@@ -110,7 +110,7 @@ def resolve_link(stream_key, general_stream, subject):
 def icon_html(icon):
     kind, val = icon
     if kind == 'flag':
-        return f'<span class="fi {val} fis" style="width:28px;height:28px;border-radius:6px;"></span>'
+        return f'<i><span class="fi {val} fis" style="width:28px;height:28px;border-radius:6px;"></span></i>'
     return f'<i class="{kind} {val}"></i>'
 
 
